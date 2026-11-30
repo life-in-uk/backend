@@ -7,7 +7,8 @@
       "Action": "s3:GetObjectVersion",
       "Resource": [
         "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/education/packages/*",
-        "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/household/packages/*"
+        "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/household/packages/*",
+        "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/packages/*"
       ]
     },
     {
@@ -22,6 +23,29 @@
         "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/education/publications/*",
         "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/household/receipts/*",
         "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/household/publications/*"
+      ]
+    },
+    {
+      "Sid": "WriteUnifiedAuditOnce",
+      "Effect": "Allow",
+      "Action": "s3:PutObject",
+      "Resource": [
+        "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/receipts/*",
+        "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/publications/*"
+      ],
+      "Condition": {
+        "StringEquals": {
+          "s3:if-none-match": "*"
+        }
+      }
+    },
+    {
+      "Sid": "ReadUnifiedAudit",
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": [
+        "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/receipts/*",
+        "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/publications/*"
       ]
     }
   ]

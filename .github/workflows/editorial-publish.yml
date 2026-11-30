@@ -4,18 +4,19 @@ on:
   workflow_dispatch:
     inputs:
       release:
-        description: Use manifest for new releases; other choices resume legacy releases
+        description: Unified for new and replacement Guides; other choices resume legacy releases
         type: choice
-        options: [manifest, education, household]
-        default: manifest
+        options: [unified, manifest, education, household]
+        default: unified
+      release_spec:
+        description: Reviewed release specification on main under docs/editorial (unified)
+        type: string
       package_sha256:
-        description: SHA-256 of the approved package ZIP
+        description: SHA-256 of the approved package ZIP (legacy modes)
         type: string
-        required: true
       package_version:
-        description: Private S3 package object version ID
+        description: Private S3 package object version ID (legacy modes)
         type: string
-        required: true
       manifest_sha256:
         description: SHA-256 of EDITORIAL-MANIFEST.json (manifest releases)
         type: string
@@ -38,9 +39,11 @@ jobs:
     uses: ./.github/workflows/editorial-publish-job.yml
     permissions:
       contents: read
+      actions: read
       id-token: write
     with:
       release: ${{ inputs.release }}
+      release_spec: ${{ inputs.release_spec }}
       package_sha256: ${{ inputs.package_sha256 }}
       package_version: ${{ inputs.package_version }}
       manifest_sha256: ${{ inputs.manifest_sha256 }}

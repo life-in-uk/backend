@@ -229,15 +229,16 @@ class HouseholdPublicationTests(unittest.TestCase):
         statements = {s["Sid"]: s for s in json.loads((root / "instance-role-editorial-io.json").read_text())["Statement"]}
         self.assertEqual(statements["ReadImmutableEditorialInputs"]["Action"], "s3:GetObjectVersion")
         self.assertEqual(statements["ReadImmutableEditorialInputs"]["Resource"],
-                         [bucket + "education/packages/*", bucket + "household/packages/*"])
+                         [bucket + "education/packages/*", bucket + "household/packages/*", bucket + "unified/packages/*"])
         self.assertEqual(statements["StoreAndReadEditorialAuditReceipts"]["Action"], ["s3:GetObject", "s3:PutObject"])
         self.assertEqual(statements["StoreAndReadEditorialAuditReceipts"]["Resource"],
                          [bucket + p for p in ("education/receipts/*", "education/publications/*",
                                                "household/receipts/*", "household/publications/*")])
-        self.assertEqual(set(statements), {"ReadImmutableEditorialInputs", "StoreAndReadEditorialAuditReceipts"})
+        self.assertEqual(set(statements), {"ReadImmutableEditorialInputs", "StoreAndReadEditorialAuditReceipts",
+                                          "WriteUnifiedAuditOnce", "ReadUnifiedAudit"})
         for action in ("import", "publish"):
             doc = (root / f"ssm-editorial-{action}.yml").read_text()
-            self.assertIn("allowedValues: [education, household" + (", manifest]" if action == "publish" else "]"), doc)
+            self.assertIn("allowedValues: [education, household" + (", manifest, unified]" if action == "publish" else "]"), doc)
             self.assertIn("default: education", doc)
             self.assertIn(f'ci_release.py {action}-household "$SSM_packageSha256"', doc)
             self.assertIn('test "$SSM_release" = education', doc)

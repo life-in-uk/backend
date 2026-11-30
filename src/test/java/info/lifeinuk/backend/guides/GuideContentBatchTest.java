@@ -826,6 +826,93 @@ class GuideContentBatchTest {
     }
 
     @Test
+    void unifiedAdoptionRejectsStaleParentAndMissingReviewsAndCommitsExactlyOnce() throws Exception {
+        var original = source("Original");
+        var first = batches.create(createRequest("unified-original", original));
+        fillAndReview(first, original, "claude-independent");
+        jdbc.update("INSERT INTO guide_workflow_activation (activated_by) VALUES ('synthetic-test')");
+        batches.approve(first.batchId(), "synthetic-owner");
+        var day = LocalDate.now(ZoneOffset.UTC);
+        batches.publish(first.batchId(), new GuideContentBatchService.PublishRequest(null, "standard-v1", day), "synthetic-owner");
+
+        var next = sourceWithSlug("Unified replacement", first.slug());
+        var request = createRequest("unified-candidate", next);
+        request.put("basedOnRevisionId", first.sourceRevisionId().toString());
+        var replacement = batches.create(request);
+        var claim = new GuideReleaseAuthorization.Claim("test", "a".repeat(40),
+                "123", "1", "a".repeat(64), "v1", "b".repeat(64), 1, 2);
+        var hashes = new java.util.HashMap<String, String>();
+        for (var row : store.locales(first.batchId())) hashes.put(row.locale(), row.contentHash());
+        var parent = new GuideReleaseAuthorization.Parent(first.sourceRevisionId(), hashes);
+        var variants = new java.util.HashMap<String, GuideReleaseAuthorization.Variant>();
+        var article = new GuideReleaseAuthorization.Article(next.get("category").asString(), parent, "a".repeat(64), variants);
+        var authorized = new GuideReleaseAuthorization.Authorized(claim,
+                new GuideReleaseAuthorization.Manifest("guide-release-v2", day, replacement.validFrom(),
+                        java.util.Map.of(first.slug(), article)));
+        assertThatThrownBy(() -> batches.publishRelease(replacement.batchId(), authorized))
+                .isInstanceOf(GuideReleaseAuthorization.Refused.class);
+
+        fillAndReview(replacement, next, "claude-independent");
+        for (var row : store.locales(replacement.batchId())) {
+            variants.put(row.locale(), new GuideReleaseAuthorization.Variant("a".repeat(64), row.contentHash()));
+        }
+        assertThatThrownBy(() -> batches.publishRelease(replacement.batchId(), authorized))
+                .isInstanceOf(GuideReleaseAuthorization.Refused.class);
+        String adoption = GuideContentBatchService.adoptionDigest(store.byId(replacement.batchId()).orElseThrow(),
+                store.locales(replacement.batchId()));
+        var staleHashes = new java.util.HashMap<>(hashes);
+        staleHashes.put("en", "f".repeat(64));
+        var stale = new GuideReleaseAuthorization.Parent(first.sourceRevisionId(), staleHashes);
+        var wrongParent = new GuideReleaseAuthorization.Authorized(claim,
+                new GuideReleaseAuthorization.Manifest("guide-release-v2", day, replacement.validFrom(), java.util.Map.of(first.slug(),
+                        new GuideReleaseAuthorization.Article(article.category(), stale, adoption, variants))));
+        assertThatThrownBy(() -> batches.publishRelease(replacement.batchId(), wrongParent))
+                .isInstanceOf(GuideReleaseAuthorization.Refused.class);
+        assertThat(store.byId(replacement.batchId()).orElseThrow().status()).isEqualTo("READY");
+        assertThat(jdbc.queryForObject("SELECT count(*) FROM guide_publication WHERE slug = ?", Integer.class, first.slug())).isEqualTo(1);
+
+        var accepted = new GuideReleaseAuthorization.Authorized(claim,
+                new GuideReleaseAuthorization.Manifest("guide-release-v2", day, replacement.validFrom(), java.util.Map.of(first.slug(),
+                        new GuideReleaseAuthorization.Article(article.category(), parent, adoption, variants))));
+        jdbc.execute("CREATE FUNCTION reject_unified_insert() RETURNS trigger LANGUAGE plpgsql AS $$ BEGIN RAISE EXCEPTION 'fixture failure'; END; $$");
+        jdbc.execute("CREATE TRIGGER reject_unified_insert BEFORE INSERT ON guide_publication FOR EACH ROW EXECUTE FUNCTION reject_unified_insert()");
+        try {
+            assertThatThrownBy(() -> batches.publishRelease(replacement.batchId(), accepted))
+                    .isInstanceOf(org.springframework.dao.DataAccessException.class);
+            assertThat(store.byId(replacement.batchId()).orElseThrow().status()).isEqualTo("READY");
+            assertThat(store.byId(replacement.batchId()).orElseThrow().approvedBy()).isNull();
+            assertThat(store.currentLocales(first.slug())).hasSize(5).allMatch(row -> row.batchId().equals(first.batchId()));
+        } finally {
+            jdbc.execute("DROP TRIGGER reject_unified_insert ON guide_publication");
+            jdbc.execute("DROP FUNCTION reject_unified_insert()");
+        }
+
+        var workers = java.util.concurrent.Executors.newFixedThreadPool(2);
+        try {
+            var one = workers.submit(() -> batches.publishRelease(replacement.batchId(), accepted));
+            var two = workers.submit(() -> batches.publishRelease(replacement.batchId(), accepted));
+            assertThat(one.get(15, java.util.concurrent.TimeUnit.SECONDS).status()).isEqualTo("PUBLISHED");
+            assertThat(two.get(15, java.util.concurrent.TimeUnit.SECONDS).status()).isEqualTo("PUBLISHED");
+        } finally {
+            workers.shutdownNow();
+        }
+        assertThat(jdbc.queryForObject("SELECT count(*) FROM guide_publication WHERE slug = ?", Integer.class, first.slug())).isEqualTo(2);
+        assertThat(jdbc.queryForObject("SELECT count(*) FROM guide_publication WHERE slug = ? AND end_reason='REPLACED'",
+                Integer.class, first.slug())).isEqualTo(1);
+        assertThat(store.byId(replacement.batchId()).orElseThrow().approvedBy()).isEqualTo(accepted.actor());
+        assertThat(store.currentLocales(first.slug())).hasSize(5).allMatch(row -> row.batchId().equals(replacement.batchId()));
+    }
+
+    @Test
+    void machineReleaseRouteRejectsLegacyApprovalBearer() throws Exception {
+        var request = HttpRequest.newBuilder(URI.create("http://127.0.0.1:" + port
+                + "/api/editorial/guide-batches/" + UUID.randomUUID() + "/publish-release"))
+                .header("Authorization", "Bearer test-approval-token").header("Content-Type", "application/json")
+                .POST(HttpRequest.BodyPublishers.ofString(json.writeValueAsString(java.util.Map.of("authorization", "fake", "manifest", "fake")))).build();
+        assertThat(HttpClient.newHttpClient().send(request, HttpResponse.BodyHandlers.ofString()).statusCode()).isEqualTo(403);
+    }
+
+    @Test
     void failedReplacementPublicationLeavesPreviousProjectionAndLocalePointers() throws Exception {
         var firstSource = source("Initial published batch");
         var first = batches.create(createRequest("batch-replace-first", firstSource));

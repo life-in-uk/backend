@@ -23,13 +23,15 @@ class GuideEditorialController {
     private final GuideContentBatchService service;
     private final GuideEditorialSecurity editorialSecurity;
     private final String approvalActor;
+    private final GuideReleaseAuthorization releaseAuthorization;
 
     GuideEditorialController(GuideContentBatchService service,
-            GuideEditorialSecurity editorialSecurity,
+            GuideEditorialSecurity editorialSecurity, GuideReleaseAuthorization releaseAuthorization,
             @Value("${life-in-uk.editorial.approval-actor:}") String approvalActor) {
         this.service = service;
         this.editorialSecurity = editorialSecurity;
         this.approvalActor = approvalActor;
+        this.releaseAuthorization = releaseAuthorization;
     }
 
     @PostMapping
@@ -92,6 +94,25 @@ class GuideEditorialController {
                 request.get("checklistId").stringValue(), verifiedOn);
         return ResponseEntity.ok().cacheControl(CacheControl.noStore()).body(service.publish(batchId, command, approvalActor));
     }
+
+    @PostMapping("/release/validate")
+    ResponseEntity<?> validateRelease(@RequestBody ReleaseRequest request) {
+        var authorized = releaseAuthorization.verify(request.authorization(), request.manifest());
+        return ResponseEntity.ok().cacheControl(CacheControl.noStore()).body(authorized.claim());
+    }
+
+    @PostMapping("/{batchId}/publish-release")
+    ResponseEntity<?> publishRelease(@PathVariable UUID batchId, @RequestBody ReleaseRequest request) {
+        var authorized = releaseAuthorization.verify(request.authorization(), request.manifest());
+        return ResponseEntity.ok().cacheControl(CacheControl.noStore()).body(service.publishRelease(batchId, authorized));
+    }
+
+    @ExceptionHandler(GuideReleaseAuthorization.Refused.class)
+    ResponseEntity<ApiError> releaseRefused(GuideReleaseAuthorization.Refused failure) {
+        return error(HttpStatus.FORBIDDEN, "EDITORIAL_RELEASE_NOT_AUTHORIZED", failure.getMessage());
+    }
+
+    record ReleaseRequest(String authorization, String manifest) { }
 
     @ExceptionHandler(GuideContentBatchService.NotFound.class)
     ResponseEntity<?> notFound(RuntimeException failure) { return error(HttpStatus.NOT_FOUND, "BATCH_NOT_FOUND", failure.getMessage()); }

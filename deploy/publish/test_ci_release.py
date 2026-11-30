@@ -192,7 +192,9 @@ class EditorialReleaseChecks(unittest.TestCase):
         self.assertEqual(len(refs), 3)
         for action, document in (("import", "LifeInUK-ImportEducationDrafts"), ("publish", "LifeInUK-PublishEducationGuides")):
             policy = json.loads((root / f"editorial-{action}-policy.json").read_text())["Statement"]
-            self.assertEqual([statement["Action"] for statement in policy], ["ssm:SendCommand", "ssm:GetCommandInvocation"])
+            self.assertEqual([statement["Action"] for statement in policy[:2]], ["ssm:SendCommand", "ssm:GetCommandInvocation"])
+            self.assertTrue(all((action == "publish" and statement["Action"] in
+                                 ("s3:PutObject", "s3:GetObject", "kms:Sign")) for statement in policy[2:]))
             self.assertEqual([arn.rsplit("/", 1)[-1] for arn in policy[0]["Resource"]],
                              ["i-0d0c006308c9ffba0", document])
             doc = (root / f"ssm-editorial-{action}.yml").read_text()

@@ -6,6 +6,8 @@ on:
       release:
         type: string
         required: true
+      release_spec:
+        type: string
       package_sha256:
         type: string
         required: true
@@ -27,19 +29,57 @@ jobs:
     name: Verify release inputs before owner approval
     runs-on: ubuntu-24.04
     timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      archive_sha: ${{ steps.unified.outputs.archive_sha }}
+      manifest_sha: ${{ steps.unified.outputs.manifest_sha }}
+      artifact_id: ${{ steps.archive.outputs.artifact-id }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - env:
+      - id: unified
+        if: inputs.release == 'unified'
+        env:
+          ENABLED: ${{ vars.EDITORIAL_CI_ENABLED }}
+          SPEC: ${{ inputs.release_spec }}
+          GH_TOKEN: ${{ github.token }}
+          LEGACY_INPUTS: ${{ format('{0}{1}{2}{3}{4}', inputs.package_sha256, inputs.package_version, inputs.manifest_sha256, inputs.receipt_sha256, inputs.verified_on) }}
+        run: |
+          set -euo pipefail
+          test "$ENABLED" = true
+          test "$GITHUB_REF" = refs/heads/main
+          test "$GITHUB_EVENT_NAME" = workflow_dispatch
+          test -z "$LEGACY_INPUTS"
+          test -n "$SPEC"
+          passed=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/ci.yml/runs?branch=main&event=push&status=success&head_sha=$GITHUB_SHA" --jq '.total_count')
+          test "$passed" -gt 0
+          python3 -B deploy/publish/release_manifest.py -- "$SPEC" "$RUNNER_TEMP/editorial.zip" > "$RUNNER_TEMP/editorial.json"
+          python3 -B deploy/publish/preview_release.py "$RUNNER_TEMP/editorial.json"
+      - id: archive
+        if: inputs.release == 'unified'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: editorial-release-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/editorial.zip
+          if-no-files-found: error
+          retention-days: 2
+      - if: inputs.release != 'unified'
+        env:
           ENABLED: ${{ vars.EDITORIAL_CI_ENABLED }}
           RELEASE: ${{ inputs.release }}
+          LEGACY_RESUME: ${{ vars.EDITORIAL_LEGACY_RESUME_ENABLED }}
+          SPEC: ${{ inputs.release_spec }}
           PACKAGE_SHA256: ${{ inputs.package_sha256 }}
           PACKAGE_VERSION: ${{ inputs.package_version }}
           MANIFEST_SHA256: ${{ inputs.manifest_sha256 }}
           RECEIPT_SHA256: ${{ inputs.receipt_sha256 }}
           VERIFIED_ON: ${{ inputs.verified_on }}
         run: |
+          test "$LEGACY_RESUME" = true
+          test -z "$SPEC"
           case "$RELEASE" in
             manifest)
               [ -z "$RECEIPT_SHA256$VERIFIED_ON" ] || exit 1
@@ -70,16 +110,35 @@ jobs:
           role-session-name: lifeinuk-editorial-publish-${{ github.run_id }}
           aws-region: eu-west-2
           role-duration-seconds: 1800
-      - env:
+      - if: inputs.release == 'unified'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.prepare.outputs.artifact_id }}
+          path: ${{ runner.temp }}/unified-editorial
+      - if: inputs.release == 'unified'
+        env:
+          ENABLED: ${{ vars.EDITORIAL_CI_ENABLED }}
+          EDITORIAL_SIGNING_KEY_ARN: ${{ vars.EDITORIAL_SIGNING_KEY_ARN }}
+          INSTANCE_ID: ${{ vars.BACKEND_INSTANCE_ID }}
+          SSM_DOCUMENT: LifeInUK-PublishEducationGuides
+          PREPARED_ARCHIVE_SHA: ${{ needs.prepare.outputs.archive_sha }}
+          PREPARED_MANIFEST_SHA: ${{ needs.prepare.outputs.manifest_sha }}
+        run: python3 -B deploy/publish/authorize_release.py "$RUNNER_TEMP/unified-editorial/editorial.zip"
+      - if: inputs.release != 'unified'
+        env:
           INSTANCE_ID: ${{ vars.BACKEND_INSTANCE_ID }}
           SSM_DOCUMENT: LifeInUK-PublishEducationGuides
           RELEASE: ${{ inputs.release }}
+          LEGACY_RESUME: ${{ vars.EDITORIAL_LEGACY_RESUME_ENABLED }}
+          SPEC: ${{ inputs.release_spec }}
           PACKAGE_SHA256: ${{ inputs.package_sha256 }}
           PACKAGE_VERSION: ${{ inputs.package_version }}
           MANIFEST_SHA256: ${{ inputs.manifest_sha256 }}
           RECEIPT_SHA256: ${{ inputs.receipt_sha256 }}
           VERIFIED_ON: ${{ inputs.verified_on }}
         run: |
+          test "$LEGACY_RESUME" = true
+          test -z "$SPEC"
           case "$RELEASE" in
             manifest)
               deploy/ci/ssm-release.sh publish release=manifest packageSha256="$PACKAGE_SHA256" packageVersion="$PACKAGE_VERSION" manifestSha256="$MANIFEST_SHA256"

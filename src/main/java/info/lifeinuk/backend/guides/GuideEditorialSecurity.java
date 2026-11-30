@@ -59,6 +59,9 @@ class GuideEditorialSecurity implements WebMvcConfigurer {
         }
 
         @Override public boolean preHandle(HttpServletRequest request, HttpServletResponse response, Object handler) throws Exception {
+            // These handlers authenticate their signed manifest in the controller.
+            if (handler instanceof HandlerMethod method && method.getBeanType() == GuideEditorialController.class
+                    && java.util.Set.of("validateRelease", "publishRelease").contains(method.getMethod().getName())) return true;
             CredentialClass credentialClass = credentialClass(handler);
             if (credentialClass == CredentialClass.UNRECOGNIZED) {
                 response.setStatus(HttpStatus.FORBIDDEN.value());

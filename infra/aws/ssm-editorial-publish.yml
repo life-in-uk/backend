@@ -8,7 +8,7 @@ parameters:
     type: String
     default: education
     interpolationType: ENV_VAR
-    allowedValues: [education, household, manifest]
+    allowedValues: [education, household, manifest, unified]
   packageSha256:
     type: String
     interpolationType: ENV_VAR
@@ -32,6 +32,11 @@ parameters:
     default: ""
     interpolationType: ENV_VAR
     allowedPattern: "^([0-9]{4}-[0-9]{2}-[0-9]{2})?$"
+  authorization:
+    type: String
+    default: ""
+    interpolationType: ENV_VAR
+    allowedPattern: "^([A-Za-z0-9_-]{1,3000}\\.[A-Za-z0-9_-]{1,800})?$"
 mainSteps:
   - action: aws:runShellScript
     name: publishGuides
@@ -42,6 +47,14 @@ mainSteps:
           set -eu
           umask 077
           export AWS_DEFAULT_REGION=eu-west-2
+          if [ "$SSM_release" = unified ]; then
+            test -n "${SSM_authorization:-}"
+            test -n "${SSM_manifestSha256:-}"
+            test -z "${SSM_receiptSha256:-}${SSM_verifiedOn:-}"
+            exec /usr/bin/flock -n /run/lock/lifeinuk-release.lock /usr/bin/python3 -E -s -B \
+              /opt/lifeinuk/editorial-ci/unified_release.py "$SSM_packageSha256" "$SSM_packageVersion" "$SSM_manifestSha256" "$SSM_authorization"
+          fi
+          test -z "${SSM_authorization:-}"
           if [ "$SSM_release" = manifest ]; then
             test -n "${SSM_manifestSha256:-}"
             test -z "${SSM_receiptSha256:-}${SSM_verifiedOn:-}"

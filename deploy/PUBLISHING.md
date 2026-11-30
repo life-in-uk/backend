@@ -1,7 +1,175 @@
 # Publish reviewed Guides
 
-Use **Publish reviewed guides** from `main` with `release=manifest` for new
-Guides. One package can contain one or more new slugs within one category. Each
+## Routine publication
+
+1. Review the Guide files, per-Guide `EDITORIAL-MANIFEST.json` files, and a
+   release specification in the same pull request. Run content checks and CI,
+   then merge to `main`. The release specification selects up to twenty whole
+   Guides, each with five locales. One release can mix categories, new Guides
+   and replacements.
+2. Dispatch **Publish reviewed guides** with `release=unified` and the
+   reviewed `docs/editorial/…` specification path. The prepare job requires
+   successful main CI on the exact source commit, validates the reviewed file
+   and canonical hashes, builds a deterministic ZIP, and checks the public
+   predecessor for each locale. The job summary shows commit, archive and
+   manifest hashes, and the exact scope and action for each Guide.
+3. Review the summary and approve the GitHub `production` job once. There
+   is no routine host login or owner credential entry. The protected job
+   uploads the prepared ZIP using a conditional S3 write, pins its version,
+   signs its exact identity using the editorial KMS key, and invokes the
+   fixed SSM command on the production backend.
+4. The runner verifies the signature and archive, validates every destination
+   and predecessor, and takes a verified off-instance backup before writing.
+   It uses the existing separate draft and review roles. It checkpoints the
+   exact staged revision IDs and hashes in a private write-once receipt.
+   Already-reviewed adoption uses the existing review records. New reviews
+   record the technical editorial provenance and the manifest digest.
+5. For each Guide the application checks the signed manifest, predecessor,
+   locale revisions and reviews, then records machine approval and publishes
+   all five locales in one transaction. The stored actor contains the GitHub
+   run ID, attempt and full manifest digest. A Guide's predecessor remains
+   in publication history with a `REPLACED` end record.
+6. Read the result digest and retrieve
+   `editorial/unified/publications/<report-sha256>.json` privately. Compare
+   the report's signed claim, archive and import receipt with the approved
+   scope. The report includes the off-instance backup reference, publication
+   and superseded UUIDs, source and locale revisions, reviewed content
+   hashes, review provenance, and per-locale public catalogue counts.
+   Confirm backend acceptance before the separate frontend release checks
+   public sitemap inclusion, routes, hreflang and the release page list.
+   Backend publication checks the backend sitemap through loopback.
+
+Technical editorial validation covers the exact package and its prior
+content review. Independent professional and fluent human-language review
+have separate provenance. Record any limitations in the PR and retain them
+in the editorial handoff. The protected job never asserts that this review
+provides professional or language sign-off.
+
+### Specification format
+
+Use a JSON object with `schema: "guide-release-v2"`, the completed
+editorial `verifiedOn` date, an explicit `validFrom` UTC instant in
+`YYYY-MM-DDTHH:MM:SSZ` form, and `articles` keyed by slug. Each entry
+contains exactly `manifestPath`, `manifestSha256`, `predecessor`, and
+`adoptDigest`.
+
+- `manifestPath` is a repository-relative path to the exact per-Guide
+  `EDITORIAL-MANIFEST.json` under `docs/editorial`. `manifestSha256` hashes
+  the reviewed file bytes. Its five entries each pin the locale filename,
+  raw file hash and canonical content hash.
+- Use `predecessor: null` for a genuinely new slug. For replacements, supply
+  `{"sourceRevisionId": …, "contentHashes": {…}}` using the current public
+  source UUID and exact five locale hashes. The signed source UUID uniquely
+  identifies the predecessor publication because a revision can be
+  published only once. The application resolves and checks the open
+  publication UUID and all five current locale hashes under the slug locks.
+- Use `adoptDigest: null` for ordinary staging. For an already reviewed
+  replacement, provide the digest of the exact staged record. This digest
+  binds the private batch and source UUIDs, policy, source version and
+  validity, the five locale revision UUIDs and content hashes, and each
+  review actor, timestamp and result. The release validates the digest
+  against the current records and fails closed on changes. A pending unrelated
+  batch, missing review, or already-approved batch outside this signed
+  release requires reconciliation.
+
+For one-time adoption of the existing F5 drafts, obtain a read-only audit
+for the nine exact slugs through the approved operator path. Compare every
+staged batch, source, predecessor, locale revision, reviewed hash, review
+actor and finding with the approved private F5 packet. Use
+`unified_release.read_audit(slug)` and
+`release_manifest.adoption_digest(state["batches"][0], state["reviewEvidence"])`
+on that validated snapshot. Commit only the resulting opaque digests and
+public predecessor pins. The exact F5 source archive and packet remain
+private. Use the staged `validFrom` for all nine entries and exclude urgent
+dental. Adoption requires a new approved v2 manifest and its own protected
+GitHub approval. Any drift in the original records requires owner
+reconciliation before dispatch.
+
+### Authorization boundary and rollout
+
+The prepare job has read-only repository and Actions access. It has no
+OIDC or AWS capability. Only the protected reusable publication job on
+`refs/heads/main` can assume the existing exact GitHub OIDC role and sign
+a release. Use a dedicated AWS KMS asymmetric RSA 2048 signing key in
+`eu-west-2`. The key policy must restrict signing to the editorial
+publication role and limit that role to `kms:Sign` on the key ARN with
+`RAW` and `RSASSA_PKCS1_V1_5_SHA_256`. Key administration remains with the
+owner's AWS administration role. The instance role and other CI roles get
+no signing permission. The application receives the base64 DER public key
+only. The signed capability binds the manifest, archive and S3 version,
+source commit, run identity and expiry. The application's new routes stay
+behind the existing private editorial path and reject legacy bearer tokens
+as authorization for this operation. The machine uses no owner password.
+
+Before an authorized rollout:
+
+1. Keep `EDITORIAL_CI_ENABLED` disabled. Verify the GitHub protection
+   requires the owner, allows `main` only, and disables administrator
+   bypass. Keep `EDITORIAL_LEGACY_RESUME_ENABLED` unset or false. The older
+   workflows remain available only during explicitly authorized incident or
+   legacy recovery.
+2. Provision the signing key and apply the reviewed IAM templates after
+   substituting the exact key ARN. Permit the signer to conditionally
+   create and head only `editorial/unified/packages/*`, and the instance
+   to read immutable package versions and conditionally create private
+   unified receipts. Keep bucket versioning, public access blocks, and
+   the existing trusted OIDC subject and workflow conditions. Restrict SSM
+   to the existing named document and instance. Archive the previous IAM,
+   SSM and host settings for rollback.
+3. Install the reviewed `unified_release.py`, `release_manifest.py` and
+   required `ci_release.py` alongside the existing helpers. Take and
+   verify a checksum backup of the previous installed scripts and document.
+   Keep the root-only directory and shared release lock. Update the default
+   version of the existing publication SSM document. Set the environment
+   variable `EDITORIAL_SIGNING_KEY_ARN` in the protected GitHub environment
+   and `LIFE_IN_UK_EDITORIAL_RELEASE_PUBLIC_KEY` to the matching public key
+   in backend configuration. Deploy the reviewed backend application through
+   its separate existing approval. The change has no database migration.
+4. In a non-production environment, verify the real cloud permission fences
+   and signed SSM path using a dedicated test key and role. Confirm the
+   protected job alone can sign, the configured key and artifact match,
+   invalid or expired claims fail, private editorial paths return 404 at the
+   public edge, and receipt creation is write-once. On production, verify
+   only the read-only installation checks before enabling dispatch. Any
+   approval to roll out is separate from approval to publish F5 or Money.
+
+### Failure recovery and rollback
+
+- If a run stops after one or more Guides committed, keep its exact archive
+  and version. Rerun the failed protected job with fresh owner approval.
+  If the Actions artifact has expired, dispatch the same reviewed
+  specification and check the rebuilt archive and manifest hashes against
+  the original. A possible recovery shown in the preview needs the matching
+  private checkpoint and stored machine actor before it is trusted. The
+  runner compares staged IDs, hashes and the checkpoint's immutable object
+  version. Already committed Guides are verified without publication writes.
+  A missing checkpoint after reviews or publication is a stop for owner
+  reconciliation. No receipt is reported as successful until every target
+  and public API check passes.
+- A failed per-Guide transaction rolls back both machine approval and the
+  public change for that Guide. Other already committed Guides remain
+  published. Inspect history and receipt scope before retrying.
+- To roll back bad replacement content, build a fresh reviewed revision
+  from the retained last-known-good canonical material. Use current valid
+  revision metadata and the current live source and five locale hashes as
+  the new predecessor. Approve that exact replacement manifest through the
+  same protected workflow. The historical revision cannot be republished.
+  For urgent removal use the existing separately approved withdrawal
+  procedure with the exact open publication UUID. A database restore
+  requires separate authorization and is a last resort.
+- To roll back the publisher, first disable dispatch and KMS signing.
+  Restore the checksum-verified previous root-only scripts and SSM default
+  document under the release lock and restore the previous IAM policies.
+  If capability exposure is suspected, remove the backend verification
+  key or roll back the application and remove the key configuration.
+  Disabling signing alone leaves already signed capabilities valid until
+  they expire. Verify health, public catalogue and private route denial
+  without invoking publication. Restoring tooling does not undo content.
+
+## Legacy runbooks
+
+The legacy `release=manifest` path is for explicitly authorized recovery.
+Routine publication uses the unified workflow above. One package can contain one or more new slugs within one category. Each
 slug requires zh-CN, zh-TW, en, ur and hi. The backend still chooses the category's
 existing editorial checklist. The owner must approve the exact package in the
 protected GitHub `production` environment.

@@ -182,15 +182,19 @@ def owner_session(role):
 
 
 def edge(path, status):
+    return edge_response(path, {status})[1]
+
+
+def edge_response(path, statuses):
     time.sleep(0.15)  # Stay below the public per-viewer limit.
     connection = HTTPSConnection("lifeinuk.info", timeout=15)
     try:
         connection.request("GET", path)
         with connection.getresponse() as response:
-            require(response.status == status, f"Public edge returned unexpected status for {path}.")
+            require(response.status in statuses, f"Public edge returned unexpected status for {path}.")
             raw = response.read(MAX_BYTES + 1)
             require(len(raw) <= MAX_BYTES, "Public response exceeds size limit.")
-            return raw
+            return response.status, raw
     finally:
         connection.close()
 
