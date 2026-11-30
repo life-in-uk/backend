@@ -3,12 +3,13 @@
 ## Routine publication
 
 1. Review the Guide files, per-Guide `EDITORIAL-MANIFEST.json` files, and a
-   release specification in the same pull request. Run content checks and CI,
-   then merge to `main`. The release specification selects up to twenty whole
+   release specification under `docs/editorial/releases/` in the same pull request.
+   CI verifies the archives and runs the Java reader and quality gate on all variants.
+   Once CI passes, merge to `main`. The release specification selects up to twenty whole
    Guides, each with five locales. One release can mix categories, new Guides
    and replacements.
 2. Dispatch **Publish reviewed guides** with `release=unified` and the
-   reviewed `docs/editorial/…` specification path. The prepare job requires
+   reviewed `docs/editorial/releases/…` specification path. The prepare job requires
    successful main CI on the exact source commit, validates the reviewed file
    and canonical hashes, builds a deterministic ZIP, and checks the public
    predecessor for each locale. The job summary shows commit, archive and

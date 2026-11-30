@@ -386,7 +386,7 @@ class GuideContentBatchService {
     private static void requireTranslationLocale(String locale) {
         if (!TRANSLATIONS.contains(locale)) throw new IllegalArgumentException("Only zh-TW, en, ur and hi are translation locales");
     }
-    private static void validateSourceReferences(GuideImportDefinition source, GuideImportDefinition translated) {
+    static void validateSourceReferences(GuideImportDefinition source, GuideImportDefinition translated) {
         if (!source.sources().equals(translated.sources())) {
             throw new IllegalArgumentException("Locale source references, organisations and titles must match the Chinese source in order");
         }

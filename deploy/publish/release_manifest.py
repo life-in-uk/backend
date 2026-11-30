@@ -129,10 +129,24 @@ def adoption_digest(batch, locales):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("spec", type=Path)
-    parser.add_argument("archive", type=Path)
+    parser.add_argument("spec", type=Path, nargs="?")
+    parser.add_argument("archive", type=Path, nargs="?")
+    parser.add_argument("--check-releases", type=Path, metavar="OUTPUT_DIRECTORY")
     args = parser.parse_args()
-    want = build(Path.cwd(), args.spec, args.archive)
+    root = Path.cwd()
+    if args.check_releases is not None:
+        require(args.spec is None and args.archive is None, "Choose one release preparation mode.")
+        args.check_releases.mkdir(parents=True, exist_ok=True)
+        for spec in sorted((root / "docs/editorial/releases").rglob("*.json")):
+            name = digest(str(spec.relative_to(root)).encode())
+            archive = args.check_releases / (name + ".zip")
+            load(archive, build(root, spec, archive))
+            print(f"Verified release manifest and draft hashes for {spec.relative_to(root)}")
+        return
+    require(args.spec is not None and args.archive is not None, "A release specification and archive are required.")
+    require((root / args.spec).resolve().is_relative_to(root / "docs/editorial/releases"),
+            "Choose a reviewed specification under docs/editorial/releases.")
+    want = build(root, args.spec, args.archive)
     data, _, _ = load(args.archive, want)
     print(encoded({"packageSha256": digest(args.archive.read_bytes()), "manifestSha256": want, "release": data}).decode(),
           end="")

@@ -9,7 +9,7 @@ on:
         options: [unified, manifest, education, household]
         default: unified
       release_spec:
-        description: Reviewed release specification on main under docs/editorial (unified)
+        description: Reviewed release specification on main under docs/editorial/releases (unified)
         type: string
       package_sha256:
         description: SHA-256 of the approved package ZIP (legacy modes)
