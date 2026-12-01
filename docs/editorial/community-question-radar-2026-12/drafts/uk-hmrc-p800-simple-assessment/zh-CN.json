@@ -1,0 +1,159 @@
+{
+  "slug": "uk-hmrc-p800-simple-assessment",
+  "category": "money",
+  "title": "收到 HMRC 的 P800 或 Simple Assessment：核对、退税、付款或提出异议",
+  "summary": "收到 HMRC 税务信？分清 P800 和 Simple Assessment，核对数字，安全领取退税，按时付款或提出异议。",
+  "content": "# 收到 HMRC 的 P800 或 Simple Assessment：核对、退税、付款或提出异议\n\n最后更新：2026-12-01\n\n## 先分清是哪种信\n\n**P800 税务计算书**说明您在截至 4 月 5 日的税务年度多缴或少缴了所得税。**Simple Assessment** 是必须自己直接支付的税单。无法从收入中扣税、欠税超过 **£3,000**，或 State Pension 需要缴税时，可能收到。信件通常在 6 月至 11 月底寄出。[查看依据](#guide-evidence-letters)\n\n这些信寄给受雇或领取退休金的人。已登记 Self Assessment 的，会在报税中调整，见 [Self Assessment](/zh-CN/money/uk-self-assessment-register-file-pay)。[查看依据](#guide-evidence-letters)\n\n## 先确认是真的\n\n不要点短信或邮件里的链接。自己输入 GOV.UK 地址登录 HMRC personal tax account，或使用 HMRC App，看是否有同样的计算。可疑信息请举报。[查看依据](#guide-evidence-scam)\n\n## 核对数字\n\n找齐**同一税务年度**的 P60、P45、工资单、退休金单、福利信和银行利息，逐项比较：\n- 每份工作和退休金，是否重复、旧工作是否没有结束；\n- P60 或 P45 上的收入和税额；\n- 应税福利、State Pension 和存款利息；\n- Personal Allowance、税码，以及以前年度的欠税。\n\n常见原因有税码错误、换工作而同月领两份工资、开始领退休金，或领取 Jobseeker's Allowance、Employment and Support Allowance。[查看依据](#guide-evidence-letters) 税率和税码见[工资单与税码](/zh-CN/money/uk-paye-tax-codes-national-insurance)。\n\n## 有退税\n\n按信上说明办理。信上说可以在线申请的，用 GOV.UK 服务、personal tax account 或 HMRC App，需要 P800 编号和国民保险号。在线申请 **5 个工作日**内汇出；申请支票最多 **6 周**；信上说会寄支票的，应在信件日期后 **14 天**内收到。[查看依据](#guide-evidence-refund)\n\n## P800 说您欠税\n\nHMRC 通常通过改税码，从下一个 4 月 6 日起分 12 个月收取。条件是您经 PAYE 领薪、收入高于 Personal Allowance 足够多，且欠税少于 £3,000。也可以提前付。[查看依据](#guide-evidence-owe)\n\n**例子。** 欠 £600，平均分到 12 个月，每月多扣 £50。实际数字取决于您的税码和工资。[查看依据](#guide-evidence-owe)\n\n## 收到 Simple Assessment\n\n- **2026 年 10 月 31 日之前，2025/26 年度：** 2027 年 1 月 31 日\n- **2026 年 10 月 31 日或之后，2025/26 或更早年度：** 信件日期起 3 个月\n\n可以分几次付，但必须在期限前付清。使用以 **X** 开头的 14 位编号。[查看依据](#guide-evidence-simple)\n\n**例子。** 2026 年 11 月 20 日的信，须在 2027 年 2 月 20 日前付清。[查看依据](#guide-evidence-simple)\n\n## 认为计算错误\n\n1. 写清楚哪个数字有问题、应该是多少。\n2. 联系 HMRC。Simple Assessment 必须在 **60 天**内联系，不要等到付款期限。[查看依据](#guide-evidence-simple) [查看依据](#guide-evidence-wrong)\n3. 记下日期、时间和对方姓名，再书面跟进并附证据副本。\n4. HMRC 同意就寄新的计算书；不同意会说明理由。[查看依据](#guide-evidence-wrong)\n5. 之后如果收到**可以上诉的决定**，期限通常是决定信日期起 **30 天**。问清能否暂缓付款。[查看依据](#guide-evidence-appeal)\n\n## 付不起\n\n在期限之前联系 HMRC。它会看收入、支出和存款，可能同意分期。[查看依据](#guide-evidence-cannotpay) 也可以找免费的债务咨询。\n\n## 常见错误\n\n- 用错误的税务年度核对。\n- 没查联名账户，就认定银行利息一定对或一定错。\n- 付款时写错编号。\n- 找公司代办并分走本可免费领取的退税。\n\n以上规则适用于全英国。苏格兰和威尔士纳税人的税率可能不同。本文是一般信息，不是税务意见。\n",
+  "status": "DRAFT",
+  "publishedAt": null,
+  "updatedAt": "2026-12-01T00:00:00Z",
+  "sources": [
+    {
+      "key": "letters",
+      "organisation": "GOV.UK",
+      "title": "Tax overpayments and underpayments: tax calculation letter",
+      "url": "https://www.gov.uk/tax-overpayments-and-underpayments",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "scam",
+      "organisation": "GOV.UK",
+      "title": "Avoid and report internet scams and phishing",
+      "url": "https://www.gov.uk/report-suspicious-emails-websites-phishing",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "refund",
+      "organisation": "GOV.UK",
+      "title": "Tax overpayments and underpayments: refund",
+      "url": "https://www.gov.uk/tax-overpayments-and-underpayments/if-youre-due-a-refund",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "owe",
+      "organisation": "GOV.UK",
+      "title": "Tax overpayments and underpayments: if you owe tax",
+      "url": "https://www.gov.uk/tax-overpayments-and-underpayments/if-you-owe-tax",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "simple",
+      "organisation": "GOV.UK",
+      "title": "Pay your Simple Assessment tax bill",
+      "url": "https://www.gov.uk/simple-assessment",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "appeal",
+      "organisation": "GOV.UK",
+      "title": "Disagree with a tax decision or penalty",
+      "url": "https://www.gov.uk/tax-appeals",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "cannotpay",
+      "organisation": "GOV.UK",
+      "title": "If you cannot pay your tax bill on time",
+      "url": "https://www.gov.uk/difficulties-paying-hmrc",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "letters",
+      "statement": "GOV.UK 说明 P800 和 Simple Assessment 信件、收件人、时间和原因。",
+      "supports": [
+        {
+          "sourceKey": "letters",
+          "locator": "Tax calculation",
+          "excerpt": null,
+          "note": "GOV.UK 说明 P800 和 Simple Assessment 信件、收件人、时间和原因。"
+        }
+      ]
+    },
+    {
+      "key": "scam",
+      "statement": "GOV.UK 说明如何避免和举报诈骗与钓鱼信息，包括冒充 HMRC 的信息。",
+      "supports": [
+        {
+          "sourceKey": "scam",
+          "locator": "All sections",
+          "excerpt": null,
+          "note": "GOV.UK 说明如何避免和举报诈骗与钓鱼信息，包括冒充 HMRC 的信息。"
+        }
+      ]
+    },
+    {
+      "key": "refund",
+      "statement": "GOV.UK 列明退税途径和 5 个工作日、6 周、14 天的时间。",
+      "supports": [
+        {
+          "sourceKey": "refund",
+          "locator": "Ways to claim and timing",
+          "excerpt": null,
+          "note": "GOV.UK 列明退税途径和 5 个工作日、6 周、14 天的时间。"
+        }
+      ]
+    },
+    {
+      "key": "owe",
+      "statement": "GOV.UK 说明通过税码分 12 个月收取和 £3,000 的界限。",
+      "supports": [
+        {
+          "sourceKey": "owe",
+          "locator": "Collection through the tax code",
+          "excerpt": null,
+          "note": "GOV.UK 说明通过税码分 12 个月收取和 £3,000 的界限。"
+        }
+      ]
+    },
+    {
+      "key": "simple",
+      "statement": "GOV.UK 列明 Simple Assessment 付款期限、X 编号和 60 天联系期限。",
+      "supports": [
+        {
+          "sourceKey": "simple",
+          "locator": "When to pay, reference and 60 days",
+          "excerpt": null,
+          "note": "GOV.UK 列明 Simple Assessment 付款期限、X 编号和 60 天联系期限。"
+        }
+      ]
+    },
+    {
+      "key": "wrong",
+      "statement": "GOV.UK 说明如何告知 HMRC 计算有误和后续处理。",
+      "supports": [
+        {
+          "sourceKey": "owe",
+          "locator": "If you think your tax calculation is wrong",
+          "excerpt": null,
+          "note": "GOV.UK 说明如何告知 HMRC 计算有误和后续处理。"
+        }
+      ]
+    },
+    {
+      "key": "appeal",
+      "statement": "GOV.UK 说明上诉与复核以及通常的 30 天期限。",
+      "supports": [
+        {
+          "sourceKey": "appeal",
+          "locator": "Decision",
+          "excerpt": null,
+          "note": "GOV.UK 说明上诉与复核以及通常的 30 天期限。"
+        }
+      ]
+    },
+    {
+      "key": "cannotpay",
+      "statement": "GOV.UK 说明分期付款计划和 HMRC 要求的资料。",
+      "supports": [
+        {
+          "sourceKey": "cannotpay",
+          "locator": "Pay in instalments",
+          "excerpt": null,
+          "note": "GOV.UK 说明分期付款计划和 HMRC 要求的资料。"
+        }
+      ]
+    }
+  ]
+}

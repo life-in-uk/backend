@@ -1,0 +1,116 @@
+{
+  "slug": "uk-energy-bill-errors-complaints",
+  "category": "household-services",
+  "title": "英國能源帳單有誤、補收舊帳或 Direct Debit 突漲：怎麼核對、質疑和申訴",
+  "summary": "電費瓦斯費太高或自動扣款突然上漲？核對度數，使用 12 個月補收規則，並把申訴交給 Energy Ombudsman。",
+  "content": "# 英國能源帳單有誤、補收舊帳或 Direct Debit 突漲：怎麼核對、質疑和申訴\n\n最後更新：2026-12-01\n\n## 先弄清楚變了什麼\n\n本文適用於英格蘭、蘇格蘭和威爾斯的住宅。聞到瓦斯味或供應緊急情況另當別論，請用[能源資費與換供應商](/zh-TW/household-services/uk-energy-tariffs-switching)裡的緊急聯絡方式。\n\n馬上把每個錶拍照，拍到度數和序號，然後核對：\n1. **估算還是實際度數？** 估算可能不對。提交度數，要求更正帳單。[查看依據](#guide-evidence-high)\n2. **是您家的錶嗎？** 把帳單上的電錶編號 **MPAN** 和瓦斯錶編號 **MPRN** 與您地址登記的編號比較。[查看依據](#guide-evidence-high)\n3. **是不是漲價？** 把單價和每日固定費與上一張帳單比較，用量另外比較。[查看依據](#guide-evidence-high)\n4. **是不是舊用量？** 看日期，可能是補收帳單（back bill）。[查看依據](#guide-evidence-backbill)\n5. **只是 Direct Debit 變了？** 每月扣款額不等於您實際用掉的能源費用。[查看依據](#guide-evidence-debit)\n\n## Direct Debit 突然上漲\n\n問供應商新金額怎麼算、用了哪些度數。供應商必須說清楚。固定扣款是把全年估算用量平均分攤，也可能包含還欠款。如果與實際用量不符，要求降低；也可以問能否按月只付實際用量。[查看依據](#guide-evidence-debit)\n\n**例子。** 您平均每月用 £90，欠 £300。供應商要收 £120。其中 £90 是目前用量，£30 還欠款，需要 10 個月。負擔不起就要求延長還款期。[查看依據](#guide-evidence-debit)\n\n扣款改變之前必須通知您。[查看依據](#guide-evidence-debit)\n\n## 收到以前的補收帳單\n\n依 back billing 規則，如果以前沒有準確計費、沒有在帳單中告知，或 Direct Debit 定得太低，住戶不必為**超過 12 個月之前**用的能源付款。如果您行為不合理，例如不讓抄錶或不理付款要求，可能失去保護。最近 12 個月的用量仍要付。[查看依據](#guide-evidence-backbill)\n\n**例子。** 2026 年 12 月 1 日收到第一張準確帳單，涵蓋 2025 年 4 月 1 日至 2026 年 11 月 30 日。要求供應商去掉 2025 年 12 月 1 日之前的用量，並說明該日使用的度數。[查看依據](#guide-evidence-backbill)\n\n## 懷疑錶壞了或接錯\n\n錶出故障並不常見，但用量沒變而帳單突然上漲時有可能。[查看依據](#guide-evidence-high) 把幾天的度數照片寄給供應商，書面要求調查。不要打開或改動錶。\n\n剛搬家請看[租屋後辦理能源帳戶](/zh-TW/renting/renting-energy)。不要付前住戶的用量；提交入住度數和日期證明。\n\n## 書面申訴\n\n1. 聯絡供應商，寫明「This is a complaint」。說明問題、日期、度數和您要的結果。[查看依據](#guide-evidence-complain)\n2. 附上錶的照片、帳單、對帳單和租約或交屋日期。\n3. 保留申訴編號和通話紀錄。\n4. 有能力就繼續付您認可的部分，並說明爭議的是哪一部分。\n5. **8 週**內沒有解決，或更早收到 **deadlock letter（僵局信）**，可找 **Energy Ombudsman**。它一般在 6 週內決定。[查看依據](#guide-evidence-complain)\n\n以上期限是 Ofgem 在 2026 年 12 月 1 日顯示的。政府曾就縮短期限徵求意見，使用前請再確認。Ofgem 本身不裁決個別爭議。[查看依據](#guide-evidence-complain)\n\n## 付不起\n\n即使帳單有爭議，也要儘早告訴供應商，一起談定負擔得起的計畫。Citizens Advice 可以幫忙，緊急或弱勢情況可能轉介 Extra Help Unit。[查看依據](#guide-evidence-complain) [查看依據](#guide-evidence-high)\n\n## 常見錯誤\n\n- 只比總額，不比單價、天數和度數。\n- 以為估算帳單必須照付。\n- 以為補收規則會取消整張帳單。\n- 沒有記下最後度數就換供應商。\n\n**北愛爾蘭**有獨立的市場和監管機構。集中供熱（heat network）有自己的安排，但 Energy Ombudsman 可以受理相關申訴。[查看依據](#guide-evidence-complain) 本文是一般資訊，不是財務或法律意見。\n",
+  "status": "DRAFT",
+  "publishedAt": null,
+  "updatedAt": "2026-12-01T00:00:00Z",
+  "sources": [
+    {
+      "key": "high",
+      "organisation": "Citizens Advice",
+      "title": "If your energy bill seems too high",
+      "url": "https://www.citizensadvice.org.uk/consumer/energy/energy-supply/problems-with-your-energy-bill/energy-bill-too-high/",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "backbill",
+      "organisation": "Ofgem",
+      "title": "What to do if you get a back bill",
+      "url": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/what-do-if-you-get-back-bill",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "backbill-2",
+      "organisation": "Citizens Advice",
+      "title": "If you have not received an accurate energy bill in a while",
+      "url": "https://www.citizensadvice.org.uk/consumer/energy/energy-supply/problems-with-your-energy-bill/you-havent-received-a-gas-or-electricity-bill-in-a-while/",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "debit",
+      "organisation": "Citizens Advice",
+      "title": "If your energy supplier has increased your direct debit",
+      "url": "https://www.citizensadvice.org.uk/consumer/energy/energy-supply/problems-with-your-energy-bill/energy-supplier-has-increased-your-direct-debit/",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "complain",
+      "organisation": "Ofgem",
+      "title": "Complain about your energy supplier or network operator",
+      "url": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/complain-about-your-energy-supplier-or-network-operator",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "complain-2",
+      "organisation": "GOV.UK",
+      "title": "Fairer, faster redress in the energy market",
+      "url": "https://www.gov.uk/government/consultations/fairer-faster-redress-in-the-energy-market",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "high",
+      "statement": "Citizens Advice 列出帳單偏高的原因、查錶方法和帳單協助。",
+      "supports": [
+        {
+          "sourceKey": "high",
+          "locator": "Estimated bills, wrong meter and faulty meter",
+          "excerpt": null,
+          "note": "Citizens Advice 列出帳單偏高的原因、查錶方法和帳單協助。"
+        }
+      ]
+    },
+    {
+      "key": "backbill",
+      "statement": "Ofgem 說明 12 個月補收規則、適用對象和不合理行為。",
+      "supports": [
+        {
+          "sourceKey": "backbill",
+          "locator": "Back billing rules and acting unreasonably",
+          "excerpt": null,
+          "note": "Ofgem 說明 12 個月補收規則、適用對象和不合理行為。"
+        },
+        {
+          "sourceKey": "backbill-2",
+          "locator": "Back billing rules",
+          "excerpt": null,
+          "note": "Ofgem 說明 12 個月補收規則、適用對象和不合理行為。"
+        }
+      ]
+    },
+    {
+      "key": "debit",
+      "statement": "Citizens Advice 說明 Direct Debit 上漲、通知、解釋、欠款和依實際用量付款。",
+      "supports": [
+        {
+          "sourceKey": "debit",
+          "locator": "Notice, explanation and example",
+          "excerpt": null,
+          "note": "Citizens Advice 說明 Direct Debit 上漲、通知、解釋、欠款和依實際用量付款。"
+        }
+      ]
+    },
+    {
+      "key": "complain",
+      "statement": "Ofgem 說明申訴、8 週期限、僵局信、Ombudsman 的 6 週、集中供熱和求助管道。",
+      "supports": [
+        {
+          "sourceKey": "complain",
+          "locator": "Complaint and Energy Ombudsman",
+          "excerpt": null,
+          "note": "Ofgem 說明申訴、8 週期限、僵局信、Ombudsman 的 6 週、集中供熱和求助管道。"
+        },
+        {
+          "sourceKey": "complain-2",
+          "locator": "Consultation proposals",
+          "excerpt": null,
+          "note": "Ofgem 說明申訴、8 週期限、僵局信、Ombudsman 的 6 週、集中供熱和求助管道。"
+        }
+      ]
+    }
+  ]
+}

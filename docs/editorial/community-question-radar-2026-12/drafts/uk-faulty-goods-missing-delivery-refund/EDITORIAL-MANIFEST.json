@@ -1,0 +1,41 @@
+{
+  "slug": "uk-faulty-goods-missing-delivery-refund",
+  "category": "household-services",
+  "status": "DRAFT",
+  "sourceLocale": "zh-CN",
+  "sourcesVerifiedOn": "2026-12-01",
+  "editorialStatus": "DRAFT · AI-assisted. No independent professional or fluent human-language review. No Production approval.",
+  "canonicalization": "guide-content-v1",
+  "variants": [
+    {
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "545dfea5f36dda3d0a4cca8b99fa2474fed203debe39ace162e1e0797bcd102c",
+      "contentSha256": "a61f85c33200f9504778f590e87212387d57af3d9aec253d3ac7c7fa5b4c4f6b"
+    },
+    {
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "795c498ad84627e93b272483df8ee56c3a5379a7ae8979a0126cdd0809ac5d38",
+      "contentSha256": "262a57e6ece6169775d2c53396286c96cc12f09cdccce4ad433e800a7d97cb74"
+    },
+    {
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "e681e989639177f8c30374de592d18778d8fa4562edd996ba5cd01b5100dd63f",
+      "contentSha256": "a55f86cf7f0ce2830d6bd16cb544c5c7a042390ce5b2708cf35e98ab943525d7"
+    },
+    {
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "3f0a33994379228570d60a5490f7cb9f801af028dab24265440e303da1b22a25",
+      "contentSha256": "8814b91d1fa76ba25ac26886e6b4b7e8dfb3e5002a8ee36e2c0fe35d995b2adb"
+    },
+    {
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "bba330b2cef8c292535cdd304bb982a4e80d32dd2555e9fd36bc90104890f1b1",
+      "contentSha256": "2fc7a24b2862c717ee8911ce83dbd3d2e2dd9b5725abad2766b09c7f4d2d42f9"
+    }
+  ]
+}

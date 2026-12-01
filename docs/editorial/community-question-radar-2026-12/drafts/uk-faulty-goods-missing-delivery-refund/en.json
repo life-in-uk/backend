@@ -1,0 +1,217 @@
+{
+  "slug": "uk-faulty-goods-missing-delivery-refund",
+  "category": "household-services",
+  "title": "Faulty goods or a missing delivery in the UK: refund, repair or replacement",
+  "summary": "Item faulty, not as described or never delivered? Your deadlines, what to say to the seller, and how to use your card provider if the seller refuses.",
+  "content": "# Faulty goods or a missing delivery in the UK: refund, repair or replacement\n\nLast updated: 2026-12-01\n\n## Complain to the seller, not the courier\n\nYour contract is with the business that sold the item. If it arranged the courier, the seller must chase it. These rights are for consumers buying from a business. Private sellers and purchases for your business follow different rules. A guarantee is extra and does not replace your legal rights. [See evidence](#guide-evidence-delivery) [See evidence](#guide-evidence-returns)\n\nDo this first:\n1. Stop using a dangerous item and follow any safety notice.\n2. Take photos or video. Save the order, receipt, listing, delivery messages and serial number.\n3. Write down the date you received it and the date the fault appeared.\n4. Write to the seller. Say what is wrong and which remedy you want.\n\n## Faulty or not as described: which remedy?\n\n- **Within 30 days:** You can reject it for a refund, or choose repair or replacement. Perishable goods have a shorter period.\n- **After 30 days, within 6 months:** Repair or replacement first. The fault is generally presumed to have been there at delivery, unless the seller shows otherwise.\n- **After 6 months:** You may still have rights, but you must usually show the fault was there at delivery.\n\n[See evidence](#guide-evidence-reject) [See evidence](#guide-evidence-repair) [See evidence](#guide-evidence-burden)\n\nTo reject within 30 days, you must be able to show that the fault was there at delivery. The six-month presumption does not apply to that early right. [See evidence](#guide-evidence-burden)\n\n**Asking for repair inside the 30 days pauses the clock.** Afterwards you have the time that was left or 7 days, whichever is longer. [See evidence](#guide-evidence-reject)\n\n**After one failed repair or replacement,** you can choose a price reduction or the final right to reject. The same applies if it was not done in a reasonable time or without significant inconvenience. In the first 6 months a refund on final rejection normally has no deduction for use, except for motor vehicles. [See evidence](#guide-evidence-final)\n\nWhen the seller agrees you are due a refund, it must pay without undue delay and within **14 days**, by the same payment method unless you agree otherwise, with no fee. The seller bears reasonable return costs, except the cost of taking the item back in person to where you received it. [See evidence](#guide-evidence-refund)\n\n**Example.** A dishwasher arrives on 1 May. A fault appears on 20 May and you ask for a repair that day. The repair takes 14 days. The 30-day clock stops during those days. [See evidence](#guide-evidence-reject)\n\n## It never arrived\n\nCheck the address, safe places and neighbours, then contact the seller. Goods stay at the seller's risk until you, or someone you named, have them. The exception is a courier that **you** arranged and that the seller did not offer. [See evidence](#guide-evidence-risk)\n\nAsk for redelivery by a date that suits the item. You can ask for a full refund if an essential date was missed, or if a second reasonable date was also missed. If you agreed to leave it with a neighbour or in a safe place, responsibility can differ. [See evidence](#guide-evidence-delivery) Beware of texts asking for a delivery fee. [See evidence](#guide-evidence-delivery)\n\n## Changed your mind?\n\nFor most online, phone and mail orders you can tell the seller within **14 days** of receiving the item, then have 14 more days to return it. Exceptions exist, such as personalised items. Shops need not refund a sound item bought in person unless their policy says so. [See evidence](#guide-evidence-returns)\n\n## If the seller refuses\n\n1. **Send a final complaint** with a date for reply and copies of your evidence.\n2. **Ask your card provider.** With a credit card, Section 75 can cover a single item costing more than **£100** and up to **£30,000**, even if you paid only part by card. With a debit card, or a smaller credit card payment, ask about chargeback. PayPal disputes must be opened within 180 days. [See evidence](#guide-evidence-card)\n3. **Complain to the Financial Ombudsman** if you are unhappy with how the bank handled a Section 75 or chargeback request. [See evidence](#guide-evidence-fos)\n4. **Get advice.** England, Scotland and Wales: Citizens Advice consumer service. Northern Ireland: Consumerline. [See evidence](#guide-evidence-burden)\n5. **Court is a last step.** Time limits and procedure vary by nation. See [county court claims](/en/money/county-court-claim-ccj-england-wales) for how a defendant must respond in England and Wales.\n\n## Common mistakes\n\n- Accepting \"contact the manufacturer\" as the final answer.\n- Agreeing to a voucher when you are entitled to a refund.\n- Throwing the item away before it is inspected.\n- Waiting past 30 days to say you reject it.\n\nUsed cars have extra complications, so get advice early. Faulty [broadband](/en/household-services/uk-broadband-contracts-switching) and other services follow different rules. This is general information, not legal advice.\n",
+  "status": "DRAFT",
+  "publishedAt": null,
+  "updatedAt": "2026-12-01T00:00:00Z",
+  "sources": [
+    {
+      "key": "delivery",
+      "organisation": "Citizens Advice",
+      "title": "If something you ordered has not been delivered",
+      "url": "https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/if-something-you-ordered-hasnt-been-delivered/",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "returns",
+      "organisation": "GOV.UK",
+      "title": "Accepting returns and giving refunds: the law",
+      "url": "https://www.gov.uk/accepting-returns-and-giving-refunds",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "reject",
+      "organisation": "Legislation.gov.uk",
+      "title": "Consumer Rights Act 2015, section 22",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "repair",
+      "organisation": "Legislation.gov.uk",
+      "title": "Consumer Rights Act 2015, section 23",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/23",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "burden",
+      "organisation": "Legislation.gov.uk",
+      "title": "Consumer Rights Act 2015, section 19",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/19",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "burden-2",
+      "organisation": "Business Companion",
+      "title": "Selling and supplying goods",
+      "url": "https://www.businesscompanion.info/en/quick-guides/goods/selling-and-supplying-goods",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "final",
+      "organisation": "Legislation.gov.uk",
+      "title": "Consumer Rights Act 2015, section 24",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/24",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "refund",
+      "organisation": "Legislation.gov.uk",
+      "title": "Consumer Rights Act 2015, section 20",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/20",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "risk",
+      "organisation": "Legislation.gov.uk",
+      "title": "Consumer Rights Act 2015, section 29",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/29",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "card",
+      "organisation": "Citizens Advice",
+      "title": "Getting your money back if you paid by card or PayPal",
+      "url": "https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/getting-your-money-back-if-you-paid-by-card-or-paypal/",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "fos",
+      "organisation": "Financial Ombudsman Service",
+      "title": "Problems with goods and services: section 75 and chargeback",
+      "url": "https://www.financial-ombudsman.org.uk/consumers/complaints-can-help/credit-borrowing-money/goods-services-bought-credit",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "delivery",
+      "statement": "Citizens Advice explains the seller's responsibility for delivery, redelivery and refund situations and delivery scams.",
+      "supports": [
+        {
+          "sourceKey": "delivery",
+          "locator": "Seller responsibility, redelivery, refund and scams",
+          "excerpt": null,
+          "note": "Citizens Advice explains the seller's responsibility for delivery, redelivery and refund situations and delivery scams."
+        }
+      ]
+    },
+    {
+      "key": "returns",
+      "statement": "GOV.UK sets out traders' duties on faulty items, warranties and the 14-day cancellation right for distance sales.",
+      "supports": [
+        {
+          "sourceKey": "returns",
+          "locator": "In person, online and warranties",
+          "excerpt": null,
+          "note": "GOV.UK sets out traders' duties on faulty items, warranties and the 14-day cancellation right for distance sales."
+        }
+      ]
+    },
+    {
+      "key": "reject",
+      "statement": "Section 22 sets the 30-day short-term right to reject, the pause during repair and the 7-day minimum afterwards.",
+      "supports": [
+        {
+          "sourceKey": "reject",
+          "locator": "Subsections (3) to (8)",
+          "excerpt": null,
+          "note": "Section 22 sets the 30-day short-term right to reject, the pause during repair and the 7-day minimum afterwards."
+        }
+      ]
+    },
+    {
+      "key": "repair",
+      "statement": "Section 23 covers repair or replacement within a reasonable time, without significant inconvenience and at the trader's cost.",
+      "supports": [
+        {
+          "sourceKey": "repair",
+          "locator": "Subsections (2) to (7)",
+          "excerpt": null,
+          "note": "Section 23 covers repair or replacement within a reasonable time, without significant inconvenience and at the trader's cost."
+        }
+      ]
+    },
+    {
+      "key": "burden",
+      "statement": "Section 19(14) and (15) and Business Companion explain the six-month presumption, proof afterwards and national advice services.",
+      "supports": [
+        {
+          "sourceKey": "burden",
+          "locator": "Subsections (14) and (15)",
+          "excerpt": null,
+          "note": "Section 19(14) and (15) and Business Companion explain the six-month presumption, proof afterwards and national advice services."
+        },
+        {
+          "sourceKey": "burden-2",
+          "locator": "The burden of proof and further help",
+          "excerpt": null,
+          "note": "Section 19(14) and (15) and Business Companion explain the six-month presumption, proof afterwards and national advice services."
+        }
+      ]
+    },
+    {
+      "key": "final",
+      "statement": "Section 24 covers price reduction and the final right to reject, including deductions for use.",
+      "supports": [
+        {
+          "sourceKey": "final",
+          "locator": "Subsections (5) to (11)",
+          "excerpt": null,
+          "note": "Section 24 covers price reduction and the final right to reject, including deductions for use."
+        }
+      ]
+    },
+    {
+      "key": "refund",
+      "statement": "Section 20 requires a refund within 14 days of agreement, by the same method and without a fee, and covers return costs.",
+      "supports": [
+        {
+          "sourceKey": "refund",
+          "locator": "Subsections (7), (8) and (15) to (17)",
+          "excerpt": null,
+          "note": "Section 20 requires a refund within 14 days of agreement, by the same method and without a fee, and covers return costs."
+        }
+      ]
+    },
+    {
+      "key": "risk",
+      "statement": "Section 29 keeps goods at the trader's risk until the consumer has possession, with an exception for the consumer's own carrier.",
+      "supports": [
+        {
+          "sourceKey": "risk",
+          "locator": "Subsections (2) to (4)",
+          "excerpt": null,
+          "note": "Section 29 keeps goods at the trader's risk until the consumer has possession, with an exception for the consumer's own carrier."
+        }
+      ]
+    },
+    {
+      "key": "card",
+      "statement": "Citizens Advice explains Section 75 limits, part payment, chargeback and PayPal's 180 days.",
+      "supports": [
+        {
+          "sourceKey": "card",
+          "locator": "Section 75, chargeback and PayPal",
+          "excerpt": null,
+          "note": "Citizens Advice explains Section 75 limits, part payment, chargeback and PayPal's 180 days."
+        }
+      ]
+    },
+    {
+      "key": "fos",
+      "statement": "The Financial Ombudsman Service explains complaints about Section 75 and chargeback.",
+      "supports": [
+        {
+          "sourceKey": "fos",
+          "locator": "How to complain",
+          "excerpt": null,
+          "note": "The Financial Ombudsman Service explains complaints about Section 75 and chargeback."
+        }
+      ]
+    }
+  ]
+}

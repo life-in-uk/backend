@@ -1,0 +1,41 @@
+{
+  "slug": "county-court-claim-ccj-england-wales",
+  "category": "money",
+  "status": "DRAFT",
+  "sourceLocale": "zh-CN",
+  "sourcesVerifiedOn": "2026-12-01",
+  "editorialStatus": "DRAFT · AI-assisted. No independent professional or fluent human-language review. No Production approval.",
+  "canonicalization": "guide-content-v1",
+  "variants": [
+    {
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "dcb687cc217fd8e48b2c36848252405c8c822ce108a131e9060f712f6ae128a6",
+      "contentSha256": "b2394df935b76bfb8de003164cedff05db4ae8b38f0d39d4a8350fb12b6b765f"
+    },
+    {
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "0ca5187a25b0b7bb48391631dc01b7a368bff626ac6d01e59a6ed954e290f252",
+      "contentSha256": "d7e42de8991865d80ccbbf15597785f91625efb91343a0307a049a54c7d64ae1"
+    },
+    {
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "dceed48d7747cf2c0a0b48731e3fe54a0fd4bc1a5dfd6988a6dea1c092e70d7b",
+      "contentSha256": "adb432e004d828de527705e245a175c50a6fe98bb64550a391ec73c7e8cba99e"
+    },
+    {
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "0dd56511b5f93ce3a2665a5275dccfaebeab11c6be68ea4026c9a62c7a8b3c79",
+      "contentSha256": "ba90b5c4a024a7fb947947a88219bc914d56687a124a0792473504adbf64215e"
+    },
+    {
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "07ce1d36042656c86a770428b1596a318ef736fd041058a198af555efb3ae390",
+      "contentSha256": "cce5a712a64bd1f7afcf4e5b02505430c5740692810ae77725c9c7c8757ad215"
+    }
+  ]
+}

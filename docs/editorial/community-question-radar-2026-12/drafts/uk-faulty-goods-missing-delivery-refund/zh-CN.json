@@ -1,0 +1,217 @@
+{
+  "slug": "uk-faulty-goods-missing-delivery-refund",
+  "category": "household-services",
+  "title": "英国买到有问题的商品或没收到货：退款、维修还是更换",
+  "summary": "商品有故障、与描述不符或没有送到？看清期限、怎么对卖家说，以及卖家拒绝时怎么找发卡机构。",
+  "content": "# 英国买到有问题的商品或没收到货：退款、维修还是更换\n\n最后更新：2026-12-01\n\n## 找卖家，不是找快递\n\n合同是您和卖东西的商家签的。快递由商家安排，就由商家去追查。这些权利适用于消费者向商家购买。向个人购买或为自己的生意购买，规则不同。厂家保修是额外的，不能取代法定权利。[查看依据](#guide-evidence-delivery) [查看依据](#guide-evidence-returns)\n\n先做这些：\n1. 有危险的商品停止使用，按安全通知处理。\n2. 拍照或录像。保存订单、收据、商品页面、配送消息和序列号。\n3. 写下收货日期和出现故障的日期。\n4. 书面联系卖家，说明问题和您要的补救方式。\n\n## 有故障或与描述不符：要求哪一种\n\n- **30 天内：** 可以拒收并要求退款，也可以选择维修或更换。易腐商品期限更短。\n- **30 天后、6 个月内：** 先维修或更换。一般推定交货时已有故障，除非商家证明并非如此。\n- **6 个月后：** 仍可能有权利，但通常要由您证明交货时已有故障。\n\n[查看依据](#guide-evidence-reject) [查看依据](#guide-evidence-repair) [查看依据](#guide-evidence-burden)\n\n在 30 天内拒收，需要由您证明交货时已有故障；六个月的推定不适用于这项早期权利。[查看依据](#guide-evidence-burden)\n\n**在 30 天内要求维修，时间会暂停。** 修好之后，您有剩余天数或 7 天，以较长者为准。[查看依据](#guide-evidence-reject)\n\n**一次维修或更换失败后，** 可以选择减价或最终拒收。没有在合理时间内完成或造成重大不便的，也一样。前 6 个月内最终拒收，退款通常不得扣除使用折旧，机动车除外。[查看依据](#guide-evidence-final)\n\n卖家同意退款后，必须尽快并在 **14 天**内支付，用原付款方式（除非您同意其他方式），不得收费。合理的退货费用由卖家承担，但您亲自把商品送回收货地点的费用除外。[查看依据](#guide-evidence-refund)\n\n**例子。** 洗碗机 5 月 1 日到货，5 月 20 日出故障，您当天要求维修，维修用了 14 天。这些天 30 天期限停止计算。[查看依据](#guide-evidence-reject)\n\n## 没有收到货\n\n先查地址、安全放置点和邻居，再联系卖家。商品在您或您指定的人拿到之前，风险由卖家承担。例外是**您自己**安排、卖家没有提供的快递。[查看依据](#guide-evidence-risk)\n\n要求在适合该商品的日期前重新配送。错过了关键日期，或第二个合理日期也错过了，可以要求全额退款。如果您同意放在邻居处或安全位置，责任可能不同。[查看依据](#guide-evidence-delivery) 小心要求付配送费的短信。[查看依据](#guide-evidence-delivery)\n\n## 只是改变主意\n\n大多数网购、电话和邮购订单，收货后 **14 天**内可以通知卖家取消，之后还有 14 天退货。定制商品等有例外。在实体店买的、没有问题的商品，除非店规允许，否则商家不必退款。[查看依据](#guide-evidence-returns)\n\n## 卖家拒绝怎么办\n\n1. **发最后一封投诉信**，写明答复日期，附证据副本。\n2. **找发卡机构。** 信用卡：单件商品价格超过 **£100** 且不超过 **£30,000**，可用 Section 75，即使只用信用卡付了一部分。借记卡或金额较小的信用卡付款，问能否 chargeback。PayPal 争议须在 180 天内提出。[查看依据](#guide-evidence-card)\n3. **对银行处理 Section 75 或 chargeback 不满，** 可向 Financial Ombudsman 投诉。[查看依据](#guide-evidence-fos)\n4. **寻求帮助。** 英格兰、苏格兰和威尔士：Citizens Advice 消费者服务。北爱尔兰：Consumerline。[查看依据](#guide-evidence-burden)\n5. **法院是最后一步。** 时限和程序因地区而异。英格兰和威尔士被告如何回应，见[郡法院索款](/zh-CN/money/county-court-claim-ccj-england-wales)。\n\n## 常见错误\n\n- 把「请联系厂家」当作最终答复。\n- 有权退款却接受了代金券。\n- 还没检查就把商品扔了。\n- 拖过 30 天才说要拒收。\n\n二手车情况更复杂，请尽早咨询。[宽带](/zh-CN/household-services/uk-broadband-contracts-switching)等服务适用不同规则。本文是一般信息，不是法律意见。\n",
+  "status": "DRAFT",
+  "publishedAt": null,
+  "updatedAt": "2026-12-01T00:00:00Z",
+  "sources": [
+    {
+      "key": "delivery",
+      "organisation": "Citizens Advice",
+      "title": "If something you ordered has not been delivered",
+      "url": "https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/if-something-you-ordered-hasnt-been-delivered/",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "returns",
+      "organisation": "GOV.UK",
+      "title": "Accepting returns and giving refunds: the law",
+      "url": "https://www.gov.uk/accepting-returns-and-giving-refunds",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "reject",
+      "organisation": "Legislation.gov.uk",
+      "title": "Consumer Rights Act 2015, section 22",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "repair",
+      "organisation": "Legislation.gov.uk",
+      "title": "Consumer Rights Act 2015, section 23",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/23",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "burden",
+      "organisation": "Legislation.gov.uk",
+      "title": "Consumer Rights Act 2015, section 19",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/19",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "burden-2",
+      "organisation": "Business Companion",
+      "title": "Selling and supplying goods",
+      "url": "https://www.businesscompanion.info/en/quick-guides/goods/selling-and-supplying-goods",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "final",
+      "organisation": "Legislation.gov.uk",
+      "title": "Consumer Rights Act 2015, section 24",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/24",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "refund",
+      "organisation": "Legislation.gov.uk",
+      "title": "Consumer Rights Act 2015, section 20",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/20",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "risk",
+      "organisation": "Legislation.gov.uk",
+      "title": "Consumer Rights Act 2015, section 29",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/29",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "card",
+      "organisation": "Citizens Advice",
+      "title": "Getting your money back if you paid by card or PayPal",
+      "url": "https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/getting-your-money-back-if-you-paid-by-card-or-paypal/",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "fos",
+      "organisation": "Financial Ombudsman Service",
+      "title": "Problems with goods and services: section 75 and chargeback",
+      "url": "https://www.financial-ombudsman.org.uk/consumers/complaints-can-help/credit-borrowing-money/goods-services-bought-credit",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "delivery",
+      "statement": "Citizens Advice 说明卖家对配送的责任、重新配送和退款的情形，以及配送诈骗。",
+      "supports": [
+        {
+          "sourceKey": "delivery",
+          "locator": "Seller responsibility, redelivery, refund and scams",
+          "excerpt": null,
+          "note": "Citizens Advice 说明卖家对配送的责任、重新配送和退款的情形，以及配送诈骗。"
+        }
+      ]
+    },
+    {
+      "key": "returns",
+      "statement": "GOV.UK 列明商家对故障商品、保修和远程销售 14 天取消权的义务。",
+      "supports": [
+        {
+          "sourceKey": "returns",
+          "locator": "In person, online and warranties",
+          "excerpt": null,
+          "note": "GOV.UK 列明商家对故障商品、保修和远程销售 14 天取消权的义务。"
+        }
+      ]
+    },
+    {
+      "key": "reject",
+      "statement": "第 22 条规定 30 天短期拒收权、维修期间暂停计算和之后至少 7 天。",
+      "supports": [
+        {
+          "sourceKey": "reject",
+          "locator": "Subsections (3) to (8)",
+          "excerpt": null,
+          "note": "第 22 条规定 30 天短期拒收权、维修期间暂停计算和之后至少 7 天。"
+        }
+      ]
+    },
+    {
+      "key": "repair",
+      "statement": "第 23 条规定在合理时间内维修或更换、不造成重大不便、费用由商家承担。",
+      "supports": [
+        {
+          "sourceKey": "repair",
+          "locator": "Subsections (2) to (7)",
+          "excerpt": null,
+          "note": "第 23 条规定在合理时间内维修或更换、不造成重大不便、费用由商家承担。"
+        }
+      ]
+    },
+    {
+      "key": "burden",
+      "statement": "第 19(14)、(15) 条和 Business Companion 说明六个月推定、之后的举证和各地咨询服务。",
+      "supports": [
+        {
+          "sourceKey": "burden",
+          "locator": "Subsections (14) and (15)",
+          "excerpt": null,
+          "note": "第 19(14)、(15) 条和 Business Companion 说明六个月推定、之后的举证和各地咨询服务。"
+        },
+        {
+          "sourceKey": "burden-2",
+          "locator": "The burden of proof and further help",
+          "excerpt": null,
+          "note": "第 19(14)、(15) 条和 Business Companion 说明六个月推定、之后的举证和各地咨询服务。"
+        }
+      ]
+    },
+    {
+      "key": "final",
+      "statement": "第 24 条规定减价和最终拒收权，包括使用扣减。",
+      "supports": [
+        {
+          "sourceKey": "final",
+          "locator": "Subsections (5) to (11)",
+          "excerpt": null,
+          "note": "第 24 条规定减价和最终拒收权，包括使用扣减。"
+        }
+      ]
+    },
+    {
+      "key": "refund",
+      "statement": "第 20 条要求同意后 14 天内以原方式免费退款，并规定退货费用。",
+      "supports": [
+        {
+          "sourceKey": "refund",
+          "locator": "Subsections (7), (8) and (15) to (17)",
+          "excerpt": null,
+          "note": "第 20 条要求同意后 14 天内以原方式免费退款，并规定退货费用。"
+        }
+      ]
+    },
+    {
+      "key": "risk",
+      "statement": "第 29 条规定消费者取得商品之前风险由商家承担，消费者自选承运人除外。",
+      "supports": [
+        {
+          "sourceKey": "risk",
+          "locator": "Subsections (2) to (4)",
+          "excerpt": null,
+          "note": "第 29 条规定消费者取得商品之前风险由商家承担，消费者自选承运人除外。"
+        }
+      ]
+    },
+    {
+      "key": "card",
+      "statement": "Citizens Advice 说明 Section 75 的金额限制、部分付款、chargeback 和 PayPal 的 180 天。",
+      "supports": [
+        {
+          "sourceKey": "card",
+          "locator": "Section 75, chargeback and PayPal",
+          "excerpt": null,
+          "note": "Citizens Advice 说明 Section 75 的金额限制、部分付款、chargeback 和 PayPal 的 180 天。"
+        }
+      ]
+    },
+    {
+      "key": "fos",
+      "statement": "Financial Ombudsman Service 说明有关 Section 75 和 chargeback 的投诉。",
+      "supports": [
+        {
+          "sourceKey": "fos",
+          "locator": "How to complain",
+          "excerpt": null,
+          "note": "Financial Ombudsman Service 说明有关 Section 75 和 chargeback 的投诉。"
+        }
+      ]
+    }
+  ]
+}

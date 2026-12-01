@@ -1,0 +1,154 @@
+{
+  "slug": "county-court-claim-ccj-england-wales",
+  "category": "money",
+  "title": "英格兰和威尔士收到郡法院索款或 CCJ：按时回应、付款或申请撤销",
+  "summary": "收到法院索款文件，或突然发现自己有 CCJ？先做什么、回应期限、怎么付款、怎么申请撤销判决。",
+  "content": "# 英格兰和威尔士收到郡法院索款或 CCJ：按时回应、付款或申请撤销\n\n最后更新：2026-12-01\n\n## 先看手上是哪种文件\n\n**起诉前信函（letter before claim）** 或催收信只是要求，不是判决。**Claim form（索款申请书）** 表示对方已向法院提出案件，必须在文件写明的日期前回应。**郡法院判决（CCJ）** 表示法院已正式认定您欠款。本文适用于英格兰和威尔士的金钱索款。[查看依据](#guide-evidence-respond)\n\n收到意外的文件，用 GOV.UK 上的联系方式核实，不要点信息里的链接。核对案号、原告、金额、日期和您的地址。[查看依据](#guide-evidence-respond)\n\n## 收到 claim form：今天就做\n\n1. 找到回应日期和所用系统。Online Civil Money Claims 的案号含 **MC** 或 **JE**；Money Claim Online 的案号为 **8** 位。[查看依据](#guide-evidence-respond)\n2. 判断全部欠、部分欠还是不欠。可以全额支付、提出不同金额，或者抗辩，也可以反诉。[查看依据](#guide-evidence-respond)\n3. 在线或邮寄回应。承认固定金额用 N9A，不同意用 N9B。保留副本和寄送证明。[查看依据](#guide-evidence-respond)\n4. 时间不够？GOV.UK 写明邮寄可多申请 **14 天**，在线可多申请 **28 天**。要在期限之前申请。[查看依据](#guide-evidence-respond)\n\n**法院的一般规则**：索款详情（particulars of claim）送达后 14 天内提交抗辩。若按时提交送达确认（acknowledgment of service），则从送达起共 28 天。在线系统或在境外送达等情形可能适用其他规则，以您收到的日期为准。[查看依据](#guide-evidence-periods)\n\n**例子。** 索款详情在 3 月 3 日送达。按一般规则，14 天到 3 月 17 日；按时提交送达确认，28 天到 3 月 31 日。[查看依据](#guide-evidence-periods)\n\n索款不超过 £10,000 且您有异议时，会被要求参加免费的电话调解。无正当理由缺席可能受到处罚。[查看依据](#guide-evidence-respond)\n\n## 已经有 CCJ\n\n**确实欠款：** 付给原告或其律师，不是付给法院，并保留证明。负担不起就用 N245 申请更改付款方式，可能收费。[查看依据](#guide-evidence-ccj)\n\n**一个月内全额付清：** 申请从登记册删除。**之后才付清：** 记录保留六年，但可标为「satisfied（已清偿）」。证明书收费 £19，用 N443 表格。[查看依据](#guide-evidence-ccj) 信用报告和更正见[英国信用记录](/zh-CN/money/uk-credit-history-and-credit-score)。\n\n**不欠款，或从未收到、没有回应索款：** 可以申请**撤销（set aside）**。[查看依据](#guide-evidence-ccj)\n\n## 申请撤销 CCJ\n\n1. 向判决上写明的法院询问案号、所用地址和日期。\n2. 尽快行动。法官必须考虑您是否**及时**申请。[查看依据](#guide-evidence-setaside)\n3. 了解两种途径。属于规则 13.2 情形、错误作出的缺席判决，法院**必须**撤销。其他情形，如果您有真实的胜诉可能，或有其他充分理由，法院**可以**撤销。没收到文件不保证成功。[查看依据](#guide-evidence-setaside)\n4. 填写 **N244** 并附证据：居住证明、搬家日期、信件、付款记录和抗辩理由。[查看依据](#guide-evidence-setaside)\n5. 费用可能是 **£321**。查一查能否减免法院费用；付款后 3 个月内也可申请退还。[查看依据](#guide-evidence-ccj) [查看依据](#guide-evidence-fees)\n6. 务必出席听证。不出席，申请会被驳回。[查看依据](#guide-evidence-ccj)\n\n## 面临执行人员或其他强制执行\n\n法院执行人员需要令状，上门前应给您 7 天付款。提出分期并被接受后，N245 可能让执行停止。法院还可以下令从工资扣款或冻结账户资金。债务顾问可以判断 Breathing Space 是否适合您。[查看依据](#guide-evidence-ccj)\n\n## 常见错误\n\n- 觉得欠款不对就不理索款文件。\n- 只给原告打电话，没有回复法院。\n- 本想提出异议，却没咨询就先付清判决。\n- 搬家后没有通知贷款机构、水电公司和 DVLA。\n\n**苏格兰和北爱尔兰**程序不同。苏格兰的许多小额索款用 Simple Procedure；北爱尔兰有自己的小额索款程序和 Enforcement of Judgments Office。[查看依据](#guide-evidence-nations) [私人停车收费](/zh-CN/household-services/uk-private-parking-charge-notice)是常见的索款来源。本文是一般信息，不是法律意见。具体案件可咨询 Citizens Advice、Advicenow 或律师。\n",
+  "status": "DRAFT",
+  "publishedAt": null,
+  "updatedAt": "2026-12-01T00:00:00Z",
+  "sources": [
+    {
+      "key": "respond",
+      "organisation": "GOV.UK",
+      "title": "Respond to a court claim for money",
+      "url": "https://www.gov.uk/respond-to-court-claim-for-money",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "periods",
+      "organisation": "Ministry of Justice",
+      "title": "Civil Procedure Rules Part 10",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part10",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "periods-2",
+      "organisation": "Ministry of Justice",
+      "title": "Civil Procedure Rules Part 15",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part15",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "ccj",
+      "organisation": "GOV.UK",
+      "title": "County court judgments for debt",
+      "url": "https://www.gov.uk/county-court-judgments-ccj-for-debt",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "setaside",
+      "organisation": "Ministry of Justice",
+      "title": "Civil Procedure Rules Part 13",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part13",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "fees",
+      "organisation": "GOV.UK",
+      "title": "Get help paying court and tribunal fees",
+      "url": "https://www.gov.uk/get-help-with-court-fees",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "nations",
+      "organisation": "Scottish Courts and Tribunals Service",
+      "title": "Simple Procedure",
+      "url": "https://www.scotcourts.gov.uk/taking-action/simple-procedure/",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "nations-2",
+      "organisation": "nidirect",
+      "title": "Small claims process",
+      "url": "https://www.nidirect.gov.uk/articles/small-claims-process",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "respond",
+      "statement": "GOV.UK 说明案号、回应方式、表格、延长时间，以及 £10,000 以下有争议索款必须参加调解。",
+      "supports": [
+        {
+          "sourceKey": "respond",
+          "locator": "Overview, online, post and mediation",
+          "excerpt": null,
+          "note": "GOV.UK 说明案号、回应方式、表格、延长时间，以及 £10,000 以下有争议索款必须参加调解。"
+        }
+      ]
+    },
+    {
+      "key": "periods",
+      "statement": "民事诉讼规则 10.3 和 15.4 规定一般的 14 天和 28 天期限，并受其他规则限制。",
+      "supports": [
+        {
+          "sourceKey": "periods",
+          "locator": "Rule 10.3",
+          "excerpt": null,
+          "note": "民事诉讼规则 10.3 和 15.4 规定一般的 14 天和 28 天期限，并受其他规则限制。"
+        },
+        {
+          "sourceKey": "periods-2",
+          "locator": "Rule 15.4",
+          "excerpt": null,
+          "note": "民事诉讼规则 10.3 和 15.4 规定一般的 14 天和 28 天期限，并受其他规则限制。"
+        }
+      ]
+    },
+    {
+      "key": "ccj",
+      "statement": "GOV.UK 说明付款、更改和撤销判决、£321 和 £19 的费用、六年登记和强制执行。",
+      "supports": [
+        {
+          "sourceKey": "ccj",
+          "locator": "All sections",
+          "excerpt": null,
+          "note": "GOV.UK 说明付款、更改和撤销判决、£321 和 £19 的费用、六年登记和强制执行。"
+        }
+      ]
+    },
+    {
+      "key": "setaside",
+      "statement": "民事诉讼规则第 13 部分规定必须撤销和可以撤销的理由、及时性要求和证据要求。",
+      "supports": [
+        {
+          "sourceKey": "setaside",
+          "locator": "Rules 13.2 to 13.4",
+          "excerpt": null,
+          "note": "民事诉讼规则第 13 部分规定必须撤销和可以撤销的理由、及时性要求和证据要求。"
+        }
+      ]
+    },
+    {
+      "key": "fees",
+      "statement": "符合条件者可在付款前或付款后 3 个月内申请法院费用减免。",
+      "supports": [
+        {
+          "sourceKey": "fees",
+          "locator": "When to apply",
+          "excerpt": null,
+          "note": "符合条件者可在付款前或付款后 3 个月内申请法院费用减免。"
+        }
+      ]
+    },
+    {
+      "key": "nations",
+      "statement": "苏格兰和北爱尔兰的金钱索款有各自的法院程序。",
+      "supports": [
+        {
+          "sourceKey": "nations",
+          "locator": "Guide to Simple Procedure",
+          "excerpt": null,
+          "note": "苏格兰和北爱尔兰的金钱索款有各自的法院程序。"
+        },
+        {
+          "sourceKey": "nations-2",
+          "locator": "Small claims and enforcement",
+          "excerpt": null,
+          "note": "苏格兰和北爱尔兰的金钱索款有各自的法院程序。"
+        }
+      ]
+    }
+  ]
+}

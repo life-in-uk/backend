@@ -1,0 +1,159 @@
+{
+  "slug": "uk-hmrc-p800-simple-assessment",
+  "category": "money",
+  "title": "HMRC P800 or Simple Assessment letter: check it, claim a refund, pay or disagree",
+  "summary": "Got a tax letter from HMRC? Tell a P800 from a Simple Assessment, check the figures, claim a refund safely, pay by the deadline or challenge it.",
+  "content": "# HMRC P800 or Simple Assessment letter: check it, claim a refund, pay or disagree\n\nLast updated: 2026-12-01\n\n## Which letter is it?\n\nA **P800 tax calculation** says you paid too much or too little Income Tax in a tax year ending 5 April. A **Simple Assessment** is a bill you must pay directly. You may get one if tax cannot be taken from your income, you owe more than **£3,000**, or tax is due on your State Pension. Letters usually come between June and the end of November. [See evidence](#guide-evidence-letters)\n\nThey are for people who are employed or get a pension. If you are in Self Assessment, your bill is adjusted there. See [Self Assessment](/en/money/uk-self-assessment-register-file-pay). [See evidence](#guide-evidence-letters)\n\n## First: make sure it is genuine\n\nDo not use a link in a text or email. Sign in to your HMRC personal tax account by typing the GOV.UK address, or use the HMRC app, and look for the same calculation. Report suspicious messages. [See evidence](#guide-evidence-scam)\n\n## Check the figures\n\nGet your P60, P45, payslips, pension statements, benefit letters and bank interest for **the same tax year**. Then compare:\n- every job and pension, and whether one appears twice or an old job is still open;\n- pay and tax from your P60 or P45;\n- taxable benefits, State Pension and savings interest;\n- Personal Allowance, tax code, and any debt from an earlier year.\n\nTypical causes are a wrong tax code, changing jobs and being paid by both in one month, starting a pension, or receiving Jobseeker's Allowance or Employment and Support Allowance. [See evidence](#guide-evidence-letters) For rates and codes, see [payslips and tax codes](/en/money/uk-paye-tax-codes-national-insurance).\n\n## If you are owed a refund\n\nFollow the letter. If it says you can claim online, use the GOV.UK service, your personal tax account or the HMRC app. You will need the P800 reference and your National Insurance number. Online claims are sent within **5 working days**. A cheque you request takes up to **6 weeks**. If the letter says a cheque is coming, it should arrive within **14 days** of the letter date. [See evidence](#guide-evidence-refund)\n\n## If a P800 says you owe tax\n\nHMRC usually collects it by changing your tax code, over 12 months from the next 6 April. This applies if you are paid through PAYE, earn enough above your Personal Allowance, and owe less than £3,000. You can pay sooner. [See evidence](#guide-evidence-owe)\n\n**Example.** You owe £600. Spread equally over 12 monthly pay dates, that is £50 a month of extra tax. The real figure depends on your code and pay. [See evidence](#guide-evidence-owe)\n\n## If it is a Simple Assessment\n\n- **Before 31 October 2026, for 2025/26:** 31 January 2027\n- **On or after 31 October 2026, for 2025/26 or an earlier year:** 3 months from the letter date\n\nYou can pay in smaller amounts, as long as all of it is paid by the deadline. Use the 14-character reference starting with **X**. [See evidence](#guide-evidence-simple)\n\n**Example.** A letter dated 20 November 2026 must be paid by 20 February 2027. [See evidence](#guide-evidence-simple)\n\n## If the calculation is wrong\n\n1. Note the exact figure you dispute and what it should be.\n2. Contact HMRC. For a Simple Assessment you must do so within **60 days**. Do not wait for the payment deadline. [See evidence](#guide-evidence-simple) [See evidence](#guide-evidence-wrong)\n3. Keep the date, time and name, and follow up in writing with copies of evidence.\n4. If HMRC agrees, it sends a new calculation. If it disagrees, it explains why. [See evidence](#guide-evidence-wrong)\n5. If you then get a **decision you can appeal**, the limit is usually **30 days** from the decision letter. Ask whether payment can be postponed. [See evidence](#guide-evidence-appeal)\n\n## If you cannot pay\n\nContact HMRC before the deadline. It may agree instalments after looking at your income, spending and savings. [See evidence](#guide-evidence-cannotpay) Free debt advice is also available.\n\n## Common mistakes\n\n- Comparing the letter with the wrong tax year.\n- Assuming the bank's interest figure must be right, or wrong, without checking joint accounts.\n- Paying with the wrong reference.\n- Using a company that takes a share of a refund you could claim free.\n\nThese rules are UK-wide. Scottish and Welsh taxpayers can have different rates. This is general information, not tax advice.\n",
+  "status": "DRAFT",
+  "publishedAt": null,
+  "updatedAt": "2026-12-01T00:00:00Z",
+  "sources": [
+    {
+      "key": "letters",
+      "organisation": "GOV.UK",
+      "title": "Tax overpayments and underpayments: tax calculation letter",
+      "url": "https://www.gov.uk/tax-overpayments-and-underpayments",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "scam",
+      "organisation": "GOV.UK",
+      "title": "Avoid and report internet scams and phishing",
+      "url": "https://www.gov.uk/report-suspicious-emails-websites-phishing",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "refund",
+      "organisation": "GOV.UK",
+      "title": "Tax overpayments and underpayments: refund",
+      "url": "https://www.gov.uk/tax-overpayments-and-underpayments/if-youre-due-a-refund",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "owe",
+      "organisation": "GOV.UK",
+      "title": "Tax overpayments and underpayments: if you owe tax",
+      "url": "https://www.gov.uk/tax-overpayments-and-underpayments/if-you-owe-tax",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "simple",
+      "organisation": "GOV.UK",
+      "title": "Pay your Simple Assessment tax bill",
+      "url": "https://www.gov.uk/simple-assessment",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "appeal",
+      "organisation": "GOV.UK",
+      "title": "Disagree with a tax decision or penalty",
+      "url": "https://www.gov.uk/tax-appeals",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "cannotpay",
+      "organisation": "GOV.UK",
+      "title": "If you cannot pay your tax bill on time",
+      "url": "https://www.gov.uk/difficulties-paying-hmrc",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "letters",
+      "statement": "GOV.UK explains P800 and Simple Assessment letters, who gets them, when and why.",
+      "supports": [
+        {
+          "sourceKey": "letters",
+          "locator": "Tax calculation",
+          "excerpt": null,
+          "note": "GOV.UK explains P800 and Simple Assessment letters, who gets them, when and why."
+        }
+      ]
+    },
+    {
+      "key": "scam",
+      "statement": "GOV.UK explains how to avoid and report scams and phishing, including HMRC messages.",
+      "supports": [
+        {
+          "sourceKey": "scam",
+          "locator": "All sections",
+          "excerpt": null,
+          "note": "GOV.UK explains how to avoid and report scams and phishing, including HMRC messages."
+        }
+      ]
+    },
+    {
+      "key": "refund",
+      "statement": "GOV.UK sets out refund routes and the 5 working day, 6 week and 14 day periods.",
+      "supports": [
+        {
+          "sourceKey": "refund",
+          "locator": "Ways to claim and timing",
+          "excerpt": null,
+          "note": "GOV.UK sets out refund routes and the 5 working day, 6 week and 14 day periods."
+        }
+      ]
+    },
+    {
+      "key": "owe",
+      "statement": "GOV.UK explains collection through the tax code over 12 months and the £3,000 limit.",
+      "supports": [
+        {
+          "sourceKey": "owe",
+          "locator": "Collection through the tax code",
+          "excerpt": null,
+          "note": "GOV.UK explains collection through the tax code over 12 months and the £3,000 limit."
+        }
+      ]
+    },
+    {
+      "key": "simple",
+      "statement": "GOV.UK sets out Simple Assessment payment deadlines, the X reference and the 60-day contact limit.",
+      "supports": [
+        {
+          "sourceKey": "simple",
+          "locator": "When to pay, reference and 60 days",
+          "excerpt": null,
+          "note": "GOV.UK sets out Simple Assessment payment deadlines, the X reference and the 60-day contact limit."
+        }
+      ]
+    },
+    {
+      "key": "wrong",
+      "statement": "GOV.UK explains how to tell HMRC a calculation is wrong and what happens next.",
+      "supports": [
+        {
+          "sourceKey": "owe",
+          "locator": "If you think your tax calculation is wrong",
+          "excerpt": null,
+          "note": "GOV.UK explains how to tell HMRC a calculation is wrong and what happens next."
+        }
+      ]
+    },
+    {
+      "key": "appeal",
+      "statement": "GOV.UK explains appeals and reviews and the usual 30-day limit.",
+      "supports": [
+        {
+          "sourceKey": "appeal",
+          "locator": "Decision",
+          "excerpt": null,
+          "note": "GOV.UK explains appeals and reviews and the usual 30-day limit."
+        }
+      ]
+    },
+    {
+      "key": "cannotpay",
+      "statement": "GOV.UK explains payment plans and the information HMRC asks for.",
+      "supports": [
+        {
+          "sourceKey": "cannotpay",
+          "locator": "Pay in instalments",
+          "excerpt": null,
+          "note": "GOV.UK explains payment plans and the information HMRC asks for."
+        }
+      ]
+    }
+  ]
+}
