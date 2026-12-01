@@ -13,20 +13,35 @@ import java.util.Base64;
 import java.util.HexFormat;
 import java.util.Map;
 import java.util.UUID;
+import javax.crypto.Mac;
+import javax.crypto.spec.SecretKeySpec;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 import tools.jackson.core.StreamReadFeature;
+import tools.jackson.databind.DeserializationFeature;
 import tools.jackson.databind.json.JsonMapper;
 
 /** Verifies a narrowly scoped authorization signed by the protected GitHub publisher's KMS key. */
 @Component
 class GuideReleaseAuthorization {
-    private static final JsonMapper JSON = JsonMapper.builder().enable(StreamReadFeature.STRICT_DUPLICATE_DETECTION).build();
-    private static final String AUDIENCE = "lifeinuk-backend-editorial-production-v1";
+    private static final JsonMapper JSON = JsonMapper.builder().enable(StreamReadFeature.STRICT_DUPLICATE_DETECTION)
+            .enable(DeserializationFeature.FAIL_ON_TRAILING_TOKENS).build();
     private final PublicKey publicKey;
+    private final String audience;
+    private final byte[] runnerKey;
 
-    GuideReleaseAuthorization(@Value("${life-in-uk.editorial.release-public-key:}") String encodedKey) {
+    GuideReleaseAuthorization(@Value("${life-in-uk.editorial.release-public-key:}") String encodedKey,
+            @Value("${life-in-uk.editorial.release-audience:}") String audience,
+            @Value("${life-in-uk.editorial.release-runner-key:}") String runnerKey) {
+        this.audience = audience;
         try {
+            if (!(encodedKey.isBlank() && audience.isBlank() && runnerKey.isBlank())
+                    && (encodedKey.isBlank()
+                    || !matches(audience, "lifeinuk-backend-editorial:(919693204623:production|(?!919693204623)[0-9]{12}:sandbox)")
+                    || !matches(runnerKey, "[0-9a-f]{64}"))) {
+                throw new IllegalArgumentException("Incomplete or invalid editorial release configuration");
+            }
+            this.runnerKey = runnerKey.isBlank() ? null : HexFormat.of().parseHex(runnerKey);
             publicKey = encodedKey.isBlank() ? null : KeyFactory.getInstance("RSA")
                     .generatePublic(new X509EncodedKeySpec(Base64.getDecoder().decode(encodedKey)));
         } catch (IllegalArgumentException | GeneralSecurityException invalid) {
@@ -48,7 +63,7 @@ class GuideReleaseAuthorization {
             Claim claim = JSON.readValue(claimBytes, Claim.class);
             byte[] manifestBytes = Base64.getDecoder().decode(encodedManifest);
             Instant now = Instant.now();
-            if (!AUDIENCE.equals(claim.audience()) || !digest(manifestBytes).equals(claim.manifestSha256())
+            if (!audience.equals(claim.audience()) || !digest(manifestBytes).equals(claim.manifestSha256())
                     || !matches(claim.commit(), "[0-9a-f]{40}") || !matches(claim.packageSha256(), "[0-9a-f]{64}")
                     || !matches(claim.packageVersion(), "[A-Za-z0-9._~+/=-]{1,1024}") || "null".equals(claim.packageVersion())
                     || !matches(claim.runId(), "[1-9][0-9]{0,14}") || !matches(claim.attempt(), "[1-9][0-9]{0,4}")
@@ -64,6 +79,36 @@ class GuideReleaseAuthorization {
             throw new Refused();
         }
     }
+
+    Checkpoint verifyRunner(String encodedProof, String proofMac, String token, UUID batchId) {
+        if (runnerKey == null || encodedProof == null || encodedProof.length() > 8192
+                || !matches(proofMac, "[0-9a-f]{64}")) throw new Refused();
+        try {
+            byte[] proof = Base64.getDecoder().decode(encodedProof);
+            Mac mac = Mac.getInstance("HmacSHA256");
+            mac.init(new SecretKeySpec(runnerKey, "HmacSHA256"));
+            if (!MessageDigest.isEqual(mac.doFinal(proof), HexFormat.of().parseHex(proofMac))) throw new Refused();
+            RunnerProof verified = JSON.readValue(proof, RunnerProof.class);
+            Checkpoint cp = verified.checkpoint();
+            if (!"editorial-publication-v1".equals(verified.purpose()) || !audience.equals(verified.audience())
+                    || !digest(token).equals(verified.authorizationSha256())
+                    || !matches(verified.backupName(), "life_in_uk-[0-9]{8}T[0-9]{6}Z-pre-unified-editorial[.]dump")
+                    || !matches(verified.backupSha256(), "[0-9a-f]{64}")
+                    || !matches(verified.importReceiptSha256(), "[0-9a-f]{64}")
+                    || cp == null || !batchId.equals(cp.batchId()) || cp.sourceRevisionId() == null
+                    || cp.locales() == null || !cp.locales().keySet().equals(GuideContentBatchService.LOCALES)) {
+                throw new Refused();
+            }
+            return cp;
+        } catch (GeneralSecurityException | RuntimeException invalid) {
+            throw new Refused();
+        }
+    }
+
+    record RunnerProof(String purpose, String audience, String authorizationSha256, String backupName,
+            String backupSha256, String importReceiptSha256, Checkpoint checkpoint) {}
+    record Checkpoint(UUID batchId, UUID sourceRevisionId, Map<String, LocalePin> locales) {}
+    record LocalePin(UUID localeRevisionId, String contentHash) {}
 
     static String digest(byte[] bytes) {
         try {
@@ -84,6 +129,10 @@ class GuideReleaseAuthorization {
     record Variant(String fileSha256, String contentSha256) {}
 
     record Authorized(Claim claim, Manifest manifest) {
+        void requireUnexpired() {
+            if (claim.expiresAt() <= Instant.now().getEpochSecond()) throw new Refused();
+        }
+
         String actor() { return "github:" + claim.runId() + ":" + claim.attempt() + ":" + claim.manifestSha256(); }
         boolean sameRelease(String actor) {
             return actor != null && actor.matches("github:[1-9][0-9]{0,14}:[1-9][0-9]{0,4}:" + claim.manifestSha256());

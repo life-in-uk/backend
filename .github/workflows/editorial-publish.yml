@@ -3,29 +3,10 @@ name: Publish reviewed guides
 on:
   workflow_dispatch:
     inputs:
-      release:
-        description: Unified for new and replacement Guides; other choices resume legacy releases
-        type: choice
-        options: [unified, manifest, education, household]
-        default: unified
       release_spec:
-        description: Reviewed release specification on main under docs/editorial/releases (unified)
+        description: Reviewed release specification on main under docs/editorial/releases
         type: string
-      package_sha256:
-        description: SHA-256 of the approved package ZIP (legacy modes)
-        type: string
-      package_version:
-        description: Private S3 package object version ID (legacy modes)
-        type: string
-      manifest_sha256:
-        description: SHA-256 of EDITORIAL-MANIFEST.json (manifest releases)
-        type: string
-      receipt_sha256:
-        description: SHA-256 of the verified private import receipt (legacy only)
-        type: string
-      verified_on:
-        description: Date of local content review (legacy only, YYYY-MM-DD)
-        type: string
+        required: true
 
 permissions:
   contents: read
@@ -36,16 +17,10 @@ concurrency:
 
 jobs:
   publish:
-    uses: ./.github/workflows/editorial-publish-job.yml
+    uses: ./.github/workflows/editorial-unified-job.yml
     permissions:
       contents: read
       actions: read
       id-token: write
     with:
-      release: ${{ inputs.release }}
       release_spec: ${{ inputs.release_spec }}
-      package_sha256: ${{ inputs.package_sha256 }}
-      package_version: ${{ inputs.package_version }}
-      manifest_sha256: ${{ inputs.manifest_sha256 }}
-      receipt_sha256: ${{ inputs.receipt_sha256 }}
-      verified_on: ${{ inputs.verified_on }}

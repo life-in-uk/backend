@@ -9,6 +9,14 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.security.MessageDigest;
+import java.security.KeyPair;
+import java.security.KeyPairGenerator;
+import java.util.Base64;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.concurrent.TimeUnit;
+import org.springframework.test.context.DynamicPropertyRegistry;
+import org.springframework.test.context.DynamicPropertySource;
 import java.util.HexFormat;
 import java.time.LocalDate;
 import java.time.ZoneOffset;
@@ -47,6 +55,23 @@ import static org.assertj.core.api.Assertions.*;
 })
 @ContextConfiguration(initializers = IsolatedPostgres.Initializer.class)
 class GuideContentBatchTest {
+    private static final KeyPair RELEASE_KEYS = releaseKeys();
+
+    private static KeyPair releaseKeys() {
+        try {
+            return KeyPairGenerator.getInstance("RSA").generateKeyPair();
+        } catch (java.security.GeneralSecurityException unavailable) {
+            throw new IllegalStateException(unavailable);
+        }
+    }
+
+    @DynamicPropertySource
+    static void configureRelease(DynamicPropertyRegistry properties) {
+        properties.add("life-in-uk.editorial.release-public-key", () -> GuideReleaseAuthorizationTest.publicKey(RELEASE_KEYS));
+        properties.add("life-in-uk.editorial.release-audience", () -> GuideReleaseAuthorizationTest.AUDIENCE);
+        properties.add("life-in-uk.editorial.release-runner-key", () -> GuideReleaseAuthorizationTest.RUNNER_KEY);
+    }
+
     @Autowired GuideContentBatchService batches;
     @Autowired GuidePublicationService publications;
     @Autowired GuideContentBatchStore store;
@@ -839,8 +864,9 @@ class GuideContentBatchTest {
         var request = createRequest("unified-candidate", next);
         request.put("basedOnRevisionId", first.sourceRevisionId().toString());
         var replacement = batches.create(request);
-        var claim = new GuideReleaseAuthorization.Claim("test", "a".repeat(40),
-                "123", "1", "a".repeat(64), "v1", "b".repeat(64), 1, 2);
+        long now = Instant.now().getEpochSecond();
+        var claim = new GuideReleaseAuthorization.Claim(GuideReleaseAuthorizationTest.AUDIENCE, "a".repeat(40),
+                "123", "1", "a".repeat(64), "v1", "b".repeat(64), now, now + 120);
         var hashes = new java.util.HashMap<String, String>();
         for (var row : store.locales(first.batchId())) hashes.put(row.locale(), row.contentHash());
         var parent = new GuideReleaseAuthorization.Parent(first.sourceRevisionId(), hashes);
@@ -849,14 +875,14 @@ class GuideContentBatchTest {
         var authorized = new GuideReleaseAuthorization.Authorized(claim,
                 new GuideReleaseAuthorization.Manifest("guide-release-v2", day, replacement.validFrom(),
                         java.util.Map.of(first.slug(), article)));
-        assertThatThrownBy(() -> batches.publishRelease(replacement.batchId(), authorized))
+        assertThatThrownBy(() -> batches.publishRelease(replacement.batchId(), authorized, checkpoint(replacement)))
                 .isInstanceOf(GuideReleaseAuthorization.Refused.class);
 
         fillAndReview(replacement, next, "claude-independent");
         for (var row : store.locales(replacement.batchId())) {
             variants.put(row.locale(), new GuideReleaseAuthorization.Variant("a".repeat(64), row.contentHash()));
         }
-        assertThatThrownBy(() -> batches.publishRelease(replacement.batchId(), authorized))
+        assertThatThrownBy(() -> batches.publishRelease(replacement.batchId(), authorized, checkpoint(replacement)))
                 .isInstanceOf(GuideReleaseAuthorization.Refused.class);
         String adoption = GuideContentBatchService.adoptionDigest(store.byId(replacement.batchId()).orElseThrow(),
                 store.locales(replacement.batchId()));
@@ -866,7 +892,7 @@ class GuideContentBatchTest {
         var wrongParent = new GuideReleaseAuthorization.Authorized(claim,
                 new GuideReleaseAuthorization.Manifest("guide-release-v2", day, replacement.validFrom(), java.util.Map.of(first.slug(),
                         new GuideReleaseAuthorization.Article(article.category(), stale, adoption, variants))));
-        assertThatThrownBy(() -> batches.publishRelease(replacement.batchId(), wrongParent))
+        assertThatThrownBy(() -> batches.publishRelease(replacement.batchId(), wrongParent, checkpoint(replacement)))
                 .isInstanceOf(GuideReleaseAuthorization.Refused.class);
         assertThat(store.byId(replacement.batchId()).orElseThrow().status()).isEqualTo("READY");
         assertThat(jdbc.queryForObject("SELECT count(*) FROM guide_publication WHERE slug = ?", Integer.class, first.slug())).isEqualTo(1);
@@ -874,10 +900,11 @@ class GuideContentBatchTest {
         var accepted = new GuideReleaseAuthorization.Authorized(claim,
                 new GuideReleaseAuthorization.Manifest("guide-release-v2", day, replacement.validFrom(), java.util.Map.of(first.slug(),
                         new GuideReleaseAuthorization.Article(article.category(), parent, adoption, variants))));
+        assertRunnerBoundary(replacement, accepted.manifest());
         jdbc.execute("CREATE FUNCTION reject_unified_insert() RETURNS trigger LANGUAGE plpgsql AS $$ BEGIN RAISE EXCEPTION 'fixture failure'; END; $$");
         jdbc.execute("CREATE TRIGGER reject_unified_insert BEFORE INSERT ON guide_publication FOR EACH ROW EXECUTE FUNCTION reject_unified_insert()");
         try {
-            assertThatThrownBy(() -> batches.publishRelease(replacement.batchId(), accepted))
+            assertThatThrownBy(() -> batches.publishRelease(replacement.batchId(), accepted, checkpoint(replacement)))
                     .isInstanceOf(org.springframework.dao.DataAccessException.class);
             assertThat(store.byId(replacement.batchId()).orElseThrow().status()).isEqualTo("READY");
             assertThat(store.byId(replacement.batchId()).orElseThrow().approvedBy()).isNull();
@@ -889,8 +916,8 @@ class GuideContentBatchTest {
 
         var workers = java.util.concurrent.Executors.newFixedThreadPool(2);
         try {
-            var one = workers.submit(() -> batches.publishRelease(replacement.batchId(), accepted));
-            var two = workers.submit(() -> batches.publishRelease(replacement.batchId(), accepted));
+            var one = workers.submit(() -> batches.publishRelease(replacement.batchId(), accepted, checkpoint(replacement)));
+            var two = workers.submit(() -> batches.publishRelease(replacement.batchId(), accepted, checkpoint(replacement)));
             assertThat(one.get(15, java.util.concurrent.TimeUnit.SECONDS).status()).isEqualTo("PUBLISHED");
             assertThat(two.get(15, java.util.concurrent.TimeUnit.SECONDS).status()).isEqualTo("PUBLISHED");
         } finally {
@@ -901,6 +928,75 @@ class GuideContentBatchTest {
                 Integer.class, first.slug())).isEqualTo(1);
         assertThat(store.byId(replacement.batchId()).orElseThrow().approvedBy()).isEqualTo(accepted.actor());
         assertThat(store.currentLocales(first.slug())).hasSize(5).allMatch(row -> row.batchId().equals(replacement.batchId()));
+    }
+
+    private GuideReleaseAuthorization.Checkpoint checkpoint(GuideContentBatchService.BatchReceipt batch) {
+        var locales = new HashMap<String, GuideReleaseAuthorization.LocalePin>();
+        for (var row : store.locales(batch.batchId())) {
+            locales.put(row.locale(), new GuideReleaseAuthorization.LocalePin(row.id(), row.contentHash()));
+        }
+        return new GuideReleaseAuthorization.Checkpoint(batch.batchId(), batch.sourceRevisionId(), locales);
+    }
+
+    private String releaseCapability(byte[] manifest, long expires) throws Exception {
+        return GuideReleaseAuthorizationTest.sign(RELEASE_KEYS, new GuideReleaseAuthorization.Claim(
+                GuideReleaseAuthorizationTest.AUDIENCE, "a".repeat(40), "123", "1", "a".repeat(64), "v1",
+                GuideReleaseAuthorization.digest(manifest), Instant.now().getEpochSecond() - 1, expires));
+    }
+
+    private HttpRequest releaseRequest(String suffix, byte[] manifest, String token, Map<String, String> proof) {
+        var payload = new HashMap<>(proof);
+        payload.put("manifest", Base64.getEncoder().encodeToString(manifest));
+        payload.put("authorization", token);
+        return HttpRequest.newBuilder(URI.create("http://127.0.0.1:" + port + "/api/editorial/guide-batches/" + suffix))
+                .header("Content-Type", "application/json")
+                .POST(HttpRequest.BodyPublishers.ofString(json.writeValueAsString(payload))).build();
+    }
+
+    private void assertRunnerBoundary(GuideContentBatchService.BatchReceipt batch,
+            GuideReleaseAuthorization.Manifest manifest) throws Exception {
+        byte[] raw = json.writeValueAsBytes(manifest);
+        var client = HttpClient.newHttpClient();
+        String target = batch.batchId() + "/publish-release";
+        var token = releaseCapability(raw, Instant.now().getEpochSecond() + 60);
+        var body = HttpResponse.BodyHandlers.discarding();
+        assertThat(client.send(releaseRequest("release/validate", raw, token, Map.of()), body).statusCode()).isEqualTo(200);
+        assertThat(client.send(releaseRequest(target, raw, token, Map.of()), body).statusCode()).isEqualTo(403);
+        var checkpoint = checkpoint(batch);
+        var badLocales = new HashMap<>(checkpoint.locales());
+        badLocales.put("en", new GuideReleaseAuthorization.LocalePin(UUID.randomUUID(), checkpoint.locales().get("en").contentHash()));
+        var wrong = new GuideReleaseAuthorization.Checkpoint(batch.batchId(), batch.sourceRevisionId(), badLocales);
+        var proof = GuideReleaseAuthorizationTest.runnerHeaders(GuideReleaseAuthorizationTest.proof(token, wrong));
+        assertThat(client.send(releaseRequest(target, raw, token, proof), body).statusCode()).isEqualTo(403);
+
+        try (var connection = jdbc.getDataSource().getConnection()) {
+            connection.setAutoCommit(false);
+            try (var lock = connection.prepareStatement("SELECT pg_advisory_xact_lock(hashtextextended(?, 0))")) {
+                lock.setString(1, "guide-publication:" + batch.slug());
+                lock.execute();
+            }
+            try {
+                long expires = Instant.now().getEpochSecond() + 4;
+                token = releaseCapability(raw, expires);
+                proof = GuideReleaseAuthorizationTest.runnerHeaders(GuideReleaseAuthorizationTest.proof(token, checkpoint));
+                var awaiting = client.sendAsync(releaseRequest(target, raw, token, proof), body);
+                while (Instant.now().getEpochSecond() < expires && !awaiting.isDone()
+                        && !Boolean.TRUE.equals(jdbc.queryForObject(
+                            "SELECT EXISTS(SELECT 1 FROM pg_locks WHERE locktype='advisory' AND NOT granted)",
+                            Boolean.class))) {
+                    Thread.sleep(20);
+                }
+                assertThat(Instant.now().getEpochSecond()).isLessThan(expires);
+                assertThat(awaiting).isNotDone();
+                while (Instant.now().getEpochSecond() < expires) Thread.sleep(20);
+                connection.rollback();
+                assertThat(awaiting.get(5, TimeUnit.SECONDS).statusCode()).isEqualTo(403);
+            } finally {
+                connection.rollback();
+            }
+        }
+        assertThat(store.byId(batch.batchId()).orElseThrow().status()).isEqualTo("READY");
+        assertThat(store.byId(batch.batchId()).orElseThrow().approvedBy()).isNull();
     }
 
     @Test

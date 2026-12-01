@@ -104,7 +104,9 @@ class GuideEditorialController {
     @PostMapping("/{batchId}/publish-release")
     ResponseEntity<?> publishRelease(@PathVariable UUID batchId, @RequestBody ReleaseRequest request) {
         var authorized = releaseAuthorization.verify(request.authorization(), request.manifest());
-        return ResponseEntity.ok().cacheControl(CacheControl.noStore()).body(service.publishRelease(batchId, authorized));
+        var checkpoint = releaseAuthorization.verifyRunner(request.runnerProof(), request.runnerMac(),
+                request.authorization(), batchId);
+        return ResponseEntity.ok().cacheControl(CacheControl.noStore()).body(service.publishRelease(batchId, authorized, checkpoint));
     }
 
     @ExceptionHandler(GuideReleaseAuthorization.Refused.class)
@@ -112,7 +114,7 @@ class GuideEditorialController {
         return error(HttpStatus.FORBIDDEN, "EDITORIAL_RELEASE_NOT_AUTHORIZED", failure.getMessage());
     }
 
-    record ReleaseRequest(String authorization, String manifest) { }
+    record ReleaseRequest(String authorization, String manifest, String runnerProof, String runnerMac) { }
 
     @ExceptionHandler(GuideContentBatchService.NotFound.class)
     ResponseEntity<?> notFound(RuntimeException failure) { return error(HttpStatus.NOT_FOUND, "BATCH_NOT_FOUND", failure.getMessage()); }

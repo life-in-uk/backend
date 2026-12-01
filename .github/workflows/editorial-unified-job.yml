@@ -1,0 +1,99 @@
+name: Editorial publish job
+
+on:
+  workflow_call:
+    inputs:
+      release_spec:
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  prepare:
+    name: Verify release inputs before owner approval
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      archive_sha: ${{ steps.unified.outputs.archive_sha }}
+      manifest_sha: ${{ steps.unified.outputs.manifest_sha }}
+      target_sha: ${{ steps.unified.outputs.target_sha }}
+      artifact_id: ${{ steps.archive.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: unified
+        env:
+          ENABLED: ${{ vars.EDITORIAL_CI_ENABLED }}
+          SPEC: ${{ inputs.release_spec }}
+          GH_TOKEN: ${{ github.token }}
+          EDITORIAL_TARGET: ${{ vars.EDITORIAL_PREFLIGHT_TARGET }}
+        run: |
+          set -euo pipefail
+          test "$ENABLED" = true
+          test "$GITHUB_REF" = refs/heads/main
+          test "$GITHUB_EVENT_NAME" = workflow_dispatch
+          test "$GITHUB_WORKFLOW_REF" = "$GITHUB_REPOSITORY/.github/workflows/editorial-publish.yml@refs/heads/main"
+          test -n "$SPEC"
+          passed=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/ci.yml/runs?branch=main&event=push&status=success&head_sha=$GITHUB_SHA" --jq '.total_count')
+          test "$passed" -gt 0
+          python3 -B deploy/publish/release_manifest.py -- "$SPEC" "$RUNNER_TEMP/editorial.zip" > "$RUNNER_TEMP/editorial.json"
+          python3 -B deploy/publish/preview_release.py "$RUNNER_TEMP/editorial.json"
+      - id: archive
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: editorial-release-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/editorial.zip
+          if-no-files-found: error
+          retention-days: 2
+  publish:
+    name: Publish reviewed guides
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    environment: production
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: target
+        env:
+          EDITORIAL_TARGET: ${{ vars.EDITORIAL_TARGET }}
+          EDITORIAL_SIGNER_ROLE_ARN: ${{ vars.AWS_EDITORIAL_UNIFIED_ROLE_ARN }}
+          PREPARED_TARGET_SHA: ${{ needs.prepare.outputs.target_sha }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_WORKFLOW_REF" = "$GITHUB_REPOSITORY/.github/workflows/editorial-publish.yml@refs/heads/main"
+          python3 -B deploy/publish/authorize_release.py --check-target >> "$GITHUB_OUTPUT"
+      - uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        with:
+          role-to-assume: ${{ vars.AWS_EDITORIAL_UNIFIED_ROLE_ARN }}
+          role-session-name: lifeinuk-editorial-publish-${{ github.run_id }}
+          aws-region: eu-west-2
+          allowed-account-ids: ${{ steps.target.outputs.account }}
+          role-duration-seconds: 1800
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.prepare.outputs.artifact_id }}
+          path: ${{ runner.temp }}/unified-editorial
+      - env:
+          ENABLED: ${{ vars.EDITORIAL_CI_ENABLED }}
+          EDITORIAL_SIGNING_KEY_ARN: ${{ vars.EDITORIAL_SIGNING_KEY_ARN }}
+          INSTANCE_ID: ${{ vars.BACKEND_INSTANCE_ID }}
+          SSM_DOCUMENT: LifeInUK-PublishUnifiedGuides
+          SSM_DOCUMENT_VERSION: ${{ vars.EDITORIAL_SSM_DOCUMENT_VERSION }}
+          SSM_DOCUMENT_SHA256: ${{ vars.EDITORIAL_SSM_DOCUMENT_SHA256 }}
+          EDITORIAL_TARGET: ${{ vars.EDITORIAL_TARGET }}
+          EDITORIAL_SIGNER_ROLE_ARN: ${{ vars.AWS_EDITORIAL_UNIFIED_ROLE_ARN }}
+          PREPARED_TARGET_SHA: ${{ needs.prepare.outputs.target_sha }}
+          PREPARED_ARCHIVE_SHA: ${{ needs.prepare.outputs.archive_sha }}
+          PREPARED_MANIFEST_SHA: ${{ needs.prepare.outputs.manifest_sha }}
+        run: python3 -B deploy/publish/authorize_release.py "$RUNNER_TEMP/unified-editorial/editorial.zip"

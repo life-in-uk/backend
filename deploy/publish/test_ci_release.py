@@ -180,7 +180,6 @@ class EditorialReleaseChecks(unittest.TestCase):
         for name, file, title in (
             ("backend-deploy", "deploy-production-job", "Deploy production"),
             ("editorial-import", "editorial-import-job", "Import private drafts"),
-            ("editorial-publish", "editorial-publish-job", "Publish reviewed guides"),
         ):
             conditions = trust(name + "-trust.json")
             self.assertEqual(conditions["token.actions.githubusercontent.com:ref"], "refs/heads/main")
@@ -189,12 +188,12 @@ class EditorialReleaseChecks(unittest.TestCase):
             ref = conditions["token.actions.githubusercontent.com:job_workflow_ref"]
             self.assertEqual(ref, f"life-in-uk/backend/.github/workflows/{file}.yml@refs/heads/main")
             refs.add(ref)
-        self.assertEqual(len(refs), 3)
+        self.assertEqual(len(refs), 2)
+        self.assertFalse((root / "editorial-publish-trust.json").exists())
         for action, document in (("import", "LifeInUK-ImportEducationDrafts"), ("publish", "LifeInUK-PublishEducationGuides")):
             policy = json.loads((root / f"editorial-{action}-policy.json").read_text())["Statement"]
             self.assertEqual([statement["Action"] for statement in policy[:2]], ["ssm:SendCommand", "ssm:GetCommandInvocation"])
-            self.assertTrue(all((action == "publish" and statement["Action"] in
-                                 ("s3:PutObject", "s3:GetObject", "kms:Sign")) for statement in policy[2:]))
+            self.assertEqual(len(policy), 2)
             self.assertEqual([arn.rsplit("/", 1)[-1] for arn in policy[0]["Resource"]],
                              ["i-0d0c006308c9ffba0", document])
             doc = (root / f"ssm-editorial-{action}.yml").read_text()

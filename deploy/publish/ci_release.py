@@ -100,13 +100,18 @@ def package_names():
     }
 
 
-def fetch(kind, want, version, destination, *, prefix="education"):
+def bucket_args(target):
+    return ["--bucket", BUCKET] if target is None else [
+        "--bucket", target.bucket, "--expected-bucket-owner", target.account]
+
+
+def fetch(kind, want, version, destination, *, prefix="education", target=None):
     require(re.fullmatch(HEX, want) is not None, "Invalid object digest.")
     require(version is None or re.fullmatch(VERSION, version) is not None and version != "null",
             "An immutable S3 version is required.")
     suffix = "zip" if kind == "packages" else "json"
     key = f"editorial/{prefix}/{kind}/{want}.{suffix}"
-    args = ["aws", "s3api", "get-object", "--bucket", BUCKET, "--key", key]
+    args = ["aws", "s3api", "get-object", *bucket_args(target), "--key", key]
     if version is not None:
         args += ["--version-id", version]
     result = json.loads(run(*args, str(destination), purpose="Private S3 fetch"))
@@ -115,14 +120,14 @@ def fetch(kind, want, version, destination, *, prefix="education"):
     return checked_bytes(destination, want)
 
 
-def write_audit_object(raw, key, directory):
+def write_audit_object(raw, key, directory, *, target=None):
     want = digest(raw)
     path = directory / "receipt.json"
     path.write_bytes(raw)
     # Single-write object. A lost S3 response is recoverable by comparing already stored bytes.
     checksum = b64encode(bytes.fromhex(want)).decode()
     result = subprocess.run(
-        ["aws", "s3api", "put-object", "--bucket", BUCKET, "--key", key, "--body", str(path),
+        ["aws", "s3api", "put-object", *bucket_args(target), "--key", key, "--body", str(path),
          "--if-none-match", "*", "--server-side-encryption", "AES256",
          "--checksum-algorithm", "SHA256", "--checksum-sha256", checksum],
         capture_output=True, cwd=HOST, check=False,
@@ -133,26 +138,29 @@ def write_audit_object(raw, key, directory):
     return True
 
 
-def save_receipt(receipt, directory, kind, *, prefix="education"):
+def save_receipt(receipt, directory, kind, *, prefix="education", target=None):
     raw = encoded(receipt)
     want = digest(raw)
     key = f"editorial/{prefix}/{kind}/{want}.json"
-    if not write_audit_object(raw, key, directory):
-        require(fetch(kind, want, None, directory / "existing.json", prefix=prefix) == raw, "Stored receipt mismatch.")
+    options = {"target": target} if target is not None else {}
+    if not write_audit_object(raw, key, directory, **options):
+        require(fetch(kind, want, None, directory / "existing.json", prefix=prefix, **options) == raw,
+                "Stored receipt mismatch.")
     return want
 
 
-def import_checkpoint(directory, archive_hash, version, release, receipt_hash=None):
+def import_checkpoint(directory, archive_hash, version, release, receipt_hash=None, *, target=None):
     # The fixed host can recover the first verified receipt even after a lost
     # publication response. An existing checkpoint is always read and checked.
     identity = {"packageSha256": archive_hash, "packageVersion": version,
                 "manifestSha256": release.manifest_hash}
     key = f"editorial/{release.name}/receipts/by-package/{archive_hash}.json"
+    options = {"target": target} if target is not None else {}
     if receipt_hash is not None and write_audit_object(
-            encoded({**identity, "receiptSha256": receipt_hash}), key, directory):
+            encoded({**identity, "receiptSha256": receipt_hash}), key, directory, **options) and target is None:
         return receipt_hash
     path = directory / "checkpoint.json"
-    run("aws", "s3api", "get-object", "--bucket", BUCKET, "--key", key, str(path),
+    run("aws", "s3api", "get-object", *bucket_args(target), "--key", key, str(path),
         purpose="Read private import checkpoint")
     checkpoint = read_json(checked_bytes(path))
     value = checkpoint.pop("receiptSha256")
@@ -181,13 +189,13 @@ def owner_session(role):
         session.close()
 
 
-def edge(path, status):
-    return edge_response(path, {status})[1]
+def edge(path, status, *, host=None):
+    return edge_response(path, {status}, host=host)[1] if host else edge_response(path, {status})[1]
 
 
-def edge_response(path, statuses):
+def edge_response(path, statuses, *, host="lifeinuk.info"):
     time.sleep(0.15)  # Stay below the public per-viewer limit.
-    connection = HTTPSConnection("lifeinuk.info", timeout=15)
+    connection = HTTPSConnection(host, timeout=15)
     try:
         connection.request("GET", path)
         with connection.getresponse() as response:
@@ -358,12 +366,20 @@ def read_state(*, slugs=SLUGS):
     return state
 
 
-def backup(label):
-    raw = run("env", "BACKUP_S3_REQUIRED=1", str(HOST / "scripts/backup.sh"), label, purpose="Verified off-instance backup")
+def backup(label, *, target=None):
+    location = [] if target is None else ["BACKUP_S3_URI=" + target.backup_uri,
+                                          "BACKUP_S3_EXPECTED_OWNER=" + target.account]
+    raw = run("env", "BACKUP_S3_REQUIRED=1", *location, str(HOST / "scripts/backup.sh"), label,
+              purpose="Verified off-instance backup")
     name = Path(raw.decode().strip()).name
     require(re.fullmatch(r"life_in_uk-[0-9]{8}T[0-9]{6}Z-" + label + r"\.dump", name) is not None,
             "Backup did not return a verified reference.")
-    return name
+    if target is None:
+        return name
+    sidecar = Path(raw.decode().strip() + ".sha256").read_text().split()
+    require(len(sidecar) == 2 and sidecar[1] == name and re.fullmatch(HEX, sidecar[0]),
+            "Verified backup checksum sidecar differs.")
+    return {"name": name, "sha256": sidecar[0]}
 
 
 def prepare_import(session, package, state, *, exact=False):
@@ -406,8 +422,9 @@ def stage(package, archive_hash, directory, *, release=EDUCATION):
                          "batches": batches}, directory, "receipts", prefix=prefix)
 
 
-def load_import_receipt(directory, archive_hash, receipt_hash, release=EDUCATION):
-    receipt = read_json(fetch("receipts", receipt_hash, None, directory / "import.json", prefix=release.name))
+def load_import_receipt(directory, archive_hash, receipt_hash, release=EDUCATION, *, target=None):
+    options = {"target": target} if target is not None else {}
+    receipt = read_json(fetch("receipts", receipt_hash, None, directory / "import.json", prefix=release.name, **options))
     require(set(receipt) == {"release", "packageSha256", "backup", "batches"}
             and receipt["release"] == release.identity.release and receipt["packageSha256"] == archive_hash
             and set(receipt["batches"]) == release.slugs, "Import receipt scope or package digest is incorrect.")

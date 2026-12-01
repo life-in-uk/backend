@@ -261,6 +261,10 @@ class GuideContentBatchService {
 
     @Transactional
     public BatchReceipt publish(UUID batchId, PublishRequest request, String actor) {
+        return publish(batchId, request, actor, () -> {});
+    }
+
+    private BatchReceipt publish(UUID batchId, PublishRequest request, String actor, Runnable beforeWrite) {
         actor = GuideRevisionService.operator(actor);
         var batch = lockBatch(batchId);
         requireLatestBatch(batch, batchId);
@@ -275,14 +279,16 @@ class GuideContentBatchService {
         var revisionsForBatch = batches.locales(batchId);
         if (!fiveReviewed(revisionsForBatch)) throw new GuideContentBatchStore.IncompleteBatch("Batch review hashes are incomplete or stale");
         publications.publish(new GuidePublicationService.PublishRequest(batch.sourceRevisionId(), batch.sourceDigest(),
-                request.expectCurrentPublicationId(), request.checklistId(), request.verifiedOn(), true, actor));
+                request.expectCurrentPublicationId(), request.checklistId(), request.verifiedOn(), true, actor), beforeWrite);
+        beforeWrite.run();
         batches.publish(batchId);
         return receipt(batches.byId(batchId).orElseThrow());
     }
 
     /** The signed review manifest is checked under the same locks as the two state transitions. */
     @Transactional
-    public BatchReceipt publishRelease(UUID batchId, GuideReleaseAuthorization.Authorized authorized) {
+    public BatchReceipt publishRelease(UUID batchId, GuideReleaseAuthorization.Authorized authorized,
+            GuideReleaseAuthorization.Checkpoint checkpoint) {
         var batch = lockBatch(batchId);
         requireLatestBatch(batch, batchId);
         var manifest = authorized.manifest();
@@ -293,7 +299,10 @@ class GuideContentBatchService {
                 && article.category().equals(revisions.definition(revision.canonicalForm()).category())
                 && article.variants().keySet().equals(LOCALES));
         var locales = batches.locales(batchId);
-        requireRelease(fiveReviewed(locales) && locales.stream().allMatch(row ->
+        requireRelease(batchId.equals(checkpoint.batchId()) && batch.sourceRevisionId().equals(checkpoint.sourceRevisionId())
+                && fiveReviewed(locales) && locales.stream().allMatch(row ->
+                new GuideReleaseAuthorization.LocalePin(row.id(), row.contentHash()).equals(checkpoint.locales().get(row.locale()))
+                &&
                 "claude-independent".equals(row.reviewer())
                 && row.contentHash().equals(article.variants().get(row.locale()).contentSha256())
                 && row.contentHash().equals(GuideReleaseAuthorization.digest(row.canonicalForm()))));
@@ -314,6 +323,7 @@ class GuideContentBatchService {
             requireRelease(parent != null && article.adoptDigest().equals(adoptionDigest(batch, locales)));
         }
         publicationHistory.lockSlug(batch.slug());
+        authorized.requireUnexpired();
         var open = publicationHistory.open(batch.slug());
         String checklist = GuideQualityGate.Checklist.forCategory(article.category()).id;
         if ("PUBLISHED".equals(batch.status())) {
@@ -339,9 +349,10 @@ class GuideContentBatchService {
                             && row.contentHash().equals(parent.contentHashes().get(locale))).isPresent()));
         }
         String actor = authorized.actor();
+        authorized.requireUnexpired();
         approve(batchId, actor);
         return publish(batchId, new PublishRequest(open.map(GuidePublicationStore.Publication::id).orElse(null),
-                checklist, manifest.verifiedOn()), actor);
+                checklist, manifest.verifiedOn()), actor, authorized::requireUnexpired);
     }
 
     static String adoptionDigest(GuideContentBatchStore.Batch batch, List<GuideContentBatchStore.LocaleRevision> locales) {

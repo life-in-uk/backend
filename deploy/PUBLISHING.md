@@ -8,7 +8,7 @@
    Once CI passes, merge to `main`. The release specification selects up to twenty whole
    Guides, each with five locales. One release can mix categories, new Guides
    and replacements.
-2. Dispatch **Publish reviewed guides** with `release=unified` and the
+2. Dispatch **Publish reviewed guides** with the
    reviewed `docs/editorial/releases/…` specification path. The prepare job requires
    successful main CI on the exact source commit, validates the reviewed file
    and canonical hashes, builds a deterministic ZIP, and checks the public
@@ -22,11 +22,16 @@
 4. The runner verifies the signature and archive, validates every destination
    and predecessor, and takes a verified off-instance backup before writing.
    It uses the existing separate draft and review roles. It checkpoints the
-   exact staged revision IDs and hashes in a private write-once receipt.
+   exact staged revision IDs and hashes in a private write-once receipt,
+   then reads the checkpoint and its receipt back. The host runner signs
+   an independent HMAC attestation of the backup and checkpoint with a
+   host-only key. The proof binds the signed capability, batch, source,
+   and all five locale revision IDs and hashes.
    Already-reviewed adoption uses the existing review records. New reviews
    record the technical editorial provenance and the manifest digest.
-5. For each Guide the application checks the signed manifest, predecessor,
-   locale revisions and reviews, then records machine approval and publishes
+5. For each Guide the application checks both authorizations, the predecessor,
+   locale revisions and reviews. It checks expiry after acquiring the database
+   locks and again before approval and writes, then publishes
    all five locales in one transaction. The stored actor contains the GitHub
    run ID, attempt and full manifest digest. A Guide's predecessor remains
    in publication history with a `REPLACED` end record.
@@ -88,51 +93,80 @@ reconciliation before dispatch.
 
 ### Authorization boundary and rollout
 
-The prepare job has read-only repository and Actions access. It has no
-OIDC or AWS capability. Only the protected reusable publication job on
-`refs/heads/main` can assume the existing exact GitHub OIDC role and sign
-a release. Use a dedicated AWS KMS asymmetric RSA 2048 signing key in
-`eu-west-2`. The key policy must restrict signing to the editorial
-publication role and limit that role to `kms:Sign` on the key ARN with
-`RAW` and `RSASSA_PKCS1_V1_5_SHA_256`. Key administration remains with the
-owner's AWS administration role. The instance role and other CI roles get
-no signing permission. The application receives the base64 DER public key
-only. The signed capability binds the manifest, archive and S3 version,
-source commit, run identity and expiry. The application's new routes stay
-behind the existing private editorial path and reject legacy bearer tokens
-as authorization for this operation. The machine uses no owner password.
+The prepare job has read-only repository and Actions access. The protected
+`editorial-unified-job.yml` reusable job derives its identity from GitHub
+OIDC. AWS trust matches the immutable repository and owner IDs, exact
+reusable job, workflow name, environment and main branch. The reusable job
+also checks the calling workflow path before requesting AWS credentials.
+The app checks the signed capability against its configured environment
+audience. The signer gets only conditional package upload, the pinned
+document and instance, command-result polling and exact-key signing. The
+runner can read package versions, write and read audit records, and store
+verified backups. The runner and its application share a distinct secret
+for the attestation. GitHub, KMS and the other editorial service identities
+never receive that secret. An operator with root access to the fixed
+instance can attest to its state and remains part of the trusted host
+boundary.
 
 Before an authorized rollout:
 
-1. Keep `EDITORIAL_CI_ENABLED` disabled. Verify the GitHub protection
-   requires the owner, allows `main` only, and disables administrator
-   bypass. Keep `EDITORIAL_LEGACY_RESUME_ENABLED` unset or false. The older
-   workflows remain available only during explicitly authorized incident or
-   legacy recovery.
-2. Provision the signing key and apply the reviewed IAM templates after
-   substituting the exact key ARN. Permit the signer to conditionally
-   create and head only `editorial/unified/packages/*`, and the instance
-   to read immutable package versions and conditionally create private
-   unified receipts. Keep bucket versioning, public access blocks, and
-   the existing trusted OIDC subject and workflow conditions. Restrict SSM
-   to the existing named document and instance. Archive the previous IAM,
-   SSM and host settings for rollback.
-3. Install the reviewed `unified_release.py`, `release_manifest.py` and
-   required `ci_release.py` alongside the existing helpers. Take and
-   verify a checksum backup of the previous installed scripts and document.
-   Keep the root-only directory and shared release lock. Update the default
-   version of the existing publication SSM document. Set the environment
-   variable `EDITORIAL_SIGNING_KEY_ARN` in the protected GitHub environment
-   and `LIFE_IN_UK_EDITORIAL_RELEASE_PUBLIC_KEY` to the matching public key
-   in backend configuration. Deploy the reviewed backend application through
-   its separate existing approval. The change has no database migration.
-4. In a non-production environment, verify the real cloud permission fences
-   and signed SSM path using a dedicated test key and role. Confirm the
-   protected job alone can sign, the configured key and artifact match,
-   invalid or expired claims fail, private editorial paths return 404 at the
-   public edge, and receipt creation is write-once. On production, verify
-   only the read-only installation checks before enabling dispatch. Any
-   approval to roll out is separate from approval to publish F5 or Money.
+1. Keep `EDITORIAL_CI_ENABLED` off. Verify the existing GitHub
+   `production` environment requires the owner, accepts only `main`,
+   and disables administrator bypass. The reviewed job and IAM policies
+   move routine publication to a new reusable workflow, role ARN and
+   document name. Remove the old publication role's GitHub OIDC trust,
+   revoke outstanding sessions and remove `AWS_EDITORIAL_PUBLISH_ROLE_ARN`
+   before enabling dispatch. Keep legacy recovery on the separate private
+   owner/operator path. Inventory other roles for access to the legacy
+   document or generic root SSM commands. Shared deployment and manual
+   break-glass permissions remain independently approved.
+2. Render the per-environment [AWS policies](../infra/aws/render-editorial-unified.py).
+   Apply the dedicated asymmetric RSA 2048 signing key policy, exact OIDC
+   trust and scoped permissions. Create `LifeInUK-PublishUnifiedGuides`
+   as a new SSM command document and verify its sole version is the reviewed
+   fixed runner. Dispatch pins the numeric version and SHA-256 reported
+   by SSM. IAM scopes the ARN, so **every version under that ARN must stay
+   unified-only**. Administer the document separately from the signer and
+   never import legacy versions into it. If an unsafe version ever exists,
+   revoke that document ARN and move to a new name. Use an SSM Agent
+   supporting `ENV_VAR` interpolation. Enable S3 versioning and public
+   access blocks and merge the rendered bucket safeguards with any existing
+   policy. Ensure lifecycle rules preserve unified packages and receipts
+   for the audit retention period.
+3. Under `/etc/lifeinuk/editorial-ci/`, install `unified-target.json`
+   and `release-runner` as root:root 0600. Generate the latter with
+   `openssl rand -hex 32`. Configure the same key in the backend's
+   root-only environment as `LIFE_IN_UK_EDITORIAL_RELEASE_RUNNER_KEY`,
+   the base64 DER public key as `LIFE_IN_UK_EDITORIAL_RELEASE_PUBLIC_KEY`,
+   and the audience as `LIFE_IN_UK_EDITORIAL_RELEASE_AUDIENCE`. Configure
+   the backend's public base URL to the same HTTPS origin. The target has
+   four fields, for example:
+
+   ```json
+   {"account":"919693204623","name":"production","bucket":"lifeinuk-backups-919693204623-eu-west-2","host":"lifeinuk.info"}
+   ```
+
+   Set `EDITORIAL_PREFLIGHT_TARGET` at repository scope and the identical
+   `EDITORIAL_TARGET` at protected environment scope. The protected job
+   checks that this target matches the one shown in the approval preview.
+   Set `AWS_EDITORIAL_UNIFIED_ROLE_ARN`, `EDITORIAL_SIGNING_KEY_ARN`,
+   `BACKEND_INSTANCE_ID`, `EDITORIAL_SSM_DOCUMENT_VERSION` and
+   `EDITORIAL_SSM_DOCUMENT_SHA256` at protected environment scope.
+4. Install the reviewed `unified_release.py`, `release_manifest.py`,
+   `release_environment.py` and `ci_release.py` with the existing host
+   helpers. Install the reviewed backup helper in `deploy/scripts/common.sh`
+   through the existing host tool sync. Checksum and archive the current scripts,
+   configuration, policy and SSM document before changes. Keep the shared
+   release lock and root-only tooling. Deploy the reviewed backend through
+   its separate existing approval. This change has no database migration.
+   The fixed runner checks the AWS account and bucket owner before accessing
+   release objects or backups. It uses the validated target's backup path
+   and requires a checksum-confirmed write of both dump and sidecar.
+5. Complete the [sandbox authorization rehearsal](EDITORIAL-REHEARSAL.md)
+   before enabling production. On production, verify installation, health,
+   public route denial, policy scope and catalogue through read-only checks.
+   Approval to roll out the machinery is separate from authorization to
+   publish any Guide.
 
 ### Failure recovery and rollback
 
@@ -169,121 +203,20 @@ Before an authorized rollout:
 
 ## Legacy runbooks
 
-The legacy `release=manifest` path is for explicitly authorized recovery.
-Routine publication uses the unified workflow above. One package can contain one or more new slugs within one category. Each
-slug requires zh-CN, zh-TW, en, ur and hi. The backend still chooses the category's
-existing editorial checklist. The owner must approve the exact package in the
-protected GitHub `production` environment.
+The original `LifeInUK-PublishEducationGuides` document and owner
+approval API are retained for separately authorized legacy recovery.
+Routine GitHub dispatch exposes no legacy mode. If recovery legitimately
+needs the legacy runner, the owner must explicitly authorize the exact
+operation, package digest, immutable object version, and applicable
+manifest or import receipt. A separately authenticated operator uses the
+existing private owner session or receives a short-lived maintenance
+grant scoped to that legacy document and agreed instance. That grant has
+no GitHub OIDC principal or signing permission. Use the original pinned
+input and receipt checks and confirm the verified off-instance backup
+before proceeding. Revoke the grant and record the operator, command ID
+and resulting receipt when finished.
 
-## Normal release
-
-1. Complete editorial and language review against the existing Guide checklist.
-   Copy only the reviewed DRAFT JSON files to a private local directory as
-   `guides/<slug>/<locale>.json`. Preserve their bytes and compare them with the
-   source handoff hashes. The Simplified Chinese file is the source revision.
-   Leave `publishedAt` null. Keep this ZIP and its report private.
-2. Pack and dry-run the approved scope using the reviewed backend checkout.
-   Repeat `--slug` for each target. The packer checks the draft identities and
-   writes `EDITORIAL-MANIFEST.json` in the ZIP. The manifest declares the
-   category, review date, slugs, all locales, file SHA-256 and canonical
-   `guide-content-v1` SHA-256. Save the manifest SHA-256 and the archive SHA-256
-   from the dry-run report and check the listed scope.
-
-   ```bash
-   python3 -B deploy/publish/manifest.py pack <private-dir> <archive.zip> \
-     --category money --verified-on YYYY-MM-DD --slug <reviewed-slug>
-   python3 -B deploy/publish/manifest.py check <archive.zip> <manifest-sha256>
-   ```
-
-3. Require successful CI for the workflow revision. Use the existing release
-   operator identity to upload the archive to the existing **private,
-   versioned** bucket. The key is
-   `editorial/household/packages/<archive-sha256>.zip`. Save the returned
-   S3 object version ID with the dry-run report. The path retains the existing
-   access policy and supports every manifest category.
-4. Dispatch **Publish reviewed guides** with `release=manifest`,
-   `package_sha256`, `package_version` and `manifest_sha256`. The old receipt
-   and date inputs apply to legacy runs. Compare all three values in the GitHub
-   summary to the local report and uploaded object version. **One GitHub
-   Production approval authorizes both private staging and public publication
-   of that exact reviewed scope.** The preview job gets no AWS permissions.
-5. The fixed host command checks the S3 version, ZIP and manifest digests,
-   draft files and canonical hashes before opening an editorial session. It
-   checks for conflicting Guide, revision or batch rows, takes a verified
-   off-instance backup, stages through the draft API, verifies all revision IDs
-   and hashes, and confirms the drafts are private. It stores the immutable
-   import receipt and a package-bound checkpoint, takes a second verified
-   backup, then records the owner-authorized review and publishes through the
-   authenticated APIs. Each Guide's five locales publish atomically.
-6. Save the final private report digest printed by the workflow. Read
-   `editorial/household/publications/<report-sha256>.json` for the manifest and
-   package digests, backup reference, import receipt, publication UUIDs,
-   source and locale revision IDs, hashes and per-locale public API catalogue
-   counts. The runner verifies committed revision history and locale pointers,
-   public API content and listings, and the backend's loopback sitemap and
-   hreflang entries. It also compares unrelated public listing metadata and
-   loopback sitemap URLs before and after publication.
-7. After backend acceptance, use the separate frontend Production release.
-   The frontend owns the public sitemap and release page list. Verify both
-   against the new frontend release's canonical URLs, including the new Guides
-   and their hreflang entries, and check the public detail and hub routes in
-   each locale. The editorial workflow performs no application deployment or
-   database migration.
-
-## Recovery
-
-- After an interruption, retry with the same archive hash, S3 version and
-  manifest hash, with a fresh Production approval. The runner reuses exact
-  private batches and skips already published Guides only if their open
-  publication, review findings, date and hashes match the immutable import
-  receipt and approved release. If publication committed before a verification
-  or report write failed, the retry verifies the committed release before
-  saving its report. The report's backup reference is from the verification
-  attempt that produced the report. A missing checkpoint after review,
-  foreign revision, mismatched package or withdrawn publication stops the
-  run for owner reconciliation.
-- For an authorized withdrawal, use the existing backend owner command
-  `--guide-withdraw=<slug> --expect-current=<publication UUID> --reason=<reason>`.
-  Use the exact current UUID printed for each completed publication or recorded
-  in the private report. Verify the Guide and locale APIs return 404 and
-  the sitemap excludes the withdrawn URLs. Run the ordinary frontend release
-  to remove its static pages. Withdrawal preserves audit history and prevents
-  replay of the original manifest. This workflow handles new slugs; replacement
-  revisions use the existing owner revision and publication process.
-- If a batch stops partway, each already published Guide remains public.
-  Resume the exact release or withdraw those publications individually after
-  owner approval. The verified backups are available for separately authorized
-  database recovery as a last resort. See the [backend runbook](RUNBOOK.md).
-
-## One-time rollout on the existing installation
-
-1. Keep editorial dispatch disabled while installing. Require owner review of
-   the code and confirm that GitHub `production` is main-only, requires owner
-   review and disables administrator bypass.
-2. Install `ci_release.py`, `manifest.py`, `promote.py`, `household.py` and
-   `check-production-editorial.py` together from the approved commit under
-   `/opt/lifeinuk/editorial-ci/`, root-owned and root-writable only. Update
-   the default version of the existing
-   [LifeInUK-PublishEducationGuides SSM document](../infra/aws/ssm-editorial-publish.yml).
-   The workflow name and reusable publish job path remain the same, preserving
-   the existing OIDC trust. Keep the existing roles, S3 prefixes, credentials,
-   backup script and release lock.
-3. Verify the existing checker passes, the backend is healthy and loopback-only,
-   both editorial route families are publicly inaccessible, and the legacy
-   import role cannot invoke the publish document. Verify the exact installed
-   script hashes and document parameters, then re-enable dispatch. The runner
-   uses separate existing draft, review and approval credentials on the host.
-   The GitHub runner sends only digests and the object version to SSM.
-4. If rollout needs to be reverted, disable dispatch, restore the previous
-   host scripts and SSM default document version, and verify the legacy paths.
-   Restoring the runner does not withdraw any Guide already published.
-
-### Legacy compatibility
-
-Education and Household retain their original pinned manifests, separate
-import and publish approvals, S3 object keys, and receipt schemas. Use their
-original workflow choices only to finish or verify those releases. The two
-legacy validators preserve their original boundaries, including Education's
-school-only scope. New releases in those categories use the manifest option.
-For the original operations and provisioning details, see the
-[legacy release runbook at the previous revision](https://github.com/life-in-uk/backend/blob/617cd1a621d5da4afc2e79b7cce0c7ca3f5a6646/deploy/PUBLISHING.md).
+For original Education and Household receipt and package formats, see the
+[legacy runbook](https://github.com/life-in-uk/backend/blob/feff5339d3ca1d2fa4f7799227dd96c5f7ff83d6/deploy/PUBLISHING.md).
+Its GitHub publication dispatch instructions have been superseded by the
+private recovery procedure above. Private draft import remains separate.
