@@ -1,6 +1,6 @@
 # Source verification
 
-Retrieved and read 1 December 2026. Every source URL in the drafts is recorded with its locator in the JSON evidence. `excerpt` is null: statements are paraphrases checked by reading, not verbatim quotation tests.
+Retrieved 1 December 2026. The sections behind the deadlines, fees and legal tests below were read. Some supporting pages (Simple Procedure, NI small claims, Business Companion, Financial Ombudsman, card refunds) were checked by targeted extracts, not read in full. Every source URL in the drafts is recorded with its locator in the JSON evidence. `excerpt` is null: statements are paraphrases checked by reading, not verbatim quotation tests.
 
 | Claim | Source | Checked text |
 |---|---|---|
@@ -22,3 +22,4 @@ Retrieved and read 1 December 2026. Every source URL in the drafts is recorded w
 - **Unreachable:** MoneyHelper, Consumer Council NI, advice.scot and Hansard refused automated access. They are not cited.
 - **Nations.** Citizens Advice pages used are the England versions. Scotland and Northern Ireland have signposts, not full procedures.
 - **Corrections made during checking.** Meter identification changed from serial number to MPAN and MPRN. An unsupported meter test and a Direct Debit cancellation statement were removed. The 30-day right to reject now says the buyer must prove the fault.
+- **Not directly stated on the cited page, for the reviewer:** that a debt collector's letter is not a court order (parking), and that Simple Procedure covers many smaller claims in Scotland (court claims). Confirm or cite before publication.
