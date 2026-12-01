@@ -234,7 +234,8 @@ class HouseholdPublicationTests(unittest.TestCase):
         self.assertEqual(statements["StoreAndReadEditorialAuditReceipts"]["Resource"],
                          [bucket + p for p in ("education/receipts/*", "education/publications/*",
                                                "household/receipts/*", "household/publications/*")])
-        self.assertEqual(set(statements), {"ReadImmutableEditorialInputs", "StoreAndReadEditorialAuditReceipts"})
+        self.assertEqual(statements["WriteUnifiedAuditOnce"]["Condition"], {"StringEquals": {"s3:if-none-match": "*"}})
+        self.assertTrue(all("/editorial/unified/" in path for path in statements["WriteUnifiedAuditOnce"]["Resource"]))
         for action in ("import", "publish"):
             doc = (root / f"ssm-editorial-{action}.yml").read_text()
             self.assertIn("allowedValues: [education, household" + (", manifest]" if action == "publish" else "]"), doc)

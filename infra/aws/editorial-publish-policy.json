@@ -6,13 +6,33 @@
       "Action": "ssm:SendCommand",
       "Resource": [
         "arn:aws:ec2:eu-west-2:919693204623:instance/i-0d0c006308c9ffba0",
-        "arn:aws:ssm:eu-west-2:919693204623:document/LifeInUK-PublishEducationGuides"
+        "arn:aws:ssm:eu-west-2:919693204623:document/LifeInUK-PublishUnifiedGuides"
       ]
     },
     {
       "Effect": "Allow",
       "Action": "ssm:GetCommandInvocation",
-      "Resource": "*"
+      "Resource": "*",
+      "Condition": {
+        "StringEquals": {
+          "aws:RequestedRegion": "eu-west-2"
+        }
+      }
+    },
+    {
+      "Effect": "Allow",
+      "Action": "s3:PutObject",
+      "Resource": "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/packages/*",
+      "Condition": {
+        "StringEquals": {
+          "s3:if-none-match": "*"
+        }
+      }
+    },
+    {
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/packages/*"
     }
   ]
 }

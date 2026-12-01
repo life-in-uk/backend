@@ -1,0 +1,53 @@
+schemaVersion: "2.2"
+description: "Life in UK editorial publication and read-only runner verification."
+parameters:
+  action:
+    type: String
+    interpolationType: ENV_VAR
+    allowedValues: [publish, verify]
+  packageSha256:
+    type: String
+    default: ""
+    interpolationType: ENV_VAR
+    allowedPattern: "^([0-9a-f]{64})?$"
+  packageVersion:
+    type: String
+    default: ""
+    interpolationType: ENV_VAR
+    allowedPattern: "^([A-Za-z0-9._~+/=-]{1,1000}[A-Za-z0-9._~+/=-]{0,24})?$"
+  manifestSha256:
+    type: String
+    default: ""
+    interpolationType: ENV_VAR
+    allowedPattern: "^([0-9a-f]{64})?$"
+  runId:
+    type: String
+    default: ""
+    interpolationType: ENV_VAR
+    allowedPattern: "^([1-9][0-9]{0,14})?$"
+  attempt:
+    type: String
+    default: ""
+    interpolationType: ENV_VAR
+    allowedPattern: "^([1-9][0-9]{0,4})?$"
+mainSteps:
+  - action: aws:runShellScript
+    name: publishGuides
+    inputs:
+      timeoutSeconds: "1100"
+      runCommand:
+        - |
+          set -eu
+          umask 077
+          export AWS_DEFAULT_REGION=eu-west-2
+          if [ "$SSM_action" = verify ]; then
+            test -z "$SSM_packageSha256$SSM_packageVersion$SSM_manifestSha256$SSM_runId$SSM_attempt"
+            set -- --verify
+          else
+            test "$SSM_action" = publish
+            test -n "$SSM_packageSha256"; test -n "$SSM_packageVersion"; test -n "$SSM_manifestSha256"
+            test -n "$SSM_runId"; test -n "$SSM_attempt"
+            set -- "$SSM_packageSha256" "$SSM_packageVersion" "$SSM_manifestSha256" "$SSM_runId" "$SSM_attempt"
+          fi
+          exec /usr/bin/flock -n /run/lock/lifeinuk-release.lock /usr/bin/python3 -E -s -B \
+            /opt/lifeinuk/editorial-ci/unified_release.py "$@"

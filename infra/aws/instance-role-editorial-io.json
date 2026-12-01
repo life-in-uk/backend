@@ -23,6 +23,35 @@
         "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/household/receipts/*",
         "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/household/publications/*"
       ]
+    },
+    {
+      "Sid": "ReadUnifiedArchiveVersion",
+      "Effect": "Allow",
+      "Action": "s3:GetObjectVersion",
+      "Resource": "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/packages/*"
+    },
+    {
+      "Sid": "ReadUnifiedAudit",
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": [
+        "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/receipts/*",
+        "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/publications/*"
+      ]
+    },
+    {
+      "Sid": "WriteUnifiedAuditOnce",
+      "Effect": "Allow",
+      "Action": "s3:PutObject",
+      "Resource": [
+        "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/receipts/*",
+        "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/publications/*"
+      ],
+      "Condition": {
+        "StringEquals": {
+          "s3:if-none-match": "*"
+        }
+      }
     }
   ]
 }

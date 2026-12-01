@@ -142,14 +142,14 @@ def save_receipt(receipt, directory, kind, *, prefix="education"):
     return want
 
 
-def import_checkpoint(directory, archive_hash, version, release, receipt_hash=None):
+def import_checkpoint(directory, archive_hash, version, release, receipt_hash=None, *, read_back=False):
     # The fixed host can recover the first verified receipt even after a lost
     # publication response. An existing checkpoint is always read and checked.
     identity = {"packageSha256": archive_hash, "packageVersion": version,
                 "manifestSha256": release.manifest_hash}
     key = f"editorial/{release.name}/receipts/by-package/{archive_hash}.json"
     if receipt_hash is not None and write_audit_object(
-            encoded({**identity, "receiptSha256": receipt_hash}), key, directory):
+            encoded({**identity, "receiptSha256": receipt_hash}), key, directory) and not read_back:
         return receipt_hash
     path = directory / "checkpoint.json"
     run("aws", "s3api", "get-object", "--bucket", BUCKET, "--key", key, str(path),
@@ -182,15 +182,19 @@ def owner_session(role):
 
 
 def edge(path, status):
+    return edge_response(path, {status})[1]
+
+
+def edge_response(path, statuses):
     time.sleep(0.15)  # Stay below the public per-viewer limit.
     connection = HTTPSConnection("lifeinuk.info", timeout=15)
     try:
         connection.request("GET", path)
         with connection.getresponse() as response:
-            require(response.status == status, f"Public edge returned unexpected status for {path}.")
+            require(response.status in statuses, f"Public edge returned unexpected status for {path}.")
             raw = response.read(MAX_BYTES + 1)
             require(len(raw) <= MAX_BYTES, "Public response exceeds size limit.")
-            return raw
+            return response.status, raw
     finally:
         connection.close()
 
