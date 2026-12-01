@@ -14,6 +14,16 @@ AI-assisted drafts. **No independent professional review and no fluent human-lan
 
 Parity checks compare structure and figures. They do not judge fluency or meaning. Urdu and Hindi screenshots were inspected for layout only.
 
+## Second check, 1 December 2026
+
+A primary-source pass found **two factual errors and several over-broad statements** in the court and parking drafts, after all automated checks had passed. They are corrected in all five locales. This shows the limit of the automated checks: they compare structure, figures and links. They cannot tell whether a figure is true.
+
+[REVIEW-MATRIX.md](REVIEW-MATRIX.md) lists every claim for independent verification. Until that is complete, **both Guides are on hold**.
+
+The first rendering run was also corrected: tables were not supported, so they became lists.
+
+Category decision by the owner: `household-services` for parking and consumer rights.
+
 ## Review needed before publication
 
 | Guide | Reviewer focus | Risk |

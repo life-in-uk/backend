@@ -2,7 +2,7 @@
 
 Research checked 1 December 2026. Status: **draft for owner review**. Nothing here is approved, staged or published.
 
-Files: [candidates and full ranking](CANDIDATES.md) · [source checks](SOURCES.md) · [quality review](REVIEW.md) · [drafts](drafts) · [validator](validate-drafts.py)
+Files: [candidates and full ranking](CANDIDATES.md) · [source checks](SOURCES.md) · [quality review](REVIEW.md) · [claim review matrix](REVIEW-MATRIX.md) · [next batch](NEXT-BATCH.md) · [drafts](drafts) · [validator](validate-drafts.py)
 
 ## What was found
 
@@ -52,9 +52,9 @@ All 81 live English Guides were searched in full, along with the repository draf
 
 ## Found along the way (not changed here)
 
-1. **Live defect.** Five live Guides contain Markdown tables, which the frontend does not render, so readers see raw pipes: `settlement-application-process`, `settlement-british-citizenship`, `settlement-earned-settlement-tracker`, `settlement-ilr-overview` and `skilled-worker-occupations-salary`. Checked in English on the public site, in the HTML for all five and in a browser for one.
-2. **Category fit.** Parking and consumer rights use `household-services`, the closest of the nine supported categories. A dedicated category would need a separate architecture decision.
+1. **Live defect.** Five live Guides contain Markdown tables that the frontend did not render. A separate frontend pull request fixes the renderer.
+2. **Category fit.** Parking and consumer rights use `household-services`, the closest of the nine supported categories. The owner has confirmed this for now.
 
 ## Next batch
 
-Debt letters for unknown debts, unpaid wages, rent increases under the 2026 regime, app scam refunds, flight disruption and Delay Repay. Before that, get demand evidence for newcomers from Search Console queries, on-site questions and permitted student or immigration forums. Refresh at publication if the parking Code has started.
+See [NEXT-BATCH.md](NEXT-BATCH.md). It supersedes the ranking of undrafted items above where they differ.
