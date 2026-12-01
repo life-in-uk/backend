@@ -55,6 +55,11 @@ class GuidePublicationService {
 
     @Transactional
     public Result publish(PublishRequest request) {
+        return publish(request, () -> {});
+    }
+
+    @Transactional
+    Result publish(PublishRequest request, Runnable beforeWrite) {
         Objects.requireNonNull(request, "Publication request is required");
         String operator = GuideRevisionService.operator(request.operator());
         if (!request.confirmed()) {
@@ -126,6 +131,7 @@ class GuidePublicationService {
                 draft.content(), GuideStatus.PUBLISHED, publishedAt, publishedAt, draft.sources(), draft.evidence());
         String publishedDigest = GuideContentDigest.digest(published);
 
+        beforeWrite.run();
         publications.markProjectionWrite();
         importer.apply(published);
         current.ifPresent(open -> publications.end(open.id(), publishedAt, "REPLACED", operator, null));

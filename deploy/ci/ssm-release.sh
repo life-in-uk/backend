@@ -8,7 +8,11 @@ set -euo pipefail
 : "${INSTANCE_ID:?}" "${SSM_DOCUMENT:?}"
 out=${SSM_OUT:-/dev/null}
 params=$(python3 -c 'import json,sys; p={"action":[sys.argv[1]]}; p.update({k:[v] for k,v in (a.split("=",1) for a in sys.argv[2:])}); print(json.dumps(p))' "$@")
-id=$(aws ssm send-command --instance-ids "$INSTANCE_ID" --document-name "$SSM_DOCUMENT" --parameters "$params" \
+document_pin=()
+if [[ -n "${SSM_DOCUMENT_VERSION:-}${SSM_DOCUMENT_SHA256:-}" ]]; then
+  document_pin=(--document-version "${SSM_DOCUMENT_VERSION:?}" --document-hash "${SSM_DOCUMENT_SHA256:?}" --document-hash-type Sha256)
+fi
+id=$(aws ssm send-command "${document_pin[@]}" --instance-ids "$INSTANCE_ID" --document-name "$SSM_DOCUMENT" --parameters "$params" \
   --comment "GitHub ${GITHUB_REPOSITORY:-local} run ${GITHUB_RUN_ID:-0}: $1" --timeout-seconds 600 \
   --query Command.CommandId --output text)
 echo "SSM command $id ($1)"

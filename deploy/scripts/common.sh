@@ -78,13 +78,16 @@ backup_s3_uri() {
 #   s3_put_verified <file> <s3://bucket/key> <sha256 hex> [metadata k=v,...]
 s3_put_verified() {
   local file=$1 uri=$2 sha=$3 bucket key b64 got
-  local meta_args=()
+  local meta_args=() owner_args=()
+  if [ -n "${BACKUP_S3_EXPECTED_OWNER:-}" ]; then
+    owner_args=(--expected-bucket-owner "$BACKUP_S3_EXPECTED_OWNER" --if-none-match '*')
+  fi
   [ -z "${4:-}" ] || meta_args=(--metadata "$4")
   bucket=${uri#s3://}; key=${bucket#*/}; bucket=${bucket%%/*}
   [ "$(sha256sum "$file" | cut -c1-64)" = "$sha" ] || { log "$file does not match its SHA-256"; return 1; }
   b64=$(python3 -c 'import base64,sys; print(base64.b64encode(bytes.fromhex(sys.argv[1])).decode())' "$sha")
   got=$("${LIFEINUK_AWS:-aws}" s3api put-object --bucket "$bucket" --key "$key" --body "$file" \
-    --server-side-encryption AES256 --checksum-algorithm SHA256 --checksum-sha256 "$b64" "${meta_args[@]}" \
+    --server-side-encryption AES256 --checksum-algorithm SHA256 --checksum-sha256 "$b64" "${meta_args[@]}" "${owner_args[@]}" \
     --query ChecksumSHA256 --output text) || { log "upload to $uri failed"; return 1; }
   [ "$got" = "$b64" ] || { log "S3 reports SHA-256 '$got' for $uri, expected $b64"; return 1; }
 }

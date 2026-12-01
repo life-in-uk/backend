@@ -1,0 +1,34 @@
+schemaVersion: "2.2"
+description: "Life in UK unified editorial publication. Fixed signed command only."
+parameters:
+  action:
+    type: String
+    allowedValues: [publish]
+  packageSha256:
+    type: String
+    interpolationType: ENV_VAR
+    allowedPattern: "^[0-9a-f]{64}$"
+  packageVersion:
+    type: String
+    interpolationType: ENV_VAR
+    allowedPattern: "^[A-Za-z0-9._~+/=-]{1,1000}[A-Za-z0-9._~+/=-]{0,24}$"
+  manifestSha256:
+    type: String
+    interpolationType: ENV_VAR
+    allowedPattern: "^[0-9a-f]{64}$"
+  authorization:
+    type: String
+    interpolationType: ENV_VAR
+    allowedPattern: '^[A-Za-z0-9_-]{1,1000}[A-Za-z0-9_-]{0,1000}[A-Za-z0-9_-]{0,1000}\.[A-Za-z0-9_-]{1,800}$'
+mainSteps:
+  - action: aws:runShellScript
+    name: publishGuides
+    inputs:
+      timeoutSeconds: "1100"
+      runCommand:
+        - |
+          set -eu
+          umask 077
+          export AWS_DEFAULT_REGION=eu-west-2
+          exec /usr/bin/flock -n /run/lock/lifeinuk-release.lock /usr/bin/python3 -E -s -B \
+            /opt/lifeinuk/editorial-ci/unified_release.py "$SSM_packageSha256" "$SSM_packageVersion" "$SSM_manifestSha256" "$SSM_authorization"

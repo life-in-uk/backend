@@ -67,7 +67,15 @@ jobs:
       - name: Editorial promotion client tests
         run: python3 -B -m unittest discover -s deploy/publish
 
+      - name: SSM authorization parameter (Go RE2)
+        run: go test deploy/ci/editorial_regex_test.go
+
+      - name: Prepare reviewed editorial release fixtures
+        run: python3 -B deploy/publish/release_manifest.py --check-releases "$RUNNER_TEMP/editorial-release-fixtures"
+
       - name: Tests (mvn verify)
+        env:
+          TEST_EDITORIAL_RELEASE_ARCHIVES: ${{ runner.temp }}/editorial-release-fixtures
         run: mvn -B -ntp verify
 
       - name: Test report
