@@ -4,7 +4,7 @@
   "status": "DRAFT",
   "sourceLocale": "zh-CN",
   "scope": "Existing Guide replacement proposal only",
-  "reviewedOn": "2026-11-27",
+  "reviewedOn": "2026-12-01",
   "canonicalization": "guide-content-v1",
   "previousPublicSnapshot": {
     "zh-CN": {
@@ -32,14 +32,14 @@
     {
       "locale": "zh-CN",
       "path": "zh-CN.json",
-      "sha256": "297d25ac5ce10f9ee54a89460918e6e54d0559b014aefff7af180b35c3c3360d",
-      "contentSha256": "1bfe0a2e69c21ea4657da9d47d65157c4f062be45ec3d44082b7a390c4dc4425"
+      "sha256": "17bbb3a70823ab933ad4c6a377609eb3ce63536c641f59b8694d0b74b2625e2f",
+      "contentSha256": "6e597e5c61980238e933d7c186b92ed2de18b59de69efd1559ffc26287acee32"
     },
     {
       "locale": "zh-TW",
       "path": "zh-TW.json",
-      "sha256": "f5d788b6ff7f63c8d8b7e0685d11a50d28195776feb9d62de092858264a28050",
-      "contentSha256": "8131bf0eca767d6701208cc63c96edb96690b17a39f625c5da8c0e92608d554f"
+      "sha256": "00700310327e0e734e535d13b7a6e4ca98902a83cdf4c83ecc9021ff40720d67",
+      "contentSha256": "a7e77ac7dc355780df8e82d2da2319f0174674f020bd50ba65a907cec771c03d"
     },
     {
       "locale": "en",
@@ -56,8 +56,8 @@
     {
       "locale": "hi",
       "path": "hi.json",
-      "sha256": "4bd9ba8bd7d8fb582cf39710ef9996387c5e77b68c57b665e6e65d0f809b50b3",
-      "contentSha256": "b46537af3cc9d15b32a46948f6bac1d749f9170eda41a96f168a71222dbed7ba"
+      "sha256": "2c4f2519d41e671f2d2f74289f245d7bb6b46b3dd0b895b4aed05b10b1cbcabe",
+      "contentSha256": "c58522b4b284dbe20a587ad413e0608beea9e2d19d364bf6525bf9c808047d79"
     }
   ]
 }

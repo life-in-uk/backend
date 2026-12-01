@@ -4,7 +4,7 @@
   "status": "DRAFT",
   "sourceLocale": "zh-CN",
   "scope": "Reconciled F5 localization and safeguarding proposal; existing Guide replacement only",
-  "reviewedOn": "2026-11-27",
+  "reviewedOn": "2026-12-01",
   "canonicalization": "guide-content-v1",
   "previousPublicSnapshot": {
     "zh-CN": {
@@ -32,32 +32,32 @@
     {
       "locale": "zh-CN",
       "path": "zh-CN.json",
-      "sha256": "bed11d39edeffdb651da977a09af212e509a6830b29bd10a7972bba9dfd1a2b2",
-      "contentSha256": "07b2b4791f9ec014a50c30410bf019ba410c4a81c3373575b2ac68e1eb3517da"
+      "sha256": "db87058810f9b5bb5c3d64df58be9467188fbf392e5deaa95b2f5d951a8ea761",
+      "contentSha256": "ef1432e492b6a079fbe2f5e2d12fb4c2a8e7aec5117739e86c1905f9fa6f8348"
     },
     {
       "locale": "zh-TW",
       "path": "zh-TW.json",
-      "sha256": "b97d006eacbb8b6bd199308fcc9ea9b1f9a8e20b361228495a967e185ab599aa",
-      "contentSha256": "3de3c73904a983a314baa635436f73c3d3f86e4c1d5d6a773e17747923d4f14a"
+      "sha256": "edcaadf453133514f2501b7d098997283e5c74e47dd0b5364f0767d12c5fb305",
+      "contentSha256": "291b77ed62d554e57200e7b4d35ee42ee50cf9c366a5aa4aefc1b4eaaac71d4e"
     },
     {
       "locale": "en",
       "path": "en.json",
-      "sha256": "202afb51aa5031c9caca1f3d2828eb428bc7df94f515dafe85a1624f0d48f3a8",
-      "contentSha256": "0d38a6047561302a9fcf3e95107765b138b5e5f353cb201d038e4aa60ce88628"
+      "sha256": "836412753c0564af9dc6e06a2cdb2aabfcfb497054268bca181ad97434d48a9d",
+      "contentSha256": "a005d8563799d1084ef1b359d3987b7cf395a9f707ae3fe37bfba36f27e502b7"
     },
     {
       "locale": "ur",
       "path": "ur.json",
-      "sha256": "1abfb26ca15636b2948beb1df949dafa8b302bbae2f223d4b03b79f9ee625512",
-      "contentSha256": "f9104f0274ddf2459034f13eadbf8744f6995fbc7704680c14c08ec75e990edb"
+      "sha256": "61b68f16c35c17f5a5ac8ba919a003a0708217bb37406cceb25f9375064ea5ae",
+      "contentSha256": "b720425faf6ebbc713892fa3f0342ab598e58b72afd04a34f8a287f6950717d1"
     },
     {
       "locale": "hi",
       "path": "hi.json",
-      "sha256": "a69f9210eb3ebe61873845cc5683712f91b0148448d3be4ab3050ca1c7211389",
-      "contentSha256": "6c793fed37a4c1721cec5bf593d46c90e090193d5f16fa9117ac4940e9b0154c"
+      "sha256": "89b50de446b78df9f88abd803d23fe09a3786f8d8c793de408b9905cb63c4d6a",
+      "contentSha256": "e09add21e491fdd20aefd82b708e070066747eb3bfdae2f737fa26cb0a08c764"
     }
   ]
 }

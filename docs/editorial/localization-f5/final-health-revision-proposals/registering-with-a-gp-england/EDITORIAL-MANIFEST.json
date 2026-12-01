@@ -4,7 +4,7 @@
   "status": "DRAFT",
   "sourceLocale": "zh-CN",
   "scope": "Existing Guide replacement proposal only",
-  "reviewedOn": "2026-11-27",
+  "reviewedOn": "2026-12-01",
   "canonicalization": "guide-content-v1",
   "previousPublicSnapshot": {
     "zh-CN": {
@@ -56,8 +56,8 @@
     {
       "locale": "hi",
       "path": "hi.json",
-      "sha256": "8e96cdda29d3ce443110c246a2154926245f04bc1c894862b5d3922de0422218",
-      "contentSha256": "7ce648b63b5c698e94f281617b77784bbca9bc205c023cf00227c8a03b79bd0e"
+      "sha256": "73e4f2f561cc3fe768027148bb82c54ace364c9f2c492a948db7ae8c1140d38f",
+      "contentSha256": "9311a5795e3b09e9b0fe22abd36eb862d201de9cb30e8dab66a898cf9b17e1f0"
     }
   ]
 }
