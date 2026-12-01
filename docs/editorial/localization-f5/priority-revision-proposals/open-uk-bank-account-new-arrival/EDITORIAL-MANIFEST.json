@@ -32,32 +32,32 @@
     {
       "locale": "zh-CN",
       "path": "zh-CN.json",
-      "sha256": "4123bfeda3220b575800719b8c5b9f4314f7cf32090577574847c564d4c4df13",
-      "contentSha256": "9877c5fe1ec1d825c1a530cdf09929ecbcc02a6af0afc25f65b9c17f6da3639b"
+      "sha256": "bed11d39edeffdb651da977a09af212e509a6830b29bd10a7972bba9dfd1a2b2",
+      "contentSha256": "07b2b4791f9ec014a50c30410bf019ba410c4a81c3373575b2ac68e1eb3517da"
     },
     {
       "locale": "zh-TW",
       "path": "zh-TW.json",
-      "sha256": "102406201b4612e9775392afffb2642c8fc48c27d756b7b8b591e60e69fbc1c7",
-      "contentSha256": "865b2695bf73b3d97858cb636d86cfb27c3af10af4788d2ef53953cb270713d2"
+      "sha256": "b97d006eacbb8b6bd199308fcc9ea9b1f9a8e20b361228495a967e185ab599aa",
+      "contentSha256": "3de3c73904a983a314baa635436f73c3d3f86e4c1d5d6a773e17747923d4f14a"
     },
     {
       "locale": "en",
       "path": "en.json",
-      "sha256": "b0582dd725857dbda2ca59b3b8f416a2b846bb36b611b033f2da709045c185da",
-      "contentSha256": "e1bc6235f9a24dfcc2752907f35346dc6c644949e6719e0ef9d094636c1cf604"
+      "sha256": "202afb51aa5031c9caca1f3d2828eb428bc7df94f515dafe85a1624f0d48f3a8",
+      "contentSha256": "0d38a6047561302a9fcf3e95107765b138b5e5f353cb201d038e4aa60ce88628"
     },
     {
       "locale": "ur",
       "path": "ur.json",
-      "sha256": "854476829b0418a1c87e896d36e0f0ef30614a5a2d3e36f053c50c75b172ed9e",
-      "contentSha256": "5636edaa2213e13b8b8b12c1b1fc1a603112cc33c9f4302514963a468e06d68a"
+      "sha256": "1abfb26ca15636b2948beb1df949dafa8b302bbae2f223d4b03b79f9ee625512",
+      "contentSha256": "f9104f0274ddf2459034f13eadbf8744f6995fbc7704680c14c08ec75e990edb"
     },
     {
       "locale": "hi",
       "path": "hi.json",
-      "sha256": "665dc9e66aedeefd872f25032d474058516702682c01295a721d764746d964eb",
-      "contentSha256": "5c308a3f52a51c15913465360e019b35c8bedf7342c541f6de570eaec168cb83"
+      "sha256": "a69f9210eb3ebe61873845cc5683712f91b0148448d3be4ab3050ca1c7211389",
+      "contentSha256": "6c793fed37a4c1721cec5bf593d46c90e090193d5f16fa9117ac4940e9b0154c"
     }
   ]
 }

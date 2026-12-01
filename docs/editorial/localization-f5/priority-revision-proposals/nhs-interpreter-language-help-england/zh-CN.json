@@ -12,7 +12,7 @@
       "organisation": "NHS England",
       "title": "Guidance for commissioners: Interpreting and Translation Services in Primary Care",
       "url": "https://www.england.nhs.uk/wp-content/uploads/2018/09/guidance-for-commissioners-interpreting-and-translation-services-in-primary-care.pdf",
-      "accessedAt": "2026-11-27T00:00:00Z"
+      "accessedAt": "2026-12-01T00:00:00Z"
     },
     {
       "key": "nhs-england-general-practice-zh",
@@ -87,7 +87,7 @@
           "sourceKey": "nhs-england-interpreting-guidance",
           "locator": "Principle 4 §§6–7",
           "excerpt": null,
-          "note": "\"Patients should always be offered a registered interpreter. Reliance on family, friends or unqualified interpreters is strongly discouraged\"；同意需 \"in their own language, sought from them independently of the family member/friend\"，并记入病历。"
+          "note": "If a patient asks for a relative or friend to interpret, informed consent is sought independently in the patient’s language and recorded."
         }
       ]
     },
@@ -99,7 +99,7 @@
           "sourceKey": "nhs-england-interpreting-guidance",
           "locator": "Principle 4 §8",
           "excerpt": null,
-          "note": "\"not acceptable in any circumstance other than when immediate and necessary treatment is required. This must be an exceptional occurrence\"。"
+          "note": "Under 16s may interpret only exceptionally when immediate and necessary treatment is required."
         }
       ]
     },

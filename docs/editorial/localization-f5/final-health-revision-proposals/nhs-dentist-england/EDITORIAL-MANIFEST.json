@@ -32,32 +32,32 @@
     {
       "locale": "zh-CN",
       "path": "zh-CN.json",
-      "sha256": "f0abf7d4c02c963b5c3d7633e0396ccf94eb305afd4719b02fb1f27151c8e931",
-      "contentSha256": "b327d66934c058eac947bd4d2bd3488d882da966ade310fc1370199cbd817b3b"
+      "sha256": "2c1a0ca037798be56f9b2ad1b72d31b535b518caaa09ff490d27336e0984282b",
+      "contentSha256": "cefa8c187b60c14edb962f3e8d8222a44b9b4d84274241febff4e1a49670db41"
     },
     {
       "locale": "zh-TW",
       "path": "zh-TW.json",
-      "sha256": "66be8365dc9ad89efc9e98cb06e914e179619455e9690ef7c35e7e85b7a48eb5",
-      "contentSha256": "608da709f0265af08aed26fe566ad038ea6d5a9d1143fb2e065e4575ed9a563e"
+      "sha256": "9d290ec9de7ce235ed2a211c376d3005223a93614d01ac8f60990bd8594c1917",
+      "contentSha256": "cd39a0318186b27292540a81833376871bec1e0b7b435951e0214f80ee983138"
     },
     {
       "locale": "en",
       "path": "en.json",
-      "sha256": "7570e5c97b6399dd54c18d6655c09dfb3290dc9c3c994415838bc0897c4c334a",
-      "contentSha256": "4530aa0f11a3fef56fde7fb783070ec549d3de0f2b219a51554a531995c1da5d"
+      "sha256": "0c93c18039f3970ed74078a11ea7a8e11782f7759855a2bc11f81e81eafed838",
+      "contentSha256": "db4dbfae929ea4fa52616beb82f2ddf362527fc7fb8a7d41cdc6d85cc1b6ba81"
     },
     {
       "locale": "ur",
       "path": "ur.json",
-      "sha256": "79b1b67ce138d3610241c01a27307c0cdda35ec8610f7aa39fd584feaeae3017",
-      "contentSha256": "bca3aef9fa656c2e4681008bcb9917f19be847028cdfe5ccc7342e3a554162a7"
+      "sha256": "d73c430a4ad54bda0251a2f069d7af287ed8c7f43bd400ed49be711e4312dfaa",
+      "contentSha256": "8a08cf91c647d9ee801b38a9fd8f43286d7303b6056fedc9c1af17115f6689a5"
     },
     {
       "locale": "hi",
       "path": "hi.json",
-      "sha256": "3dd599677c51900d55ebff778917dd6b36bb73ea5d535e99ea7188a7c71180ac",
-      "contentSha256": "66e9ba704f34bfb02418c1b6f93ebe455011880428485613eb147998d698e00e"
+      "sha256": "a44431d426ef223df2fba4f7f8a4e14293721e233e97be9808ba5a90a653725e",
+      "contentSha256": "02d7d4bfa8ac9f92f08fa25b32bd2adcdfe43639bd57bcc429baebc0beb0a31c"
     }
   ]
 }

@@ -32,32 +32,32 @@
     {
       "locale": "zh-CN",
       "path": "zh-CN.json",
-      "sha256": "54607410b77e69d6cbf86c7679c3a1c0041dc76345f4bbab491ed7a99aa83c91",
-      "contentSha256": "91535befc8c7161f642eda24615ed083ffb595cee67e472fe6b1220b5768e5af"
+      "sha256": "46e50f073961287d29790bd508240a2e8bdeb4631fc41102bb929f807f268417",
+      "contentSha256": "75e2dc1a46d36cadb8e5d802de9f249f1cb0257206517e9686de7aab11df8bbd"
     },
     {
       "locale": "zh-TW",
       "path": "zh-TW.json",
-      "sha256": "e29ef0d2bee980d6891ed5a01950989459b87d9eb2f562ecb2079ac439f66986",
-      "contentSha256": "619d9d510892e5546754654ae6485231aa88d7f94e9550d40e683424147becb1"
+      "sha256": "11e1d3fd447577ec8b3945e9d8b1745da33425cc48392dd57157f8b66df0cc3c",
+      "contentSha256": "3985e3da9479c5752629a839b293e5d4632ba91a11f83f428f9e876e9ddf315f"
     },
     {
       "locale": "en",
       "path": "en.json",
-      "sha256": "834c74a5a59df8c0fcac2558d63e34839bb39d80b5e799441a792a2e276b4500",
-      "contentSha256": "4346d316e81ba80466f1cb3af792d50a4ed53ce9c76f77630548b84d6ceee744"
+      "sha256": "73e6b635e81b16a8e0f9b54138fa22b253c6a61ff2c2b1f14d95c17ea63caafa",
+      "contentSha256": "46e81af169b013d18405cb528162ba7febfe14da5f53d361c7c88cb05ffc4be7"
     },
     {
       "locale": "ur",
       "path": "ur.json",
-      "sha256": "9d2ba5908a3a0b21a075b9e739f4319adac8de4534907fcb1adb6007aef3413a",
-      "contentSha256": "6d9cbbe02ba2afb51ef736adc0cdb5840c16917e021979ddee583701fd670ee7"
+      "sha256": "65137e1f226456a36c9be743d4848668b54cae6cc0f77481f5ab3682e19b1b9f",
+      "contentSha256": "f2ca5d26877a8846ab144a18423a04571925b21196236676b5fdfb3ba4d4c418"
     },
     {
       "locale": "hi",
       "path": "hi.json",
-      "sha256": "35c27a1e2eb2a72247fdb9c63db7b8f8858a54d22bb2ad00a90939887da55bc7",
-      "contentSha256": "411fa7a7cf1eddca5203768e7d1194b7398330e661319665889967f09610cbf1"
+      "sha256": "c2f0a9767561823c14ced7eabca9c859cfeb6c820b5411f835f59f3d657d0816",
+      "contentSha256": "399443c2be4e117588d097626d65c5fa732737f85565620583063c8394c9c648"
     }
   ]
 }
