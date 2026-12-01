@@ -24,14 +24,18 @@ The first rendering run was also corrected: tables were not supported, so they b
 
 Category decision by the owner: `household-services` for parking and consumer rights.
 
+## Third check, 1 December 2026
+
+The same pass on the goods, energy and HMRC drafts found errors or material gaps in all three. They are corrected in all five locales, and the matrix now covers all five Guides. The added Urdu, Hindi and Chinese sentences are AI translations. They have not had a fluent human review.
+
 ## Review needed before publication
 
 | Guide | Reviewer focus | Risk |
 |---|---|---|
 | Court claims and CCJ | Solicitor or debt adviser: reply periods by service type, set-aside grounds, fee, enforcement | **High: legal** |
 | Private parking | Consumer or legal: keeper liability wording, appeal routes, Code status on the day | **High: legal, time-sensitive** |
-| HMRC letters | Tax: 60 days, appeal rights, postponement, collection conditions | Medium: financial |
-| Energy bills | Consumer: back-billing example, Ombudsman periods on the day | Medium: financial, time-sensitive |
+| HMRC letters | Tax: matrix H12 (amended assessment), then 60 days, appeal and postponement | Medium: financial |
+| Energy bills | Consumer: current licence text, Ombudsman periods on the day | Medium: financial, time-sensitive |
 | Faulty goods | Consumer law: remedies, burden of proof, devolved limits | Medium: legal |
 | All five | Fluent Urdu and Hindi readers; Traditional Chinese terms for Hong Kong and Taiwan readers | Required for a human-language claim |
 

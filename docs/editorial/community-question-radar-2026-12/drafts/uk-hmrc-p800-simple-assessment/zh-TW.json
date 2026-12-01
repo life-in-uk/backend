@@ -3,7 +3,7 @@
   "category": "money",
   "title": "收到 HMRC 的 P800 或 Simple Assessment：核對、退稅、付款或提出異議",
   "summary": "收到 HMRC 稅務信？分清楚 P800 和 Simple Assessment，核對數字，安全領取退稅，按時付款或提出異議。",
-  "content": "# 收到 HMRC 的 P800 或 Simple Assessment：核對、退稅、付款或提出異議\n\n最後更新：2026-12-01\n\n## 先分清楚是哪種信\n\n**P800 稅務計算書**說明您在截至 4 月 5 日的稅務年度多繳或少繳了所得稅。**Simple Assessment** 是必須自己直接繳納的稅單。無法從收入中扣稅、欠稅超過 **£3,000**，或 State Pension 需要繳稅時，可能收到。信件通常在 6 月至 11 月底寄出。[查看依據](#guide-evidence-letters)\n\n這些信寄給受僱或領取退休金的人。已登記 Self Assessment 的，會在報稅中調整，見 [Self Assessment](/zh-TW/money/uk-self-assessment-register-file-pay)。[查看依據](#guide-evidence-letters)\n\n## 先確認是真的\n\n不要點簡訊或電子郵件裡的連結。自己輸入 GOV.UK 網址登入 HMRC personal tax account，或使用 HMRC App，看是否有同樣的計算。可疑訊息請檢舉。[查看依據](#guide-evidence-scam)\n\n## 核對數字\n\n找齊**同一稅務年度**的 P60、P45、薪資單、退休金單、福利信和銀行利息，逐項比較：\n- 每份工作和退休金，是否重複、舊工作是否沒有結束；\n- P60 或 P45 上的收入和稅額；\n- 應稅福利、State Pension 和存款利息；\n- Personal Allowance、稅碼，以及以前年度的欠稅。\n\n常見原因有稅碼錯誤、換工作而同月領兩份薪水、開始領退休金，或領取 Jobseeker's Allowance、Employment and Support Allowance。[查看依據](#guide-evidence-letters) 稅率和稅碼見[薪資單與稅碼](/zh-TW/money/uk-paye-tax-codes-national-insurance)。\n\n## 有退稅\n\n依信上說明辦理。信上說可以線上申請的，用 GOV.UK 服務、personal tax account 或 HMRC App，需要 P800 編號和國民保險號碼。線上申請 **5 個工作天**內匯出；申請支票最多 **6 週**；信上說會寄支票的，應在信件日期後 **14 天**內收到。[查看依據](#guide-evidence-refund)\n\n## P800 說您欠稅\n\nHMRC 通常透過改稅碼，從下一個 4 月 6 日起分 12 個月收取。條件是您經 PAYE 領薪、收入高於 Personal Allowance 足夠多，且欠稅少於 £3,000。也可以提前繳。[查看依據](#guide-evidence-owe)\n\n**例子。** 欠 £600，平均分到 12 個月，每月多扣 £50。實際數字取決於您的稅碼和薪資。[查看依據](#guide-evidence-owe)\n\n## 收到 Simple Assessment\n\n- **2026 年 10 月 31 日之前，2025/26 年度：** 2027 年 1 月 31 日\n- **2026 年 10 月 31 日或之後，2025/26 或更早年度：** 信件日期起 3 個月\n\n可以分幾次繳，但必須在期限前繳清。使用以 **X** 開頭的 14 碼編號。[查看依據](#guide-evidence-simple)\n\n**例子。** 2026 年 11 月 20 日的信，須在 2027 年 2 月 20 日前繳清。[查看依據](#guide-evidence-simple)\n\n## 認為計算錯誤\n\n1. 寫清楚哪個數字有問題、應該是多少。\n2. 聯絡 HMRC。Simple Assessment 必須在 **60 天**內聯絡，不要等到繳款期限。[查看依據](#guide-evidence-simple) [查看依據](#guide-evidence-wrong)\n3. 記下日期、時間和對方姓名，再書面跟進並附證據影本。\n4. HMRC 同意就寄新的計算書；不同意會說明理由。[查看依據](#guide-evidence-wrong)\n5. 之後如果收到**可以上訴的決定**，期限通常是決定信日期起 **30 天**。問清楚能否暫緩繳款。[查看依據](#guide-evidence-appeal)\n\n## 付不起\n\n在期限之前聯絡 HMRC。它會看收入、支出和存款，可能同意分期。[查看依據](#guide-evidence-cannotpay) 也可以找免費的債務諮詢。\n\n## 常見錯誤\n\n- 用錯誤的稅務年度核對。\n- 沒查聯名帳戶，就認定銀行利息一定對或一定錯。\n- 繳款時寫錯編號。\n- 找公司代辦並分走本可免費領取的退稅。\n\n以上規則適用於全英國。蘇格蘭和威爾斯納稅人的稅率可能不同。本文是一般資訊，不是稅務意見。\n",
+  "content": "# 收到 HMRC 的 P800 或 Simple Assessment：核對、退稅、付款或提出異議\n\n最後更新：2026-12-01\n\n## 先分清楚是哪種信\n\n**P800 稅務計算書**說明您在截至 4 月 5 日的稅務年度多繳或少繳了所得稅。**Simple Assessment** 是必須自己直接繳納的稅單。無法從收入中扣稅、欠稅超過 **£3,000**，或 State Pension 需要繳稅時，可能收到。信件通常在 6 月至 11 月底寄出。[查看依據](#guide-evidence-letters)\n\n這些信寄給受僱或領取退休金的人。已登記 Self Assessment 的，會在報稅中調整，見 [Self Assessment](/zh-TW/money/uk-self-assessment-register-file-pay)。[查看依據](#guide-evidence-letters)\n\n## 先確認是真的\n\n不要點簡訊或電子郵件裡的連結。自己輸入 GOV.UK 網址登入 HMRC personal tax account，或使用 HMRC App，看是否有同樣的計算。可疑訊息請檢舉。[查看依據](#guide-evidence-scam)\n\n## 核對數字\n\n找齊**同一稅務年度**的 P60、P45、薪資單、退休金單、福利信和銀行利息，逐項比較：\n- 每份工作和退休金，是否重複、舊工作是否沒有結束；\n- P60 或 P45 上的收入和稅額；\n- 應稅福利、State Pension 和存款利息；\n- Personal Allowance、稅碼，以及以前年度的欠稅。\n\n常見原因有稅碼錯誤、換工作而同月領兩份薪水、開始領退休金，或領取 Jobseeker's Allowance、Employment and Support Allowance。[查看依據](#guide-evidence-letters) 稅率和稅碼見[薪資單與稅碼](/zh-TW/money/uk-paye-tax-codes-national-insurance)。\n\n## 有退稅\n\n依信上說明辦理。信上說可以線上申請的，用 GOV.UK 服務、personal tax account 或 HMRC App，需要 P800 編號和國民保險號碼。線上申請 **5 個工作天**內匯出；申請支票最多 **6 週**；信上說會寄支票的，應在信件日期後 **14 天**內收到。[查看依據](#guide-evidence-refund)\n\n## P800 說您欠稅\n\nHMRC 通常透過改稅碼，從下一個 4 月 6 日起分 12 個月收取。條件是您經 PAYE 領薪、收入高於 Personal Allowance 足夠多，且欠稅少於 £3,000。也可以提前繳。[查看依據](#guide-evidence-owe)\n\n**例子。** 欠 £600，平均分到 12 個月，每月多扣 £50。實際數字取決於您的稅碼和薪資。[查看依據](#guide-evidence-owe)\n\n## 收到 Simple Assessment\n\n- **2026 年 10 月 31 日之前，2025/26 年度：** 2027 年 1 月 31 日\n- **2026 年 10 月 31 日或之後，2025/26 或更早年度：** 信件日期起 3 個月\n\n可以分幾次繳，但必須在期限前繳清。使用以 **X** 開頭的 14 碼編號。如果信上寫的日期不同，以信為準或詢問 HMRC。[查看依據](#guide-evidence-simple)\n\n**例子。** 2026 年 11 月 20 日的信，須在 2027 年 2 月 20 日前繳清。[查看依據](#guide-evidence-simple)\n\n## 認為計算錯誤\n\n1. 寫清楚哪個數字有問題、應該是多少。\n2. 聯絡 HMRC，說明您認為哪些數字有錯以及原因。Simple Assessment 必須在發出之日起 **60 天**內提出，除非 HMRC 允許更長時間。[查看依據](#guide-evidence-simple) [查看依據](#guide-evidence-wrong) [查看依據](#guide-evidence-query) HMRC 在處理期間可以暫緩全部或部分付款，並須書面通知您；沒有收到這樣的通知，繳款期限照舊。[查看依據](#guide-evidence-query)\n3. 記下日期、時間和對方姓名，再書面跟進並附證據影本。\n4. HMRC 同意就寄新的計算書；不同意會說明理由。[查看依據](#guide-evidence-wrong)\n5. 只有在 HMRC 對您的質疑作出**最終答覆**之後，才能就 Simple Assessment 上訴。期限通常是該答覆之日起 **30 天**，須以書面提出。問清楚能否暫緩繳款。如果答覆是修改後的稅單，請依其中的說明辦理或尋求稅務意見。[查看依據](#guide-evidence-query) [查看依據](#guide-evidence-appeal)\n\n## 付不起\n\n在期限之前聯絡 HMRC。它會看收入、支出和存款，可能同意分期。[查看依據](#guide-evidence-cannotpay) 也可以找免費的債務諮詢。\n\n## 常見錯誤\n\n- 用錯誤的稅務年度核對。\n- 沒查聯名帳戶，就認定銀行利息一定對或一定錯。\n- 繳款時寫錯編號。\n- 找公司代辦並分走本可免費領取的退稅。\n\n以上規則適用於全英國。蘇格蘭和威爾斯納稅人的稅率可能不同。本文是一般資訊，不是稅務意見。\n",
   "status": "DRAFT",
   "publishedAt": null,
   "updatedAt": "2026-12-01T00:00:00Z",
@@ -55,6 +55,34 @@
       "organisation": "GOV.UK",
       "title": "If you cannot pay your tax bill on time",
       "url": "https://www.gov.uk/difficulties-paying-hmrc",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "query",
+      "organisation": "legislation.gov.uk",
+      "title": "Taxes Management Act 1970, section 31AA",
+      "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/31AA",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "query-2",
+      "organisation": "legislation.gov.uk",
+      "title": "Taxes Management Act 1970, section 31",
+      "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/31",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "query-3",
+      "organisation": "legislation.gov.uk",
+      "title": "Taxes Management Act 1970, section 31A",
+      "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/31A",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "simple-2",
+      "organisation": "legislation.gov.uk",
+      "title": "Taxes Management Act 1970, section 59BA",
+      "url": "https://www.legislation.gov.uk/ukpga/1970/9/section/59BA",
       "accessedAt": "2026-12-01T00:00:00Z"
     }
   ],
@@ -116,6 +144,12 @@
           "locator": "When to pay, reference and 60 days",
           "excerpt": null,
           "note": "GOV.UK 列明 Simple Assessment 繳款期限、X 編號和 60 天聯絡期限。"
+        },
+        {
+          "sourceKey": "simple-2",
+          "locator": "Subsections (4) and (5)",
+          "excerpt": null,
+          "note": "GOV.UK 列明 Simple Assessment 繳款期限、X 編號和 60 天聯絡期限。"
         }
       ]
     },
@@ -152,6 +186,30 @@
           "locator": "Pay in instalments",
           "excerpt": null,
           "note": "GOV.UK 說明分期付款計畫和 HMRC 要求的資料。"
+        }
+      ]
+    },
+    {
+      "key": "query",
+      "statement": "《稅務管理法》規定 Simple Assessment 的 60 天質疑、暫緩繳款、最終答覆和 30 天上訴。",
+      "supports": [
+        {
+          "sourceKey": "query",
+          "locator": "Subsections (2) to (11)",
+          "excerpt": null,
+          "note": "《稅務管理法》規定 Simple Assessment 的 60 天質疑、暫緩繳款、最終答覆和 30 天上訴。"
+        },
+        {
+          "sourceKey": "query-2",
+          "locator": "Subsection (3A)",
+          "excerpt": null,
+          "note": "《稅務管理法》規定 Simple Assessment 的 60 天質疑、暫緩繳款、最終答覆和 30 天上訴。"
+        },
+        {
+          "sourceKey": "query-3",
+          "locator": "Subsections (1) and (4A)",
+          "excerpt": null,
+          "note": "《稅務管理法》規定 Simple Assessment 的 60 天質疑、暫緩繳款、最終答覆和 30 天上訴。"
         }
       ]
     }
