@@ -1,0 +1,35 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "EditorialUnifiedRequireConditionalWrite",
+      "Effect": "Deny",
+      "Principal": "*",
+      "Action": "s3:PutObject",
+      "Resource": [
+        "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/packages/*",
+        "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/receipts/*",
+        "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/publications/*"
+      ],
+      "Condition": {
+        "StringNotEquals": {
+          "s3:if-none-match": "*"
+        }
+      }
+    },
+    {
+      "Sid": "EditorialUnifiedPreserveObjectVersions",
+      "Effect": "Deny",
+      "Principal": "*",
+      "Action": [
+        "s3:DeleteObject",
+        "s3:DeleteObjectVersion"
+      ],
+      "Resource": [
+        "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/packages/*",
+        "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/receipts/*",
+        "arn:aws:s3:::lifeinuk-backups-919693204623-eu-west-2/editorial/unified/publications/*"
+      ]
+    }
+  ]
+}

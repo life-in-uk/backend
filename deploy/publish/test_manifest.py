@@ -182,12 +182,13 @@ class ManifestReleaseTest(unittest.TestCase):
         subprocess.run(command + [self.manifest_hash], env=env, check=True)
         self.assertIn(self.manifest_hash, summary.read_text())
         self.assertIn("authorizes private import and publication", summary.read_text())
-        job = (REPO / ".github/workflows/editorial-publish-job.yml").read_text()
+        job = (REPO / ".github/workflows/editorial-unified-job.yml").read_text()
         preview, protected = job.split("\n  publish:\n")
         self.assertNotIn("id-token: write", preview)
         self.assertIn("environment: production", protected)
         self.assertIn("needs: prepare", protected)
-        self.assertIn("LifeInUK-PublishEducationGuides", protected)
+        self.assertNotIn("LifeInUK-PublishEducationGuides", protected)
+        self.assertIn("LifeInUK-PublishUnifiedGuides", protected)
         self.assertNotIn("release-manifest", (REPO / "infra/aws/ssm-editorial-import.yml").read_text())
 
     def test_generic_rollback_cannot_replay_a_withdrawn_publication(self):

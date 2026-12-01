@@ -14,7 +14,7 @@ import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
-/** Separate bearer credentials for draft ingestion, independent review, and human approval/publication. */
+/** Separate bearer credentials for draft ingestion, independent review, human recovery, and fixed-runner publication. */
 @Configuration
 class GuideEditorialSecurity implements WebMvcConfigurer {
     private final Gate gate;
@@ -24,6 +24,9 @@ class GuideEditorialSecurity implements WebMvcConfigurer {
             @Value("${life-in-uk.editorial.mock-review-token:}") String mockReview,
             @Value("${life-in-uk.editorial.approval-token:}") String approval,
             @Value("${life-in-uk.editorial.local-review-token:}") String localReview,
+            @Value("${life-in-uk.editorial.publication-token:}") String publication,
+            @Value("${life-in-uk.editorial.owner-draft-password:}") String ownerDraft,
+            @Value("${life-in-uk.editorial.owner-approval-password:}") String ownerApproval,
             Environment environment) {
         if (sameNonblank(draft, review) || sameNonblank(draft, mockReview) || sameNonblank(draft, approval)
                 || sameNonblank(draft, localReview) || sameNonblank(review, mockReview) || sameNonblank(review, approval)
@@ -34,7 +37,12 @@ class GuideEditorialSecurity implements WebMvcConfigurer {
         if (localReview != null && !localReview.isBlank() && !environment.acceptsProfiles(Profiles.of("local"))) {
             throw new IllegalArgumentException("The Codex local review credential is only allowed with the local Spring profile");
         }
-        gate = new Gate(draft, review, mockReview, approval, localReview);
+        if (!publication.isBlank() && (!publication.matches("[0-9a-f]{64}")
+                || java.util.List.of(draft, review, mockReview, approval, localReview, ownerDraft, ownerApproval)
+                    .contains(publication))) {
+            throw new IllegalArgumentException("The host publication token must be a distinct 32-byte hex value");
+        }
+        gate = new Gate(draft, review, mockReview, approval, localReview, publication);
     }
 
     String authenticatedReviewer(HttpServletRequest request) { return gate.authenticatedReviewer(request); }
@@ -53,9 +61,10 @@ class GuideEditorialSecurity implements WebMvcConfigurer {
         private final byte[] mockReview;
         private final byte[] approval;
         private final byte[] localReview;
-        Gate(String draft, String review, String mockReview, String approval, String localReview) {
+        private final byte[] publication;
+        Gate(String draft, String review, String mockReview, String approval, String localReview, String publication) {
             this.draft = bytes(draft); this.review = bytes(review); this.mockReview = bytes(mockReview);
-            this.approval = bytes(approval); this.localReview = bytes(localReview);
+            this.approval = bytes(approval); this.localReview = bytes(localReview); this.publication = bytes(publication);
         }
 
         @Override public boolean preHandle(HttpServletRequest request, HttpServletResponse response, Object handler) throws Exception {
@@ -70,6 +79,7 @@ class GuideEditorialSecurity implements WebMvcConfigurer {
                 case DRAFT -> draft;
                 case REVIEW -> review;
                 case APPROVAL -> approval;
+                case PUBLICATION -> publication;
                 case UNRECOGNIZED -> new byte[0];
             };
             if (expected.length == 0 && !(credentialClass == CredentialClass.REVIEW
@@ -102,6 +112,7 @@ class GuideEditorialSecurity implements WebMvcConfigurer {
             return switch (method.getMethod().getName()) {
                 case "review" -> CredentialClass.REVIEW;
                 case "approve", "publish" -> CredentialClass.APPROVAL;
+                case "publishRelease" -> CredentialClass.PUBLICATION;
                 case "create", "get", "expiryReport", "locale", "failedLocale" -> CredentialClass.DRAFT;
                 default -> CredentialClass.UNRECOGNIZED;
             };
@@ -121,6 +132,6 @@ class GuideEditorialSecurity implements WebMvcConfigurer {
             return value == null ? new byte[0] : value.getBytes(StandardCharsets.UTF_8);
         }
 
-        private enum CredentialClass { DRAFT, REVIEW, APPROVAL, UNRECOGNIZED }
+        private enum CredentialClass { DRAFT, REVIEW, APPROVAL, PUBLICATION, UNRECOGNIZED }
     }
 }

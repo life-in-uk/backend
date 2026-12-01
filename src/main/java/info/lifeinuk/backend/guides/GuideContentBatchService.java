@@ -4,8 +4,11 @@ import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
 import java.time.Instant;
 import java.time.LocalDate;
+import java.time.format.DateTimeFormatterBuilder;
+import java.util.Objects;
 import java.util.HexFormat;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
 import java.util.UUID;
 import org.springframework.stereotype.Service;
@@ -21,12 +24,14 @@ class GuideContentBatchService {
     private final GuideRevisionService revisions;
     private final GuideImportReader reader;
     private final GuidePublicationService publications;
+    private final GuidePublicationStore publicationHistory;
     private final JsonMapper json = JsonMapper.builder().build();
 
     GuideContentBatchService(GuideContentBatchStore batches, GuideRevisionService revisions,
-            GuideImportReader reader, GuidePublicationService publications) {
+            GuideImportReader reader, GuidePublicationService publications, GuidePublicationStore publicationHistory) {
         this.batches = batches; this.revisions = revisions;
         this.reader = reader; this.publications = publications;
+        this.publicationHistory = publicationHistory;
     }
 
     @Transactional
@@ -68,7 +73,7 @@ class GuideContentBatchService {
     @Transactional
     public LocaleReceipt translate(UUID batchId, String locale, byte[] payload) {
         requireTranslationLocale(locale);
-        var batch = batches.byId(batchId).orElseThrow(() -> new NotFound("Batch not found"));
+        var batch = lockBatch(batchId);
         batches.requireOpenDraft(batch);
         var translated = reader.parse(payload);
         if (translated.status() != GuideStatus.DRAFT || translated.publishedAt() != null || translated.evidence() == null) {
@@ -93,7 +98,7 @@ class GuideContentBatchService {
         if (!Set.of("MODEL_ERROR", "INVALID_OUTPUT", "SOURCE_MISMATCH", "TIMEOUT").contains(failureCode)) {
             throw new IllegalArgumentException("Unsupported failure code");
         }
-        var batch = batches.byId(batchId).orElseThrow(() -> new NotFound("Batch not found"));
+        var batch = lockBatch(batchId);
         batches.requireOpenDraft(batch);
         return localeReceipt(batches.failLocale(UUID.randomUUID(), batchId, locale, batch.sourceRevisionId(), failureCode));
     }
@@ -112,7 +117,7 @@ class GuideContentBatchService {
         if (findings == null || !findings.isArray() || findings.size() > 100) throw new IllegalArgumentException("findings must be an array of at most 100 items");
         String result = json.writeValueAsString(findings);
         if (result.length() > 64_000) throw new IllegalArgumentException("review findings exceed the size limit");
-        var batch = batches.byId(batchId).orElseThrow(() -> new NotFound("Batch not found"));
+        var batch = lockBatch(batchId);
         batches.requireOpenDraft(batch);
         var reviewed = batches.review(batchId, locale, hash, result, reviewer, request.get("passed").booleanValue());
         return localeReceipt(reviewed);
@@ -176,7 +181,7 @@ class GuideContentBatchService {
         UUID suppliedBatch = uuid(request.get("batchId"), "batchId");
         UUID suppliedSourceRevision = uuid(request.get("sourceRevisionId"), "sourceRevisionId");
         String suppliedHash = text(request, "sourceContentHash", 64);
-        var batch = batches.byId(batchId).orElseThrow(() -> new NotFound("Batch not found"));
+        var batch = lockBatch(batchId);
         if (!batch.id().equals(suppliedBatch) || !batch.sourceRevisionId().equals(suppliedSourceRevision)
                 || !batch.sourceDigest().equals(suppliedHash)) {
             throw new GuideContentBatchStore.StaleLocaleRevision("Translation package is linked to a different or stale Chinese source revision");
@@ -244,8 +249,7 @@ class GuideContentBatchService {
     @Transactional
     public BatchReceipt approve(UUID batchId, String actor) {
         actor = GuideRevisionService.operator(actor);
-        var batch = batches.byId(batchId).orElseThrow(() -> new NotFound("Batch not found"));
-        batches.lockSlug(batch.slug());
+        var batch = lockBatch(batchId);
         requireLatestBatch(batch, batchId);
         if (batch.validUntil() != null && !batch.validUntil().isAfter(Instant.now())) {
             batches.expire(batchId);
@@ -258,8 +262,7 @@ class GuideContentBatchService {
     @Transactional
     public BatchReceipt publish(UUID batchId, PublishRequest request, String actor) {
         actor = GuideRevisionService.operator(actor);
-        var batch = batches.byId(batchId).orElseThrow(() -> new NotFound("Batch not found"));
-        batches.lockSlug(batch.slug());
+        var batch = lockBatch(batchId);
         requireLatestBatch(batch, batchId);
         if (!"APPROVED".equals(batch.status())) throw new GuideContentBatchStore.IncompleteBatch("Batch needs explicit human approval");
         if (batch.validUntil() != null && !batch.validUntil().isAfter(Instant.now())) {
@@ -275,6 +278,95 @@ class GuideContentBatchService {
                 request.expectCurrentPublicationId(), request.checklistId(), request.verifiedOn(), true, actor));
         batches.publish(batchId);
         return receipt(batches.byId(batchId).orElseThrow());
+    }
+
+    /** The reviewed release manifest is checked under the same locks as the two state transitions. */
+    @Transactional
+    public BatchReceipt publishRelease(UUID batchId, GuideReleaseManifest.Release release,
+            GuideReleaseManifest.BatchPin checkpoint) {
+        var batch = lockBatch(batchId);
+        requireLatestBatch(batch, batchId);
+        var manifest = release.manifest();
+        var article = manifest.articles().get(batch.slug());
+        var revision = revisions.find(batch.sourceRevisionId()).orElseThrow();
+        requireRelease(article != null && manifest.validFrom() != null && manifest.verifiedOn() != null
+                && manifest.validFrom().equals(batch.validFrom()) && batch.validUntil() == null
+                && revisions.definition(revision.canonicalForm()).category().equals(article.category())
+                && article.variants() != null && article.variants().keySet().equals(LOCALES)
+                && article.variants().values().stream().allMatch(Objects::nonNull));
+        var locales = batches.locales(batchId);
+        requireRelease(batchId.equals(checkpoint.batchId()) && batch.sourceRevisionId().equals(checkpoint.sourceRevisionId())
+                && fiveReviewed(locales) && locales.stream().allMatch(row ->
+                new GuideReleaseManifest.LocalePin(row.id(), row.contentHash()).equals(checkpoint.locales().get(row.locale()))
+                && "claude-independent".equals(row.reviewer())
+                && row.contentHash().equals(article.variants().get(row.locale()).contentSha256())
+                && row.contentHash().equals(GuideReleaseManifest.digest(row.canonicalForm()))));
+        var parent = article.predecessor();
+        requireRelease(Objects.equals(revision.basedOnRevisionId(), parent == null ? null : parent.sourceRevisionId()));
+        if (article.adoptDigest() == null) {
+            String source = "unified:" + release.manifestSha256();
+            requireRelease("guide-release-v2".equals(batch.policyVersion()) && source.equals(batch.sourceVersion())
+                    && (source + ":" + GuideReleaseManifest.digest(batch.slug())).equals(batch.idempotencyKey()));
+            JsonNode findings = json.valueToTree(List.of(Map.of(
+                    "source", "Reviewed main release manifest and technical editorial validation",
+                    "manifestSha256", release.manifestSha256(),
+                    "verifiedOn", manifest.verifiedOn().toString(),
+                    "limitations", "Independent professional and fluent human-language review are outside this technical check.")));
+            requireRelease(locales.stream().allMatch(row -> row.reviewResult() != null
+                    && findings.equals(json.readTree(row.reviewResult()))));
+        } else {
+            requireRelease(parent != null && article.adoptDigest().equals(adoptionDigest(batch, locales)));
+        }
+        publicationHistory.lockSlug(batch.slug());
+        var open = publicationHistory.open(batch.slug());
+        String checklist = GuideQualityGate.Checklist.forCategory(article.category()).id;
+        if ("PUBLISHED".equals(batch.status())) {
+            var published = open.orElseThrow(GuideReleaseManifest.Refused::new);
+            requireRelease(published.revisionId().equals(batch.sourceRevisionId())
+                    && release.sameRelease(batch.approvedBy()) && published.publishedBy().equals(batch.approvedBy())
+                    && checklist.equals(published.checklistId()) && manifest.verifiedOn().equals(published.verifiedOn())
+                    && batches.currentLocales(batch.slug()).size() == LOCALES.size()
+                    && batches.currentLocales(batch.slug()).stream().allMatch(pointer ->
+                        pointer.batchId().equals(batchId) && locales.stream().anyMatch(locale ->
+                            locale.locale().equals(pointer.locale()) && locale.id().equals(pointer.revisionId()))));
+            return receipt(batch);
+        }
+        requireRelease("READY".equals(batch.status()));
+        if (parent == null) {
+            requireRelease(open.isEmpty() && publicationHistory.history(batch.slug()).isEmpty()
+                    && !publicationHistory.projectionExists(batch.slug()));
+        } else {
+            requireRelease(open.isPresent() && open.get().revisionId().equals(parent.sourceRevisionId())
+                    && parent.contentHashes().keySet().equals(LOCALES)
+                    && LOCALES.stream().allMatch(locale -> batches.current(batch.slug(), locale)
+                        .filter(row -> row.sourceRevisionId().equals(parent.sourceRevisionId())
+                            && row.contentHash().equals(parent.contentHashes().get(locale))).isPresent()));
+        }
+        String actor = release.actor();
+        approve(batchId, actor);
+        return publish(batchId, new PublishRequest(open.map(GuidePublicationStore.Publication::id).orElse(null),
+                checklist, manifest.verifiedOn()), actor);
+    }
+
+    static String adoptionDigest(GuideContentBatchStore.Batch batch, List<GuideContentBatchStore.LocaleRevision> locales) {
+        var time = new DateTimeFormatterBuilder().appendInstant(6).toFormatter();
+        var lines = new java.util.ArrayList<>(List.of("guide-release-adoption-v1", batch.id().toString(),
+                batch.sourceRevisionId().toString(), batch.policyVersion(), batch.sourceVersion(),
+                time.format(batch.validFrom()), batch.validUntil() == null ? "" : time.format(batch.validUntil())));
+        locales.stream().sorted(java.util.Comparator.comparing(GuideContentBatchStore.LocaleRevision::locale))
+                .forEach(row -> lines.add(String.join(":", row.locale(), row.id().toString(), row.contentHash(),
+                        row.reviewer(), time.format(row.reviewedAt()), GuideReleaseManifest.digest(row.reviewResult()))));
+        return GuideReleaseManifest.digest(String.join("\n", lines));
+    }
+
+    private static void requireRelease(boolean condition) {
+        if (!condition) throw new GuideReleaseManifest.Refused();
+    }
+
+    private GuideContentBatchStore.Batch lockBatch(UUID batchId) {
+        var batch = batches.byId(batchId).orElseThrow(() -> new NotFound("Batch not found"));
+        batches.lockSlug(batch.slug());
+        return batches.byId(batchId).orElseThrow(() -> new NotFound("Batch not found"));
     }
 
     private static BatchReceipt receipt(GuideContentBatchStore.Batch batch) {
@@ -298,7 +390,7 @@ class GuideContentBatchService {
     private static void requireTranslationLocale(String locale) {
         if (!TRANSLATIONS.contains(locale)) throw new IllegalArgumentException("Only zh-TW, en, ur and hi are translation locales");
     }
-    private static void validateSourceReferences(GuideImportDefinition source, GuideImportDefinition translated) {
+    static void validateSourceReferences(GuideImportDefinition source, GuideImportDefinition translated) {
         if (!source.sources().equals(translated.sources())) {
             throw new IllegalArgumentException("Locale source references, organisations and titles must match the Chinese source in order");
         }

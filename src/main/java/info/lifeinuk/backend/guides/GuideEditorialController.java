@@ -93,6 +93,18 @@ class GuideEditorialController {
         return ResponseEntity.ok().cacheControl(CacheControl.noStore()).body(service.publish(batchId, command, approvalActor));
     }
 
+    @PostMapping("/{batchId}/publish-release")
+    ResponseEntity<?> publishRelease(@PathVariable UUID batchId, @RequestBody GuideReleaseManifest.Request request) {
+        var release = GuideReleaseManifest.parse(request);
+        return ResponseEntity.ok().cacheControl(CacheControl.noStore())
+                .body(service.publishRelease(batchId, release, request.batch()));
+    }
+
+    @ExceptionHandler(GuideReleaseManifest.Refused.class)
+    ResponseEntity<ApiError> releaseRefused(GuideReleaseManifest.Refused failure) {
+        return error(HttpStatus.CONFLICT, "EDITORIAL_RELEASE_SCOPE_MISMATCH", failure.getMessage());
+    }
+
     @ExceptionHandler(GuideContentBatchService.NotFound.class)
     ResponseEntity<?> notFound(RuntimeException failure) { return error(HttpStatus.NOT_FOUND, "BATCH_NOT_FOUND", failure.getMessage()); }
     @ExceptionHandler({GuideContentBatchService.IdempotencyConflict.class, GuideContentBatchStore.IncompleteBatch.class,

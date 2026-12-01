@@ -180,7 +180,7 @@ class EditorialReleaseChecks(unittest.TestCase):
         for name, file, title in (
             ("backend-deploy", "deploy-production-job", "Deploy production"),
             ("editorial-import", "editorial-import-job", "Import private drafts"),
-            ("editorial-publish", "editorial-publish-job", "Publish reviewed guides"),
+            ("editorial-publish", "editorial-unified-job", "Publish reviewed guides"),
         ):
             conditions = trust(name + "-trust.json")
             self.assertEqual(conditions["token.actions.githubusercontent.com:ref"], "refs/heads/main")
@@ -190,12 +190,14 @@ class EditorialReleaseChecks(unittest.TestCase):
             self.assertEqual(ref, f"life-in-uk/backend/.github/workflows/{file}.yml@refs/heads/main")
             refs.add(ref)
         self.assertEqual(len(refs), 3)
-        for action, document in (("import", "LifeInUK-ImportEducationDrafts"), ("publish", "LifeInUK-PublishEducationGuides")):
-            policy = json.loads((root / f"editorial-{action}-policy.json").read_text())["Statement"]
-            self.assertEqual([statement["Action"] for statement in policy], ["ssm:SendCommand", "ssm:GetCommandInvocation"])
-            self.assertEqual([arn.rsplit("/", 1)[-1] for arn in policy[0]["Resource"]],
-                             ["i-0d0c006308c9ffba0", document])
-            doc = (root / f"ssm-editorial-{action}.yml").read_text()
-            self.assertIn(f"allowedValues: [{action}]", doc)
-            self.assertIn(f"ci_release.py {action} ", doc)
-            self.assertIn('interpolationType: ENV_VAR', doc)
+        policy = json.loads((root / "editorial-publish-policy.json").read_text())["Statement"]
+        self.assertEqual([statement["Action"] for statement in policy],
+                         ["ssm:SendCommand", "ssm:GetCommandInvocation", "s3:PutObject", "s3:GetObject"])
+        self.assertEqual([arn.rsplit("/", 1)[-1] for arn in policy[0]["Resource"]],
+                         ["i-0d0c006308c9ffba0", "LifeInUK-PublishUnifiedGuides"])
+        self.assertEqual(policy[2]["Condition"], {"StringEquals": {"s3:if-none-match": "*"}})
+        self.assertTrue(policy[2]["Resource"].endswith("/editorial/unified/packages/*"))
+        importer = json.loads((root / "editorial-import-policy.json").read_text())["Statement"]
+        self.assertEqual([statement["Action"] for statement in importer], ["ssm:SendCommand", "ssm:GetCommandInvocation"])
+        self.assertEqual([arn.rsplit("/", 1)[-1] for arn in importer[0]["Resource"]],
+                         ["i-0d0c006308c9ffba0", "LifeInUK-ImportEducationDrafts"])
