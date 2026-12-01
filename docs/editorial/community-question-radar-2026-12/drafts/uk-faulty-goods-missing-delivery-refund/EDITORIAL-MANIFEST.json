@@ -10,32 +10,32 @@
     {
       "locale": "en",
       "path": "en.json",
-      "sha256": "6c686823ed4f8c4754a6398a0059241bc90833bc5881fe32be3d0b2304240ad1",
-      "contentSha256": "7f547035cda48fc83874d0906d7f30d93a2da69840d27c20d5ae733a3d92fa84"
+      "sha256": "976a94501388eec28683045e6088d39b3de61d81f6d4cc1df2edf43051686dc6",
+      "contentSha256": "e40de66e3043f950cfecfc7e4d45bddc8b39df31e37026c76852ff0540d285fc"
     },
     {
       "locale": "zh-CN",
       "path": "zh-CN.json",
-      "sha256": "6fa47e1bd947ce4074158eccb02441330eec9f1b30a405e035c1c305addb3d5d",
-      "contentSha256": "ba460770fe5134dcf7672505a8ff1c89f186d7367c1b802e8cfb8e696570941c"
+      "sha256": "a4c201c5f4b5526f7db7fa4da4db3ce398fe40b8099081177db4fbf199be7088",
+      "contentSha256": "3751e49fc21ab58e4f780d91777eea29efc37910e744731d406a4616fd2ebb16"
     },
     {
       "locale": "zh-TW",
       "path": "zh-TW.json",
-      "sha256": "5503d88371ccdf68b9cd5ea761c324b2f00c8b701223b6dd9315e12383693031",
-      "contentSha256": "72b6ff818d1c19616c262d2cddf347ae53e492ee623f55e642223ae6f4fe1fa9"
+      "sha256": "5e0bb36d8a7ad240d2c0f59ed3f1fef7e2a78a4e5c05253adbb0a8cc4b2b86cf",
+      "contentSha256": "a2d61c9030ec618589a75fb07b0359f2b3403a53a711585e9d38b4f0c8a6320d"
     },
     {
       "locale": "ur",
       "path": "ur.json",
-      "sha256": "e0afcd7846286c158bb812c7be7ea3bdfcc781e1395ec94a0e8d41788b68c905",
-      "contentSha256": "6e27d7693654add84700a39c39bb8247becce856d9c66ddc13b67cc44ea6520a"
+      "sha256": "605432f72da82f4aae38acad0cadb831a5ae78844c23872b454807284ff193de",
+      "contentSha256": "3a914e9afe08fb422c87b4b7fb17ce34d9443ef4e2059797e8b94e532a16d0aa"
     },
     {
       "locale": "hi",
       "path": "hi.json",
-      "sha256": "66aeb6e5e31af0b1243675bd4886f27e20cbc339c9e4c53f35b33cf40091af1c",
-      "contentSha256": "a47169d782a138026b4795493789d46a428a2598fcc1b1afefd720adee0a61b9"
+      "sha256": "950e4ae9b413bfb58274f09a790bc34be5b83b5df74f331905f05daffd56f815",
+      "contentSha256": "202cf10596c7f28fe371988da29c1d62167e98cb2739eac8e12e840150a43ffd"
     }
   ]
 }

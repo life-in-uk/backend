@@ -28,6 +28,10 @@ Category decision by the owner: `household-services` for parking and consumer ri
 
 The same pass on the goods, energy and HMRC drafts found errors or material gaps in all three. They are corrected in all five locales, and the matrix now covers all five Guides. The added Urdu, Hindi and Chinese sentences are AI translations. They have not had a fluent human review.
 
+## Independent review, 1 December 2026
+
+88 confirmed, 11 wrong, 3 unclear. All 14 resolved in five locales and awaiting delta review. One of the errors (the £3,000 threshold) came from a GOV.UK page that differs from another HMRC page. The changed text is AI-written and AI-translated, with no professional or fluent human review.
+
 ## Review needed before publication
 
 | Guide | Reviewer focus | Risk |

@@ -10,32 +10,32 @@
     {
       "locale": "en",
       "path": "en.json",
-      "sha256": "f9e3c443b555a108535615c62f3d2652f62fa84a25fd5ef9e1ff3458370e14a5",
-      "contentSha256": "c4c29b7ada24020f5000448c5ce76adb108d9da9502657d60829ebf93e8f928d"
+      "sha256": "0f55eab41f942aba5646d74a50119cb12a0ea8d117bb4235aa9baffa9383c71f",
+      "contentSha256": "d60c776a44f70fb079c8d99be632e5acacdef7dddc2b5bbe40b276fcc202df41"
     },
     {
       "locale": "zh-CN",
       "path": "zh-CN.json",
-      "sha256": "2011b795bfcf97400e5f05406a2280e353238a9a712c946b1d9c2ef567445dbc",
-      "contentSha256": "7aa327ed7c403470422c84dbc1fc0109d48f012cead1b663ac9fdff948e27d71"
+      "sha256": "57b243e22623239f64bf0c0708a85398c6888118c070b239421e495bde04a3c8",
+      "contentSha256": "6d512b9ca679adac80a33fb16650ec0584a052006d656e127cb388035fbc6be0"
     },
     {
       "locale": "zh-TW",
       "path": "zh-TW.json",
-      "sha256": "c53fba89563a7b18d300fdd63e2a52f75b4b2825cbb60704bc95d503c488b13c",
-      "contentSha256": "c2d88fc83c507cf8455f5caa0c3f2e879d16f27042b49bfdbb105a049fe0dd1e"
+      "sha256": "d091d4c046cf4d601939f62b2256fc776ec552a565d59507df51902b3807b595",
+      "contentSha256": "245f7f2681e3d588089e853d232103ea14cf334a41231d9968a793e06cc1f3a0"
     },
     {
       "locale": "ur",
       "path": "ur.json",
-      "sha256": "b6c0a014e7820fdb480e34f2f29a2aaa233e8ce8b43067d4ee347ef6f6353fec",
-      "contentSha256": "8b0acce85c779e09cf1c8eb3fbaa72a46df4c8ceb9d2fb6d1f026faa22b85cfc"
+      "sha256": "532b1acc6804792b2dfafbb13ad3a96d6ace63230fc9adbe14428fbc1d8bc491",
+      "contentSha256": "e7cc433967bc090523fc360ecc88defd1f630212d4f847dc8bd49db7e95865e1"
     },
     {
       "locale": "hi",
       "path": "hi.json",
-      "sha256": "1b2847209c9f7d51391ef1324f280e534ffc5d5c35516d7ebd037a58cb9a4396",
-      "contentSha256": "d31cf2d5b8bf8347e0cd0bb4ca39b62849941489b5be0fb88e08617c45e6a663"
+      "sha256": "18b501b54af9593005c5735f67fb9b510e92a3e2cd52813d2e8df76ba8faa4a8",
+      "contentSha256": "4a6380233ad019592452d141696e7047b92c02569fa2c24a981493be6840defa"
     }
   ]
 }

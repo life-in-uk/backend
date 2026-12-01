@@ -152,8 +152,29 @@ The three tables below add **Author pass**: the drafting agent's own second chec
 | H14 | Instalments after HMRC considers income, spending and savings | GOV.UK | O |  | AGREES | **CONFIRMED** — HMRC can assess affordability, income, expenditure and savings for a Time to Pay arrangement. Eligibility or acceptance is not guaranteed. [HMRC Time to Pay](https://www.gov.uk/difficulties-paying-hmrc) |
 | H15 | Scottish and Welsh rates can differ | GOV.UK Scottish and Welsh Income Tax pages | O | | AGREES: rates are set separately | **CONFIRMED** — Scottish and Welsh income tax treatment can differ. Keep geographical distinctions and link to the applicable tax year if quoting rates. [GOV.UK Scottish income tax](https://www.gov.uk/scottish-income-tax) [GOV.UK Welsh income tax](https://www.gov.uk/welsh-income-tax) |
 
+## Resolution of the independent findings
+
+Drafting agent, 1 December 2026. The Result column above is unchanged and describes head `3b02a20`. Every resolution is in all five locales. Exact passages: [DELTA.md](DELTA.md).
+
+| ID | Action | What changed | Delta review |
+|---|---|---|---|
+| C4 | Corrected | 8 characters in both services; MC and JE are examples; papers decide the route | |
+| C6 | Corrected | Forms named in the papers first; N9A and N9B kept for the standard post route; OCON9X added (PD 51R definition read) | |
+| C23 | Corrected | Court can decide without you and may refuse; contact it promptly (CPR 23.11) | |
+| C29 | Narrowed | Prevalence removed | |
+| P9 | Corrected | Rebuttable; working day defined | |
+| P12 | Corrected | Missing at least one of name and service address; no automatic transfer; para 5(2) added | |
+| P15 | Narrowed | A difficult event alone does not guarantee cancellation. POPLA and IAS pages differ, so neither outcome is stated | |
+| P16 | Removed and narrowed | Waiting advice removed; liability kept separate; letters before claim and court papers never ignored | |
+| G7 | Corrected | Seller not completing in reasonable time, or causing significant inconvenience | |
+| G18 | Corrected | Two limits. Source of the correction: PayPal UK help page, read through a search index only because PayPal refuses automated requests; agrees with the independent finding. **Please confirm on the page** | |
+| E1 | Removed | Frequency claim removed | |
+| H1 | Corrected | £3,000 or more; two timetables. GOV.UK's P800 page still says "more than £3,000"; HMRC's Simple Assessment page is followed. July and August apply to pensioner guidance | |
+| H7 | Corrected | Rule stated by when notice was **given**; bill date governs; ask HMRC if missing or unclear | |
+| H8 | Corrected | Example conditional on the day notice was given | |
+
 ## Hold rule
 
 **Court claims and parking are on hold** for Sol's cross-review. Neither should be published until every row has a result, the **I** rows are confirmed or removed, and a solicitor or suitably qualified adviser has been considered by the owner for C7 to C11, C16 to C21, C24, C25, P6 to P12 and P14.
 
-Goods, energy and HMRC: every row needs a result first. H12 stays unstated unless a tax professional confirms the route. E10, E13 and E14 are rechecked on publication day. The goods Guide links to the court Guide, so it cannot be published alone while court claims are on hold.
+Every row now has a result. The 14 resolutions await delta review. P19 and P20 are also rechecked on publication day. H12 stays unstated unless a tax professional confirms the route. E10, E13 and E14 are rechecked on publication day. The goods Guide links to the court Guide, so it cannot be published alone while court claims are on hold.

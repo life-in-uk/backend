@@ -20,13 +20,17 @@ Pages first checked only by extract have now been read: NI small claims, Busines
 
 Rechecked and unchanged: parking Code still described as laid and subject to scrutiny. Ofgem still shows 12 months, 8 weeks and 6 weeks. **Both must be rechecked on the day of publication.**
 
+## Independent review and resolutions
+
+An independent AI review confirmed 88 claims, found 11 wrong and 3 unclear. All 14 are corrected, narrowed or removed; see the matrix. **PayPal:** the page refused automated access here; its text was seen through a search index only.
+
 ## Third check: goods, energy and HMRC
 
 Read against the Consumer Rights Act 2015 (ss. 19, 20, 22 to 24, 28, 29), SI 2013/3134 (regs 28 to 31, 34, 35), Consumer Credit Act s. 75, Taxes Management Act ss. 28H, 31, 31A, 31AA, 59BA, SI 2008/1898 regs 2, 4 and 6, and Ofgem licence conditions 21BA and 27.15. The review matrix lists each correction.
 
 **Substantive errors or gaps found:** back-billing protection was tied to three causes and left out standing charges and the unpaid-bill exception; a Simple Assessment appeal needs HMRC's final response first; the 30-day delivery rule, the conditions on the repair pause, and the cards excluded from Section 75 were missing; the energy reforms were described only as a consultation.
 
-**Not read:** the current consolidated supply licence (the modification notices of 2018 and 2022 were read), PayPal's agreement and the Direct Debit Guarantee.
+**Not read:** the current consolidated supply licence (the modification notices of 2018 and 2022 were read) and the Direct Debit Guarantee.
 
 ## First check
 

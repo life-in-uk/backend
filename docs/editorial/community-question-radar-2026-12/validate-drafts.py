@@ -28,7 +28,7 @@ LIVE = {"household-services/uk-car-insurance-cover-before-driving", "household-s
         "money/uk-self-assessment-register-file-pay", "money/uk-paye-tax-codes-national-insurance"}
 HOSTS = {"www.gov.uk", "www.citizensadvice.org.uk", "www.legislation.gov.uk", "www.justice.gov.uk", "www.ofgem.gov.uk",
          "www.financial-ombudsman.org.uk", "www.businesscompanion.info", "www.scotcourts.gov.uk", "www.nidirect.gov.uk",
-         "www.stepchange.org", "www.energyombudsman.org", "www.uregni.gov.uk", "www.popla.co.uk", "theias.org"}
+         "www.stepchange.org", "www.energyombudsman.org", "www.uregni.gov.uk", "www.moneyclaims.service.gov.uk", "www.paypal.com", "www.popla.co.uk", "theias.org"}
 UPDATED = {"en": "Last updated", "zh-CN": "最后更新", "zh-TW": "最後更新", "ur": "آخری تازہ کاری", "hi": "अंतिम अपडेट"}
 
 
