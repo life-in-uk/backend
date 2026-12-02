@@ -10,32 +10,32 @@
     {
       "locale": "en",
       "path": "en.json",
-      "sha256": "976a94501388eec28683045e6088d39b3de61d81f6d4cc1df2edf43051686dc6",
-      "contentSha256": "e40de66e3043f950cfecfc7e4d45bddc8b39df31e37026c76852ff0540d285fc"
+      "sha256": "05856e91dd612c2350836ce7ed9497e6a3ebdd856a517e59c850cd33fab96777",
+      "contentSha256": "e7844f4a165bb06886424b29d3cced32554f8fc6b3be1eb7343b845393f4622e"
     },
     {
       "locale": "zh-CN",
       "path": "zh-CN.json",
-      "sha256": "a4c201c5f4b5526f7db7fa4da4db3ce398fe40b8099081177db4fbf199be7088",
-      "contentSha256": "3751e49fc21ab58e4f780d91777eea29efc37910e744731d406a4616fd2ebb16"
+      "sha256": "ac6db446845e26b0cbac0534f1ae18c506fbe62a41b9446b636761b15af1721a",
+      "contentSha256": "05a66eac6444b43183af88205f8fe3cda41433be09ea63b727abc654fce2dad5"
     },
     {
       "locale": "zh-TW",
       "path": "zh-TW.json",
-      "sha256": "5e0bb36d8a7ad240d2c0f59ed3f1fef7e2a78a4e5c05253adbb0a8cc4b2b86cf",
-      "contentSha256": "a2d61c9030ec618589a75fb07b0359f2b3403a53a711585e9d38b4f0c8a6320d"
+      "sha256": "936c6ff545be7c85b23042a33dde28af42f62c375cfc32ccf6e9efb0468f5389",
+      "contentSha256": "7f64018f4a0dbb0fb48a2dcf08999e781a6c98328117058e0cb363c076cf09dc"
     },
     {
       "locale": "ur",
       "path": "ur.json",
-      "sha256": "605432f72da82f4aae38acad0cadb831a5ae78844c23872b454807284ff193de",
-      "contentSha256": "3a914e9afe08fb422c87b4b7fb17ce34d9443ef4e2059797e8b94e532a16d0aa"
+      "sha256": "b6e91edcbf61e3b2b34c3f0ff8f5a3fe06065164c5a0ec806e05312471e14a43",
+      "contentSha256": "960e4e77128d39b9b4a09edac0e162436c816be3cc451a0d19e97e2a87bdf69a"
     },
     {
       "locale": "hi",
       "path": "hi.json",
-      "sha256": "950e4ae9b413bfb58274f09a790bc34be5b83b5df74f331905f05daffd56f815",
-      "contentSha256": "202cf10596c7f28fe371988da29c1d62167e98cb2739eac8e12e840150a43ffd"
+      "sha256": "ab5f75161cfd4fadfab3ca32da1210f5e46b76af60735b44fe27adcbd9fe57dc",
+      "contentSha256": "aaa5e5970e55ee29fc1dee9576c1a0f763f88984ce1cde159e856132b6918f1d"
     }
   ]
 }

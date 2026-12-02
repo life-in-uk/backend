@@ -179,4 +179,6 @@ Independent delta review on 1 December 2026 at `da8fbc325704d4d30def8e83aa520240
 
 **Court claims and parking are on hold** for Sol's cross-review. Neither should be published until every row has a result, the **I** rows are confirmed or removed, and a solicitor or suitably qualified adviser has been considered by the owner for C7 to C11, C16 to C21, C24, C25, P6 to P12 and P14.
 
-Every row now has a result. Keep the draft on hold for C6, G18 and H7. P19 and P20 are also rechecked on publication day. H12 stays unstated unless a tax professional confirms the route. E10, E13 and E14 are rechecked on publication day. The goods Guide links to the court Guide, so it cannot be published alone while court claims are on hold.
+Follow-up corrections, drafting agent, 2 December 2026: C6 drops OCON9X and names the N9A or N9B form sent with an OCMC paper reply (PD 51R 10.1(3)(b)). G18 adds fulfilment as the alternative 30-day trigger. H7 makes 31 January inclusive in both Chinese locales and, in all five, sends readers to HMRC when the bill date does not match the rules. Exact passages: [DELTA-2.md](DELTA-2.md). Awaiting delta review.
+
+Every row now has a result. Keep the draft on hold until C6, G18 and H7 are confirmed. P19 and P20 are also rechecked on publication day. H12 stays unstated unless a tax professional confirms the route. E10, E13 and E14 are rechecked on publication day. The goods Guide links to the court Guide, so it cannot be published alone while court claims are on hold.
