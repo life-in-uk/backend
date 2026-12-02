@@ -53,6 +53,13 @@ class GuidePublicationStore {
                 GuidePublicationStore::publication, revisionId).stream().findFirst();
     }
 
+    boolean retiredRevision(String slug, UUID revisionId) {
+        return Boolean.TRUE.equals(jdbc.queryForObject("""
+                SELECT EXISTS (SELECT 1 FROM guide_content_batch
+                    WHERE slug = ? AND source_revision_id = ? AND status = 'RETIRED')
+                """, Boolean.class, slug, revisionId));
+    }
+
     List<Publication> history(String slug) {
         return jdbc.query("SELECT " + COLUMNS + " FROM guide_publication WHERE slug = ? ORDER BY published_at, id",
                 GuidePublicationStore::publication, slug);

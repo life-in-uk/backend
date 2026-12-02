@@ -164,6 +164,20 @@ class GuideContentBatchStore {
         if (updated != 1) { throw new IncompleteBatch("All five current locale revisions must pass independent hash-specific review; mock-adapter reviews cannot be approved"); }
     }
 
+    String retirement(UUID batchId) {
+        return jdbc.queryForObject("SELECT retirement::text FROM guide_content_batch WHERE id = ?", String.class, batchId);
+    }
+
+    String retire(UUID batchId, String audit) {
+        return jdbc.query("""
+                UPDATE guide_content_batch
+                SET status = 'RETIRED', retirement = ?::jsonb
+                WHERE id = ? AND status = 'READY' AND approved_at IS NULL AND published_at IS NULL
+                RETURNING retirement::text
+                """, (row, index) -> row.getString(1), audit, batchId).stream().findFirst()
+                .orElseThrow(() -> new IncompleteBatch("Only an unpublished READY batch can be retired"));
+    }
+
     @org.springframework.transaction.annotation.Transactional(propagation = org.springframework.transaction.annotation.Propagation.REQUIRES_NEW)
     void expire(UUID batchId) {
         jdbc.update("UPDATE guide_content_batch SET status = 'EXPIRED' WHERE id = ? AND status IN ('DRAFT','READY','APPROVED','PUBLISHED')", batchId);
