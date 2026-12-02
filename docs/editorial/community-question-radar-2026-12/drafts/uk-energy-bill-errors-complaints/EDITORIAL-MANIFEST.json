@@ -1,0 +1,41 @@
+{
+  "slug": "uk-energy-bill-errors-complaints",
+  "category": "household-services",
+  "status": "DRAFT",
+  "sourceLocale": "zh-CN",
+  "sourcesVerifiedOn": "2026-12-01",
+  "editorialStatus": "DRAFT · AI-assisted. No independent professional or fluent human-language review. No Production approval.",
+  "canonicalization": "guide-content-v1",
+  "variants": [
+    {
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "6ac63a4a362b702d8eb2388a1f178c4161dd58b510ff7756663e684997280b65",
+      "contentSha256": "fbf37b92d706122f9b41d1b0d2dd267f8045ca35552a039efc43a312fbb47f9e"
+    },
+    {
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "778f55dc63dc60202856bcdb4b9649e7cdd694ffd2febe8d22f00154d87df714",
+      "contentSha256": "5d5da71368fcdd7bb6ac170375eea9065160c9e8e9b434c258a6ca991cd43e15"
+    },
+    {
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "fb76074151fa47523c30263da888c190c3a5a5f148426c5e837c73baeb7b3884",
+      "contentSha256": "a45027608b6b4c2d6a54b862ab07760ab0fae47c8d8a0795944d59d75d737d0f"
+    },
+    {
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "22b31906f6575527d2b77501ee6ac980034f7b1f8894b96b2aa943d846598c85",
+      "contentSha256": "8c17aafdbf8759291f61ba089122986c3ae0b055691c2bc5389e4191a63078b2"
+    },
+    {
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "7b872ab1eb58aa92a744d558891b2aff8faa0cfd8156ebbcfedf7138eb4baf96",
+      "contentSha256": "f2d3d1c8579a19a8a3e4f49b3d35983a5171b1e3954f0f014a74e3ad5d12c78a"
+    }
+  ]
+}

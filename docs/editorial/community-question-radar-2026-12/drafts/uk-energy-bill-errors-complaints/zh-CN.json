@@ -1,0 +1,211 @@
+{
+  "slug": "uk-energy-bill-errors-complaints",
+  "category": "household-services",
+  "title": "英国能源账单有误、补收旧账或 Direct Debit 突涨：怎么核对、质疑和投诉",
+  "summary": "电费燃气费太高或自动扣款突然上涨？核对读数，使用 12 个月补收规则，并把投诉交给 Energy Ombudsman。",
+  "content": "# 英国能源账单有误、补收旧账或 Direct Debit 突涨：怎么核对、质疑和投诉\n\n最后更新：2026-12-01\n\n## 先弄清楚变了什么\n\n本文适用于英格兰、苏格兰和威尔士的住宅。闻到煤气味或供应紧急情况另当别论，请用[能源资费与换供应商](/zh-CN/household-services/uk-energy-tariffs-switching)里的紧急联系方式。\n\n马上给每个表拍照，拍到读数和序列号，然后核对：\n1. **估算还是实际读数？** 估算可能不对。提交读数，要求更正账单。[查看依据](#guide-evidence-high)\n2. **是您家的表吗？** 把账单上的电表编号 **MPAN** 和燃气表编号 **MPRN** 与您地址登记的编号比较。[查看依据](#guide-evidence-high)\n3. **是不是涨价？** 把单价和每日固定费与上一张账单比较，用量另外比较。[查看依据](#guide-evidence-high)\n4. **是不是旧用量？** 看日期，可能是补收账单（back bill）。[查看依据](#guide-evidence-backbill)\n5. **只是 Direct Debit 变了？** 每月扣款额不等于您实际用掉的能源费用。[查看依据](#guide-evidence-debit)\n\n## Direct Debit 突然上涨\n\n问供应商新金额怎么算、用了哪些读数。供应商必须讲清楚。固定扣款是把全年估算用量平摊，也可能包含还欠款。如果与实际用量不符，要求降低；也可以问能否按月只付实际用量。[查看依据](#guide-evidence-debit)金额必须依据供应商掌握或理应掌握的最佳、最新信息。[查看依据](#guide-evidence-ddrule)\n\n**例子。** 您平均每月用 £90，欠 £300。供应商要收 £120。其中 £90 是当前用量，£30 还欠款，需要 10 个月。负担不起就要求延长还款期。[查看依据](#guide-evidence-debit)\n\n扣款改变之前必须通知您。[查看依据](#guide-evidence-debit)\n\n## 收到以前的补收账单\n\n供应商只能向住户收取其发出账单或以其他方式追收**之前 12 个月内**的能源费和每日固定费。Direct Debit 定得太低时也是如此。例外有：供应商已在期限内就该用量收过费而您没有付；或因您阻挠或明显不合理的行为而无法正确收费。Ofgem 举的例子是不让接近电表和不理付款要求。最近 12 个月的用量仍要付。[查看依据](#guide-evidence-backbill) [查看依据](#guide-evidence-licence)\n\n**例子。** 2026 年 12 月 1 日收到第一张准确账单，涵盖 2025 年 4 月 1 日至 2026 年 11 月 30 日。要求供应商去掉 2025 年 12 月 1 日之前的用量和每日固定费，并说明该日使用的读数。[查看依据](#guide-evidence-backbill)\n\n## 怀疑表坏了或接错\n\n用量没变而账单突然上涨时，表可能有问题。[查看依据](#guide-evidence-high) 把几天的读数照片发给供应商，书面要求调查。不要打开或改动表。\n\n刚搬家请看[租房后办理能源账户](/zh-CN/renting/renting-energy)。账单包含您负责该住所之前的日期时，就那一部分提出异议；提交入住读数和日期证明。\n\n## 书面投诉\n\n1. 联系供应商，写明「This is a complaint」。说明问题、日期、读数和您要的结果。[查看依据](#guide-evidence-complain)\n2. 附上表的照片、账单、对账单和租约或交房日期。\n3. 保留投诉编号和通话记录。\n4. 有能力就继续付您认可的部分，并说明争议的是哪一部分。\n5. **8 周**内没有解决，或更早收到 **deadlock letter（僵局信）**，可找 **Energy Ombudsman**。它一般在 6 周内决定。[查看依据](#guide-evidence-complain)服务免费。收到僵局信后，须在 12 个月内提出。您接受决定，供应商就必须执行；不接受，仍可走其他途径。[查看依据](#guide-evidence-ombudsman)\n\n以上期限是 Ofgem 在 2026 年 12 月 1 日显示的。政府在 2026 年 6 月表示将把 8 周缩短为 6 周，并建议以 4 周作为作出决定的目标。Ofgem 也曾就智能电表把补收期限缩短为 6 个月征求意见。我们没有找到生效日期，使用前请再确认。[查看依据](#guide-evidence-proposals) Ofgem 本身不裁决个别争议。[查看依据](#guide-evidence-complain)\n\n## 付不起\n\n即使账单有争议，也要尽早告诉供应商，一起商定负担得起的计划。Citizens Advice 可以帮忙，紧急或弱势情况可能转介 Extra Help Unit。[查看依据](#guide-evidence-complain) [查看依据](#guide-evidence-high)\n\n## 常见错误\n\n- 只比总额，不比单价、天数和读数。\n- 以为估算账单必须照付。\n- 以为补收规则会取消整张账单。\n- 没有记下最后读数就换供应商。\n\n**北爱尔兰**有独立的市场和监管机构。[查看依据](#guide-evidence-ni)集中供热（heat network）有自己的安排，但 Energy Ombudsman 可以受理相关投诉。[查看依据](#guide-evidence-complain) 本文是一般信息，不是财务或法律意见。\n",
+  "status": "DRAFT",
+  "publishedAt": null,
+  "updatedAt": "2026-12-01T00:00:00Z",
+  "sources": [
+    {
+      "key": "high",
+      "organisation": "Citizens Advice",
+      "title": "If your energy bill seems too high",
+      "url": "https://www.citizensadvice.org.uk/consumer/energy/energy-supply/problems-with-your-energy-bill/energy-bill-too-high/",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "backbill",
+      "organisation": "Ofgem",
+      "title": "What to do if you get a back bill",
+      "url": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/what-do-if-you-get-back-bill",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "backbill-2",
+      "organisation": "Citizens Advice",
+      "title": "If you have not received an accurate energy bill in a while",
+      "url": "https://www.citizensadvice.org.uk/consumer/energy/energy-supply/problems-with-your-energy-bill/you-havent-received-a-gas-or-electricity-bill-in-a-while/",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "debit",
+      "organisation": "Citizens Advice",
+      "title": "If your energy supplier has increased your direct debit",
+      "url": "https://www.citizensadvice.org.uk/consumer/energy/energy-supply/problems-with-your-energy-bill/energy-supplier-has-increased-your-direct-debit/",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "complain",
+      "organisation": "Ofgem",
+      "title": "Complain about your energy supplier or network operator",
+      "url": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/complain-about-your-energy-supplier-or-network-operator",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "complain-2",
+      "organisation": "GOV.UK",
+      "title": "Fairer, faster redress in the energy market: consultation response",
+      "url": "https://www.gov.uk/government/consultations/fairer-faster-redress-in-the-energy-market/outcome/fairer-faster-redress-in-the-energy-market-consultation-response-accessible-webpage",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "licence",
+      "organisation": "Ofgem",
+      "title": "Licence modification: standard condition 21BA (back-billing)",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/docs/2018/03/backbilling_modification_notice_electricityfinal5march2018_-_website.pdf",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "ddrule",
+      "organisation": "Ofgem",
+      "title": "Licence modification: standard condition 27.15 (Direct Debit)",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2022-08/Decision%20Standard%20Licence%20ELECTRICITY.pdf",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "ombudsman",
+      "organisation": "Energy Ombudsman",
+      "title": "Frequently asked questions",
+      "url": "https://www.energyombudsman.org/faqs",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "proposals-2",
+      "organisation": "Ofgem",
+      "title": "Energy consumer outcomes: proposed implementation",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-06/Energy-Consumer-Outcomes-proposed-implementation.pdf",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "ni",
+      "organisation": "Utility Regulator",
+      "title": "Utility Regulator (Northern Ireland)",
+      "url": "https://www.uregni.gov.uk/",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "high",
+      "statement": "Citizens Advice 列出账单偏高的原因、查表方法和账单帮助。",
+      "supports": [
+        {
+          "sourceKey": "high",
+          "locator": "Estimated bills, wrong meter and faulty meter",
+          "excerpt": null,
+          "note": "Citizens Advice 列出账单偏高的原因、查表方法和账单帮助。"
+        }
+      ]
+    },
+    {
+      "key": "backbill",
+      "statement": "Ofgem 说明 12 个月补收规则、适用对象和不合理行为。",
+      "supports": [
+        {
+          "sourceKey": "backbill",
+          "locator": "Back billing rules and acting unreasonably",
+          "excerpt": null,
+          "note": "Ofgem 说明 12 个月补收规则、适用对象和不合理行为。"
+        },
+        {
+          "sourceKey": "backbill-2",
+          "locator": "Back billing rules",
+          "excerpt": null,
+          "note": "Ofgem 说明 12 个月补收规则、适用对象和不合理行为。"
+        }
+      ]
+    },
+    {
+      "key": "debit",
+      "statement": "Citizens Advice 说明 Direct Debit 上涨、通知、解释、欠款和按实际用量付款。",
+      "supports": [
+        {
+          "sourceKey": "debit",
+          "locator": "Notice, explanation and example",
+          "excerpt": null,
+          "note": "Citizens Advice 说明 Direct Debit 上涨、通知、解释、欠款和按实际用量付款。"
+        }
+      ]
+    },
+    {
+      "key": "complain",
+      "statement": "Ofgem 说明投诉、8 周期限、僵局信、Ombudsman 的 6 周、集中供热和求助途径。",
+      "supports": [
+        {
+          "sourceKey": "complain",
+          "locator": "Complaint and Energy Ombudsman",
+          "excerpt": null,
+          "note": "Ofgem 说明投诉、8 周期限、僵局信、Ombudsman 的 6 周、集中供热和求助途径。"
+        }
+      ]
+    },
+    {
+      "key": "licence",
+      "statement": "许可条件 21BA 规定 12 个月限制（包括每日固定费）及其例外。",
+      "supports": [
+        {
+          "sourceKey": "licence",
+          "locator": "Paragraphs 21BA.1 and 21BA.2",
+          "excerpt": null,
+          "note": "许可条件 21BA 规定 12 个月限制（包括每日固定费）及其例外。"
+        }
+      ]
+    },
+    {
+      "key": "ddrule",
+      "statement": "许可条件 27.15 要求固定 Direct Debit 依据最佳、最新的信息。",
+      "supports": [
+        {
+          "sourceKey": "ddrule",
+          "locator": "Paragraph 27.15",
+          "excerpt": null,
+          "note": "许可条件 27.15 要求固定 Direct Debit 依据最佳、最新的信息。"
+        }
+      ]
+    },
+    {
+      "key": "ombudsman",
+      "statement": "Energy Ombudsman 说明其服务免费、僵局信后的 12 个月期限，以及接受或拒绝决定。",
+      "supports": [
+        {
+          "sourceKey": "ombudsman",
+          "locator": "Cost, deadlock letter and decisions",
+          "excerpt": null,
+          "note": "Energy Ombudsman 说明其服务免费、僵局信后的 12 个月期限，以及接受或拒绝决定。"
+        }
+      ]
+    },
+    {
+      "key": "proposals",
+      "statement": "2026 年 6 月的政府回应和 Ofgem 咨询文件列出了计划和提议中的变更。",
+      "supports": [
+        {
+          "sourceKey": "complain-2",
+          "locator": "Escalation window and decision target",
+          "excerpt": null,
+          "note": "2026 年 6 月的政府回应和 Ofgem 咨询文件列出了计划和提议中的变更。"
+        },
+        {
+          "sourceKey": "proposals-2",
+          "locator": "Back-billing for smart meters",
+          "excerpt": null,
+          "note": "2026 年 6 月的政府回应和 Ofgem 咨询文件列出了计划和提议中的变更。"
+        }
+      ]
+    },
+    {
+      "key": "ni",
+      "statement": "Utility Regulator 负责监管北爱尔兰的电力和燃气。",
+      "supports": [
+        {
+          "sourceKey": "ni",
+          "locator": "Introduction",
+          "excerpt": null,
+          "note": "Utility Regulator 负责监管北爱尔兰的电力和燃气。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "uk-hmrc-p800-simple-assessment",
+  "category": "money",
+  "status": "DRAFT",
+  "sourceLocale": "zh-CN",
+  "sourcesVerifiedOn": "2026-12-01",
+  "editorialStatus": "DRAFT · AI-assisted. No independent professional or fluent human-language review. No Production approval.",
+  "canonicalization": "guide-content-v1",
+  "variants": [
+    {
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "a2a500f84b7fb48ba4e892faffd5ca9506ee473032ab078db3466ecf11d80c25",
+      "contentSha256": "911a0a5cdec15f189acacbb57de223841dece306c3521ccb851021fb998da687"
+    },
+    {
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "5d79e8cdde4ded02f4a9ae69a669d78d80acd5a5b6c0dc2eaa0e355039d07c94",
+      "contentSha256": "bf244105de1e7df07ca7641da640047d23ba7a2e3b455806224de377acd1bca9"
+    },
+    {
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "99e95232c69af55613e05dabf24aebb72a5bc75bc73bca08850a9f497a4833d2",
+      "contentSha256": "3921231a1b06fd5dde192900d308d83d1abe4a9a23928c97f4b13325a729b1c5"
+    },
+    {
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "d29da0184bcc4d6e79745e087295670cb794e1e2d62de380b4854e63a7746f4e",
+      "contentSha256": "7e732f417959b00b4bcc2419ab522f1ac62969dbd301b694327ae6609ad69981"
+    },
+    {
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "df2e56e56126f26479afd31fc94a84929eee46d969b54b916ff9922396186a89",
+      "contentSha256": "9fcc8934451d436b95a97724c1f7c3871005dea7e34d3651c5c68d1c187d9cb2"
+    }
+  ]
+}
