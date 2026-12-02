@@ -18,7 +18,6 @@ import java.time.Instant;
 import java.util.UUID;
 import java.util.List;
 import java.util.Map;
-import java.util.concurrent.CyclicBarrier;
 import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
 import org.junit.jupiter.api.BeforeEach;
@@ -26,11 +25,14 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.condition.EnabledIfEnvironmentVariable;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
+import org.junit.jupiter.params.provider.ValueSource;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.test.web.server.LocalServerPort;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.test.context.ContextConfiguration;
+import org.springframework.transaction.PlatformTransactionManager;
+import org.springframework.transaction.support.TransactionTemplate;
 import tools.jackson.databind.node.ObjectNode;
 import tools.jackson.databind.json.JsonMapper;
 import static org.assertj.core.api.Assertions.*;
@@ -58,11 +60,13 @@ class GuideContentBatchTest {
 
     @Autowired GuideContentBatchService batches;
     @Autowired GuidePublicationService publications;
+    @Autowired GuidePublicationStore publicationHistory;
     @Autowired GuideContentBatchStore store;
     @Autowired GuideRevisionService revisions;
     @Autowired GuideImportReader reader;
     @Autowired GuideQualityGate qualityGate;
     @Autowired JdbcTemplate jdbc;
+    @Autowired PlatformTransactionManager transactions;
     @LocalServerPort int port;
     private final JsonMapper json = JsonMapper.builder().build();
 
@@ -579,47 +583,94 @@ class GuideContentBatchTest {
         assertThat(get(publicPath).body()).isEqualTo(publicBody);
     }
 
-    @Test
-    void unifiedPublicationAndRetirementOfTheSameBatchCannotBothCommit() throws Exception {
-        var source = source("Concurrent lifecycle");
-        var batch = batches.create(createRequest("retire-or-publish", source));
-        fillAndReview(batch, source, "claude-independent");
+    @ParameterizedTest(name = "retirement wins = {0}")
+    @ValueSource(booleans = {true, false})
+    void unifiedReplacementAndRetirementOfTheSameBatchCannotBothCommit(boolean retirementWins) throws Exception {
+        var original = source("Published predecessor");
+        var predecessor = batches.create(createRequest("concurrency-predecessor", original));
+        fillAndReview(predecessor, original, "claude-independent");
         jdbc.update("INSERT INTO guide_workflow_activation (activated_by) VALUES ('synthetic-test')");
+        var day = LocalDate.now(ZoneOffset.UTC);
+        batches.approve(predecessor.batchId(), "synthetic-owner");
+        batches.publish(predecessor.batchId(), new GuideContentBatchService.PublishRequest(null, "standard-v1", day),
+                "synthetic-owner");
+        var before = publicationHistory.open(predecessor.slug()).orElseThrow();
+        var originalPointers = store.currentLocales(predecessor.slug());
+
+        var source = sourceWithSlug("Reviewed replacement", predecessor.slug());
+        var create = createRequest("retire-or-publish", source);
+        create.put("basedOnRevisionId", predecessor.sourceRevisionId().toString());
+        var batch = batches.create(create);
+        fillAndReview(batch, source, "claude-independent");
+        var candidateReviews = store.locales(batch.batchId());
+        var hashes = new HashMap<String, String>();
+        for (var row : store.locales(predecessor.batchId())) hashes.put(row.locale(), row.contentHash());
+        var parent = new GuideReleaseManifest.Parent(predecessor.sourceRevisionId(), hashes);
         var variants = new HashMap<String, GuideReleaseManifest.Variant>();
-        for (var row : store.locales(batch.batchId())) {
+        for (var row : candidateReviews) {
             variants.put(row.locale(), new GuideReleaseManifest.Variant("a".repeat(64), row.contentHash()));
         }
         String digest = batches.ownerDetail(batch.batchId()).reviewDigest();
         var retired = json.createObjectNode().put("expectReviewDigest", digest).put("reason", "Replace the draft");
-        var article = new GuideReleaseManifest.Article(source.get("category").stringValue(), null, digest, variants);
+        var article = new GuideReleaseManifest.Article(source.get("category").stringValue(), parent, digest, variants);
         var release = new GuideReleaseManifest.Release("b".repeat(64), "123", "1",
-                new GuideReleaseManifest.Manifest("guide-release-v2", LocalDate.now(ZoneOffset.UTC),
-                        batch.validFrom(), Map.of(batch.slug(), article)));
+                new GuideReleaseManifest.Manifest("guide-release-v2", day, batch.validFrom(), Map.of(batch.slug(), article)));
         var checkpoint = checkpoint(batch);
-        var start = new CyclicBarrier(2);
-        try (var workers = Executors.newFixedThreadPool(2)) {
-            var publish = workers.submit(() -> {
-                start.await(10, TimeUnit.SECONDS);
-                try {
-                    return batches.publishRelease(batch.batchId(), release, checkpoint).status();
-                } catch (GuideReleaseManifest.Refused expected) {
-                    return "REFUSED";
-                }
+        Runnable publish = () -> batches.publishRelease(batch.batchId(), release, checkpoint);
+        Runnable retire = () -> batches.retire(batch.batchId(), retired, "synthetic-owner");
+        Runnable winner = retirementWins ? retire : publish;
+        Runnable loser = retirementWins ? publish : retire;
+        try (var worker = Executors.newSingleThreadExecutor()) {
+            var waiting = new TransactionTemplate(transactions).execute(status -> {
+                winner.run();
+                int blocker = jdbc.queryForObject("SELECT pg_backend_pid()", Integer.class);
+                var competing = worker.submit(loser);
+                assertCompetingTransactionBlocked(blocker);
+                assertThat(competing.isDone()).isFalse();
+                return competing;
             });
-            var retire = workers.submit(() -> {
-                start.await(10, TimeUnit.SECONDS);
-                try {
-                    return batches.retire(batch.batchId(), retired, "synthetic-owner").get("status").stringValue();
-                } catch (GuideContentBatchStore.IncompleteBatch expected) {
-                    return "REFUSED";
-                }
-            });
-            assertThat(List.of(publish.get(15, TimeUnit.SECONDS), retire.get(15, TimeUnit.SECONDS)))
-                    .containsExactlyInAnyOrder("REFUSED", store.byId(batch.batchId()).orElseThrow().status());
+            assertThatThrownBy(() -> waiting.get(10, TimeUnit.SECONDS)).hasCauseInstanceOf(retirementWins
+                    ? GuideReleaseManifest.Refused.class : GuideContentBatchStore.IncompleteBatch.class);
         }
-        boolean published = "PUBLISHED".equals(store.byId(batch.batchId()).orElseThrow().status());
-        assertThat(store.currentLocales(batch.slug())).hasSize(published ? 5 : 0);
-        assertThat(store.retirement(batch.batchId()) != null).isEqualTo(!published);
+
+        var after = store.byId(batch.batchId()).orElseThrow();
+        var open = publicationHistory.open(batch.slug()).orElseThrow();
+        var audit = store.retirement(batch.batchId());
+        assertThat(store.locales(batch.batchId())).isEqualTo(candidateReviews);
+        if (retirementWins) {
+            assertThat(after.status()).isEqualTo("RETIRED");
+            assertThat(after.approvedBy()).isNull();
+            assertThat(open).isEqualTo(before);
+            assertThat(publicationHistory.history(batch.slug())).containsExactly(before);
+            assertThat(store.currentLocales(batch.slug())).isEqualTo(originalPointers);
+            assertThat(batches.retire(batch.batchId(), retired, "synthetic-owner")).isEqualTo(json.readTree(audit));
+            var receipt = json.readTree(audit);
+            assertThat(receipt.get("actor").stringValue()).isEqualTo("synthetic-owner");
+            assertThat(receipt.get("reviewDigest").stringValue()).isEqualTo(digest);
+            assertThat(receipt.get("locales")).hasSize(5);
+        } else {
+            assertThat(after.status()).isEqualTo("PUBLISHED");
+            assertThat(after.approvedBy()).isEqualTo(release.actor());
+            assertThat(audit).isNull();
+            assertThat(open.revisionId()).isEqualTo(batch.sourceRevisionId());
+            assertThat(open.publishedBy()).isEqualTo(release.actor());
+            var ended = publicationHistory.forRevision(predecessor.sourceRevisionId()).orElseThrow();
+            assertThat(ended.id()).isEqualTo(before.id());
+            assertThat(ended.endReason()).isEqualTo("REPLACED");
+            assertThat(publicationHistory.history(batch.slug())).containsExactlyInAnyOrder(ended, open);
+            assertThat(store.currentLocales(batch.slug())).hasSize(5).allSatisfy(pointer -> {
+                assertThat(pointer.batchId()).isEqualTo(batch.batchId());
+                assertThat(pointer.revisionId()).isEqualTo(checkpoint.locales().get(pointer.locale()).localeRevisionId());
+            });
+        }
+    }
+
+    private void assertCompetingTransactionBlocked(int blocker) {
+        org.awaitility.Awaitility.await().atMost(java.time.Duration.ofSeconds(5)).until(() ->
+                Boolean.TRUE.equals(jdbc.queryForObject("""
+                        SELECT EXISTS (SELECT 1 FROM pg_locks
+                            WHERE locktype = 'advisory' AND NOT granted AND ? = ANY(pg_blocking_pids(pid)))
+                        """, Boolean.class, blocker)));
     }
 
     @Test
