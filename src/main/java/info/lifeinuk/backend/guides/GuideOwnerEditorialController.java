@@ -140,6 +140,14 @@ class GuideOwnerEditorialController {
         return ResponseEntity.ok().cacheControl(CacheControl.noStore()).body(batches.approve(batchId, approvalActor));
     }
 
+    @PostMapping("/batches/{batchId}/retire")
+    ResponseEntity<?> retire(@PathVariable UUID batchId, @RequestBody JsonNode body, HttpServletRequest request,
+            @RequestHeader(value = "X-CSRF-Token", required = false) String csrf) {
+        HttpSession session = requireSession(request, "APPROVAL");
+        requireCsrf(session, csrf);
+        return ResponseEntity.ok().cacheControl(CacheControl.noStore()).body(batches.retire(batchId, body, approvalActor));
+    }
+
     @PostMapping("/batches/{batchId}/publish")
     ResponseEntity<?> publish(@PathVariable UUID batchId, @RequestBody GuideContentBatchService.PublishRequest body,
             HttpServletRequest request, @RequestHeader(value = "X-CSRF-Token", required = false) String csrf) {

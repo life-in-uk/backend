@@ -73,6 +73,9 @@ class GuidePublicationService {
         if (!publications.activated()) {
             throw new Refused("NOT_ACTIVATED", "the publication workflow is not activated for this database");
         }
+        if (publications.retiredRevision(revision.slug(), revision.id())) {
+            throw new Refused("RETIRED_BATCH", "the revision belongs to a retired editorial batch");
+        }
         if (!request.expectDigest().equals(revision.draftDigest())) {
             throw new Refused("STALE_DIGEST", "expected " + request.expectDigest() + " but revision has " + revision.draftDigest());
         }

@@ -17,6 +17,10 @@ import java.time.ZoneOffset;
 import java.time.Instant;
 import java.util.UUID;
 import java.util.List;
+import java.util.Map;
+import java.util.concurrent.CyclicBarrier;
+import java.util.concurrent.Executors;
+import java.util.concurrent.TimeUnit;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.condition.EnabledIfEnvironmentVariable;
@@ -441,6 +445,8 @@ class GuideContentBatchTest {
                 draftCsrf, "{}").statusCode()).isEqualTo(401);
         assertThat(ownerRequest(client, root + "/batches/" + batch.batchId() + "/publish", "POST", draftCookie,
                 draftCsrf, "{\"checklistId\":\"standard-v1\",\"verifiedOn\":\"2026-11-13\",\"expectCurrentPublicationId\":null}").statusCode()).isEqualTo(401);
+        assertThat(ownerRequest(client, root + "/batches/" + batch.batchId() + "/retire", "POST", draftCookie,
+                draftCsrf, "{}").statusCode()).isEqualTo(401);
 
         var approvalLogin = client.send(HttpRequest.newBuilder(URI.create(root + "/session"))
                 .header("Origin", "http://127.0.0.1:5179").header("Cookie", draftCookie)
@@ -453,6 +459,8 @@ class GuideContentBatchTest {
         assertThat(approvalCookie).isNotEqualTo(draftCookie);
         assertThat(ownerRequest(client, root + "/session", "GET", draftCookie, null, null).statusCode()).isEqualTo(401);
         assertThat(ownerRequest(client, root + "/batches/" + batch.batchId() + "/approve", "POST", approvalCookie,
+                null, "{}").statusCode()).isEqualTo(403);
+        assertThat(ownerRequest(client, root + "/batches/" + batch.batchId() + "/retire", "POST", approvalCookie,
                 null, "{}").statusCode()).isEqualTo(403);
         assertThat(ownerRequest(client, root + "/batches", "POST", approvalCookie, approvalCsrf, "{}").statusCode()).isEqualTo(401);
         assertThat(ownerRequest(client, root + "/batches/" + batch.batchId() + "/translations/import", "POST", approvalCookie,
@@ -481,6 +489,137 @@ class GuideContentBatchTest {
 
     private static String sessionCookie(HttpResponse<?> response) {
         return response.headers().firstValue("set-cookie").orElseThrow().split(";", 2)[0];
+    }
+
+    @Test
+    void ownerRetiresExactReviewedBatchWithoutChangingItsHistoryOrPublicGuide() throws Exception {
+        var originalSource = source("Public predecessor");
+        var original = batches.create(createRequest("retire-predecessor", originalSource));
+        fillAndReview(original, originalSource, "claude-independent");
+        jdbc.update("INSERT INTO guide_workflow_activation (activated_by) VALUES ('synthetic-test')");
+        var day = LocalDate.now(ZoneOffset.UTC);
+        batches.approve(original.batchId(), "synthetic-owner");
+        var publication = new GuideContentBatchService.PublishRequest(null, "standard-v1", day);
+        batches.publish(original.batchId(), publication, "synthetic-owner");
+
+        var replacementSource = sourceWithSlug("Earlier candidate", original.slug());
+        var create = createRequest("retire-ready", replacementSource);
+        create.put("basedOnRevisionId", original.sourceRevisionId().toString());
+        var candidate = batches.create(create);
+        fillAndReview(candidate, replacementSource, "claude-independent");
+        var locales = store.locales(candidate.batchId());
+        var revision = revisions.find(candidate.sourceRevisionId()).orElseThrow();
+        var pointers = store.currentLocales(original.slug());
+        var history = jdbc.queryForList("SELECT * FROM guide_publication WHERE slug = ?", original.slug());
+        String publicPath = "/api/guides/" + original.slug() + "/locales/en";
+        String publicBody = get(publicPath).body();
+
+        var client = HttpClient.newHttpClient();
+        String root = "http://127.0.0.1:" + port + "/api/owner/editorial";
+        String url = root + "/batches/" + candidate.batchId() + "/retire";
+        var machineRequest = HttpRequest.newBuilder(URI.create(url)).header("Content-Type", "application/json")
+                .POST(HttpRequest.BodyPublishers.ofString("{}"));
+        assertThat(client.send(machineRequest.build(), HttpResponse.BodyHandlers.discarding()).statusCode()).isEqualTo(401);
+        assertThat(client.send(machineRequest.header("Authorization", "Bearer " + PUBLICATION_TOKEN).build(),
+                HttpResponse.BodyHandlers.discarding()).statusCode()).isEqualTo(401);
+        var login = client.send(HttpRequest.newBuilder(URI.create(root + "/session"))
+                .header("Origin", "http://127.0.0.1:5179").header("Content-Type", "application/json")
+                .POST(HttpRequest.BodyPublishers.ofString("""
+                        {"role":"APPROVAL","credential":"test-owner-approval-password-0123456789abcdef"}
+                        """)).build(), HttpResponse.BodyHandlers.ofString());
+        assertThat(login.statusCode()).isEqualTo(200);
+        String cookie = sessionCookie(login);
+        String csrf = json.readTree(login.body()).get("csrfToken").stringValue();
+        var detail = ownerRequest(client, root + "/batches/" + candidate.batchId(), "GET", cookie, null, null);
+        String digest = json.readTree(detail.body()).get("reviewDigest").stringValue();
+        var retire = json.createObjectNode().put("expectReviewDigest", "0".repeat(64)).put("reason", "Superseded candidate");
+        var stale = ownerRequest(client, url, "POST", cookie, csrf, retire.toString());
+        assertThat(stale.statusCode()).isEqualTo(409);
+        assertThat(store.byId(candidate.batchId()).orElseThrow().status()).isEqualTo("READY");
+
+        retire.put("expectReviewDigest", digest);
+        var result = ownerRequest(client, url, "POST", cookie, csrf, retire.toString());
+        assertThat(result.statusCode()).isEqualTo(200);
+        var audit = json.readTree(result.body());
+        assertThat(audit.get("batchId").stringValue()).isEqualTo(candidate.batchId().toString());
+        assertThat(audit.get("sourceRevisionId").stringValue()).isEqualTo(candidate.sourceRevisionId().toString());
+        assertThat(audit.get("basedOnRevisionId").stringValue()).isEqualTo(original.sourceRevisionId().toString());
+        assertThat(audit.get("sourceDigest").stringValue()).isEqualTo(candidate.sourceContentHash());
+        assertThat(audit.get("actor").stringValue()).isEqualTo("synthetic-owner");
+        assertThat(audit.get("reason").stringValue()).isEqualTo("Superseded candidate");
+        assertThat(Instant.parse(audit.get("retiredAt").stringValue())).isBeforeOrEqualTo(Instant.now());
+        assertThat(audit.get("locales")).hasSize(5);
+        for (int i = 0; i < locales.size(); i++) {
+            assertThat(audit.get("locales").get(i).get("localeRevisionId").stringValue())
+                    .isEqualTo(locales.get(i).id().toString());
+            assertThat(audit.get("locales").get(i).get("reviewedHash").stringValue()).isEqualTo(locales.get(i).reviewedHash());
+        }
+        var retry = ownerRequest(client, url, "POST", cookie, csrf, retire.toString());
+        assertThat(retry.statusCode()).isEqualTo(200);
+        assertThat(json.readTree(retry.body())).isEqualTo(audit);
+        var retired = batches.ownerDetail(candidate.batchId());
+        assertThat(retired.batch().status()).isEqualTo("RETIRED");
+        assertThat(retired.batch().validUntil()).isNull();
+        assertThat(retired.retirement()).isEqualTo(audit);
+        retire.put("reason", "Different decision");
+        assertThat(ownerRequest(client, url, "POST", cookie, csrf, retire.toString()).statusCode()).isEqualTo(409);
+        assertThat(ownerRequest(client, root + "/batches/" + original.batchId() + "/retire", "POST", cookie,
+                csrf, retire.toString()).statusCode()).isEqualTo(409);
+        assertThatThrownBy(() -> batches.translate(candidate.batchId(), "en", new byte[0]))
+                .hasMessageContaining("Batch no longer accepts locale draft changes");
+        assertThatThrownBy(() -> publications.publish(new GuidePublicationService.PublishRequest(candidate.sourceRevisionId(),
+                candidate.sourceContentHash(), (UUID) history.getFirst().get("id"), "standard-v1", day, true, "synthetic-owner")))
+                .isInstanceOf(GuidePublicationService.Refused.class).hasMessageContaining("retired editorial batch");
+        // Idempotency and both refusal paths leave the same persisted audit and historical bytes.
+        assertThat(json.readTree(store.retirement(candidate.batchId()))).isEqualTo(audit);
+        assertThat(store.locales(candidate.batchId())).isEqualTo(locales);
+        assertThat(revisions.find(candidate.sourceRevisionId())).contains(revision);
+        assertThat(store.currentLocales(original.slug())).isEqualTo(pointers);
+        assertThat(jdbc.queryForList("SELECT * FROM guide_publication WHERE slug = ?", original.slug())).isEqualTo(history);
+        assertThat(get(publicPath).body()).isEqualTo(publicBody);
+    }
+
+    @Test
+    void unifiedPublicationAndRetirementOfTheSameBatchCannotBothCommit() throws Exception {
+        var source = source("Concurrent lifecycle");
+        var batch = batches.create(createRequest("retire-or-publish", source));
+        fillAndReview(batch, source, "claude-independent");
+        jdbc.update("INSERT INTO guide_workflow_activation (activated_by) VALUES ('synthetic-test')");
+        var variants = new HashMap<String, GuideReleaseManifest.Variant>();
+        for (var row : store.locales(batch.batchId())) {
+            variants.put(row.locale(), new GuideReleaseManifest.Variant("a".repeat(64), row.contentHash()));
+        }
+        String digest = batches.ownerDetail(batch.batchId()).reviewDigest();
+        var retired = json.createObjectNode().put("expectReviewDigest", digest).put("reason", "Replace the draft");
+        var article = new GuideReleaseManifest.Article(source.get("category").stringValue(), null, digest, variants);
+        var release = new GuideReleaseManifest.Release("b".repeat(64), "123", "1",
+                new GuideReleaseManifest.Manifest("guide-release-v2", LocalDate.now(ZoneOffset.UTC),
+                        batch.validFrom(), Map.of(batch.slug(), article)));
+        var checkpoint = checkpoint(batch);
+        var start = new CyclicBarrier(2);
+        try (var workers = Executors.newFixedThreadPool(2)) {
+            var publish = workers.submit(() -> {
+                start.await(10, TimeUnit.SECONDS);
+                try {
+                    return batches.publishRelease(batch.batchId(), release, checkpoint).status();
+                } catch (GuideReleaseManifest.Refused expected) {
+                    return "REFUSED";
+                }
+            });
+            var retire = workers.submit(() -> {
+                start.await(10, TimeUnit.SECONDS);
+                try {
+                    return batches.retire(batch.batchId(), retired, "synthetic-owner").get("status").stringValue();
+                } catch (GuideContentBatchStore.IncompleteBatch expected) {
+                    return "REFUSED";
+                }
+            });
+            assertThat(List.of(publish.get(15, TimeUnit.SECONDS), retire.get(15, TimeUnit.SECONDS)))
+                    .containsExactlyInAnyOrder("REFUSED", store.byId(batch.batchId()).orElseThrow().status());
+        }
+        boolean published = "PUBLISHED".equals(store.byId(batch.batchId()).orElseThrow().status());
+        assertThat(store.currentLocales(batch.slug())).hasSize(published ? 5 : 0);
+        assertThat(store.retirement(batch.batchId()) != null).isEqualTo(!published);
     }
 
     @Test

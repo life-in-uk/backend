@@ -137,10 +137,13 @@ class GuideContentBatchService {
     @Transactional(readOnly = true)
     public OwnerBatchDetail ownerDetail(UUID batchId) {
         var batch = batches.byId(batchId).orElseThrow(() -> new NotFound("Batch not found"));
-        var locales = batches.locales(batchId).stream().map(row -> new OwnerLocaleDetail(
+        var stored = batches.locales(batchId);
+        var locales = stored.stream().map(row -> new OwnerLocaleDetail(
                 row.id(), row.batchId(), row.locale(), row.sourceRevisionId(), row.canonicalForm(), row.contentHash(),
                 row.validationStatus(), row.reviewStatus(), row.reviewedHash(), row.reviewResult(), row.reviewer(), row.failureCode())).toList();
-        return new OwnerBatchDetail(receipt(batch), batch.policyVersion(), batch.sourceVersion(), locales);
+        String reviewDigest = "READY".equals(batch.status()) && fiveReviewed(stored) ? adoptionDigest(batch, stored) : null;
+        JsonNode retirement = "RETIRED".equals(batch.status()) ? json.readTree(batches.retirement(batchId)) : null;
+        return new OwnerBatchDetail(receipt(batch), batch.policyVersion(), batch.sourceVersion(), locales, reviewDigest, retirement);
     }
 
     @Transactional(readOnly = true)
@@ -244,6 +247,52 @@ class GuideContentBatchService {
     @Transactional(readOnly = true)
     public ExpiryReport expiryReport() {
         return new ExpiryReport(Instant.now(), batches.expiryCandidates());
+    }
+
+    @Transactional
+    public JsonNode retire(UUID batchId, JsonNode request, String actor) {
+        actor = GuideRevisionService.operator(actor);
+        fields(request, Set.of("expectReviewDigest", "reason"), "retirement request");
+        String expected = text(request, "expectReviewDigest", 64);
+        if (!expected.matches("[0-9a-f]{64}")) {
+            throw new IllegalArgumentException("expectReviewDigest must be lower-case SHA-256");
+        }
+        String reason = text(request, "reason", 2000).strip();
+        if (reason.indexOf('\0') >= 0) throw new IllegalArgumentException("reason contains a null character");
+        var batch = lockBatch(batchId);
+        if ("RETIRED".equals(batch.status())) {
+            var audit = json.readTree(batches.retirement(batchId));
+            if (!expected.equals(audit.get("reviewDigest").stringValue()) || !actor.equals(audit.get("actor").stringValue())
+                    || !reason.equals(audit.get("reason").stringValue())) {
+                throw new IdempotencyConflict("Retirement request differs from the recorded decision");
+            }
+            return audit;
+        }
+        if (!"READY".equals(batch.status()) || batch.approvedAt() != null) {
+            throw new GuideContentBatchStore.IncompleteBatch("Only an unpublished READY batch can be retired");
+        }
+        // Same lock order as the unified publisher. The second lock also fences direct revision publication.
+        publicationHistory.lockSlug(batch.slug());
+        if (publicationHistory.forRevision(batch.sourceRevisionId()).isPresent()
+                || batches.currentLocales(batch.slug()).stream().anyMatch(row -> row.batchId().equals(batchId))) {
+            throw new GuideContentBatchStore.IncompleteBatch("A published batch cannot be retired");
+        }
+        var locales = batches.locales(batchId);
+        if (!fiveReviewed(locales) || !expected.equals(adoptionDigest(batch, locales))) {
+            throw new GuideContentBatchStore.StaleLocaleRevision("The batch review evidence has changed");
+        }
+        var revision = revisions.find(batch.sourceRevisionId()).orElseThrow();
+        var audit = json.createObjectNode().put("batchId", batchId.toString()).put("slug", batch.slug())
+                .put("status", "RETIRED").put("actor", actor).put("retiredAt", Instant.now().toString())
+                .put("reason", reason).put("reviewDigest", expected)
+                .put("sourceRevisionId", batch.sourceRevisionId().toString()).put("sourceDigest", batch.sourceDigest())
+                .put("basedOnRevisionId", revision.basedOnRevisionId() == null ? null : revision.basedOnRevisionId().toString());
+        var reviews = audit.putArray("locales");
+        for (var locale : locales) {
+            reviews.addObject().put("locale", locale.locale()).put("localeRevisionId", locale.id().toString())
+                    .put("contentHash", locale.contentHash()).put("reviewedHash", locale.reviewedHash());
+        }
+        return json.readTree(batches.retire(batchId, json.writeValueAsString(audit)));
     }
 
     @Transactional
@@ -450,7 +499,8 @@ class GuideContentBatchService {
     record BatchReceipt(UUID batchId, String slug, UUID sourceRevisionId, String sourceContentHash, String status,
             Instant validFrom, Instant validUntil) { }
     record BatchDetail(BatchReceipt batch, List<LocaleReceipt> locales) { }
-    record OwnerBatchDetail(BatchReceipt batch, String policyVersion, String sourceVersion, List<OwnerLocaleDetail> locales) { }
+    record OwnerBatchDetail(BatchReceipt batch, String policyVersion, String sourceVersion, List<OwnerLocaleDetail> locales,
+            String reviewDigest, JsonNode retirement) { }
     record OwnerLocaleDetail(UUID localeRevisionId, UUID batchId, String locale, UUID sourceRevisionId,
             String canonicalContent, String contentHash, String validationStatus, String reviewStatus,
             String reviewedHash, String reviewResult, String reviewer, String failureCode) { }
