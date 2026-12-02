@@ -175,10 +175,33 @@ Drafting agent, 1 December 2026. The Result column above is unchanged and descri
 
 Independent delta review on 1 December 2026 at `da8fbc325704d4d30def8e83aa52024077847024`. [DELTA.md](DELTA.md) matched SHA-256 `15abdd27f8dea99b45101e8ac050635a8d04e4949eed8a777c211cf82db646ec` and the changed body and evidence statements in all 25 Guide-locale pairs. Eleven findings pass and three need follow-up. The checks are limited to the changed factual wording and preserve the requirement for professional and fluent human-language review.
 
-## Hold rule
+## Hold rule before final factual review
 
-**Court claims and parking are on hold** for Sol's cross-review. Neither should be published until every row has a result, the **I** rows are confirmed or removed, and a solicitor or suitably qualified adviser has been considered by the owner for C7 to C11, C16 to C21, C24, C25, P6 to P12 and P14.
+**Court claims and parking were on hold** for the targeted cross-review. Neither should be published until every row has a result, the **I** rows are confirmed or removed, and a solicitor or suitably qualified adviser has been considered by the owner for C7 to C11, C16 to C21, C24, C25, P6 to P12 and P14.
 
-Follow-up corrections, drafting agent, 2 December 2026: C6 drops OCON9X and names the N9A or N9B form sent with an OCMC paper reply (PD 51R 10.1(3)(b)). G18 adds fulfilment as the alternative 30-day trigger. H7 makes 31 January inclusive in both Chinese locales and, in all five, sends readers to HMRC when the bill date does not match the rules. Exact passages: [DELTA-2.md](DELTA-2.md). Awaiting delta review.
+Follow-up corrections, drafting agent, 2 December 2026: C6 drops OCON9X and names the N9A or N9B form sent with an OCMC paper reply (PD 51R 10.1(3)(b)). G18 adds fulfilment as the alternative 30-day trigger. H7 makes 31 January inclusive in both Chinese locales and, in all five, sends readers to HMRC when the bill date does not match the rules. Exact passages: [DELTA-2.md](DELTA-2.md). The final independent results are below.
 
-Every row now has a result. Keep the draft on hold until C6, G18 and H7 are confirmed. P19 and P20 are also rechecked on publication day. H12 stays unstated unless a tax professional confirms the route. E10, E13 and E14 are rechecked on publication day. The goods Guide links to the court Guide, so it cannot be published alone while court claims are on hold.
+Every original claim has a recorded result. The final review below records the disposition of C6, G18 and H7 and preserves the publication conditions.
+
+## Final targeted delta review
+
+Reviewed on 2 December 2026 at `be32100bc5bbb363cfa8f84d2ea660a838202bcd`. The 15 Guide-locale pairs in [DELTA-2.md](DELTA-2.md) match the pinned draft diff. The targeted delta review closed C6, G18 and H7. The corrected claims and wording accepted in the preceding review carry forward at this content head. The owner accepted the final factual delta review.
+
+| Finding | Result |
+|---|---|
+| C4 | **RESOLVED**. Court claim identifier examples and instructions to use the route on the case papers. |
+| C6 | **RESOLVED** across five locales. The Guide now tells readers to use the N9A or N9B provided for the OCMC paper route. The historical OCON9X reference is removed from reader instructions. [PD 51R paragraph 10.1(3)(b)](https://www.justice.gov.uk/courts/procedure-rules/civil/rules/practice-direction-51r-online-court-pilot) |
+| C23 | **RESOLVED**. Possible refusal after a missed hearing, with instruction to contact the court promptly. |
+| C29 | **RESOLVED**. Removed the unsupported prevalence claim. |
+| P9 | **RESOLVED**. Rebuttable delivery presumption and working-day definition. |
+| P12 | **RESOLVED**. Driver details and the keeper-proceedings condition. |
+| P15 | **RESOLVED**. Mitigation wording and referral to the scheme’s rules. |
+| P16 | **RESOLVED**. Removed blanket waiting advice and kept formal correspondence guidance. |
+| G7 | **RESOLVED**. Time and significant inconvenience as alternative grounds. |
+| G18 | **RESOLVED** across five locales. The live UK terms give 180 days from payment for Item Not Received. The significantly-not-as-described window uses the earlier of 30 days from delivery or fulfilment, as applicable, and 180 days from payment. The Hindi uses completion of service for the fulfilment alternative. [PayPal UK Buyer Protection](https://www.paypal.com/uk/legalhub/paypal/buyer-protection) |
+| E1 | **RESOLVED**. Removed unsupported meter-fault frequency. |
+| H1 | **RESOLVED**. Inclusive £3,000 threshold and separate P800 and Simple Assessment timing. The prior note on the conflicting official source remains in the evidence. |
+| H7 | **RESOLVED** across five locales. The Chinese deadline expressly includes payment on 31 January itself and all five refer conflicting bill dates to HMRC. The notice-given trigger stays in place. [Taxes Management Act section 59BA](https://www.legislation.gov.uk/ukpga/1970/9/section/59BA) |
+| H8 | **RESOLVED**. Illustration conditional on the date notice was given. |
+
+**Factual review closed with 14 of 14 findings resolved. PR #98 remains draft.** Before any publication, recheck P19, P20, E10, E13 and E14. H12 remains limited to the notice instructions or tax advice. Court and parking still need the owner's decision on qualified legal review, and goods remains linked to the court Guide. Independent professional review and full fluent human-language review remain open.
