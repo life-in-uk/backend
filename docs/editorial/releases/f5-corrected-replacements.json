@@ -1,0 +1,142 @@
+{
+  "articles": {
+    "chinese-medical-records-vaccinations-england": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/localization-f5/final-health-revision-proposals/chinese-medical-records-vaccinations-england/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "e155ab7553cdb56805434dd88c79242c396ad8ab63b289150d3ee20f895ac9f8",
+      "predecessor": {
+        "contentHashes": {
+          "en": "75910213fb6f65f3a5643ba33c8848156687fb3c359dc6504d557ac89b039df4",
+          "hi": "e5109c2bbdcdbb848bdbba70441da3779d36c2e6102a033200dd99528f887db5",
+          "ur": "323f2c78b431125e64231d7b19a17aeaef609568f1ce62f92148837faa81000b",
+          "zh-CN": "d1b3593933134cd1afdfb4837f3492a05ab1e85d097aa6c093176c70adb87cb5",
+          "zh-TW": "af3b3b3d24970b064e2d859726e77b5a5761365320a125aee69ddf7b1a84e5c6"
+        },
+        "sourceRevisionId": "56a308dc-b7d2-4e5c-98d2-7566a8e76d28"
+      }
+    },
+    "medicines-prescriptions-england": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/localization-f5/health-followup-revision-proposals/medicines-prescriptions-england/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "c06df657bd886834d81ea617ed91af0f486eb59bb10565e3c2180a25312852c7",
+      "predecessor": {
+        "contentHashes": {
+          "en": "dbbe7fccc89dd98219e75abcd0374477915983340a5e1d54926d12de4c4e447f",
+          "hi": "afeb572e2530093a304835f670d260fd2a25b3aedec4da6becab2e466d107898",
+          "ur": "b4ad0a189f54b95ba11ceea126082e634904ec383c8a9d745bf0651bd5c4de3d",
+          "zh-CN": "7ec7cce6c6841222dd7df0e30e325bc014c8d34454e3ad9f3dbcff59b043a378",
+          "zh-TW": "31183776db6549b99c383055215340f956720f10dab50733292ee5a4c5da9877"
+        },
+        "sourceRevisionId": "4c528296-9639-4b5a-91d6-2ccb5b13c658"
+      }
+    },
+    "nhs-dentist-england": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/localization-f5/final-health-revision-proposals/nhs-dentist-england/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "2c457e2801cabf3a2eb20ed50046fed9d17f1a4adbb530af895653392451b07c",
+      "predecessor": {
+        "contentHashes": {
+          "en": "caa6af63276f40c9169012661323e2ca664e54f71e2f8c73b6d7b82f4b6c84a3",
+          "hi": "e86398ed4b1fecfeac9c3ea19d92e9ed32e317c7c80731f8de81105b8643f082",
+          "ur": "01a09830c202c6312ed2ded51f948a405e8b406cd30630e72f67df53c3d4e7c1",
+          "zh-CN": "7764c123d9f42334b15ec1286905c17ee7f71f3c6094efbab5678a1fdf75426e",
+          "zh-TW": "b2aade4cdc023f58716d68ae66e36a6a0f2e13deed7ba07a0ce1049cb14662c3"
+        },
+        "sourceRevisionId": "07c740b2-7385-460e-b301-38cdcfc7b6b6"
+      }
+    },
+    "nhs-ihs-costs-england": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/localization-f5/health-followup-revision-proposals/nhs-ihs-costs-england/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "068963c58aa15a4caece10a5b8e9c443e9a23b7f1382af96c1739c2d2c6cc145",
+      "predecessor": {
+        "contentHashes": {
+          "en": "4ede0e6de42c1039da4ac6b41e816b8e0ce22ba9fcefd96195a224b7fda8fa9e",
+          "hi": "82dcac9e6e790ed2955eb84eb6402d7a3904410cf496fcd75b678f06a4505189",
+          "ur": "f5fe2049e7a2425492b779b24b90a55ec172ec61399f5a185fb013b609119bab",
+          "zh-CN": "cbfc487ec9d7e9e6684aa0c78cbece05ceed69dc567b8119d87cdd9787d96ec0",
+          "zh-TW": "5a03a9b3ffcd1fea2db668c5c5ad104875e50f00fb8e05cae794e149c87a7b80"
+        },
+        "sourceRevisionId": "27dca22d-d145-48a8-b3f4-20d98334e6f7"
+      }
+    },
+    "nhs-interpreter-language-help-england": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/localization-f5/priority-revision-proposals/nhs-interpreter-language-help-england/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "2d2a33b9c9b0c920867d13265a4143a37e0433d9aca5ed0465a84eb0bc849f82",
+      "predecessor": {
+        "contentHashes": {
+          "en": "d68036de3568a335d3138dbf9f8fdc13b706ef7b495708dfcc015a59710cc39f",
+          "hi": "1ab699b9132ad1bcf072ddd7cb2b98a1d40131c8d688093f20842c3d5338bd1e",
+          "ur": "4094b82fd1dbf5dd89d5d387edf1de8d47c9ad969fbe734181a24a0f909eb5fc",
+          "zh-CN": "eacc5b02980d652b91a69ea8e6410c66f24e3a71d59032830dcfd30433f8e841",
+          "zh-TW": "09bb8e8449146d99aa811576560e98e52bf4d686675948444b8c78b3c5051e86"
+        },
+        "sourceRevisionId": "82182257-2a46-4b47-a68a-c92283e9c272"
+      }
+    },
+    "open-uk-bank-account-new-arrival": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/localization-f5/priority-revision-proposals/open-uk-bank-account-new-arrival/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "b0f7bd6e8ec74694350ba51f7979296f86268b0c01ecc909c28415795e026331",
+      "predecessor": {
+        "contentHashes": {
+          "en": "ff37ceb5e56f402d081d2eab9b0776728668927bc71ce58fb5defe29232dfd56",
+          "hi": "05372e96c0330bb11311e3b4025f668f1373b07480bc116906dff4bd14e35910",
+          "ur": "8183ae00b5440937b62557d6a62d6f3e3f8a66a760043cbaa7262e705ad436ac",
+          "zh-CN": "0edf92837b18244c45ee6f307feec672764d0f4a70ca5d91350e80fd7e7ea81f",
+          "zh-TW": "f80f8b1672e65f4ba8bcd6b8e02ea0c10d4cb9bf9a5d2279b104b80eb443cff8"
+        },
+        "sourceRevisionId": "cb7d84d7-d4e3-410a-a66f-d28e21201c8d"
+      }
+    },
+    "registering-with-a-gp-england": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/localization-f5/final-health-revision-proposals/registering-with-a-gp-england/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "8baeb3f3e497f5528fc63d10bc456c0f9a2cdf30d04877442338b2113372da75",
+      "predecessor": {
+        "contentHashes": {
+          "en": "4058b04c9b5dc68f959f786ff39cf8d1cdbb2f8e28e7bb66d92c3e9a68fff079",
+          "hi": "6e24bb291e468ff2d71f4214699cd9d655118399d11ff74e81d29fa2fe8566e7",
+          "ur": "606ec0b14405faaf274f982f06dd1d51c54c4e61ccaa09e6c1175c477f538d22",
+          "zh-CN": "c0c80a05f62daa725eabb9f573cc17b13e5e400e813d8765ffd51a42fff247ac",
+          "zh-TW": "53f5038cc138116af50d76fc928de94a9ce924b2574ed4416eceabf06161f511"
+        },
+        "sourceRevisionId": "9ca7a5bc-90f3-424c-a79d-d99eb4949a90"
+      }
+    },
+    "visiting-parents-healthcare-england": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/localization-f5/health-followup-revision-proposals/visiting-parents-healthcare-england/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "851078759085e098c9fc79f0fc1d039f42b735f509f5840a5b18aefd4e7f15b0",
+      "predecessor": {
+        "contentHashes": {
+          "en": "4b77fb4e4211b9063163edf11567cc36340ab924448ada7a9c2cc7f569d5136c",
+          "hi": "9f6823366a70ec0ec5742e609a6801184a49025ae0da0c30d0c8ec68653319cb",
+          "ur": "3ac061e7f939b6d95ec3f251613fa4d92c5d3dda077bd9c83c79a99acd34d8b6",
+          "zh-CN": "22e84abfabb662db17450e0c1176e513b9418bfc9679e0d5121f2e9c21cd0377",
+          "zh-TW": "e1db01037f194926a935b1d4f9ebb75157b06d8ae41cc9e97514667fd8f99d69"
+        },
+        "sourceRevisionId": "5e789f75-86ee-4d96-8ffc-8ebd45a4bbc4"
+      }
+    },
+    "where-to-go-when-ill-england": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/localization-f5/final-health-revision-proposals/where-to-go-when-ill-england/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "e0b0d1a82b26eaba51ba7765d952e3eab42d039b212ca7bdd28f1a2ca733464f",
+      "predecessor": {
+        "contentHashes": {
+          "en": "ba172977eb705297d7b1bf4d5273cf15829aa57f0978f83c649e5152f6eb616d",
+          "hi": "ef5562286d56cd44cd53d08509d02916864bf9b140770e5c8c1167bda2dbe260",
+          "ur": "feb7fb608b42e1d327c9462131f48a98d1774c6b8020b3f2bb7eef7e3f3ae4ee",
+          "zh-CN": "edf4d16dbc535fd3e2cb1677079ca479e302f65679bd81739e81fa8b029ee536",
+          "zh-TW": "a0fa618d31020b1792fbe4f1b8bf8fad960e8769542c415bed90dd6804d1830b"
+        },
+        "sourceRevisionId": "69ce194c-4fb7-4272-8969-ac565d5efd17"
+      }
+    }
+  },
+  "schema": "guide-release-v2",
+  "validFrom": "2026-11-30T06:52:18Z",
+  "verifiedOn": "2026-12-01"
+}

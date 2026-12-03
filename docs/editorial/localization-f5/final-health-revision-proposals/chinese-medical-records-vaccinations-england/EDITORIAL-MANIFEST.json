@@ -4,7 +4,7 @@
   "status": "DRAFT",
   "sourceLocale": "zh-CN",
   "scope": "Existing Guide replacement proposal only",
-  "reviewedOn": "2026-11-27",
+  "reviewedOn": "2026-12-01",
   "canonicalization": "guide-content-v1",
   "previousPublicSnapshot": {
     "zh-CN": {
@@ -32,32 +32,32 @@
     {
       "locale": "zh-CN",
       "path": "zh-CN.json",
-      "sha256": "cf56847b3d807eaa3e495d3bfd79b41b703b21fb64f7955816c1df500c80fb03",
-      "contentSha256": "8b18000aeba20b2e54b35c5efe9eba537f6700cd76b513366742687ec5b42411"
+      "sha256": "dd69ac1d50e30dfec9eca227cde605500e711d2d0a5e4b3333b904002783898e",
+      "contentSha256": "1c3ccfbdb95e070ef9221e69ab43b6e035480d738c7ba43ef1c85eb02e290337"
     },
     {
       "locale": "zh-TW",
       "path": "zh-TW.json",
-      "sha256": "4d1f9737f8abd0f88e77e6645570df192d3ef1febdb2c820e0d38d50a49dabe6",
-      "contentSha256": "b94817cf34aef4ea0f128f06cd020938723abbe42473863a7e4be0d829374a3f"
+      "sha256": "d29089b32c190bfda1c4fbc1c572a6249bcfc95185d0b599f2bca941ca2f43e9",
+      "contentSha256": "22d2f494d4ecd8ca2bfc0cf9103f84d421da567ede2dbbb524c36ffdfa472663"
     },
     {
       "locale": "en",
       "path": "en.json",
-      "sha256": "d4ed2c5bd67efe4f5cab28194a04755352177e76541ed18adb7943cbc3b6f71a",
-      "contentSha256": "41d2b896e4a17f5138d98fe2c811343616ce3a50205c3afdaba266f48e21dd89"
+      "sha256": "307cba42895fe38fe01211f0a068c883037494f708e28854d6f293daffe6c1f0",
+      "contentSha256": "60ef64351e0058b178b8681af1e5167aa7f8173e82af05575c48599cb55e528a"
     },
     {
       "locale": "ur",
       "path": "ur.json",
-      "sha256": "20c0d3fb8235cfe9aefce42b75ddebd683d6b6232f4d344fed2deda3bafe571e",
-      "contentSha256": "a273fdbda555c2ecba04202d6894f2f10bb80aa676cd3407d2c60002f2bd82f6"
+      "sha256": "65e3d5a3ba1d116749c5a34506631d4e13587abacda2b227d24c7485e795f3b3",
+      "contentSha256": "4002e5531699bebbf0f45e9b2a7e3e7c14e3cf6b3cf0842a9105866190686846"
     },
     {
       "locale": "hi",
       "path": "hi.json",
-      "sha256": "02f98b08224166734bc9378274d978a13b787a876905372d4745cd5b7742f440",
-      "contentSha256": "17de2627d69cca71d88ccf52170f88676ec20e6fe129b5358a00a7a6a8ef5f48"
+      "sha256": "7acb22bb959911a86853efe7fe918e13e4fa5e7954423a3eda1de21b175be4ba",
+      "contentSha256": "8388c1c80c5c5407396b9b73ca9e4ea0d60b2d4485c9e39a35ad16e4ceba2774"
     }
   ]
 }
