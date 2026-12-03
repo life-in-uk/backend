@@ -18,7 +18,7 @@
     "medicines-prescriptions-england": {
       "adoptDigest": null,
       "manifestPath": "docs/editorial/localization-f5/health-followup-revision-proposals/medicines-prescriptions-england/EDITORIAL-MANIFEST.json",
-      "manifestSha256": "c06df657bd886834d81ea617ed91af0f486eb59bb10565e3c2180a25312852c7",
+      "manifestSha256": "a58d44fc3b7d90dd4c60129dfe27059d7f50c5b568b7b4271732cd2998f97c81",
       "predecessor": {
         "contentHashes": {
           "en": "dbbe7fccc89dd98219e75abcd0374477915983340a5e1d54926d12de4c4e447f",
@@ -33,7 +33,7 @@
     "nhs-dentist-england": {
       "adoptDigest": null,
       "manifestPath": "docs/editorial/localization-f5/final-health-revision-proposals/nhs-dentist-england/EDITORIAL-MANIFEST.json",
-      "manifestSha256": "2c457e2801cabf3a2eb20ed50046fed9d17f1a4adbb530af895653392451b07c",
+      "manifestSha256": "bf4798666c15c8490bc2119428dd2a4a7daebd494076e9ce104c64ebe509d8b5",
       "predecessor": {
         "contentHashes": {
           "en": "caa6af63276f40c9169012661323e2ca664e54f71e2f8c73b6d7b82f4b6c84a3",
@@ -48,7 +48,7 @@
     "nhs-ihs-costs-england": {
       "adoptDigest": null,
       "manifestPath": "docs/editorial/localization-f5/health-followup-revision-proposals/nhs-ihs-costs-england/EDITORIAL-MANIFEST.json",
-      "manifestSha256": "068963c58aa15a4caece10a5b8e9c443e9a23b7f1382af96c1739c2d2c6cc145",
+      "manifestSha256": "3e6856e98daf1a932108eb3338b867520fb0ef98e1b5322f56643c450da439f9",
       "predecessor": {
         "contentHashes": {
           "en": "4ede0e6de42c1039da4ac6b41e816b8e0ce22ba9fcefd96195a224b7fda8fa9e",
@@ -63,7 +63,7 @@
     "nhs-interpreter-language-help-england": {
       "adoptDigest": null,
       "manifestPath": "docs/editorial/localization-f5/priority-revision-proposals/nhs-interpreter-language-help-england/EDITORIAL-MANIFEST.json",
-      "manifestSha256": "2d2a33b9c9b0c920867d13265a4143a37e0433d9aca5ed0465a84eb0bc849f82",
+      "manifestSha256": "d2012761dfb7362715f00e6aa65d4eda51308804ec15588b4f46a4e7c0e8cc6b",
       "predecessor": {
         "contentHashes": {
           "en": "d68036de3568a335d3138dbf9f8fdc13b706ef7b495708dfcc015a59710cc39f",
@@ -78,7 +78,7 @@
     "open-uk-bank-account-new-arrival": {
       "adoptDigest": null,
       "manifestPath": "docs/editorial/localization-f5/priority-revision-proposals/open-uk-bank-account-new-arrival/EDITORIAL-MANIFEST.json",
-      "manifestSha256": "b0f7bd6e8ec74694350ba51f7979296f86268b0c01ecc909c28415795e026331",
+      "manifestSha256": "33d6fcb7145077fd89302fb300da3e6f5c54ded8187e735ed46459fd5ca91aca",
       "predecessor": {
         "contentHashes": {
           "en": "ff37ceb5e56f402d081d2eab9b0776728668927bc71ce58fb5defe29232dfd56",
@@ -93,7 +93,7 @@
     "registering-with-a-gp-england": {
       "adoptDigest": null,
       "manifestPath": "docs/editorial/localization-f5/final-health-revision-proposals/registering-with-a-gp-england/EDITORIAL-MANIFEST.json",
-      "manifestSha256": "8baeb3f3e497f5528fc63d10bc456c0f9a2cdf30d04877442338b2113372da75",
+      "manifestSha256": "bfe18c39b3f187b6721bbed9514b66d0b7c47ac0e6ddf537ade4343f7ae10935",
       "predecessor": {
         "contentHashes": {
           "en": "4058b04c9b5dc68f959f786ff39cf8d1cdbb2f8e28e7bb66d92c3e9a68fff079",
@@ -108,7 +108,7 @@
     "visiting-parents-healthcare-england": {
       "adoptDigest": null,
       "manifestPath": "docs/editorial/localization-f5/health-followup-revision-proposals/visiting-parents-healthcare-england/EDITORIAL-MANIFEST.json",
-      "manifestSha256": "851078759085e098c9fc79f0fc1d039f42b735f509f5840a5b18aefd4e7f15b0",
+      "manifestSha256": "ffe4c98457055281065e7b11929607cbb47efd0c193aa981793ed9ebbf886fc1",
       "predecessor": {
         "contentHashes": {
           "en": "4b77fb4e4211b9063163edf11567cc36340ab924448ada7a9c2cc7f569d5136c",
@@ -123,7 +123,7 @@
     "where-to-go-when-ill-england": {
       "adoptDigest": null,
       "manifestPath": "docs/editorial/localization-f5/final-health-revision-proposals/where-to-go-when-ill-england/EDITORIAL-MANIFEST.json",
-      "manifestSha256": "e0b0d1a82b26eaba51ba7765d952e3eab42d039b212ca7bdd28f1a2ca733464f",
+      "manifestSha256": "64acae48a88446a07d4457f440793b0bb92f6fa353af8e31d7837358d570e6c9",
       "predecessor": {
         "contentHashes": {
           "en": "ba172977eb705297d7b1bf4d5273cf15829aa57f0978f83c649e5152f6eb616d",
@@ -138,5 +138,5 @@
   },
   "schema": "guide-release-v2",
   "validFrom": "2026-11-30T06:52:18Z",
-  "verifiedOn": "2026-12-01"
+  "verifiedOn": "2026-12-03"
 }
