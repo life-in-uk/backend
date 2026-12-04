@@ -93,7 +93,7 @@
     "registering-with-a-gp-england": {
       "adoptDigest": null,
       "manifestPath": "docs/editorial/localization-f5/final-health-revision-proposals/registering-with-a-gp-england/EDITORIAL-MANIFEST.json",
-      "manifestSha256": "bfe18c39b3f187b6721bbed9514b66d0b7c47ac0e6ddf537ade4343f7ae10935",
+      "manifestSha256": "f5f2c0d617b5e8596bdad70700278515757c2cf31b91f454beeeb107b476afa6",
       "predecessor": {
         "contentHashes": {
           "en": "4058b04c9b5dc68f959f786ff39cf8d1cdbb2f8e28e7bb66d92c3e9a68fff079",
@@ -108,7 +108,7 @@
     "visiting-parents-healthcare-england": {
       "adoptDigest": null,
       "manifestPath": "docs/editorial/localization-f5/health-followup-revision-proposals/visiting-parents-healthcare-england/EDITORIAL-MANIFEST.json",
-      "manifestSha256": "ffe4c98457055281065e7b11929607cbb47efd0c193aa981793ed9ebbf886fc1",
+      "manifestSha256": "b51412e5edfd059a0a4017c452ae959a66984ca4715714424b23f1c5a7952d55",
       "predecessor": {
         "contentHashes": {
           "en": "4b77fb4e4211b9063163edf11567cc36340ab924448ada7a9c2cc7f569d5136c",
@@ -138,5 +138,5 @@
   },
   "schema": "guide-release-v2",
   "validFrom": "2026-11-30T06:52:18Z",
-  "verifiedOn": "2026-12-03"
+  "verifiedOn": "2026-12-04"
 }

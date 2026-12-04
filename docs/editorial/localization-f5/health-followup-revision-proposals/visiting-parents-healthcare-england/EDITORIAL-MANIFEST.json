@@ -4,7 +4,7 @@
   "status": "DRAFT",
   "sourceLocale": "zh-CN",
   "scope": "Existing Guide replacement proposal only",
-  "reviewedOn": "2026-12-03",
+  "reviewedOn": "2026-12-04",
   "canonicalization": "guide-content-v1",
   "previousPublicSnapshot": {
     "zh-CN": {
@@ -32,32 +32,32 @@
     {
       "locale": "zh-CN",
       "path": "zh-CN.json",
-      "sha256": "26dee6554dce78b3671361716b10fe190274068e6fcee64550fcc74f4e032983",
-      "contentSha256": "b198ae4a3fa0db559a8096ed8d7fc3014372fad25f316ef475feeee9529a5fd3"
+      "sha256": "ec42acec9c719ed7624ff047e140be00282f42f7381fa20d363dffa8c219b53a",
+      "contentSha256": "f7806b58555df9ebcd558c39f6f804ab43f2d62d20f5a1d68c16620027622bb1"
     },
     {
       "locale": "zh-TW",
       "path": "zh-TW.json",
-      "sha256": "4894f94a115df8a2dd47793aabdcaf455e99380f29e53dc4510d614f8be2b234",
-      "contentSha256": "7256d1ed2c02ddece8176fd053100d463ebe4a23e2dd9c9811b842be68f6dfa9"
+      "sha256": "3b958821ce6392bc84317a35332835e682e6359113b01848f9d337c5e57231b6",
+      "contentSha256": "b416d350a35875a984c8b1a73f493a2f02545092e948a71751c233e235153066"
     },
     {
       "locale": "en",
       "path": "en.json",
-      "sha256": "30661487f558a405f03f8e95312e088b2d5b8f7ccb6a5af58d38630150796e28",
-      "contentSha256": "cd997d498a4b2f60af649c961ad7b3101f81867849aa339c1b579ce5dd98a88f"
+      "sha256": "0033e9678c9f3c3c17b61c9382e288d337ddfb2bdcc5c32358af55349fba2fec",
+      "contentSha256": "dfbb6eae77fec27732a5cab2a9ef650ebf467bd29eeec5ddbf63e15b70ce3656"
     },
     {
       "locale": "ur",
       "path": "ur.json",
-      "sha256": "65a04352acbc713a560b8075928c4af4cefafbce09fbcc51cb6bba5a539c5a3d",
-      "contentSha256": "b3832006585f8300d901a6014cd36b281cfad6ce6d93770043d2ba032fd73b4f"
+      "sha256": "748d352dc704aef30a10bb811bd6d880c353b846272b9b91f8860def48f37ac9",
+      "contentSha256": "d01d008b4e6b8a5845cbc60728329c8e6c8a546638f5f8dc205c8171e65c3c0c"
     },
     {
       "locale": "hi",
       "path": "hi.json",
-      "sha256": "c4933f399f11801adf6c1a90e5daf210c9e81f8d65ac705eed19b74fce1628cd",
-      "contentSha256": "b4250a54ce8156efc9ffa9f65bace5ff75cad0c3d908187e90ebdb05b7b06cbf"
+      "sha256": "a6840984825a5a763c7d4e8668c9778659446321b9f6903365e4faf1c46f2458",
+      "contentSha256": "6cf3bcddd1f7d3403888c9d3f660b9dcaba5b69e401a7d0e3091e5bcd0c7b06b"
     }
   ]
 }
