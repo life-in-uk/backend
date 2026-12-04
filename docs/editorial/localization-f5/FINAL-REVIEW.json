@@ -1,0 +1,787 @@
+{
+  "reviewDate": "2026-12-04",
+  "releaseScope": {
+    "guides": 9,
+    "locales": [
+      "zh-CN",
+      "zh-TW",
+      "en",
+      "ur",
+      "hi"
+    ],
+    "variants": 45,
+    "predecessorPins": 50
+  },
+  "previousCandidate": {
+    "commit": "8b3aba4a39c2e466ce2d2738b33ebc0d9c8125ee",
+    "manifestSha256": "128acd215cbc6186a481c7efbb25191a8a8026fa44ad531aaa8021120de921d8"
+  },
+  "manifestSha256": "ef0c1be3f64c7aaf3a75743c0783ec15e92a8f1b1a59d7da3f5341aa6aa15cef",
+  "archiveSha256": "9d7e0a468f1ee3575bb45aa66df6772402f86dd00a12cddab3d171f4a245b240",
+  "reviewType": "Owner disposition plus AI-assisted targeted factual and linguistic comparison",
+  "reviewLimitations": {
+    "independentFluentHumanSignOff": "Not claimed or performed in this pass, in any of the five locales",
+    "independentProfessionalSignOff": "Not claimed or performed in this pass",
+    "carryForward": "Prior accepted evidence retained for unchanged passages. Review limitations remain documented and are not blanket publication blockers."
+  },
+  "factFindings": [
+    {
+      "findingId": "medicines-prescriptions-england/controlled-drugs-import-rules",
+      "status": "factual-review-closed",
+      "basis": "Owner accepted incremental reassessment of PR #102 before the final Finding 5 amendment"
+    },
+    {
+      "findingId": "medicines-prescriptions-england/running-out-of-regular-medicine",
+      "status": "factual-review-closed",
+      "basis": "Owner accepted incremental reassessment of PR #102 before the final Finding 5 amendment"
+    },
+    {
+      "findingId": "nhs-ihs-costs-england/ihs-cover-ends-and-in-time-extension",
+      "status": "factual-review-closed",
+      "basis": "Owner accepted incremental reassessment of PR #102 before the final Finding 5 amendment"
+    },
+    {
+      "findingId": "nhs-ihs-costs-england/nhs-debt-reporting-and-refusal",
+      "status": "factual-review-closed",
+      "basis": "Owner accepted incremental reassessment of PR #102 before the final Finding 5 amendment"
+    },
+    {
+      "findingId": "nhs-interpreter-language-help-england/family-and-friends-as-interpreters",
+      "status": "factual-review-closed",
+      "basis": "Owner accepted incremental reassessment of PR #102 before the final Finding 5 amendment"
+    },
+    {
+      "findingId": "nhs-interpreter-language-help-england/under-16-interpreters",
+      "status": "factual-review-closed",
+      "basis": "Owner accepted incremental reassessment of PR #102 before the final Finding 5 amendment"
+    },
+    {
+      "findingId": "open-uk-bank-account-new-arrival/fscs-120k-limit",
+      "status": "factual-review-closed",
+      "basis": "Owner accepted incremental reassessment of PR #102 before the final Finding 5 amendment"
+    },
+    {
+      "findingId": "open-uk-bank-account-new-arrival/lloyds-non-uk-passport-app-only",
+      "status": "factual-review-closed",
+      "basis": "Owner accepted incremental reassessment of PR #102 before the final Finding 5 amendment"
+    },
+    {
+      "findingId": "open-uk-bank-account-new-arrival/safeguarding-fca",
+      "status": "factual-review-closed",
+      "basis": "Owner accepted incremental reassessment of PR #102 before the final Finding 5 amendment"
+    },
+    {
+      "findingId": "registering-with-a-gp-england/unregistered-immediately-necessary-care",
+      "status": "factual-review-closed",
+      "basis": "Owner-authorized targeted amendment verified against NHS England PGM §4.5 and existing GMS regulation 17 evidence"
+    },
+    {
+      "findingId": "visiting-parents-healthcare-england/controlled-drugs-for-visitors",
+      "status": "factual-review-closed",
+      "basis": "Owner accepted incremental reassessment of PR #102 before the final Finding 5 amendment"
+    },
+    {
+      "findingId": "visiting-parents-healthcare-england/nhs-debt-discretionary-refusal",
+      "status": "factual-review-closed",
+      "basis": "Owner accepted incremental reassessment of PR #102 before the final Finding 5 amendment"
+    },
+    {
+      "findingId": "visiting-parents-healthcare-england/nhs-debt-reporting",
+      "status": "factual-review-closed",
+      "basis": "Owner accepted incremental reassessment of PR #102 before the final Finding 5 amendment"
+    },
+    {
+      "findingId": "visiting-parents-healthcare-england/urgent-care-never-withheld",
+      "status": "factual-review-closed",
+      "basis": "Owner accepted incremental reassessment of PR #102 before the final Finding 5 amendment"
+    },
+    {
+      "findingId": "where-to-go-when-ill-england/ae-charges-and-immediately-necessary-care",
+      "status": "factual-review-closed",
+      "basis": "Owner accepted incremental reassessment of PR #102 before the final Finding 5 amendment"
+    },
+    {
+      "findingId": "where-to-go-when-ill-england/call-999-or-use-111-if-unsure",
+      "status": "factual-review-closed",
+      "basis": "Owner accepted incremental reassessment of PR #102 before the final Finding 5 amendment"
+    },
+    {
+      "findingId": "open-uk-bank-account-new-arrival/natwest-passport-with-visa-or-share-code",
+      "status": "factual-review-closed",
+      "basis": "Owner accepted the existing scoped provider example as non-blocking; text unchanged"
+    }
+  ],
+  "targetedPrimarySources": [
+    "https://www.england.nhs.uk/wp-content/uploads/2017/11/prn02549-primary-medical-services-policy-and-guidance-manual-full-v7.0-2026.pdf#page=65",
+    "https://www.legislation.gov.uk/uksi/2015/1862/regulation/17"
+  ],
+  "urgentDentalGuard": {
+    "slug": "urgent-dental-care-england",
+    "writeScope": false,
+    "publicationId": "15164ba0-3e4d-4d08-8f8f-bb29e4ebfef0",
+    "pointers": [
+      {
+        "locale": "en",
+        "sourceRevisionId": "093bc327-adad-49ae-ab89-4b930ad5af08",
+        "localeRevisionId": "10aaefb6-4ac9-43a8-9220-1fe7aa9accf9",
+        "contentSha256": "36e62d0073fddb8d08ac2bd91a17776090042711a34811661baef15f731e0d68"
+      },
+      {
+        "locale": "hi",
+        "sourceRevisionId": "093bc327-adad-49ae-ab89-4b930ad5af08",
+        "localeRevisionId": "62c4c5b8-b019-4f63-86fb-2be369966029",
+        "contentSha256": "5adb61b806740dc0a70658e5d7508157fa22792887819e23eacbc48db37f7abd"
+      },
+      {
+        "locale": "ur",
+        "sourceRevisionId": "093bc327-adad-49ae-ab89-4b930ad5af08",
+        "localeRevisionId": "817097a1-49f0-4f64-bbef-cffca478344d",
+        "contentSha256": "c8d7ec847154517c6add198725f41c6dc04603bc5bc31829800de23795fc0eab"
+      },
+      {
+        "locale": "zh-CN",
+        "sourceRevisionId": "093bc327-adad-49ae-ab89-4b930ad5af08",
+        "localeRevisionId": "0f60fc1f-6292-40f8-8127-bcab418635f6",
+        "contentSha256": "0f91063b43b3d7c9c0b4c6484e3037bf18fc470d7dc3e91cd24ee5f06e9d67fc"
+      },
+      {
+        "locale": "zh-TW",
+        "sourceRevisionId": "093bc327-adad-49ae-ab89-4b930ad5af08",
+        "localeRevisionId": "4a738374-ad94-4e89-b2d4-f42694802fff",
+        "contentSha256": "8c76d588db0d5179fabcfa3484b779cf01d64bf68c20c9384d2e6474fe832b5a"
+      }
+    ]
+  },
+  "variants": [
+    {
+      "slug": "chinese-medical-records-vaccinations-england",
+      "locale": "en",
+      "contentSha256": "60ef64351e0058b178b8681af1e5167aa7f8173e82af05575c48599cb55e528a",
+      "fileSha256": "307cba42895fe38fe01211f0a068c883037494f708e28854d6f293daffe6c1f0",
+      "priorCandidateContentSha256": "60ef64351e0058b178b8681af1e5167aa7f8173e82af05575c48599cb55e528a",
+      "predecessor": {
+        "publicationId": "affe3afa-4494-44c6-b690-726f35efeff1",
+        "sourceRevisionId": "56a308dc-b7d2-4e5c-98d2-7566a8e76d28",
+        "localeRevisionId": "c284ca75-87a7-49d0-8db7-670f5474dc84",
+        "contentSha256": "75910213fb6f65f3a5643ba33c8848156687fb3c359dc6504d557ac89b039df4"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "chinese-medical-records-vaccinations-england",
+      "locale": "hi",
+      "contentSha256": "8388c1c80c5c5407396b9b73ca9e4ea0d60b2d4485c9e39a35ad16e4ceba2774",
+      "fileSha256": "7acb22bb959911a86853efe7fe918e13e4fa5e7954423a3eda1de21b175be4ba",
+      "priorCandidateContentSha256": "8388c1c80c5c5407396b9b73ca9e4ea0d60b2d4485c9e39a35ad16e4ceba2774",
+      "predecessor": {
+        "publicationId": "affe3afa-4494-44c6-b690-726f35efeff1",
+        "sourceRevisionId": "56a308dc-b7d2-4e5c-98d2-7566a8e76d28",
+        "localeRevisionId": "b08bbe98-53fd-42eb-abf5-ab6bdc23cf23",
+        "contentSha256": "e5109c2bbdcdbb848bdbba70441da3779d36c2e6102a033200dd99528f887db5"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "chinese-medical-records-vaccinations-england",
+      "locale": "ur",
+      "contentSha256": "4002e5531699bebbf0f45e9b2a7e3e7c14e3cf6b3cf0842a9105866190686846",
+      "fileSha256": "65e3d5a3ba1d116749c5a34506631d4e13587abacda2b227d24c7485e795f3b3",
+      "priorCandidateContentSha256": "4002e5531699bebbf0f45e9b2a7e3e7c14e3cf6b3cf0842a9105866190686846",
+      "predecessor": {
+        "publicationId": "affe3afa-4494-44c6-b690-726f35efeff1",
+        "sourceRevisionId": "56a308dc-b7d2-4e5c-98d2-7566a8e76d28",
+        "localeRevisionId": "bb35900d-78eb-404a-ba6f-89ee40a192d4",
+        "contentSha256": "323f2c78b431125e64231d7b19a17aeaef609568f1ce62f92148837faa81000b"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "chinese-medical-records-vaccinations-england",
+      "locale": "zh-CN",
+      "contentSha256": "1c3ccfbdb95e070ef9221e69ab43b6e035480d738c7ba43ef1c85eb02e290337",
+      "fileSha256": "dd69ac1d50e30dfec9eca227cde605500e711d2d0a5e4b3333b904002783898e",
+      "priorCandidateContentSha256": "1c3ccfbdb95e070ef9221e69ab43b6e035480d738c7ba43ef1c85eb02e290337",
+      "predecessor": {
+        "publicationId": "affe3afa-4494-44c6-b690-726f35efeff1",
+        "sourceRevisionId": "56a308dc-b7d2-4e5c-98d2-7566a8e76d28",
+        "localeRevisionId": "9d4dc0d0-acb1-4ae4-ac4f-8e08bf08d8a3",
+        "contentSha256": "d1b3593933134cd1afdfb4837f3492a05ab1e85d097aa6c093176c70adb87cb5"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "chinese-medical-records-vaccinations-england",
+      "locale": "zh-TW",
+      "contentSha256": "22d2f494d4ecd8ca2bfc0cf9103f84d421da567ede2dbbb524c36ffdfa472663",
+      "fileSha256": "d29089b32c190bfda1c4fbc1c572a6249bcfc95185d0b599f2bca941ca2f43e9",
+      "priorCandidateContentSha256": "22d2f494d4ecd8ca2bfc0cf9103f84d421da567ede2dbbb524c36ffdfa472663",
+      "predecessor": {
+        "publicationId": "affe3afa-4494-44c6-b690-726f35efeff1",
+        "sourceRevisionId": "56a308dc-b7d2-4e5c-98d2-7566a8e76d28",
+        "localeRevisionId": "404342f7-7a59-45c2-9e35-20738cb3fefd",
+        "contentSha256": "af3b3b3d24970b064e2d859726e77b5a5761365320a125aee69ddf7b1a84e5c6"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "medicines-prescriptions-england",
+      "locale": "en",
+      "contentSha256": "240f6ef61e33c2c0f2a98ddc045699e95febf7f4bee04cd11a25240218dd87e9",
+      "fileSha256": "30dc41f13a4d3302d1b39c17b915b9d1eaaa098be12069c7df12e15690626939",
+      "priorCandidateContentSha256": "240f6ef61e33c2c0f2a98ddc045699e95febf7f4bee04cd11a25240218dd87e9",
+      "predecessor": {
+        "publicationId": "a5f93d1f-780d-4be9-8263-bf51f03ac494",
+        "sourceRevisionId": "4c528296-9639-4b5a-91d6-2ccb5b13c658",
+        "localeRevisionId": "2187fde2-6fe5-4649-b78a-98ce5fe2cc63",
+        "contentSha256": "dbbe7fccc89dd98219e75abcd0374477915983340a5e1d54926d12de4c4e447f"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "medicines-prescriptions-england",
+      "locale": "hi",
+      "contentSha256": "d758ebfdb852b5dbd646284159fcb6b287c6dd1efac15689efe98ee70d90e177",
+      "fileSha256": "bcb6e1d40cfabd7cc71bb3ed38b65bf43ae44f1b4c20600794a37693c440b684",
+      "priorCandidateContentSha256": "d758ebfdb852b5dbd646284159fcb6b287c6dd1efac15689efe98ee70d90e177",
+      "predecessor": {
+        "publicationId": "a5f93d1f-780d-4be9-8263-bf51f03ac494",
+        "sourceRevisionId": "4c528296-9639-4b5a-91d6-2ccb5b13c658",
+        "localeRevisionId": "572a3e2b-811d-4c3a-8d13-80609d07556f",
+        "contentSha256": "afeb572e2530093a304835f670d260fd2a25b3aedec4da6becab2e466d107898"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "medicines-prescriptions-england",
+      "locale": "ur",
+      "contentSha256": "7458fdc2753ff398c6f771ccae0b73bcec855e05e95af947f53ae5d7387d66b7",
+      "fileSha256": "ced060a86b334ba009629cdf7ca8abea27e7278af2633f9cef3425d184b54829",
+      "priorCandidateContentSha256": "7458fdc2753ff398c6f771ccae0b73bcec855e05e95af947f53ae5d7387d66b7",
+      "predecessor": {
+        "publicationId": "a5f93d1f-780d-4be9-8263-bf51f03ac494",
+        "sourceRevisionId": "4c528296-9639-4b5a-91d6-2ccb5b13c658",
+        "localeRevisionId": "cc3f910a-3aa7-4598-90f5-d6cea9ffded5",
+        "contentSha256": "b4ad0a189f54b95ba11ceea126082e634904ec383c8a9d745bf0651bd5c4de3d"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "medicines-prescriptions-england",
+      "locale": "zh-CN",
+      "contentSha256": "00ea0397e8793fa71aae9ebe2d389404612cb15aa480fbafcfa20c42567e5730",
+      "fileSha256": "14df51a6b14a0136af95e97d6326fa6a2096915ef743fb5bf587b50f51dd95db",
+      "priorCandidateContentSha256": "00ea0397e8793fa71aae9ebe2d389404612cb15aa480fbafcfa20c42567e5730",
+      "predecessor": {
+        "publicationId": "a5f93d1f-780d-4be9-8263-bf51f03ac494",
+        "sourceRevisionId": "4c528296-9639-4b5a-91d6-2ccb5b13c658",
+        "localeRevisionId": "b0dc75d3-137e-40cc-9c12-b33484261cfa",
+        "contentSha256": "7ec7cce6c6841222dd7df0e30e325bc014c8d34454e3ad9f3dbcff59b043a378"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "medicines-prescriptions-england",
+      "locale": "zh-TW",
+      "contentSha256": "010bdfd0dad60de991afd706a692f5564a47761b1c4bc4229dcd6864bc6b74db",
+      "fileSha256": "6e8f23220a30eb725f39a8f92ed64e9b399c1f547403b6f933de90e90a01c0d9",
+      "priorCandidateContentSha256": "010bdfd0dad60de991afd706a692f5564a47761b1c4bc4229dcd6864bc6b74db",
+      "predecessor": {
+        "publicationId": "a5f93d1f-780d-4be9-8263-bf51f03ac494",
+        "sourceRevisionId": "4c528296-9639-4b5a-91d6-2ccb5b13c658",
+        "localeRevisionId": "eaa676fd-849d-407e-a840-84665146e8b8",
+        "contentSha256": "31183776db6549b99c383055215340f956720f10dab50733292ee5a4c5da9877"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "nhs-dentist-england",
+      "locale": "en",
+      "contentSha256": "59e7931a996ea7401c6141a29a82de79c9e069b73a920b0d9f9db999a14502af",
+      "fileSha256": "21ab575f81263eb8867eafaed48f0f54e321d016f691e1c4b9a5a44cfb9b832d",
+      "priorCandidateContentSha256": "59e7931a996ea7401c6141a29a82de79c9e069b73a920b0d9f9db999a14502af",
+      "predecessor": {
+        "publicationId": "25716b3c-4d6e-4361-b4eb-fb37e0ceba83",
+        "sourceRevisionId": "07c740b2-7385-460e-b301-38cdcfc7b6b6",
+        "localeRevisionId": "678e3e58-a238-4c24-967a-fb8cacf792a7",
+        "contentSha256": "caa6af63276f40c9169012661323e2ca664e54f71e2f8c73b6d7b82f4b6c84a3"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "nhs-dentist-england",
+      "locale": "hi",
+      "contentSha256": "cb784d1d3bbd2c45afa6217730009264e60d799d63441b24ffd43b3b4cccc230",
+      "fileSha256": "281c6992e5b7f42f59fb65b75987a5f3e7b41e465ae0e947e5cf3dc84458a521",
+      "priorCandidateContentSha256": "cb784d1d3bbd2c45afa6217730009264e60d799d63441b24ffd43b3b4cccc230",
+      "predecessor": {
+        "publicationId": "25716b3c-4d6e-4361-b4eb-fb37e0ceba83",
+        "sourceRevisionId": "07c740b2-7385-460e-b301-38cdcfc7b6b6",
+        "localeRevisionId": "249512fe-3fc2-4198-8cc0-3f40ee89ac77",
+        "contentSha256": "e86398ed4b1fecfeac9c3ea19d92e9ed32e317c7c80731f8de81105b8643f082"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "nhs-dentist-england",
+      "locale": "ur",
+      "contentSha256": "998c26ee67ac6daef4788a79433dbebb2c59c010c056ada9f1cf3a4ad3a4e91b",
+      "fileSha256": "f708801ae7aebb562073fc421325f1610c8f87aed238ec19894b37f1d97a6722",
+      "priorCandidateContentSha256": "998c26ee67ac6daef4788a79433dbebb2c59c010c056ada9f1cf3a4ad3a4e91b",
+      "predecessor": {
+        "publicationId": "25716b3c-4d6e-4361-b4eb-fb37e0ceba83",
+        "sourceRevisionId": "07c740b2-7385-460e-b301-38cdcfc7b6b6",
+        "localeRevisionId": "77371af7-e4c8-488a-9553-5ee1213a4cd8",
+        "contentSha256": "01a09830c202c6312ed2ded51f948a405e8b406cd30630e72f67df53c3d4e7c1"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "nhs-dentist-england",
+      "locale": "zh-CN",
+      "contentSha256": "a0c0d199e3f2a14ac1c216388c5b6f39137308365901e4abb0e9a221ad54e8df",
+      "fileSha256": "65868eb703501b6aeb83549f8b1c55037145269a3b82eaac524ddeba4d7ebf02",
+      "priorCandidateContentSha256": "a0c0d199e3f2a14ac1c216388c5b6f39137308365901e4abb0e9a221ad54e8df",
+      "predecessor": {
+        "publicationId": "25716b3c-4d6e-4361-b4eb-fb37e0ceba83",
+        "sourceRevisionId": "07c740b2-7385-460e-b301-38cdcfc7b6b6",
+        "localeRevisionId": "b62528a0-aa5e-46ea-a047-3df72cc8774a",
+        "contentSha256": "7764c123d9f42334b15ec1286905c17ee7f71f3c6094efbab5678a1fdf75426e"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "nhs-dentist-england",
+      "locale": "zh-TW",
+      "contentSha256": "94d7b52ae6ede54cc075e723f04a423d086fdf46de78a37dd49255ed572af472",
+      "fileSha256": "3f983ac06d72fc2336f077e80859ac1fbbe1c8026b3dd1e2facc6c1f63617842",
+      "priorCandidateContentSha256": "94d7b52ae6ede54cc075e723f04a423d086fdf46de78a37dd49255ed572af472",
+      "predecessor": {
+        "publicationId": "25716b3c-4d6e-4361-b4eb-fb37e0ceba83",
+        "sourceRevisionId": "07c740b2-7385-460e-b301-38cdcfc7b6b6",
+        "localeRevisionId": "c724513a-1a66-4648-bb50-8b4c5051ae6c",
+        "contentSha256": "b2aade4cdc023f58716d68ae66e36a6a0f2e13deed7ba07a0ce1049cb14662c3"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "nhs-ihs-costs-england",
+      "locale": "en",
+      "contentSha256": "f0a011a5bf8a5a551e2da51756b331332a03d451f2d0ee214472d9bcda9d3cf2",
+      "fileSha256": "66e34633eda79291a6c3b241122999077f83edc9769b00b2eea820f3f21af42c",
+      "priorCandidateContentSha256": "f0a011a5bf8a5a551e2da51756b331332a03d451f2d0ee214472d9bcda9d3cf2",
+      "predecessor": {
+        "publicationId": "cc3399f2-c09f-4eca-baca-9e552e186597",
+        "sourceRevisionId": "27dca22d-d145-48a8-b3f4-20d98334e6f7",
+        "localeRevisionId": "94307eb1-521e-4327-b5b2-74529eaa77a2",
+        "contentSha256": "4ede0e6de42c1039da4ac6b41e816b8e0ce22ba9fcefd96195a224b7fda8fa9e"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "nhs-ihs-costs-england",
+      "locale": "hi",
+      "contentSha256": "4af6727f66bb8b3c080e97d6a4af0df762dd95d95c44a3bae1a6402f32689166",
+      "fileSha256": "efebd11af7a4e1a13d335cb6b5b7a5120a189741b95d5f8e2be653305586f00d",
+      "priorCandidateContentSha256": "4af6727f66bb8b3c080e97d6a4af0df762dd95d95c44a3bae1a6402f32689166",
+      "predecessor": {
+        "publicationId": "cc3399f2-c09f-4eca-baca-9e552e186597",
+        "sourceRevisionId": "27dca22d-d145-48a8-b3f4-20d98334e6f7",
+        "localeRevisionId": "47252bec-6711-4c4b-a22c-d50e174a18e0",
+        "contentSha256": "82dcac9e6e790ed2955eb84eb6402d7a3904410cf496fcd75b678f06a4505189"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "nhs-ihs-costs-england",
+      "locale": "ur",
+      "contentSha256": "befca42eb28d4fd2ba4f38d2cbd94e37a9fb0c7bd146a12a218e18b37e4bad5b",
+      "fileSha256": "f17279328aa27e948c875cc350f15621994eaa04047930144177b8a12b23c15e",
+      "priorCandidateContentSha256": "befca42eb28d4fd2ba4f38d2cbd94e37a9fb0c7bd146a12a218e18b37e4bad5b",
+      "predecessor": {
+        "publicationId": "cc3399f2-c09f-4eca-baca-9e552e186597",
+        "sourceRevisionId": "27dca22d-d145-48a8-b3f4-20d98334e6f7",
+        "localeRevisionId": "65cd40b8-b651-4e0e-ae7f-a3d0b1410ed8",
+        "contentSha256": "f5fe2049e7a2425492b779b24b90a55ec172ec61399f5a185fb013b609119bab"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "nhs-ihs-costs-england",
+      "locale": "zh-CN",
+      "contentSha256": "1dad48ead9f17bbe775a98cf3f0408308495eac7a2d8ffa914d60d3ef39bda9a",
+      "fileSha256": "17d1ecdf32bd5d06de2d7c601d6b3bd051d2b0babafdfceb53f56514225b4711",
+      "priorCandidateContentSha256": "1dad48ead9f17bbe775a98cf3f0408308495eac7a2d8ffa914d60d3ef39bda9a",
+      "predecessor": {
+        "publicationId": "cc3399f2-c09f-4eca-baca-9e552e186597",
+        "sourceRevisionId": "27dca22d-d145-48a8-b3f4-20d98334e6f7",
+        "localeRevisionId": "4c2b0645-50a2-476a-9c06-8dc7e009a2a7",
+        "contentSha256": "cbfc487ec9d7e9e6684aa0c78cbece05ceed69dc567b8119d87cdd9787d96ec0"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "nhs-ihs-costs-england",
+      "locale": "zh-TW",
+      "contentSha256": "67202e99fa18e70c7fa6afbd891404a8df09e5e32c82b5d5e39d93356773ea37",
+      "fileSha256": "13581aec9b47f611c1c28ad88dde87618535cf8fc21965d12b3c86c737f4b57d",
+      "priorCandidateContentSha256": "67202e99fa18e70c7fa6afbd891404a8df09e5e32c82b5d5e39d93356773ea37",
+      "predecessor": {
+        "publicationId": "cc3399f2-c09f-4eca-baca-9e552e186597",
+        "sourceRevisionId": "27dca22d-d145-48a8-b3f4-20d98334e6f7",
+        "localeRevisionId": "31b910d4-5887-4c8b-9fcd-5c5e25b2c4bf",
+        "contentSha256": "5a03a9b3ffcd1fea2db668c5c5ad104875e50f00fb8e05cae794e149c87a7b80"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "nhs-interpreter-language-help-england",
+      "locale": "en",
+      "contentSha256": "bc92ceddff36f9ed8d2d7526a3ab0165865de6cf98024a212bf2e27ade501bd3",
+      "fileSha256": "9b57f1706be9e205c7a09e8bf0381f7dcdd314eb4379555992e30e256dbc58b9",
+      "priorCandidateContentSha256": "bc92ceddff36f9ed8d2d7526a3ab0165865de6cf98024a212bf2e27ade501bd3",
+      "predecessor": {
+        "publicationId": "ab5cc001-9409-43f9-8c6d-6ef473c22b9e",
+        "sourceRevisionId": "82182257-2a46-4b47-a68a-c92283e9c272",
+        "localeRevisionId": "8115b134-43f6-47bd-8b8c-fb6f9047c9eb",
+        "contentSha256": "d68036de3568a335d3138dbf9f8fdc13b706ef7b495708dfcc015a59710cc39f"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "nhs-interpreter-language-help-england",
+      "locale": "hi",
+      "contentSha256": "d146f3962c498c37a50f29f289451cae1a8ae4af64030e2bf81ce91135380c9b",
+      "fileSha256": "44eb56e82db4bb8ee8c303c199ba430b7751f59d66fd406210571d3155af961d",
+      "priorCandidateContentSha256": "d146f3962c498c37a50f29f289451cae1a8ae4af64030e2bf81ce91135380c9b",
+      "predecessor": {
+        "publicationId": "ab5cc001-9409-43f9-8c6d-6ef473c22b9e",
+        "sourceRevisionId": "82182257-2a46-4b47-a68a-c92283e9c272",
+        "localeRevisionId": "291b893a-e634-4c9b-bb6b-b03a9fa3395e",
+        "contentSha256": "1ab699b9132ad1bcf072ddd7cb2b98a1d40131c8d688093f20842c3d5338bd1e"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "nhs-interpreter-language-help-england",
+      "locale": "ur",
+      "contentSha256": "54cfb2acda12c22440b1a699d8421e9dc5640a60e9cece7017f0ed6204b9c578",
+      "fileSha256": "0383624e95076f383522c10d948a2ad533d3418647359ffd8eaa5d1e08268b00",
+      "priorCandidateContentSha256": "54cfb2acda12c22440b1a699d8421e9dc5640a60e9cece7017f0ed6204b9c578",
+      "predecessor": {
+        "publicationId": "ab5cc001-9409-43f9-8c6d-6ef473c22b9e",
+        "sourceRevisionId": "82182257-2a46-4b47-a68a-c92283e9c272",
+        "localeRevisionId": "b06a59d9-48a1-4949-b024-f48bcb6e2698",
+        "contentSha256": "4094b82fd1dbf5dd89d5d387edf1de8d47c9ad969fbe734181a24a0f909eb5fc"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "nhs-interpreter-language-help-england",
+      "locale": "zh-CN",
+      "contentSha256": "621d7d487b2f94b09c31861776769c838ae54261eec54a5f587664db9b4e2462",
+      "fileSha256": "9ea736c44f9b682e53f7091abf10d2fde0072de7ba5fca235f61a9d28fff6b53",
+      "priorCandidateContentSha256": "621d7d487b2f94b09c31861776769c838ae54261eec54a5f587664db9b4e2462",
+      "predecessor": {
+        "publicationId": "ab5cc001-9409-43f9-8c6d-6ef473c22b9e",
+        "sourceRevisionId": "82182257-2a46-4b47-a68a-c92283e9c272",
+        "localeRevisionId": "81999e93-d91e-428d-8882-738307c14f96",
+        "contentSha256": "eacc5b02980d652b91a69ea8e6410c66f24e3a71d59032830dcfd30433f8e841"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "nhs-interpreter-language-help-england",
+      "locale": "zh-TW",
+      "contentSha256": "ac47845b0efd26cdaaac44d21a3c434995dda9b743431f0d4d60a89f94e62bd4",
+      "fileSha256": "55e9a12a66c0e068283624b7f32caf2d3536ff737f2479d87684ab32af84bc50",
+      "priorCandidateContentSha256": "ac47845b0efd26cdaaac44d21a3c434995dda9b743431f0d4d60a89f94e62bd4",
+      "predecessor": {
+        "publicationId": "ab5cc001-9409-43f9-8c6d-6ef473c22b9e",
+        "sourceRevisionId": "82182257-2a46-4b47-a68a-c92283e9c272",
+        "localeRevisionId": "53ee3c99-c893-4879-a0dc-adf2916c1413",
+        "contentSha256": "09bb8e8449146d99aa811576560e98e52bf4d686675948444b8c78b3c5051e86"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "open-uk-bank-account-new-arrival",
+      "locale": "en",
+      "contentSha256": "fdde2c6415c4fbf06b041886575ff9d393be2808e2074fdc46384edfbee8d6b3",
+      "fileSha256": "b9f280561617c3c0529bf20e0f291388c9a08bf17b493972c237264bb213b6d3",
+      "priorCandidateContentSha256": "fdde2c6415c4fbf06b041886575ff9d393be2808e2074fdc46384edfbee8d6b3",
+      "predecessor": {
+        "publicationId": "04b64ee9-5aa6-459a-9bb2-5558846cb8b1",
+        "sourceRevisionId": "cb7d84d7-d4e3-410a-a66f-d28e21201c8d",
+        "localeRevisionId": "d3315c56-1bb2-4bfa-8310-c7a9dcd299e2",
+        "contentSha256": "ff37ceb5e56f402d081d2eab9b0776728668927bc71ce58fb5defe29232dfd56"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "open-uk-bank-account-new-arrival",
+      "locale": "hi",
+      "contentSha256": "10f04ea400fa40eed86f61948b5a4325fe0c935c60174640506ff9af1028ce3b",
+      "fileSha256": "81fc71948d1151108ab3536a0cca72924ed7846624d01a3d7668e19bffb5595c",
+      "priorCandidateContentSha256": "10f04ea400fa40eed86f61948b5a4325fe0c935c60174640506ff9af1028ce3b",
+      "predecessor": {
+        "publicationId": "04b64ee9-5aa6-459a-9bb2-5558846cb8b1",
+        "sourceRevisionId": "cb7d84d7-d4e3-410a-a66f-d28e21201c8d",
+        "localeRevisionId": "f3fd4116-fe29-48cc-9292-304dd4f7eeb8",
+        "contentSha256": "05372e96c0330bb11311e3b4025f668f1373b07480bc116906dff4bd14e35910"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "open-uk-bank-account-new-arrival",
+      "locale": "ur",
+      "contentSha256": "b2183a960ccf3d24b9afd9b87203218bdb83b5a9ec98fc8ea8ac2205ab8b0d2a",
+      "fileSha256": "080156663ae79b8908c3006985c7f43af511178194f6dd0ab485a20d47876006",
+      "priorCandidateContentSha256": "b2183a960ccf3d24b9afd9b87203218bdb83b5a9ec98fc8ea8ac2205ab8b0d2a",
+      "predecessor": {
+        "publicationId": "04b64ee9-5aa6-459a-9bb2-5558846cb8b1",
+        "sourceRevisionId": "cb7d84d7-d4e3-410a-a66f-d28e21201c8d",
+        "localeRevisionId": "5bb0404d-46aa-4fd7-9371-e9769f48ab33",
+        "contentSha256": "8183ae00b5440937b62557d6a62d6f3e3f8a66a760043cbaa7262e705ad436ac"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "open-uk-bank-account-new-arrival",
+      "locale": "zh-CN",
+      "contentSha256": "c89553aa456158f51a11d9b8d48fd71ea96464e68e3141eae513a2f376ec9089",
+      "fileSha256": "5d500d122d395a87740d25fb4fe24a5af8923af5af248168109640d651e98da7",
+      "priorCandidateContentSha256": "c89553aa456158f51a11d9b8d48fd71ea96464e68e3141eae513a2f376ec9089",
+      "predecessor": {
+        "publicationId": "04b64ee9-5aa6-459a-9bb2-5558846cb8b1",
+        "sourceRevisionId": "cb7d84d7-d4e3-410a-a66f-d28e21201c8d",
+        "localeRevisionId": "66b8d4e1-4a52-45ad-b73b-8e0fca11497d",
+        "contentSha256": "0edf92837b18244c45ee6f307feec672764d0f4a70ca5d91350e80fd7e7ea81f"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "open-uk-bank-account-new-arrival",
+      "locale": "zh-TW",
+      "contentSha256": "e2d589d7dc3780c69249de075147919b14b46f9a08a07fe063e36e5b93fb0aa4",
+      "fileSha256": "009afa8e88741741fa1652c9ab2434ed58b8f8f2d1b9676921d10ee5a2f0bae1",
+      "priorCandidateContentSha256": "e2d589d7dc3780c69249de075147919b14b46f9a08a07fe063e36e5b93fb0aa4",
+      "predecessor": {
+        "publicationId": "04b64ee9-5aa6-459a-9bb2-5558846cb8b1",
+        "sourceRevisionId": "cb7d84d7-d4e3-410a-a66f-d28e21201c8d",
+        "localeRevisionId": "11d16fa3-64c6-4be4-943d-d6019b9c81b4",
+        "contentSha256": "f80f8b1672e65f4ba8bcd6b8e02ea0c10d4cb9bf9a5d2279b104b80eb443cff8"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "registering-with-a-gp-england",
+      "locale": "en",
+      "contentSha256": "0c05220a2b480786395c93a152be5c8348f7422e37d38d9207915f3e40fc6352",
+      "fileSha256": "c92178991aef349b5bec9a6b4cee510ca74e9ea71b8480aee8b90fd2ff04a182",
+      "priorCandidateContentSha256": "0c05220a2b480786395c93a152be5c8348f7422e37d38d9207915f3e40fc6352",
+      "predecessor": {
+        "publicationId": "33014842-f96c-4860-b525-316471e0eab9",
+        "sourceRevisionId": "9ca7a5bc-90f3-424c-a79d-d99eb4949a90",
+        "localeRevisionId": "2e18b054-ec0d-4671-aa8d-56521be6cce9",
+        "contentSha256": "4058b04c9b5dc68f959f786ff39cf8d1cdbb2f8e28e7bb66d92c3e9a68fff079"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "registering-with-a-gp-england",
+      "locale": "hi",
+      "contentSha256": "d8aaecb3acbdb8d6643aa6b0b5f0432dd9d27963d638d42fd35b11cc9ba31f14",
+      "fileSha256": "7a69caead6b451eb54de16decdb68ee842911dc449b995f2c69480d128d164d2",
+      "priorCandidateContentSha256": "d8aaecb3acbdb8d6643aa6b0b5f0432dd9d27963d638d42fd35b11cc9ba31f14",
+      "predecessor": {
+        "publicationId": "33014842-f96c-4860-b525-316471e0eab9",
+        "sourceRevisionId": "9ca7a5bc-90f3-424c-a79d-d99eb4949a90",
+        "localeRevisionId": "914a6969-1a05-44da-84f6-fe8f8758dca5",
+        "contentSha256": "6e24bb291e468ff2d71f4214699cd9d655118399d11ff74e81d29fa2fe8566e7"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "registering-with-a-gp-england",
+      "locale": "ur",
+      "contentSha256": "61fda7ecc72f5ac941f7994f416af1bd62c93475f321107f672520fcaa265309",
+      "fileSha256": "908867e7e8126f4c667a4ff4e7533cbb7aab3b9ec7a42ab4811ae1e83017ff21",
+      "priorCandidateContentSha256": "61fda7ecc72f5ac941f7994f416af1bd62c93475f321107f672520fcaa265309",
+      "predecessor": {
+        "publicationId": "33014842-f96c-4860-b525-316471e0eab9",
+        "sourceRevisionId": "9ca7a5bc-90f3-424c-a79d-d99eb4949a90",
+        "localeRevisionId": "d21e732b-8d18-4a73-90b1-99a218a31045",
+        "contentSha256": "606ec0b14405faaf274f982f06dd1d51c54c4e61ccaa09e6c1175c477f538d22"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "registering-with-a-gp-england",
+      "locale": "zh-CN",
+      "contentSha256": "87a6fa683fcb403f4ebaf20a888a28cec86e78c4cbf4891e919063209774cb1b",
+      "fileSha256": "4b2495a7d7ecf59cb630f530fa0550703b9bbc4d2553f1d7d2446ef0abece3df",
+      "priorCandidateContentSha256": "e01d68f65f25471ae8b5c472dc8cc105d82e64f6d0690533e143a99c5d31d629",
+      "predecessor": {
+        "publicationId": "33014842-f96c-4860-b525-316471e0eab9",
+        "sourceRevisionId": "9ca7a5bc-90f3-424c-a79d-d99eb4949a90",
+        "localeRevisionId": "081cc4fe-1f23-4253-a089-f535f7c20375",
+        "contentSha256": "c0c80a05f62daa725eabb9f573cc17b13e5e400e813d8765ffd51a42fff247ac"
+      },
+      "reviewEvidence": "Finding 5 targeted source and meaning check"
+    },
+    {
+      "slug": "registering-with-a-gp-england",
+      "locale": "zh-TW",
+      "contentSha256": "0f145a35c9d7c72c66a9dae6a5c7f7511dc72918f20d90a48e899ebf909cda75",
+      "fileSha256": "dcffb7f4dfcafe3c2efa817991f75c8f2eb2b5f0e0bf041c648a57cfe940fbf4",
+      "priorCandidateContentSha256": "0f145a35c9d7c72c66a9dae6a5c7f7511dc72918f20d90a48e899ebf909cda75",
+      "predecessor": {
+        "publicationId": "33014842-f96c-4860-b525-316471e0eab9",
+        "sourceRevisionId": "9ca7a5bc-90f3-424c-a79d-d99eb4949a90",
+        "localeRevisionId": "b5251d49-029d-41c4-b12e-1dc34710fadb",
+        "contentSha256": "53f5038cc138116af50d76fc928de94a9ce924b2574ed4416eceabf06161f511"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "visiting-parents-healthcare-england",
+      "locale": "en",
+      "contentSha256": "dfbb6eae77fec27732a5cab2a9ef650ebf467bd29eeec5ddbf63e15b70ce3656",
+      "fileSha256": "0033e9678c9f3c3c17b61c9382e288d337ddfb2bdcc5c32358af55349fba2fec",
+      "priorCandidateContentSha256": "cd997d498a4b2f60af649c961ad7b3101f81867849aa339c1b579ce5dd98a88f",
+      "predecessor": {
+        "publicationId": "8c469cca-c2be-42db-b570-2043db0cece1",
+        "sourceRevisionId": "5e789f75-86ee-4d96-8ffc-8ebd45a4bbc4",
+        "localeRevisionId": "8ba06512-7fb5-474a-a288-036ae8ad765f",
+        "contentSha256": "4b77fb4e4211b9063163edf11567cc36340ab924448ada7a9c2cc7f569d5136c"
+      },
+      "reviewEvidence": "Finding 5 targeted source and meaning check"
+    },
+    {
+      "slug": "visiting-parents-healthcare-england",
+      "locale": "hi",
+      "contentSha256": "6cf3bcddd1f7d3403888c9d3f660b9dcaba5b69e401a7d0e3091e5bcd0c7b06b",
+      "fileSha256": "a6840984825a5a763c7d4e8668c9778659446321b9f6903365e4faf1c46f2458",
+      "priorCandidateContentSha256": "b4250a54ce8156efc9ffa9f65bace5ff75cad0c3d908187e90ebdb05b7b06cbf",
+      "predecessor": {
+        "publicationId": "8c469cca-c2be-42db-b570-2043db0cece1",
+        "sourceRevisionId": "5e789f75-86ee-4d96-8ffc-8ebd45a4bbc4",
+        "localeRevisionId": "27d0c9c2-18ef-4c8a-b9af-8d390c99dab2",
+        "contentSha256": "9f6823366a70ec0ec5742e609a6801184a49025ae0da0c30d0c8ec68653319cb"
+      },
+      "reviewEvidence": "Finding 5 targeted source and meaning check"
+    },
+    {
+      "slug": "visiting-parents-healthcare-england",
+      "locale": "ur",
+      "contentSha256": "d01d008b4e6b8a5845cbc60728329c8e6c8a546638f5f8dc205c8171e65c3c0c",
+      "fileSha256": "748d352dc704aef30a10bb811bd6d880c353b846272b9b91f8860def48f37ac9",
+      "priorCandidateContentSha256": "b3832006585f8300d901a6014cd36b281cfad6ce6d93770043d2ba032fd73b4f",
+      "predecessor": {
+        "publicationId": "8c469cca-c2be-42db-b570-2043db0cece1",
+        "sourceRevisionId": "5e789f75-86ee-4d96-8ffc-8ebd45a4bbc4",
+        "localeRevisionId": "50c929f4-ab7f-448f-8d13-6c7e772ef5f1",
+        "contentSha256": "3ac061e7f939b6d95ec3f251613fa4d92c5d3dda077bd9c83c79a99acd34d8b6"
+      },
+      "reviewEvidence": "Finding 5 targeted source and meaning check"
+    },
+    {
+      "slug": "visiting-parents-healthcare-england",
+      "locale": "zh-CN",
+      "contentSha256": "f7806b58555df9ebcd558c39f6f804ab43f2d62d20f5a1d68c16620027622bb1",
+      "fileSha256": "ec42acec9c719ed7624ff047e140be00282f42f7381fa20d363dffa8c219b53a",
+      "priorCandidateContentSha256": "b198ae4a3fa0db559a8096ed8d7fc3014372fad25f316ef475feeee9529a5fd3",
+      "predecessor": {
+        "publicationId": "8c469cca-c2be-42db-b570-2043db0cece1",
+        "sourceRevisionId": "5e789f75-86ee-4d96-8ffc-8ebd45a4bbc4",
+        "localeRevisionId": "e5cb8cde-d31b-48a2-b3c4-775ffca30463",
+        "contentSha256": "22e84abfabb662db17450e0c1176e513b9418bfc9679e0d5121f2e9c21cd0377"
+      },
+      "reviewEvidence": "Finding 5 targeted source and meaning check"
+    },
+    {
+      "slug": "visiting-parents-healthcare-england",
+      "locale": "zh-TW",
+      "contentSha256": "b416d350a35875a984c8b1a73f493a2f02545092e948a71751c233e235153066",
+      "fileSha256": "3b958821ce6392bc84317a35332835e682e6359113b01848f9d337c5e57231b6",
+      "priorCandidateContentSha256": "7256d1ed2c02ddece8176fd053100d463ebe4a23e2dd9c9811b842be68f6dfa9",
+      "predecessor": {
+        "publicationId": "8c469cca-c2be-42db-b570-2043db0cece1",
+        "sourceRevisionId": "5e789f75-86ee-4d96-8ffc-8ebd45a4bbc4",
+        "localeRevisionId": "52e8a9b4-7e11-4b20-90d5-0505ce910739",
+        "contentSha256": "e1db01037f194926a935b1d4f9ebb75157b06d8ae41cc9e97514667fd8f99d69"
+      },
+      "reviewEvidence": "Finding 5 targeted source and meaning check"
+    },
+    {
+      "slug": "where-to-go-when-ill-england",
+      "locale": "en",
+      "contentSha256": "340f7d313e290ce98c8c7d4f944c48dfdc41bf7186a92acb94eeaf17e86cb470",
+      "fileSha256": "847ac80a130d65b257db6c528f18ca707bf79e503f5e2af49c06a3d61f61a3cb",
+      "priorCandidateContentSha256": "340f7d313e290ce98c8c7d4f944c48dfdc41bf7186a92acb94eeaf17e86cb470",
+      "predecessor": {
+        "publicationId": "82fa4f88-1c8b-433e-9649-bbe7e5071432",
+        "sourceRevisionId": "69ce194c-4fb7-4272-8969-ac565d5efd17",
+        "localeRevisionId": "8266f32f-feac-4947-a4cb-87d45fb31c51",
+        "contentSha256": "ba172977eb705297d7b1bf4d5273cf15829aa57f0978f83c649e5152f6eb616d"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "where-to-go-when-ill-england",
+      "locale": "hi",
+      "contentSha256": "99994117848c08fd0a3a4d61ccc1c9ef749dbd506d4372179eb1997a84ffa438",
+      "fileSha256": "cd94ff0830f52771d62186769a50a921aeba25656b51002d384326661df65fce",
+      "priorCandidateContentSha256": "99994117848c08fd0a3a4d61ccc1c9ef749dbd506d4372179eb1997a84ffa438",
+      "predecessor": {
+        "publicationId": "82fa4f88-1c8b-433e-9649-bbe7e5071432",
+        "sourceRevisionId": "69ce194c-4fb7-4272-8969-ac565d5efd17",
+        "localeRevisionId": "cbff9a7e-d8c0-4f2d-8205-530bf630baa5",
+        "contentSha256": "ef5562286d56cd44cd53d08509d02916864bf9b140770e5c8c1167bda2dbe260"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "where-to-go-when-ill-england",
+      "locale": "ur",
+      "contentSha256": "69f73cbef4b705982b7455b1319ca923fd290d63b5c2ae9867c320176f094595",
+      "fileSha256": "195f569306ccff4a20ee7436821fe1a008d9797b03e515ba85efe9231996ae2d",
+      "priorCandidateContentSha256": "69f73cbef4b705982b7455b1319ca923fd290d63b5c2ae9867c320176f094595",
+      "predecessor": {
+        "publicationId": "82fa4f88-1c8b-433e-9649-bbe7e5071432",
+        "sourceRevisionId": "69ce194c-4fb7-4272-8969-ac565d5efd17",
+        "localeRevisionId": "2d31aa48-f411-4279-b405-7204cb9e0269",
+        "contentSha256": "feb7fb608b42e1d327c9462131f48a98d1774c6b8020b3f2bb7eef7e3f3ae4ee"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "where-to-go-when-ill-england",
+      "locale": "zh-CN",
+      "contentSha256": "f08019540efa8d5a1997fbcd6a0b558655071e381e42cd42f1635d4cebd7c0da",
+      "fileSha256": "fd988ec61ae3fbbf84898ff3aee070e25d7a1b06fc7bb12f4aba4ab3508db838",
+      "priorCandidateContentSha256": "f08019540efa8d5a1997fbcd6a0b558655071e381e42cd42f1635d4cebd7c0da",
+      "predecessor": {
+        "publicationId": "82fa4f88-1c8b-433e-9649-bbe7e5071432",
+        "sourceRevisionId": "69ce194c-4fb7-4272-8969-ac565d5efd17",
+        "localeRevisionId": "5aa392c9-9989-41a3-af86-0d64f342d394",
+        "contentSha256": "edf4d16dbc535fd3e2cb1677079ca479e302f65679bd81739e81fa8b029ee536"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    },
+    {
+      "slug": "where-to-go-when-ill-england",
+      "locale": "zh-TW",
+      "contentSha256": "421110865f0630d4e52e7f52c443546b20d526c27e0de60371613478c50519e7",
+      "fileSha256": "9acc6ae3109a05520117e2d063e569d0d4325617168639eb92e27b704e7d5769",
+      "priorCandidateContentSha256": "421110865f0630d4e52e7f52c443546b20d526c27e0de60371613478c50519e7",
+      "predecessor": {
+        "publicationId": "82fa4f88-1c8b-433e-9649-bbe7e5071432",
+        "sourceRevisionId": "69ce194c-4fb7-4272-8969-ac565d5efd17",
+        "localeRevisionId": "bec7a113-d10a-4a62-9e2e-f6d43f4b9d49",
+        "contentSha256": "a0fa618d31020b1792fbe4f1b8bf8fad960e8769542c415bed90dd6804d1830b"
+      },
+      "reviewEvidence": "Prior review carried forward for byte-identical input"
+    }
+  ]
+}
