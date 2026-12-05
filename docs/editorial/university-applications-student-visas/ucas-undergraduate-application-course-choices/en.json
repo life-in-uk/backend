@@ -1,0 +1,127 @@
+{
+  "category": "university-applications-student-visas",
+  "content": "# Applying through UCAS: choosing courses and submitting your undergraduate application\n\nOne university can offer several similarly named courses with different campuses, course codes and entry requirements. Start with the course you would be willing to study, then compare where it is taught. This guide covers standard UCAS undergraduate applications for 2027 entry. The Conservatoires service, apprenticeships and direct applications may follow different processes.\n\n## Make a course comparison table\n\nFor each course, record its name, code, campus, starting month, length, subject requirements and any test, interview or portfolio. Alongside these, note accommodation, travel to campus, placements, actual tuition fees and visa sponsorship arrangements. If you are unsure whether a qualification from overseas is accepted, give the admissions office the full qualification name, subjects and marking scale. Don’t work out an equivalence from an abbreviated course name. Comparing modules, assessment and placements across similar courses tells you more than comparing university names alone. [See evidence](#guide-evidence-selection)\n\n## Decide how to use your five choices\n\nA standard undergraduate application allows up to five choices. You do not have to put them in order of preference. Medicine, dentistry, veterinary medicine and veterinary science are subject to a maximum of four choices in any one of those areas. Check the UCAS rules before combining choices in these subjects. You can normally apply to just one course at either Oxford or Cambridge. Some medicine applicants who already have a degree, or will have one before entry, may qualify for an exception. Check UCAS’s specific guidance. Choose a range of entry requirements if useful, but only include courses you would be willing to take, including the one with the lowest requirements. [See evidence](#guide-evidence-choice-limit)\n\n## Enter completed and pending qualifications accurately\n\nRegister in UCAS Hub and select the right entry year. Use the names of the school, awarding body and qualification shown on your records and declare both completed qualifications and those awaiting results. UK schools usually guide students on entering pending results. For 2027 entry you can upload applicable transcripts or English-language certificates by following the education section instructions. If you study outside the UK, ask the university when it needs official transcripts, translations or results sent separately. An upload does not replace a submission method required by the provider. Do not enter your own estimated grades as achieved results. Write a personal statement that fits your subject choices and check that the application describes your experience accurately. [See evidence](#guide-evidence-qualifications)\n\n## Apply through a school or independently\n\nA school or college can give you a buzzword to link your account. Meet its internal deadline so staff have time to check the application, write the reference and submit it. Independent applicants should arrange a referee early and check they have completed the reference. The usual 2027 fee is £34.50. Students who meet the free school meals or care leaver criteria can check eligibility for a waiver. For school applications, check UCAS Hub after the school submits the complete application. For independent applications, follow the instructions to pay and submit once the reference is ready, then confirm receipt. Paying or handing work to your school is not confirmation that UCAS has received it. [See evidence](#guide-evidence-reference)\n\n## When to submit for 2027 entry\n\nThe equal consideration deadline for Oxford, Cambridge and most medicine, dentistry and veterinary courses is **15 October 2026 at 18:00**. For most undergraduate courses it is **13 January 2027 at 18:00**. Both are in UK local time. If you miss the deadline, ask whether the course has places. Applications received after **30 June 2027 at 18:00 UK time** enter Clearing. Overseas applicants should also ask the provider for its actual deadlines for visa applicants and document checks. [See evidence](#guide-evidence-deadlines)\n\n## Before you submit\n\n- Confirm the course code, campus, entry year and qualification status.\n- Ask the referee to confirm completion and check that UCAS has received the application.\n- If applying from overseas, check admission, fee status, student finance and immigration permission separately with the appropriate decision-makers.\n\n**Last updated: 18 November 2026.** Admissions arrangements and policies can change. Check the official pages and the institution’s written requirements before acting.\n",
+  "evidence": [
+    {
+      "key": "selection",
+      "statement": "Individual courses determine the qualifications they accept. Check the course and provider’s requirements.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Adding choices",
+          "note": "Check the course and campus for each choice.",
+          "sourceKey": "apply"
+        },
+        {
+          "excerpt": null,
+          "locator": "Entry requirements for UK courses",
+          "note": "Check overseas qualifications and English requirements.",
+          "sourceKey": "entry"
+        }
+      ]
+    },
+    {
+      "key": "choice-limit",
+      "statement": "UCAS undergraduate applications allow up to five choices, with separate limits for designated courses and Oxford or Cambridge choices.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "How many choices can I make?; Can I apply to both the University of Oxford and the University of Cambridge?",
+          "note": "Covers the general restrictions and special exceptions.",
+          "sourceKey": "apply"
+        }
+      ]
+    },
+    {
+      "key": "qualifications",
+      "statement": "Distinguish completed, current and pending qualifications. Providers may ask for further evidence.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Add your education history; Uploading documents to your application",
+          "note": "Check how to enter qualifications and where to upload transcripts and English evidence for 2027.",
+          "sourceKey": "apply"
+        },
+        {
+          "excerpt": null,
+          "locator": "Sending exam results",
+          "note": "You may have to send some international results to providers yourself.",
+          "sourceKey": "results"
+        }
+      ]
+    },
+    {
+      "key": "reference",
+      "statement": "Schools submit the completed school-linked application. Independent applicants arrange the reference, pay and submit. The usual 2027 undergraduate fee is £34.50, with waivers for eligible applicants.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Get a reference, pay your application fee, and send your application",
+          "note": "Distinguishes school-linked and independent submissions.",
+          "sourceKey": "apply"
+        },
+        {
+          "excerpt": null,
+          "locator": "Application fee and waivers",
+          "note": "Check the fee and waiver categories for this entry cycle.",
+          "sourceKey": "fee"
+        }
+      ]
+    },
+    {
+      "key": "deadlines",
+      "statement": "Use the two 2027 equal consideration deadlines and the Clearing cut-off after 30 June.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "2027 entry application deadlines; Missed deadline?",
+          "note": "Use UK time; a course or school may set an earlier deadline.",
+          "sourceKey": "dates"
+        }
+      ]
+    }
+  ],
+  "publishedAt": null,
+  "slug": "ucas-undergraduate-application-course-choices",
+  "sources": [
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "apply",
+      "organisation": "UCAS",
+      "title": "Filling in your UCAS application",
+      "url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "entry",
+      "organisation": "UCAS",
+      "title": "Entry requirements for UK courses",
+      "url": "https://www.ucas.com/international/international-students/applying-to-university-as-an-international-student/entry-requirements-for-uk-courses"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "results",
+      "organisation": "UCAS",
+      "title": "Sending exam results",
+      "url": "https://www.ucas.com/applying/after-you-apply/clearing-and-results-day/results-day/sending-exam-results"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "fee",
+      "organisation": "UCAS",
+      "title": "Application fee for the 2027 cycle",
+      "url": "https://www.ucas.com/faqs/what-is-the-application-fee-for-the-2027-cycle"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "dates",
+      "organisation": "UCAS",
+      "title": "Dates and deadlines for uni applications",
+      "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+    }
+  ],
+  "status": "DRAFT",
+  "summary": "Use the 2027 entry cycle to compare courses, record qualifications and choices, arrange a reference and confirm UCAS has received your application.",
+  "title": "Applying through UCAS: choosing courses and submitting your undergraduate application",
+  "updatedAt": "2026-11-18T19:32:37Z"
+}

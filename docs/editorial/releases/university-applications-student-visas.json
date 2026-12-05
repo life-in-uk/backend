@@ -1,0 +1,61 @@
+{
+  "articles": {
+    "student-finance-england-undergraduate": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/university-applications-student-visas/student-finance-england-undergraduate/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "e9fcb91e9a29f8cbe404e52769ea60833f7f20c10922533ce13f857511359e13",
+      "predecessor": null
+    },
+    "student-visa-after-approval-arrival-enrolment": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/university-applications-student-visas/student-visa-after-approval-arrival-enrolment/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "f57cb1b2b8be62065b85d00129974c2d3ea6771a51fc4f62dd92d5a091e9dd7a",
+      "predecessor": null
+    },
+    "student-visa-cas-financial-english-evidence": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/university-applications-student-visas/student-visa-cas-financial-english-evidence/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "e12f359fd5978a5bebc84c519650fefa0ed6f78939a61ab3f6b79ac11240ca89",
+      "predecessor": null
+    },
+    "ucas-offers-results-day-clearing": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/university-applications-student-visas/ucas-offers-results-day-clearing/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "f2d6cde11a061556cd0a5739208f310bd10682b0ff6835dbda4aacd649405ea5",
+      "predecessor": null
+    },
+    "ucas-personal-statement-three-questions": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/university-applications-student-visas/ucas-personal-statement-three-questions/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "65b1c9533b25b23487a6716e7048c2e4b587a949ed5f9ea7882d736f7b64e649",
+      "predecessor": null
+    },
+    "ucas-undergraduate-application-course-choices": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/university-applications-student-visas/ucas-undergraduate-application-course-choices/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "d787bf5ea207c877678a10c6d75df7d48a7f0a96a04fd0c048d7f355a48ea2fd",
+      "predecessor": null
+    },
+    "uk-student-visa-application": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/university-applications-student-visas/uk-student-visa-application/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "d7f592d46d11cb094308ac51c08e2409d7b5d436a37bb3287e3a2cbec79aceb3",
+      "predecessor": null
+    },
+    "uk-undergraduate-application-timeline": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/university-applications-student-visas/uk-undergraduate-application-timeline/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "308083478be33b20104f553b808bc5fa11bf54fbf52cf658ead0224235849e70",
+      "predecessor": null
+    },
+    "uk-undergraduate-entry-requirements-predicted-grades": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/university-applications-student-visas/uk-undergraduate-entry-requirements-predicted-grades/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "870f899ef0cbed9082981716d30b681f38e42ab3c9cb2c64749185836602c2ad",
+      "predecessor": null
+    }
+  },
+  "schema": "guide-release-v2",
+  "validFrom": "2026-12-05T21:57:03Z",
+  "verifiedOn": "2026-12-05"
+}

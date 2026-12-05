@@ -1,0 +1,36 @@
+{
+  "category": "university-applications-student-visas",
+  "slug": "ucas-undergraduate-application-course-choices",
+  "variants": [
+    {
+      "contentSha256": "daedd175ef3967cd80f13dcc9818f72d062bf3178e0accb7133e040540ce34ac",
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "9b851b7cc46bfa6fff3b33476797a26702da91826c8e4d86b26783ecb118b422"
+    },
+    {
+      "contentSha256": "cc57adaaabf3216c6b0e6343a5aa3c86a1d262e0dbbb748fec6c30820828bda3",
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "1b8c68c441b3c1e8f2508718103200679801d00162921bbb26027a0e9c43ee9c"
+    },
+    {
+      "contentSha256": "a2efab456abd0025026ceb67002ea42993295cc7cc075bbe58d01cb455c2bcb9",
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "52cb8861592ef5f14342a18098cbb1e0a9c5d032fef2ee2eef07bada65edc2e1"
+    },
+    {
+      "contentSha256": "84b8dcf5c2ea97f9ca6d93be118aeca74b9984be3af5bb0b2f6541c8ae3025f3",
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "600997e86fe547933e72289df9315aba206d8bc67e88e224555ab91c183c60c9"
+    },
+    {
+      "contentSha256": "61eb5e002fc63cd5760010529e8bf4ce38dfe92f5ee93c7cb2f8db3584372804",
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "e6a28877f264e047e8449e231198b73af67cfaf8a66c8bed34edfd21e3edde3d"
+    }
+  ]
+}

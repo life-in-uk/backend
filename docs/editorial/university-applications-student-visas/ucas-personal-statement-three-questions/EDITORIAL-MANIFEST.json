@@ -1,0 +1,36 @@
+{
+  "category": "university-applications-student-visas",
+  "slug": "ucas-personal-statement-three-questions",
+  "variants": [
+    {
+      "contentSha256": "543f3875078adf795076dec525d3159223ef7fbd0dface37b57fe186ec15949e",
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "97848dab7c764c677df009d1f038581b739ebf927b60513a97fee1825ba8654b"
+    },
+    {
+      "contentSha256": "6739646431d0f6dc063d1d9cfb87f85e58e6a4a3284270ba4084811eeaf9f5d4",
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "3c52f0c9c89a3d8852fcad2cc94d5fb59692ac1823a5d5cd05935d2659f4e10c"
+    },
+    {
+      "contentSha256": "467d65086fe35218a1d2f2d47230c74dfa7d6a913c1333bf4560500e1c31aa37",
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "2cde2124b3c593e193c4f4f0b4f8ffc2994c38ff0c0809c200bb68ddd5641978"
+    },
+    {
+      "contentSha256": "3e6250697b74d7d6231bc099d7a0b76d73bd261312b35f08e0b23c4b4d52c36e",
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "2375ccbb8f6f9e6128bb88b30b480b140a064b048a515fe1942c264cbe692026"
+    },
+    {
+      "contentSha256": "735713dbfca6eca269971f02a73f3c32170be966107d2d75a76c08b9f4beabaf",
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "fde16f9ee621eebe2398cba1c06b26cd9c114cb38309f6095f2e6e220bee41d6"
+    }
+  ]
+}

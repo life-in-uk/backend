@@ -1,0 +1,141 @@
+{
+  "slug": "uk-undergraduate-entry-requirements-predicted-grades",
+  "category": "university-applications-student-visas",
+  "title": "A-level、预估成绩和英国本科入学要求",
+  "summary": "读懂 A-level 科目与等级、预估成绩、UCAS Tariff、海外学历和情境录取，避免把最低要求当成录取保证。",
+  "content": "# A-level、预估成绩和英国本科入学要求\n\n英国本科入学要求是某所院校对某一课程和入学年份的要求。家长帮孩子选 A-level 科目时，最值得做的是先看课程页上的必修科目；只看总等级，容易在递交前才发现缺一门。\n\n## 把录取要求拆成科目、等级和附加条件\n\nA-level 是不少学生在 sixth form（中学后段或大学预科阶段）读的资格。假如某工程课写 AAB、数学必须 A，三个等级达到 AAB 仍不一定够：数学本身也要达到 A。把每门课要求的科目、指定等级、GCSE 英语或数学条件、入学测试、面试和作品集分别记下来。有的课程用 UCAS Tariff（资格分数表），也可能同时写明必需科目或不接受某一种资格。不要把分数相同当成可互换。 [查看依据](#guide-evidence-subject)\n\n## 预估成绩用在哪里\n\nPredicted grades 是学校或推荐人对尚未完成资格的预估，帮助院校在正式成绩出来前作判断。问学校什么时候定预估、用哪些测验、由谁在申请中提供。独立申请时，UCAS 会请推荐人为待完成资格提供预估；如果实在无法提供，推荐人可按表格勾选不能提供，申请者会收到通知。独立或海外申请者遇到这种情况，应尽早问院校是否接受其他证据，不要填上自己猜测的成绩。已拿到的资格填实际成绩。例：预估 AAB 并收到 AAB 条件录取，最后仍须按 offer 的科目、等级和证明期限落实。若学校的预估与你的期望不同，先向老师问依据和校内处理办法，再调整志愿组合。 [查看依据](#guide-evidence-prediction)\n\n## 苏格兰学制和海外学历怎样核对\n\n苏格兰 Highers、Advanced Highers，或在海外取得的 IB、国际 A-level、本地高中毕业资格，按原名填。把资格颁发方、各科、评分最高值、已取得和待取得结果列明，请院校用书面方式确认是否合格、要不要附加资格或预科。英国读书经历并不会自动让海外资格按本地 A-level 计算。同样，大学接受某项英语成绩用于入学之后，如果还要 Student 签证，仍要确认担保院校如何记录 UKVI 要求的英语证明。 [查看依据](#guide-evidence-other-qualifications)\n\n## 情境录取和其他路线\n\nContextual admissions（情境录取）可能考虑学校情况、成长经历或个人障碍。不同院校采用的条件、证明和优惠不同：看到较低的公布等级也要核对自己对应的课程和申请年。若目标要求差距大，比较本科学位附设的 foundation year（预科年）或其他路线，并问清升读条件、学费以及如需签证时的担保安排。达到列出的标准只是有机会获审理，不能承诺录取。 [查看依据](#guide-evidence-contextual)\n\n## 提交前自查\n\n- 每门志愿填好「必需科目、最低等级、证据、截止日期」四栏。\n- 把预估和真实成绩分开。海外学历或特殊资格要留院校书面回复。\n- 单独问清情境录取、英语与附加测试，尤其是更换课程后。\n\n**最后更新：2026 年 11 月 18 日。** 入学安排和政策可能变化；办理前请重新核对官方页面及院校书面要求。\n",
+  "status": "DRAFT",
+  "publishedAt": null,
+  "updatedAt": "2026-11-18T19:32:37Z",
+  "sources": [
+    {
+      "key": "entry",
+      "organisation": "UCAS",
+      "title": "Entry requirements for UK courses",
+      "url": "https://www.ucas.com/international/international-students/applying-to-university-as-an-international-student/entry-requirements-for-uk-courses",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "tariff",
+      "organisation": "UCAS",
+      "title": "About the entry requirements filter",
+      "url": "https://www.ucas.com/entry-requirements-filter",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "apply",
+      "organisation": "UCAS",
+      "title": "Filling in your UCAS application",
+      "url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "offers",
+      "organisation": "UCAS",
+      "title": "Replying to your offers",
+      "url": "https://www.ucas.com/applying/after-you-apply/types-of-offers/replying-to-your-offers",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "english",
+      "organisation": "UKVI",
+      "title": "Student visa: Knowledge of English",
+      "url": "https://www.gov.uk/student-visa/knowledge-of-english",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "context",
+      "organisation": "UCAS",
+      "title": "What is contextual admissions?",
+      "url": "https://www.ucas.com/connect/blogs/what-is-contextual-admissions",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "independent-ref",
+      "organisation": "UCAS",
+      "title": "Writing undergraduate references for independent applicants",
+      "url": "https://www.ucas.com/advisers/help-and-training/guides-resources-and-training/writing-references/writing-undergraduate-references-for-independent-applicants",
+      "accessedAt": "2026-11-18T19:32:37Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "subject",
+      "statement": "课程可能列等级、Tariff、指定科目和额外条件；分数无法替代具体要求。",
+      "supports": [
+        {
+          "sourceKey": "entry",
+          "locator": "Entry requirements for UK courses",
+          "excerpt": null,
+          "note": "按课程确认指定科目和附加条件。"
+        },
+        {
+          "sourceKey": "tariff",
+          "locator": "About the entry requirements filter",
+          "excerpt": null,
+          "note": "分数仅用于筛选，院校可采用不同的要求。"
+        }
+      ]
+    },
+    {
+      "key": "prediction",
+      "statement": "待完成资格的预估由学校或推荐人处理；独立推荐人可注明无法提供，最终仍需符合有条件录取的要求。",
+      "supports": [
+        {
+          "sourceKey": "apply",
+          "locator": "Add your education history; Get a reference",
+          "excerpt": null,
+          "note": "将已取得结果与待完成资格分开。"
+        },
+        {
+          "sourceKey": "offers",
+          "locator": "Types of reply",
+          "excerpt": null,
+          "note": "最终是否确认取决于录取条件。"
+        },
+        {
+          "sourceKey": "independent-ref",
+          "locator": "Predicted grades",
+          "excerpt": null,
+          "note": "推荐人为待完成资格填写预估，无法提供时可按指示勾选并通知申请人。"
+        }
+      ]
+    },
+    {
+      "key": "other-qualifications",
+      "statement": "不同资格的接受方式由院校定；入学英语和签证英语是两项判断。",
+      "supports": [
+        {
+          "sourceKey": "entry",
+          "locator": "Qualifications and English language requirements",
+          "excerpt": null,
+          "note": "核对国际资格和入学英语。"
+        },
+        {
+          "sourceKey": "english",
+          "locator": "Level of English; Higher Education Provider assessment",
+          "excerpt": null,
+          "note": "单独检查 Student 签证英语证据。"
+        }
+      ]
+    },
+    {
+      "key": "contextual",
+      "statement": "情境录取由院校决定，公开最低要求不保证获录。",
+      "supports": [
+        {
+          "sourceKey": "context",
+          "locator": "What is contextual admissions?",
+          "excerpt": null,
+          "note": "不同院校的考虑信息和政策并不相同。"
+        },
+        {
+          "sourceKey": "tariff",
+          "locator": "About the entry requirements filter",
+          "excerpt": null,
+          "note": "陈述、经验与面试也可能纳入决定。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "category": "university-applications-student-visas",
+  "content": "# A levels, predicted grades and UK undergraduate entry requirements\n\nUK undergraduate entry requirements apply to a particular course, institution and year of entry. When helping your child choose A level subjects, start with the subjects required on the course page. Checking only the overall grades can mean discovering a missing subject just before you apply.\n\n## Separate subjects, grades and additional requirements\n\nA levels are qualifications many students take in sixth form, the later years of secondary school or the pre-university stage. Suppose an engineering course asks for AAB including an A in mathematics. AAB is not enough if the B is in mathematics. Note each course’s required subjects, grades, any GCSE English or maths requirement, admissions tests, interviews and portfolios separately. Some courses use UCAS Tariff points and may still require specific subjects or exclude certain qualifications. Equal points do not make qualifications interchangeable. [See evidence](#guide-evidence-subject)\n\n## Where predicted grades are used\n\nPredicted grades are estimates from a school or referee for qualifications you have yet to complete. They help admissions teams assess applications before results are available. Ask your school when predictions are set, what assessments they use and who supplies them. For an independent application, UCAS asks the referee to predict results for pending qualifications. If the referee genuinely cannot do this, they can tick the relevant box and the applicant will be notified. An independent or overseas applicant in this position should ask the institution early whether it accepts other evidence. Do not enter your own guesses. Enter actual results for qualifications already awarded. If you are predicted AAB and receive an AAB conditional offer, you must still meet its subject and grade conditions and its deadline for evidence. If your school’s predictions differ from your expectations, ask how it reached them and what its internal process is before revising your choices. [See evidence](#guide-evidence-prediction)\n\n## Check Scottish and overseas qualifications\n\nEnter Scottish Highers, Advanced Highers, an overseas IB, International A levels and local school-leaving qualifications under their proper names. List the awarding body, subjects, top grades on the marking scale and results obtained or pending. Ask the institution in writing whether the qualifications meet its requirements or whether it requires further qualifications or a foundation year. Time spent at a UK school does not automatically make an overseas qualification equivalent to a UK A level. If you also need a Student visa, ask the sponsor how it will record the English evidence UKVI requires, even if the university has already accepted a test result for admission. [See evidence](#guide-evidence-other-qualifications)\n\n## Contextual admissions and other routes\n\nContextual admissions may take account of your school, background or personal barriers. Providers use different criteria, evidence and adjustments. If you see a lower published grade requirement, check it against your course and application year. If you are far from the stated requirements, compare routes such as a degree with a foundation year. Ask about criteria for progressing, tuition fees and sponsorship arrangements if you need a visa. Meeting the published standard gives the institution a basis for considering you; it does not guarantee admission. [See evidence](#guide-evidence-contextual)\n\n## Before you submit\n\n- Record required subjects, minimum grades, evidence and deadlines for every choice.\n- Keep predicted and achieved grades separate. Save written replies about overseas or unusual qualifications.\n- Check contextual admissions, English and additional tests separately, particularly if you change course.\n\n**Last updated: 18 November 2026.** Admissions arrangements and policies can change. Check the official pages and the institution’s written requirements before acting.\n",
+  "evidence": [
+    {
+      "key": "subject",
+      "statement": "A course may specify grades, Tariff points, subjects and extra conditions. Points cannot replace a specific requirement.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Entry requirements for UK courses",
+          "note": "Check the subjects and additional conditions for the individual course.",
+          "sourceKey": "entry"
+        },
+        {
+          "excerpt": null,
+          "locator": "About the entry requirements filter",
+          "note": "Use points to shortlist courses. Providers may set different requirements.",
+          "sourceKey": "tariff"
+        }
+      ]
+    },
+    {
+      "key": "prediction",
+      "statement": "Schools or referees handle predictions for pending qualifications. Independent referees can indicate they cannot supply a prediction. A conditional offer still has to be met.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Add your education history; Get a reference",
+          "note": "Separate achieved results from qualifications still in progress.",
+          "sourceKey": "apply"
+        },
+        {
+          "excerpt": null,
+          "locator": "Types of reply",
+          "note": "Confirmation depends on the conditions of the offer.",
+          "sourceKey": "offers"
+        },
+        {
+          "excerpt": null,
+          "locator": "Predicted grades",
+          "note": "The referee predicts pending results where possible, or ticks the relevant box and the applicant is notified.",
+          "sourceKey": "independent-ref"
+        }
+      ]
+    },
+    {
+      "key": "other-qualifications",
+      "statement": "Providers decide which qualifications they accept. Admission and Student visa English evidence are separate checks.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Qualifications and English language requirements",
+          "note": "Check international qualifications and admission English requirements.",
+          "sourceKey": "entry"
+        },
+        {
+          "excerpt": null,
+          "locator": "Level of English; Higher Education Provider assessment",
+          "note": "Check the Student visa’s English evidence separately.",
+          "sourceKey": "english"
+        }
+      ]
+    },
+    {
+      "key": "contextual",
+      "statement": "Contextual admission is decided by the provider. Published minimum grades do not guarantee an offer.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "What is contextual admissions?",
+          "note": "The factors and policies vary by provider.",
+          "sourceKey": "context"
+        },
+        {
+          "excerpt": null,
+          "locator": "About the entry requirements filter",
+          "note": "The statement, experience and interview may also inform the decision.",
+          "sourceKey": "tariff"
+        }
+      ]
+    }
+  ],
+  "publishedAt": null,
+  "slug": "uk-undergraduate-entry-requirements-predicted-grades",
+  "sources": [
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "entry",
+      "organisation": "UCAS",
+      "title": "Entry requirements for UK courses",
+      "url": "https://www.ucas.com/international/international-students/applying-to-university-as-an-international-student/entry-requirements-for-uk-courses"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "tariff",
+      "organisation": "UCAS",
+      "title": "About the entry requirements filter",
+      "url": "https://www.ucas.com/entry-requirements-filter"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "apply",
+      "organisation": "UCAS",
+      "title": "Filling in your UCAS application",
+      "url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "offers",
+      "organisation": "UCAS",
+      "title": "Replying to your offers",
+      "url": "https://www.ucas.com/applying/after-you-apply/types-of-offers/replying-to-your-offers"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "english",
+      "organisation": "UKVI",
+      "title": "Student visa: Knowledge of English",
+      "url": "https://www.gov.uk/student-visa/knowledge-of-english"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "context",
+      "organisation": "UCAS",
+      "title": "What is contextual admissions?",
+      "url": "https://www.ucas.com/connect/blogs/what-is-contextual-admissions"
+    },
+    {
+      "accessedAt": "2026-11-18T19:32:37Z",
+      "key": "independent-ref",
+      "organisation": "UCAS",
+      "title": "Writing undergraduate references for independent applicants",
+      "url": "https://www.ucas.com/advisers/help-and-training/guides-resources-and-training/writing-references/writing-undergraduate-references-for-independent-applicants"
+    }
+  ],
+  "status": "DRAFT",
+  "summary": "Understand A level subjects and grades, predicted grades, the UCAS Tariff, overseas qualifications and contextual admissions. Published minimums do not guarantee an offer.",
+  "title": "A levels, predicted grades and UK undergraduate entry requirements",
+  "updatedAt": "2026-11-18T19:32:37Z"
+}

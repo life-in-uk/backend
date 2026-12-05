@@ -1,0 +1,36 @@
+{
+  "category": "university-applications-student-visas",
+  "slug": "uk-undergraduate-application-timeline",
+  "variants": [
+    {
+      "contentSha256": "bd9e77ed265861a9a5657e52132be2a8939aefeed03b6102b0f6aed22d0ca28b",
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "6b9b013945697263eacd7b34c3d315b3de0533ce8995ad78f5921ab37c9cbb51"
+    },
+    {
+      "contentSha256": "dbaa71c064d1d33f1d3125febd5f68618811ec10a7b6e05637e2c9b0077f63bf",
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "fd86519c448bf7b9c7e2c561ada4347355a6ac1d8c9940697977a671a887fb81"
+    },
+    {
+      "contentSha256": "87671ea32e4d48b6a3b26a365ba5a582d3c7268a8444214c94dcd3e767325b29",
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "466b0e758ec2fdfa34c1f1f19f0c780a9c29e8497bd15db4e2f12720b55f81f3"
+    },
+    {
+      "contentSha256": "95f52390d1f55754643c886257d15ba31245ebfd19ecc27770f24dfa32530663",
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "85af10ea3ce461254d98454ab5f9584ad30d4a6183b9069e0f4cf4b6c361b6fd"
+    },
+    {
+      "contentSha256": "6e32b944b158f94878eb009877f8e4b610e8285d3d016e31349d28e119ba216d",
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "77ae4a19c3dd3bc7fe8dabd6f19de9805fc2ceba2859412e8f89cb6c34bbf67d"
+    }
+  ]
+}

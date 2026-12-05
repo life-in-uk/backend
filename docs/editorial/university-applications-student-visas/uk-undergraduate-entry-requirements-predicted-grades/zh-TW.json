@@ -1,0 +1,141 @@
+{
+  "category": "university-applications-student-visas",
+  "content": "# A-level、預估成績與英國大學部入學要求\n\n英國大學部入學要求會依院校、課程和入學年度而異。家長協助孩子選 A-level 科目時，先看課程網頁列出的必修科目。只看整體等級，可能到送件前才發現少修了一門。\n\n## 拆開看科目、等級和附加要求\n\n許多學生在 sixth form（中學後段或大學預備階段）修讀 A-level。假設工程課程要求 AAB，且數學必須是 A，即使三科總成績是 AAB，數學拿 B 仍不符合要求。個別記下每門課要求的科目、等級、GCSE 英文或數學條件、入學考試、面試與作品集。有的課程用 UCAS Tariff（學歷資格點數表），但仍可能指定必修科目或不接受某類資格。點數相同，不代表資格可以互換。 [查看依據](#guide-evidence-subject)\n\n## 預估成績用在哪裡？\n\nPredicted grades 是學校或推薦人對尚未完成的學歷資格做的預估，讓院校能在正式成績公布前評估申請。詢問校方何時訂出預估、用哪些測驗、由誰填報。自行申請時，UCAS 會請推薦人為仍待完成的資格提供預估；若確實無法提供，推薦人可在表單上勾選，申請者會接到通知。自行或從海外申請遇到這種情況，應儘早向院校確認是否接受其他證明，不要填自己猜的成績。已取得的資格填實際成績。例如，預估 AAB 並收到 AAB 有條件錄取，最後仍須符合指定科目、等級和交件期限。若校方的預估與期望不同，先了解依據和校內處理方式，再調整志願。 [查看依據](#guide-evidence-prediction)\n\n## 如何核對蘇格蘭和海外資格？\n\n蘇格蘭的 Highers、Advanced Highers，或在海外取得的 IB、International A-level 和當地高中畢業資格，都按正式名稱填寫。列出頒發單位、科目、最高等級、已取得與待公布的結果，請院校以書面確認是否符合要求，是否還需要其他資格或預科。曾在英國就讀，不會讓海外資格自動等同英國 A-level。即使院校已接受某項英語成績作為入學證明，若你仍需要 Student 簽證，還要確認擔保院校如何記錄 UKVI 要求的英語證明。 [查看依據](#guide-evidence-other-qualifications)\n\n## 背景考量錄取與其他入學方式\n\nContextual admissions（背景考量錄取）可能納入就讀學校、成長經歷或個人面臨的不利因素。各院校認定條件、證明和調整方式不同，看到較低的公告等級也要核對自己的課程與入學年度。若離目標要求有一段差距，可以比較附設 foundation year（預科年）的學位或其他入學方式，並問清楚升讀條件、學費和需要簽證時的擔保安排。達到公告標準表示有機會獲審理，不能保證錄取。 [查看依據](#guide-evidence-contextual)\n\n## 送件前自我檢查\n\n- 每個志願填妥必修科目、最低等級、證明與期限。\n- 預估與實際成績分開；海外或特殊資格保留院校的書面回覆。\n- 分開確認背景考量錄取、英語與額外測驗，尤其是更換課程後。\n\n**最後更新：2026 年 11 月 18 日。** 入學安排與政策可能變動；辦理前請再次查閱官方網頁和院校的書面要求。\n",
+  "evidence": [
+    {
+      "key": "subject",
+      "statement": "課程可能列出等級、Tariff 點數、指定科目及附加條件；點數不能取代具體要求。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Entry requirements for UK courses",
+          "note": "按課程核對指定科目及附加條件。",
+          "sourceKey": "entry"
+        },
+        {
+          "excerpt": null,
+          "locator": "About the entry requirements filter",
+          "note": "點數用於初步篩選，院校可另訂條件。",
+          "sourceKey": "tariff"
+        }
+      ]
+    },
+    {
+      "key": "prediction",
+      "statement": "由學校或推薦人提供待完成資格的預估；自行申請時，推薦人可註明無法提供，最後仍要符合有條件錄取的要求。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Add your education history; Get a reference",
+          "note": "區分已取得的結果與待完成的資格。",
+          "sourceKey": "apply"
+        },
+        {
+          "excerpt": null,
+          "locator": "Types of reply",
+          "note": "是否確認錄取取決於錄取條件。",
+          "sourceKey": "offers"
+        },
+        {
+          "excerpt": null,
+          "locator": "Predicted grades",
+          "note": "推薦人為待完成資格提供預估；無法提供時可勾選並通知申請者。",
+          "sourceKey": "independent-ref"
+        }
+      ]
+    },
+    {
+      "key": "other-qualifications",
+      "statement": "各院校決定接受哪些資格；入學英語與簽證英語是不同的審查。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Qualifications and English language requirements",
+          "note": "核對海外資格及入學英語要求。",
+          "sourceKey": "entry"
+        },
+        {
+          "excerpt": null,
+          "locator": "Level of English; Higher Education Provider assessment",
+          "note": "另外核對 Student 簽證所需的英語證明。",
+          "sourceKey": "english"
+        }
+      ]
+    },
+    {
+      "key": "contextual",
+      "statement": "背景考量錄取由院校決定；達到公開的最低要求無法保證錄取。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "What is contextual admissions?",
+          "note": "各院校考量的資訊和政策不同。",
+          "sourceKey": "context"
+        },
+        {
+          "excerpt": null,
+          "locator": "About the entry requirements filter",
+          "note": "陳述、經驗及面試也可能納入判斷。",
+          "sourceKey": "tariff"
+        }
+      ]
+    }
+  ],
+  "publishedAt": null,
+  "slug": "uk-undergraduate-entry-requirements-predicted-grades",
+  "sources": [
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "entry",
+      "organisation": "UCAS",
+      "title": "Entry requirements for UK courses",
+      "url": "https://www.ucas.com/international/international-students/applying-to-university-as-an-international-student/entry-requirements-for-uk-courses"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "tariff",
+      "organisation": "UCAS",
+      "title": "About the entry requirements filter",
+      "url": "https://www.ucas.com/entry-requirements-filter"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "apply",
+      "organisation": "UCAS",
+      "title": "Filling in your UCAS application",
+      "url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "offers",
+      "organisation": "UCAS",
+      "title": "Replying to your offers",
+      "url": "https://www.ucas.com/applying/after-you-apply/types-of-offers/replying-to-your-offers"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "english",
+      "organisation": "UKVI",
+      "title": "Student visa: Knowledge of English",
+      "url": "https://www.gov.uk/student-visa/knowledge-of-english"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "context",
+      "organisation": "UCAS",
+      "title": "What is contextual admissions?",
+      "url": "https://www.ucas.com/connect/blogs/what-is-contextual-admissions"
+    },
+    {
+      "accessedAt": "2026-11-18T19:32:37Z",
+      "key": "independent-ref",
+      "organisation": "UCAS",
+      "title": "Writing undergraduate references for independent applicants",
+      "url": "https://www.ucas.com/advisers/help-and-training/guides-resources-and-training/writing-references/writing-undergraduate-references-for-independent-applicants"
+    }
+  ],
+  "status": "DRAFT",
+  "summary": "看懂 A-level 科目與等級、預估成績、UCAS Tariff、海外學歷及背景考量錄取，避免把最低要求誤當成錄取保證。",
+  "title": "A-level、預估成績與英國大學部入學要求",
+  "updatedAt": "2026-11-18T19:32:37Z"
+}

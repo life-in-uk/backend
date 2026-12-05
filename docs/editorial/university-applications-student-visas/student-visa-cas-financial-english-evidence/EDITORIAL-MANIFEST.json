@@ -1,0 +1,36 @@
+{
+  "category": "university-applications-student-visas",
+  "slug": "student-visa-cas-financial-english-evidence",
+  "variants": [
+    {
+      "contentSha256": "54e3b7af0b4cac3385d5b759394f895e0882ea5e183abcc85047795c8493cd2a",
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "bc1d5046c2cce801b8ccfbd1455de814f70cda12ee090323a2f85c5ce1810655"
+    },
+    {
+      "contentSha256": "bc0469146d4b90e4901143be09dbbb364e72ffe1074e1290cff135ef33c9b4dc",
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "5c1faae34262192dbcd567b5bb32f70428cbe8cbc821d646ee77a639c3557287"
+    },
+    {
+      "contentSha256": "1bbdedf547d1ae19b4cd0a5590fed8e4f0dc528e33a67e2c662e28ba220d5399",
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "c1675e2a6bceb80a9854e2d90cfae0b06a7de03265d034bdd7ee9a6ca3b148ec"
+    },
+    {
+      "contentSha256": "873982dc49fc71fe0d7eadcc76c382ff187abb2d14e1dc0aecda5c9b4479433a",
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "f8f8b1fe1bc3bc5b47ed4bf5ffac6f71e3080f99005c868176f7f39c33290474"
+    },
+    {
+      "contentSha256": "022e195ddfeeb9ccdbb55bf701b3b1c08658a022a9f423e472ded4444a6e4f05",
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "8b0807b401891a436c517901493f85932f07147afa450f3d6d4bea0901bd2c32"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "category": "university-applications-student-visas",
+  "content": "# UCAS 大學部申請：如何選課、填志願與送件\n\n同一所大學可能開設幾個名稱相近的課程，但校區、課程代碼和入學要求不同。先挑自己願意讀的課程，再比較在哪所院校就讀。本文說明 2027 年入學的一般 UCAS 大學部申請；藝術專門院校的 Conservatoires 系統、學徒制和直接向院校申請可能另有流程。\n\n## 做一張志願比較表\n\n每個課程都記下名稱、代碼、校區、開課月份、修讀年限、科目要求，以及是否有測驗、面試或作品集。旁邊另外記住宿、通勤、實習、實際學費和簽證擔保安排。如果不確定海外學歷是否受理，寫信給招生單位，提供資格全名、科目和評分制度。別依課程簡稱自行換算。比較內容相近的課程有哪些單元、如何評量及怎麼安排實習，比只比較校名更有用。 [查看依據](#guide-evidence-selection)\n\n## 怎麼分配五個志願？\n\n一般大學部申請最多五個志願，不必依喜好排序。醫學、牙科、獸醫醫學（veterinary medicine）或獸醫科學（veterinary science）各有四個志願上限；想混合選填這幾類學科，先核對 UCAS 規則。牛津和劍橋通常只能選其中一所的一門課。少數已取得學位或會在入學前取得學位的醫學申請者可能適用例外，請查 UCAS 專門說明。可以選擇入學門檻不同的課程，但每個都要認真考量，即使門檻較低，也應是你願意就讀的課程。 [查看依據](#guide-evidence-choice-limit)\n\n## 如實填寫已取得和待公布的資格\n\n註冊 UCAS Hub 並選對入學年度。學歷資格欄依紀錄填寫學校、考試機構和資格名稱，已取得與仍待公布成績的資格都要按要求填寫。英國學校通常會指導學生怎麼填尚未公布成績的科目；2027 年申請可依 UCAS 教育欄指示上傳適用的成績單或英語證書。在海外就學的申請者仍應詢問院校何時需要官方成績單、譯本或另外送分。上傳檔案不能取代院校指定的送件方式。不要把自己猜的成績當成已取得的成績。先寫適合所選學科的個人陳述，再確認申請如實反映相關經歷。 [查看依據](#guide-evidence-qualifications)\n\n## 透過學校申請，還是自行送件？\n\n透過學校或學院申請時，用校方給的 buzzword（連結代碼）連結帳號，按校內期限交稿，讓老師有時間確認、撰寫推薦信和送件。自行申請者應及早依 UCAS 指示找推薦人，並追蹤進度。2027 年一般費用為 £34.50；符合免費校餐或離開照護體系條件的學生可以查詢是否能免繳。透過學校申請，等校方送出完整申請後再查 UCAS Hub 的狀態。自行申請則在推薦信完成後依指示付費、送件，再確認 UCAS 已收件。只有付費或在校內交稿，都不能代替收件確認。 [查看依據](#guide-evidence-reference)\n\n## 2027 年入學要何時送件？\n\n牛津、劍橋和大多數醫學、牙科及獸醫相關課程的同等審查期限為 **2026 年 10 月 15 日 18:00**。大多數大學部課程為 **2027 年 1 月 13 日 18:00**。兩者都是英國當地時間。若錯過期限，先問課程還有沒有名額；**2027 年 6 月 30 日英國時間 18:00** 之後收到的申請會進入 Clearing。海外申請者也要向院校確認需要簽證者的實際申請期限及文件查驗日期。 [查看依據](#guide-evidence-deadlines)\n\n## 送件前自我檢查\n\n- 確認課程代碼、校區、入學年度及資格狀態。\n- 請推薦人確認已完成，再看 UCAS Hub 是否已收件。\n- 從海外申請時，入學、學費分類、學生資助和移民許可分開向相應機構核對。\n\n**最後更新：2026 年 11 月 18 日。** 入學安排與政策可能變動；辦理前請再次查閱官方網頁和院校的書面要求。\n",
+  "evidence": [
+    {
+      "key": "selection",
+      "statement": "各課程決定具體學歷資格條件，應核對課程和院校要求。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Adding choices",
+          "note": "按課程和校區確認志願。",
+          "sourceKey": "apply"
+        },
+        {
+          "excerpt": null,
+          "locator": "Entry requirements for UK courses",
+          "note": "核對海外學歷和英語條件。",
+          "sourceKey": "entry"
+        }
+      ]
+    },
+    {
+      "key": "choice-limit",
+      "statement": "UCAS 大學部申請最多五項，指定學科及牛津、劍橋組合另有限制。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "How many choices can I make?; Can I apply to both the University of Oxford and the University of Cambridge?",
+          "note": "說明一般限制和特殊例外。",
+          "sourceKey": "apply"
+        }
+      ]
+    },
+    {
+      "key": "qualifications",
+      "statement": "表單應區分已取得、正在修讀和等待成績的資格，院校可能另要證明。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Add your education history; Uploading documents to your application",
+          "note": "核對學歷欄填法及 2027 年成績單和英語證明上傳方式。",
+          "sourceKey": "apply"
+        },
+        {
+          "excerpt": null,
+          "locator": "Sending exam results",
+          "note": "部分海外成績須自行送交院校。",
+          "sourceKey": "results"
+        }
+      ]
+    },
+    {
+      "key": "reference",
+      "statement": "校方會送出學校申請；自行申請者要安排推薦信、付費和送件。2027 年的一般大學部申請費為 £34.50，符合條件可免繳。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Get a reference, pay your application fee, and send your application",
+          "note": "區分校方送件和自行送件。",
+          "sourceKey": "apply"
+        },
+        {
+          "excerpt": null,
+          "locator": "Application fee and waivers",
+          "note": "查看本輪費用與免繳類別。",
+          "sourceKey": "fee"
+        }
+      ]
+    },
+    {
+      "key": "deadlines",
+      "statement": "核對 2027 年的兩項同等審查期限和 6 月 30 日後進入 Clearing 的規則。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "2027 entry application deadlines; Missed deadline?",
+          "note": "以英國時間為準，課程或學校可能另訂較早期限。",
+          "sourceKey": "dates"
+        }
+      ]
+    }
+  ],
+  "publishedAt": null,
+  "slug": "ucas-undergraduate-application-course-choices",
+  "sources": [
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "apply",
+      "organisation": "UCAS",
+      "title": "Filling in your UCAS application",
+      "url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "entry",
+      "organisation": "UCAS",
+      "title": "Entry requirements for UK courses",
+      "url": "https://www.ucas.com/international/international-students/applying-to-university-as-an-international-student/entry-requirements-for-uk-courses"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "results",
+      "organisation": "UCAS",
+      "title": "Sending exam results",
+      "url": "https://www.ucas.com/applying/after-you-apply/clearing-and-results-day/results-day/sending-exam-results"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "fee",
+      "organisation": "UCAS",
+      "title": "Application fee for the 2027 cycle",
+      "url": "https://www.ucas.com/faqs/what-is-the-application-fee-for-the-2027-cycle"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "dates",
+      "organisation": "UCAS",
+      "title": "Dates and deadlines for uni applications",
+      "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+    }
+  ],
+  "status": "DRAFT",
+  "summary": "用 2027 年入學申請說明如何比較課程、填學歷資格和志願、找推薦人，以及怎麼確認 UCAS 已收件。",
+  "title": "UCAS 大學部申請：如何選課、填志願與送件",
+  "updatedAt": "2026-11-18T19:32:37Z"
+}

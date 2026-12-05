@@ -1,0 +1,120 @@
+{
+  "slug": "ucas-personal-statement-three-questions",
+  "category": "university-applications-student-visas",
+  "title": "UCAS 个人陈述：2027 年的三道题怎么写",
+  "summary": "逐题准备 2027 年 UCAS 个人陈述，用具体经历连接课程，按每题和总字符数限制校对。",
+  "content": "# UCAS 个人陈述：2027 年的三道题怎么写\n\n写个人陈述最容易卡在开头。可以先选一个真正让你想继续学下去的问题，比如为什么两组测量结果不一致，再回想你是怎样查原因的。这样的例子比「我从小就热爱这个专业」更能让读者理解你的兴趣。\n\n## 三题共用 4,000 字符\n\n2027 年沿用三题格式：为什么想学这门课或学科；已有学习与资格怎样为它作了准备；在正式教育之外还做了什么，那些经历为什么有用。这份中文指南用来理解题意。申请一般用英语填写；如果希望用威尔士语申请，先看 UCAS 对威尔士院校以及同时申请其他地区院校的说明。每题至少 **350 字符**，三题合计最多 **4,000 字符（含空格）**。这是字符数，不是单词数。可以按内容多寡分配篇幅，最终以 UCAS 表格计数为准。 [查看依据](#guide-evidence-format)\n\n## 第一题：兴趣是怎样形成的\n\n用一个短例子说出想学的领域和一个想继续追问的问题。比如写城市地理，可以说明你怎样比较两个街区到公共交通站点的步行时间、为什么视觉上近不一定步行短。别把城市名和课程代码写成只适合一项志愿的推销文；标准 UCAS 申请的个人陈述要服务于整个志愿组合。 [查看依据](#guide-evidence-motivation)\n\n## 第二题：说明你如何学习\n\n从一门课、一篇报告或正式学习项目里找一处具体动作：怎样核对书面来源、按什么标准比较证据、收到反馈后怎样修改。成绩在申请的资格栏已有记录，把这里的空间留给学习过程。若在海外读书，可以用一句话解释任务背景，重点仍放在你做了什么和得到什么。 [查看依据](#guide-evidence-study)\n\n## 第三题：课外经验有什么用\n\n准备兼职、照顾家人、自学项目、社团、阅读或志愿活动的真实例子；不一定要有昂贵项目。比如帮助社团管理预订，在出现重复时如何查到记录错误？避免列流水账，用「发生什么、我做了什么、下次会怎样」写两三句，再说明所学和专业的关系。涉及他人隐私的细节可以省略。 [查看依据](#guide-evidence-outside)\n\n## 交稿前给学生本人最后一遍检查\n\n家长或老师可以当读者，帮忙找含糊的句子，改写仍应由学生本人完成。别编经历或贴现成范文。如果某段材料在两题出现，留在最合适的位置。检查叙述能否在面试时自己讲清，然后粘贴到 UCAS Hub 检查计数、段落和校内提交时间。 [查看依据](#guide-evidence-final-check)\n\n## 提交前自查\n\n- 每题有一个自己能说明白的例子。\n- 每题达到最低字符数，合计不超上限。\n- 不重复成绩单，不让别人代写，并按校内期限送审。\n\n**最后更新：2026 年 11 月 18 日。** 入学安排和政策可能变化；办理前请重新核对官方页面及院校书面要求。\n",
+  "status": "DRAFT",
+  "publishedAt": null,
+  "updatedAt": "2026-11-18T19:32:37Z",
+  "sources": [
+    {
+      "key": "statement",
+      "organisation": "UCAS",
+      "title": "How to write your personal statement",
+      "url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "apply",
+      "organisation": "UCAS",
+      "title": "Filling in your UCAS application",
+      "url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "dates",
+      "organisation": "UCAS",
+      "title": "Dates and deadlines for uni applications",
+      "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "welsh",
+      "organisation": "UCAS",
+      "title": "How to apply in Welsh",
+      "url": "https://www.ucas.com/applying/applying-to-university/students-with-individual-needs/sut-i-ymgeisio/how-to-apply-in-welsh",
+      "accessedAt": "2026-11-18T19:32:37Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "format",
+      "statement": "三题每题至少 350 字符，合计不超过 4,000 字符（含空格）；使用威尔士语提交时按 UCAS 专门指引。",
+      "supports": [
+        {
+          "sourceKey": "statement",
+          "locator": "Has the personal statement format changed?; The three questions",
+          "excerpt": null,
+          "note": "支持题目分工和字符限制。"
+        },
+        {
+          "sourceKey": "welsh",
+          "locator": "How to apply in Welsh",
+          "excerpt": null,
+          "note": "威尔士语申请有单独指引，混合申请时核对院校是否需要额外译本。"
+        }
+      ]
+    },
+    {
+      "key": "motivation",
+      "statement": "第一题用学科动机和证据支撑，标准申请使用同一份陈述。",
+      "supports": [
+        {
+          "sourceKey": "statement",
+          "locator": "Question 1: Why do you want to study this course or subject?",
+          "excerpt": null,
+          "note": "说明怎样展示动机和学科理解。"
+        },
+        {
+          "sourceKey": "apply",
+          "locator": "Write your personal statement",
+          "excerpt": null,
+          "note": "同一份申请材料发给所选课程。"
+        }
+      ]
+    },
+    {
+      "key": "study",
+      "statement": "第二题解释正式学习如何让申请者为课程做好准备。",
+      "supports": [
+        {
+          "sourceKey": "statement",
+          "locator": "Question 2: How have your qualifications and studies helped you to prepare?",
+          "excerpt": null,
+          "note": "把学习过程与目标课程连接。"
+        }
+      ]
+    },
+    {
+      "key": "outside",
+      "statement": "第三题说明课外经历如何为课程作准备。",
+      "supports": [
+        {
+          "sourceKey": "statement",
+          "locator": "Question 3: What else have you done to prepare outside of education?",
+          "excerpt": null,
+          "note": "材料可以来自课外职责和活动，关键是解释意义。"
+        }
+      ]
+    },
+    {
+      "key": "final-check",
+      "statement": "陈述应基于本人真实经历，检查重复、可读性和表格限制。",
+      "supports": [
+        {
+          "sourceKey": "statement",
+          "locator": "How to write your personal statement; Top tips",
+          "excerpt": null,
+          "note": "保持自己的表达并用具体材料说明。"
+        },
+        {
+          "sourceKey": "dates",
+          "locator": "2027 entry application deadlines",
+          "excerpt": null,
+          "note": "通过学校申请要预留校内审核时间。"
+        }
+      ]
+    }
+  ]
+}

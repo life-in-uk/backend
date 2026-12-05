@@ -1,0 +1,36 @@
+{
+  "category": "university-applications-student-visas",
+  "slug": "uk-undergraduate-entry-requirements-predicted-grades",
+  "variants": [
+    {
+      "contentSha256": "96ddee380106bc77d3c1a705cc511c27331e41cbb9d00eb5048dd797372de438",
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "65cce974233592bec9953974c70a11960a6fe9d4d87b012abedb8a862a34fd8f"
+    },
+    {
+      "contentSha256": "63012c6fcfb6a1b377f60ae8b155233baecc40a77b6f348306c635c1aa2054d5",
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "4adeb355fa2f1e193bb789a9509ffdcae3158367e109ea5ee6e3d632fa5dff43"
+    },
+    {
+      "contentSha256": "ec74987f2d39cd4e9fc85de50ad5f4a579342331c0cdba1cfaa09032dbea4622",
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "77f3762e6833b1ffcf28ac66562816eecc06354e0b2fccff480347568b659753"
+    },
+    {
+      "contentSha256": "eb9c6d70f4d7ee56097999ea03d433432b85a3e6fbcc20f2bea78db13b157e33",
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "36eeae7d8171d9332c90cf98ec60fcdeb6057fb613c59c1adbea6b85d86fa697"
+    },
+    {
+      "contentSha256": "185d5b539f2f67c6d463cce9f65c75f5c1c8e466cba18077afed4a68acbfc0cc",
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "265b0e06473e43167e8821e954a54d1e04d988246759b4338829a9d4d70551b3"
+    }
+  ]
+}

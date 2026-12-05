@@ -1,0 +1,198 @@
+{
+  "slug": "student-finance-england-undergraduate",
+  "category": "university-applications-student-visas",
+  "title": "Student Finance England：资格、贷款和申请",
+  "summary": "按通常居住地、身份、开始时间和课程检查英格兰本科资助，了解 2027 年 LLE 申请与贷款。",
+  "content": "# Student Finance England：资格、贷款和申请\n\n拿到录取后，把预算分成三项：院校给你的学费分类和报价、资助机构核定的贷款、家庭仍要承担的金额。另问是否需要 Student 签证。四项可能分别由不同机构决定：即使能合法读书或按本地学生价付费，也不能直接推断能拿到英格兰贷款。\n\n## 先看平常住在哪里和什么时候开学\n\n通常居住地在英格兰，先看 Student Finance England。通常住在苏格兰、威尔士或北爱尔兰，则查相应资助机关，即使准备去英格兰读书；只为上学搬到英格兰不能直接作为资格判断。英格兰多数符合条件的新课程自 **2027 年 1 月 1 日**起走 Lifelong Learning Entitlement（LLE，终身学习资助）。更早已开始并继续同一课程，通常走原方式。跨境就学、改课、重读或已借过学费贷款，先请资助机构确认路径，别从开学年份直接推断。 [查看依据](#guide-evidence-jurisdiction)\n\n## 资格要看身份和居住记录\n\n先在 GOV.UK 的国籍与居住资格查询中选自己的类别，再向大学要书面的本地或海外学费分类。英国或爱尔兰公民及已定居者，申请学费与生活费两类贷款（full support）的一个常见类别是：以英格兰为家，并在课程开始月份的第一天前连续在英国、海峡群岛或马恩岛住满三年；暂时离开如度假按规则判断。还有其他资格类别。曾在海外居住的回英家庭、持预定居身份的人，以及持其他许可的家属，应分别查适用类别，可能获得两类贷款、仅学费贷款，或不符合资格。只为求学搬到英格兰的人应先查其原居住地区的资助机关。护照、英国就学经历和本地学费资格都不能直接推断两类贷款资格。申请前把入离境、住址及身份记录整理给资助机构，并另核对课程、院校、年龄和以往资助。 [查看依据](#guide-evidence-eligibility)\n\n## 把学费上限和实际贷款分开\n\nTuition Fee Loan 用于学费，Maintenance Loan 帮补生活开支。LLE 的贷款会考虑学分及资格，生活费也可能受家庭收入等因素影响，过去获得的资助可能减少余额。DfE 列出的 **2027/28 年度 £10,050** 是英格兰获批且受学费上限约束、持有 TEF 评级并有 APP（准入与参与计划）的院校，标准全日制课程的上限。LLE 收费上限另按适用规则考虑收费学分、课程类型及院校情况。该数不代表海外学费，也不能作为你的贷款承诺。向大学要实际收费，向 SFE 核对可借款，再用住宿和通勤成本做预算。 [查看依据](#guide-evidence-amounts)\n\n## 秋季 2027：别等无条件录取\n\n课程于 **2027 年 8 月 1 日**起开始时，官方列出的申请开放时间是 **2027 年春季**。不必等确认录取。准备身份、住址历史、课程和银行资料；系统要求家庭收入时，依指引请家长或伴侣提交。课程换成 Insurance 或 Clearing 的选项，要更新资助申请并检查新课程可获资助。LLE 最迟申请日期是课程年度第九个月最后一天与课程结束日两者中的较早日；别等到末日才申请。 [查看依据](#guide-evidence-application)\n\n## 还款门槛按计划及税年看\n\n贷款要按相应计划还款。DfE 在 **2026 年 11 月 12 日**的专门公告确认，Plan 5 的年还款门槛在 **2027 年 4 月 6 日至 2028 年 4 月 5 日**为 **£26,025**。这是指定税期的门槛，不是承诺你毕业时适用的门槛。开始还款前按自己的计划和当时公布的门槛核对。 [查看依据](#guide-evidence-repayment)\n\n## 提交前自查\n\n- 确认通常居住地、身份、三年住址记录和课程开始时间。\n- 拿到院校费用及 SFE 评估，再算家庭自付额。\n- 更换课程或住址后检查资助申请；需要签证时另核实 UKVI 资金。\n\n**最后更新：2026 年 11 月 18 日。** 入学安排和政策可能变化；办理前请重新核对官方页面及院校书面要求。\n",
+  "status": "DRAFT",
+  "publishedAt": null,
+  "updatedAt": "2026-11-18T19:32:37Z",
+  "sources": [
+    {
+      "key": "lle",
+      "organisation": "DfE / GOV.UK",
+      "title": "Student finance from January 2027",
+      "url": "https://www.gov.uk/student-finance-on-or-after-1-january-2027",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "home-nations",
+      "organisation": "GOV.UK",
+      "title": "Student finance: how to apply",
+      "url": "https://www.gov.uk/apply-for-student-finance",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "eligibility",
+      "organisation": "DfE / GOV.UK",
+      "title": "Student finance from January 2027: Eligibility",
+      "url": "https://www.gov.uk/student-finance-on-or-after-1-january-2027/eligibility",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "tuition",
+      "organisation": "DfE",
+      "title": "Changes to tuition fees: 2026/27 and 2027/28",
+      "url": "https://www.gov.uk/government/publications/tuition-fees-and-student-support-2026-to-2027-academic-year/changes-to-tuition-fees-2026-to-2027-academic-year-and-2027-to-2028-academic-year",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "income",
+      "organisation": "Student Finance England",
+      "title": "Household income for LLE funding",
+      "url": "https://www.gov.uk/apply-for-student-finance-lifelong-learning-entitlement/household-income",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "when-lle",
+      "organisation": "Student Finance England",
+      "title": "When to apply for LLE funding",
+      "url": "https://www.gov.uk/apply-for-student-finance-lifelong-learning-entitlement/when-to-apply",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "apply-lle",
+      "organisation": "Student Finance England",
+      "title": "How to apply for LLE funding",
+      "url": "https://www.gov.uk/apply-for-student-finance-lifelong-learning-entitlement",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "repayment",
+      "organisation": "DfE / Welsh Government",
+      "title": "Student Loans Repayment Threshold Announcement",
+      "url": "https://www.gov.uk/government/news/student-loans-repayment-threshold-announcement",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "residency-check",
+      "organisation": "GOV.UK",
+      "title": "Check what student finance you can apply for depending on your nationality and residency",
+      "url": "https://www.gov.uk/check-student-finance-eligibility-nationality-residency",
+      "accessedAt": "2026-11-18T19:32:37Z"
+    },
+    {
+      "key": "lle-fee-limits",
+      "organisation": "DfE",
+      "title": "Lifelong learning entitlement: guidance for providers",
+      "url": "https://www.gov.uk/government/publications/lifelong-learning-entitlement-lle-guidance-for-providers/lifelong-learning-entitlement-lle-guidance-for-providers",
+      "accessedAt": "2026-11-18T19:32:37Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "jurisdiction",
+      "statement": "LLE 对英格兰多数 2027 年 1 月起的新课程适用，具体先分居住地与课程。",
+      "supports": [
+        {
+          "sourceKey": "lle",
+          "locator": "Overview; When you need to apply through LLE funding",
+          "excerpt": null,
+          "note": "核对课程日期及英格兰制度范围。"
+        },
+        {
+          "sourceKey": "home-nations",
+          "locator": "How to apply; If you live in Scotland, Wales or Northern Ireland",
+          "excerpt": null,
+          "note": "到相应地区的学生资助服务确认。"
+        }
+      ]
+    },
+    {
+      "key": "eligibility",
+      "statement": "根据国籍、身份、通常居住地和其他条件判断是否可借学费及生活费；大学书面学费分类独立于资助机构的决定。",
+      "supports": [
+        {
+          "sourceKey": "eligibility",
+          "locator": "Your nationality and residency status; Your course; Previous study; Your age",
+          "excerpt": null,
+          "note": "英国、爱尔兰和定居申请人也须核对居住记录与其他条件。"
+        },
+        {
+          "sourceKey": "residency-check",
+          "locator": "Check what you can apply for based on nationality and residency",
+          "excerpt": null,
+          "note": "不同身份、往返海外居住及家庭关系可能产生不同贷款结果。"
+        }
+      ]
+    },
+    {
+      "key": "amounts",
+      "statement": "学费上限、院校实际收费和个人贷款是不同数值；LLE 贷款按学分及资格评估。",
+      "supports": [
+        {
+          "sourceKey": "tuition",
+          "locator": "Approved (fee cap) providers with a TEF award and with an APP; Lifelong Learning Entitlement",
+          "excerpt": null,
+          "note": "说明 £10,050 的院校、年度和课程范围。"
+        },
+        {
+          "sourceKey": "lle",
+          "locator": "Tuition Fee Loans and Maintenance Loans",
+          "excerpt": null,
+          "note": "核对按学分计算的原则。"
+        },
+        {
+          "sourceKey": "eligibility",
+          "locator": "Your previous study or qualifications",
+          "excerpt": null,
+          "note": "既有资助可能扣减可用余额。"
+        },
+        {
+          "sourceKey": "income",
+          "locator": "Household income",
+          "excerpt": null,
+          "note": "核对生活费评估材料。"
+        },
+        {
+          "sourceKey": "lle-fee-limits",
+          "locator": "Tuition fees and credit-based fee limits",
+          "excerpt": null,
+          "note": "符合条件的 LLE 课程收费上限可由学习学分及课程年适用金额计算；不把示例金额当作个别贷款。"
+        }
+      ]
+    },
+    {
+      "key": "application",
+      "statement": "秋季 2027 通道预计春季开放，无确认录取也可申请；LLE 有明确申请时限。",
+      "supports": [
+        {
+          "sourceKey": "when-lle",
+          "locator": "Opening dates and deadlines",
+          "excerpt": null,
+          "note": "核对 8 月 1 日界线、春季开放和截止算法。"
+        },
+        {
+          "sourceKey": "apply-lle",
+          "locator": "How to apply; Change an application",
+          "excerpt": null,
+          "note": "说明申请材料与转课后更新。"
+        },
+        {
+          "sourceKey": "income",
+          "locator": "Household income",
+          "excerpt": null,
+          "note": "有需要时提供家庭收入证明。"
+        }
+      ]
+    },
+    {
+      "key": "repayment",
+      "statement": "Plan 5 在 2027 年 4 月 6 日至 2028 年 4 月 5 日的年还款门槛为 £26,025；开始还款时核对对应税年。",
+      "supports": [
+        {
+          "sourceKey": "lle",
+          "locator": "When you’ll repay your loans",
+          "excerpt": null,
+          "note": "总览仍列 £25,000；此处指定税年采用 2026 年 11 月 12 日专门公告的 Plan 5 更新。"
+        },
+        {
+          "sourceKey": "repayment",
+          "locator": "Student Loans Repayment Threshold Announcement, 12 November 2026",
+          "excerpt": null,
+          "note": "核对 Plan 5 的新数值和适用税期。"
+        }
+      ]
+    }
+  ]
+}

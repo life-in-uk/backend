@@ -1,0 +1,197 @@
+{
+  "category": "university-applications-student-visas",
+  "content": "# CAS、资金证明、28 天规则和英语要求\n\nCAS 是持牌担保院校签发的电子记录，申请填写参考号。收到录取或缴了学费押金后，问院校何时能签发；别猜测 CAS 上将列多少学费或哪个校区。本文讨论常见 Student 路径，不套用到 Child Student；是否有英格兰学生资助也另行核定。\n\n## 先核对 CAS\n\n请院校确认已满足签发条件，并核对姓名、护照、院校和课程、地点、开始日期、应付及已付费用、英语评估记录。错处应请院校更正。提交时 CAS 签发不得超过六个月，还要同时遵守境内外开课前的申请窗口。更换学校或课程时，先向担保院校问新 CAS 与许可要求。 [查看依据](#guide-evidence-cas)\n\n## 按学费余额加生活费计算\n\n以 CAS 所列需付的课程学费余额为起点，通常对应一个学年。生活费看上课所在地，不看租房地址。按 UKVI 指引，超过一半课程在伦敦金融城或伦敦 32 个自治市内学习，适用伦敦标准。伦敦 **£1,570／月**，其他地区 **£1,203／月**，最多计九个月；零头月份向上算。九个月分别是 **£14,130** 和 **£10,827**。例如伦敦外九个月、CAS 所列仍欠 £12,000，未用其他抵扣时，应证明 **£22,827**。已付学费请院校在 CAS 确认，或用院校收据。只可按规则抵扣交给担保院校、由其安排的住宿定金，现最高 £1,570；不把交给私人房东的钱当成抵扣。 上述金额和住宿定金抵扣上限适用于 2026 年 11 月 30 日起提交的申请；此前提交的申请按 2026 年 11 月 29 日有效的移民规则审理。 [查看依据](#guide-evidence-calculate)\n\n## 28 天连续余额与 31 天文件时限\n\n如以银行存款作证明，余额须在**连续 28 天**每天达到最低金额。这段期间的最后一天距申请日期不得超过 **31 天**。最近一份财务证明的出具日期也须在申请日前 **31 天**内。UKVI 从该证明显示的期末余额日期向前计算 28 天；证明须覆盖整个期间。例如第 20 天转出一笔导致余额低于门槛，就要等资金恢复后重新累计满足的天数。保留能显示账户姓名、机构、日期和余额的正式文件。银行须符合监管、电子记录与核验等规则，资金要可立即使用；股票、信用额度和无法立即提取的资金不能拿来凑数。外币留汇率余量，按 Appendix Finance 的申请日汇率规则核算。 [查看依据](#guide-evidence-bank-days)\n\n## 豁免、不同证据和备用材料\n\n境内申请续签或转换时，如果申请当天已持许可在英国居住满 12 个月，ST 12.1 视为已满足签证资金要求；仍要交实际学费，也不能把此条用于境外申请。符合规定的学生会全职干部还有 ST 12.2 单独规则。\n\n银行资金通常用本人账户（含联名）。父母或法定监护人账户须由其控制，并提供关系证明及书面同意。使用伴侣账户时，核对伴侣是否同时申请入境或居留许可，或已经获准，以及账户控制权。合资格的政府、政府担保机构或教育贷款计划的学生贷款，要有申请前六个月内出具的合规贷款信，列明金额、可用时间和适用条件。官方资助另按规则出具证明。合格的贷款或资助不用按现金再存 28 天；未覆盖的部分若用银行资金，仍按 28 天和 31 天规则准备。\n\n中国国籍等合资格申请人如果在英国境内、或从本人居住的国家或地区申请，可按 ST 22.1 免随申请提交相关资金和录取资格证明。该规则只免初次提交，仍须实际满足资金要求，并在 UKVI 索要时出示。不要仅凭国籍或在第三地短期停留就判断自己适用。 [查看依据](#guide-evidence-exceptions)\n\n## 英语：先问院校用哪种方式写入 CAS\n\n英国本科及以上一般要求阅读、写作、听力、口语相当于 **CEFR B2**；低于学位级通常是 **B1**，预备英语课与联读有专门规则。有合规记录的高教机构担保学位级或更高课程时，可按规定评估英语能力，并在 CAS 记录评估方式和结果。需要考试时，确认是否须 UKVI 认可的安全英语语言考试（SELT），别只看普通入学接受的考试名称。某些国籍、已在成功移民申请证明的合格水平、符合条件的英语授课学位或在英国读书期间取得的指定英语资格可依规则满足，仍请院校确认适用的证据。因残障获认可考试机构豁免某个分项时，须由担保者按 EL 8.3 确认英语能力足以完成课程。 [查看依据](#guide-evidence-english)\n\n## 提交前自查\n\n- 用实际地点、月数和 CAS 金额复算。家庭成员的门槛另算。\n- 把 28 天开始与结束、最近余额日、提交日记在同一张表里。\n- 问担保院校确认资金材料及英语证明记录；不确定时先核对现行规则。\n\n**最后更新：2026 年 12 月 5 日。** 入学安排和政策可能变化；办理前请重新核对官方页面及院校书面要求。\n",
+  "evidence": [
+    {
+      "key": "cas",
+      "statement": "CAS 由持牌担保者签发，提交时受六个月签发时限及独立申请窗口约束。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Assigning a CAS; Using the Sponsorship Management System",
+          "note": "向签发院校确认更正和记录。",
+          "sourceKey": "sponsor"
+        },
+        {
+          "excerpt": null,
+          "locator": "ST 1.2(d); ST 4; ST 7",
+          "note": "核对 CAS 时效和开课前窗口。",
+          "sourceKey": "student-rules"
+        }
+      ]
+    },
+    {
+      "key": "calculate",
+      "statement": "常见 Student 资金是未付课程费加伦敦或其他地区生活费，适用住宿抵扣有上限。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "ST 12.3–12.5",
+          "note": "核对取整、住宿抵扣及已付学费证据。",
+          "sourceKey": "student-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "Course fee; Financial requirement",
+          "note": "确认伦敦定义、月数与常见情形。",
+          "sourceKey": "money"
+        },
+        {
+          "excerpt": null,
+          "locator": "Financial requirement; London living costs",
+          "note": "超过一半课程在大伦敦地区才按伦敦标准，居住地址不决定额度。",
+          "sourceKey": "caseworker"
+        },
+        {
+          "excerpt": null,
+          "locator": "Implementation; APP ST8–APP ST10",
+          "note": "上述金额和住宿定金抵扣上限适用于 2026 年 11 月 30 日起提交的申请；此前提交的申请按 2026 年 11 月 29 日有效的移民规则审理。",
+          "sourceKey": "hc-584"
+        }
+      ]
+    },
+    {
+      "key": "bank-days",
+      "statement": "银行存款须连续足额持有 28 天；期间最后一天及最新证明的出具日期均须符合申请前 31 天的要求。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "FIN 1–2; FIN 5; FIN 7.1–7.3; FIN 8",
+          "note": "按最新证明上的期末余额日期倒算，并核对该证明的出具日期及覆盖期间。",
+          "sourceKey": "finance-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "Your own money, or your parent’s or partner’s money",
+          "note": "按期末余额回推，并保留符合要求的文件。",
+          "sourceKey": "bank"
+        },
+        {
+          "excerpt": null,
+          "locator": "Financial requirement: 28-day holding period and 31-day end date",
+          "note": "28 天连续持有期须在申请前不超过 31 天结束。",
+          "sourceKey": "caseworker"
+        }
+      ]
+    },
+    {
+      "key": "exceptions",
+      "statement": "ST 12.1、ST 12.2、ST 22.1 的适用情形各异。以父母、监护人或伴侣资金或以贷款、资助证明时，按 Appendix Finance 的所有权与证明要求办理。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "ST 12.1–12.2; ST 12.6; ST 22.1",
+          "note": "区分境内居住、学生会特例、官方资助与差别证据；核对申请地点。",
+          "sourceKey": "student-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "FIN 5.1–5.3; FIN 8.3; FIN 9.1–9.2",
+          "note": "核对账户控制、关系及书面同意；贷款信六个月以内并符合金额、发放时间等条件。",
+          "sourceKey": "finance-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "When you do not need to prove you have money to support yourself; Differential evidence requirement",
+          "note": "核对国籍及适用条件，备好材料。",
+          "sourceKey": "money"
+        }
+      ]
+    },
+    {
+      "key": "english",
+      "statement": "本科通常要求四项 B2；有合规记录的高教担保者可评估，特定证据或残障分项豁免适用另行条件。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "ST 13; ST 15",
+          "note": "核对 B2、B1、CAS 记录和预备课例外。",
+          "sourceKey": "student-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "EL 3–8",
+          "note": "核对国籍、旧申请、学位、学校资格和担保者评估的规则。",
+          "sourceKey": "english-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "Level of English; When you do not need to prove your English",
+          "note": "对照官方方法和例外。",
+          "sourceKey": "english"
+        }
+      ]
+    }
+  ],
+  "publishedAt": null,
+  "slug": "student-visa-cas-financial-english-evidence",
+  "sources": [
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "sponsor",
+      "organisation": "UKVI",
+      "title": "Student sponsor guidance: Sponsorship duties",
+      "url": "https://www.gov.uk/government/publications/student-sponsor-guidance/sponsorship-duties-accessible"
+    },
+    {
+      "accessedAt": "2026-12-05T21:57:03Z",
+      "key": "student-rules",
+      "organisation": "Home Office",
+      "title": "Immigration Rules: Appendix Student",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student"
+    },
+    {
+      "accessedAt": "2026-12-05T21:57:03Z",
+      "key": "money",
+      "organisation": "UKVI",
+      "title": "Student visa: Money you need",
+      "url": "https://www.gov.uk/student-visa/money"
+    },
+    {
+      "accessedAt": "2026-12-05T21:57:03Z",
+      "key": "finance-rules",
+      "organisation": "Home Office",
+      "title": "Immigration Rules: Appendix Finance",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-finance"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "bank",
+      "organisation": "UKVI",
+      "title": "Financial evidence for Student and Child Student visa applicants",
+      "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "english-rules",
+      "organisation": "Home Office",
+      "title": "Immigration Rules: Appendix English Language",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-english-language"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "english",
+      "organisation": "UKVI",
+      "title": "Student visa: Knowledge of English",
+      "url": "https://www.gov.uk/student-visa/knowledge-of-english"
+    },
+    {
+      "accessedAt": "2026-11-18T19:32:37Z",
+      "key": "caseworker",
+      "organisation": "UKVI",
+      "title": "Student and Child Student caseworker guidance",
+      "url": "https://www.gov.uk/government/publications/student-route-caseworker-guidance/student-and-child-student"
+    },
+    {
+      "accessedAt": "2026-12-05T21:57:03Z",
+      "key": "hc-584",
+      "organisation": "Home Office",
+      "title": "Statement of changes to the Immigration Rules: HC 584, 3 September 2026",
+      "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026-accessible"
+    }
+  ],
+  "status": "DRAFT",
+  "summary": "核对 CAS、签证学费和生活费、银行资金连持与文件日期，分清院校英语条件及 UKVI 英语规则。",
+  "title": "CAS、资金证明、28 天规则和英语要求",
+  "updatedAt": "2026-12-05T21:57:03Z"
+}

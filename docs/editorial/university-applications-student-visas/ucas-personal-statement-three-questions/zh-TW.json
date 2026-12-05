@@ -1,0 +1,120 @@
+{
+  "category": "university-applications-student-visas",
+  "content": "# UCAS 個人陳述：2027 年的三個問題怎麼寫\n\n寫個人陳述最容易卡在開頭。不妨先想一個讓你真的想繼續探索的問題，例如為什麼兩組測量結果不一致，再回想自己當時怎麼找出原因。這樣的例子比「我從小就熱愛這個領域」更能讓讀者理解你的興趣。\n\n## 三題合計上限為 4,000 字元\n\n2027 年沿用三題格式：為什麼想讀這門課或這個領域？到目前為止的學習與學歷資格如何讓你做好準備？在正規教育之外做過什麼，那些經驗有什麼用？這份中文指南是為了幫助你理解題目。申請表一般以英文填寫；如果希望使用威爾斯語，先看 UCAS 關於申請威爾斯院校及同時申請其他地區院校的說明。每題至少 **350 字元**，三題合計最多 **4,000 字元（含空格）**，是字元數而非單字數。你可以依內容調整各題篇幅，最後以 UCAS 表單的計數為準。 [查看依據](#guide-evidence-format)\n\n## 第一題：你的興趣從哪裡開始？\n\n用一個簡短的例子說明想讀的領域，以及你還想追問的問題。例如，寫城市地理時，可以談你如何比較兩個街區走到大眾運輸站點的時間，以及為什麼看起來近，走起來卻未必比較快。別羅列城市名稱和課程代碼，把文章寫成只適合其中一個志願的推銷文；一般 UCAS 申請的個人陳述應適用於整組志願。 [查看依據](#guide-evidence-motivation)\n\n## 第二題：你是怎麼學的？\n\n從一門課、一篇報告或正式的學習專題挑出一個具體做法：你怎麼核對書面資料、按什麼標準比較證據、收到回饋後又怎麼修正？成績已在申請的學歷資格欄，把這裡留給學習過程。在海外就學的申請者，可以用一句話交代任務背景，重點仍是你做了什麼、學到什麼。 [查看依據](#guide-evidence-study)\n\n## 第三題：課外經驗帶給你什麼？\n\n準備打工、照顧家人、自學專題、社團、閱讀或志工服務的真實例子，不一定要參加昂貴的計畫。例如幫社團處理預約時，遇到重複預約，你怎麼查出是哪筆紀錄出錯？別只羅列經歷；用兩三句寫清楚「發生什麼、我做了什麼、下次會怎麼做」，再說明所學與專業的關聯。涉及他人隱私的細節可以省略。 [查看依據](#guide-evidence-outside)\n\n## 送出前由學生自己做最後確認\n\n家長或老師可以當讀者，指出意思不清楚的句子；修改仍應由學生自己完成。不要編造經歷或套用現成範文。如果同一段素材在兩題出現，留在最適合的一題。確認自己在面試時能說清楚，再貼到 UCAS Hub 核對字元數、段落和校內繳交期限。 [查看依據](#guide-evidence-final-check)\n\n## 繳交前自我檢查\n\n- 每題都有自己能說明白的例子。\n- 每題達到最低字元數，總字元數沒有超限。\n- 不重複成績單資料、不找人代寫，並依校內期限送審。\n\n**最後更新：2026 年 11 月 18 日。** 入學安排與政策可能變動；辦理前請再次查閱官方網頁和院校的書面要求。\n",
+  "evidence": [
+    {
+      "key": "format",
+      "statement": "三題各至少 350 字元，合計不超過 4,000 字元（含空格）；以威爾斯語送件時請遵循 UCAS 專門指引。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Has the personal statement format changed?; The three questions",
+          "note": "說明三題各自的重點及字元限制。",
+          "sourceKey": "statement"
+        },
+        {
+          "excerpt": null,
+          "locator": "How to apply in Welsh",
+          "note": "威爾斯語申請另有指引；同時申請不同地區院校時，確認是否需要另外提供譯本。",
+          "sourceKey": "welsh"
+        }
+      ]
+    },
+    {
+      "key": "motivation",
+      "statement": "第一題以學科動機和具體事例說明，一般申請使用同一份陳述。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Question 1: Why do you want to study this course or subject?",
+          "note": "說明如何展現動機及對學科的理解。",
+          "sourceKey": "statement"
+        },
+        {
+          "excerpt": null,
+          "locator": "Write your personal statement",
+          "note": "各志願收到的是同一份申請資料。",
+          "sourceKey": "apply"
+        }
+      ]
+    },
+    {
+      "key": "study",
+      "statement": "第二題說明正規學習如何讓申請者為課程做好準備。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Question 2: How have your qualifications and studies helped you to prepare?",
+          "note": "說明學習過程與目標課程的關聯。",
+          "sourceKey": "statement"
+        }
+      ]
+    },
+    {
+      "key": "outside",
+      "statement": "第三題說明課外經驗如何為課程做準備。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Question 3: What else have you done to prepare outside of education?",
+          "note": "例子可以來自課外責任及活動，重點是說清楚其意義。",
+          "sourceKey": "statement"
+        }
+      ]
+    },
+    {
+      "key": "final-check",
+      "statement": "陳述應來自本人真實經驗，並檢查有沒有重複、是否易讀及是否符合表單限制。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "How to write your personal statement; Top tips",
+          "note": "用自己的話和具體事例說明。",
+          "sourceKey": "statement"
+        },
+        {
+          "excerpt": null,
+          "locator": "2027 entry application deadlines",
+          "note": "經學校申請，要留時間讓校方審閱。",
+          "sourceKey": "dates"
+        }
+      ]
+    }
+  ],
+  "publishedAt": null,
+  "slug": "ucas-personal-statement-three-questions",
+  "sources": [
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "statement",
+      "organisation": "UCAS",
+      "title": "How to write your personal statement",
+      "url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "apply",
+      "organisation": "UCAS",
+      "title": "Filling in your UCAS application",
+      "url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "dates",
+      "organisation": "UCAS",
+      "title": "Dates and deadlines for uni applications",
+      "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+    },
+    {
+      "accessedAt": "2026-11-18T19:32:37Z",
+      "key": "welsh",
+      "organisation": "UCAS",
+      "title": "How to apply in Welsh",
+      "url": "https://www.ucas.com/applying/applying-to-university/students-with-individual-needs/sut-i-ymgeisio/how-to-apply-in-welsh"
+    }
+  ],
+  "status": "DRAFT",
+  "summary": "逐題準備 2027 年 UCAS 個人陳述，用具體經驗說明自己與課程的關聯，並核對單題和總字元數。",
+  "title": "UCAS 個人陳述：2027 年的三個問題怎麼寫",
+  "updatedAt": "2026-11-18T19:32:37Z"
+}
