@@ -1,0 +1,36 @@
+{
+  "category": "university-applications-student-visas",
+  "slug": "student-finance-england-undergraduate",
+  "variants": [
+    {
+      "contentSha256": "e2326a2f2e38b52f38c7fec55020aee1711b13af2b10515a3d3fe1b2a858b0af",
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "94d7a7655eef3f3596b1a1166e026ff704685a2ccd5d010d103efaaad58b7b67"
+    },
+    {
+      "contentSha256": "e3392c1ee9f39de288a2f74a31924f3a2fd85500095128339562d36fd0d1b775",
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "ea2faaea01521ef144eec7d5cb9050370d02f3631f559aee5dd541b83ef1606c"
+    },
+    {
+      "contentSha256": "843a1dd70cad90a3d1fb1f0856fe311a02c6ab56f007a860ede6a87bf4fc4dce",
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "1695f9a8814d6de3314f8f6d8002e488b6b0882f1978f8a8fec1d209bb542cfe"
+    },
+    {
+      "contentSha256": "5fd8d161ef21f2f32e827f0c7c6e363797df6cf498ef4dcd3df29324171f8cfa",
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "daf68efb1805ff46b135895053a6e9175d45a87ebaf114d5a8f06d45e4983ad9"
+    },
+    {
+      "contentSha256": "d096d10d8462af2e6d3c791f8c1941d750244c00a87ac8df040093bf668b3cbb",
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "f58571f66e5b71ae7a68553fa58771ae501c5496192b20e1a65709fce51e4b9d"
+    }
+  ]
+}

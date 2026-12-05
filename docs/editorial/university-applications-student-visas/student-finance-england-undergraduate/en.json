@@ -1,0 +1,198 @@
+{
+  "category": "university-applications-student-visas",
+  "content": "# Student Finance England: eligibility, loans and how to apply\n\nAfter receiving an offer, separate the tuition fee status and actual fee the provider gives you, the amount the funding body will lend, and the amount your household still needs to pay. Separately check whether you need a Student visa. These are distinct decisions. Being allowed to study or qualifying for home fees does not itself establish eligibility for Student Finance England loans.\n\n## Start with where you normally live and the course start date\n\nIf you normally live in England, start with Student Finance England. If you normally live in Scotland, Wales or Northern Ireland, check its own funding body, even if you plan to study in England. Moving to England just to study does not establish eligibility by itself. Most eligible new courses starting on or after **1 January 2027** use Lifelong Learning Entitlement (LLE) funding. Courses already under way before then and continuing as the same course normally follow the previous system. If you study across borders, change courses, repeat study or have previously borrowed for fees, confirm the route with the funding body rather than assuming from the year alone. [See evidence](#guide-evidence-jurisdiction)\n\n## Eligibility depends on status and residence history\n\nStart by choosing the relevant category in GOV.UK’s nationality and residence eligibility checker. Ask the university separately for a written home or overseas fee decision. One common full-support category for British or Irish citizens or people with settled status requires England to be their home and continuous residence in the UK, Channel Islands or Isle of Man for the three years before the first day of their course’s starting month. The rules determine how temporary absences such as holidays are treated. There are other categories. Returning families who have lived abroad, pre-settled applicants and dependants on other permissions should each check their category. They might qualify for both a Tuition Fee Loan and a Maintenance Loan, for a Tuition Fee Loan only, or for neither. If you move to England just to study, first check the funding body for where you lived before. A passport, UK school attendance or home fee status does not establish eligibility for both loans. Gather your travel, address and immigration history and separately check the course, provider, age and previous funding conditions. [See evidence](#guide-evidence-eligibility)\n\n## Separate tuition fee limits from actual loans\n\nA Tuition Fee Loan helps with tuition and a Maintenance Loan helps with living costs. LLE loans depend on eligible study credits and other eligibility rules. Maintenance support can depend on household income, and previous funding may reduce your available balance. The DfE figure of **£10,050 for 2027/28** is the regulated cap for a standard full-time course at an English Approved (fee cap) provider with a TEF rating and an access and participation plan (APP). The LLE rules also take account of chargeable credits, course type and provider. This amount does not represent overseas tuition fees or guarantee any particular loan. Ask the university for its fee, confirm your borrowing with Student Finance England, and budget for accommodation and travel. [See evidence](#guide-evidence-amounts)\n\n## Autumn 2027: apply without waiting for a confirmed offer\n\nFor courses starting on or after **1 August 2027**, the official application opening is **spring 2027**. A confirmed offer is not required. Prepare proof of identity, address history, course details and bank information. If household income is required, ask a parent or partner to provide it as instructed. If you change to an Insurance or Clearing choice, update the finance application and check the new course is eligible. The LLE deadline is the earlier of the last day of the ninth month of the course year and the course end date. Apply before then. [See evidence](#guide-evidence-application)\n\n## Repayment thresholds depend on plans and tax years\n\nLoans are repaid under the applicable repayment plan. On **12 November 2026** the DfE confirmed the annual Plan 5 threshold of **£26,025** for **6 April 2027 to 5 April 2028**. That is the threshold for that tax period; it is not a prediction of the threshold when you graduate. Check your own plan and the published threshold before repayments start. [See evidence](#guide-evidence-repayment)\n\n## Before you apply\n\n- Confirm your usual home, immigration status, three years of address history and course start date.\n- Get the institution’s fees and SFE assessment, then calculate the family contribution.\n- Check the funding application after changing courses or address; verify UKVI funds if a visa is required.\n\n**Last updated: 18 November 2026.** Admissions arrangements and policies can change. Check the official pages and the institution’s written requirements before acting.\n",
+  "evidence": [
+    {
+      "key": "jurisdiction",
+      "statement": "LLE applies to most eligible new courses in England from January 2027. Start by checking residence and the course.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Overview; When you need to apply through LLE funding",
+          "note": "Check course dates and the scope of the arrangements for England.",
+          "sourceKey": "lle"
+        },
+        {
+          "excerpt": null,
+          "locator": "How to apply; If you live in Scotland, Wales or Northern Ireland",
+          "note": "Confirm with the student finance body for the relevant nation.",
+          "sourceKey": "home-nations"
+        }
+      ]
+    },
+    {
+      "key": "eligibility",
+      "statement": "Nationality, immigration status, ordinary residence and other conditions determine loan eligibility. The university decides fee status separately.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Your nationality and residency status; Your course; Previous study; Your age",
+          "note": "British and Irish citizens and people with settled status still need to check residence history and other conditions.",
+          "sourceKey": "eligibility"
+        },
+        {
+          "excerpt": null,
+          "locator": "Check what you can apply for based on nationality and residency",
+          "note": "Different statuses, periods living abroad and family relationships can lead to different loan eligibility.",
+          "sourceKey": "residency-check"
+        }
+      ]
+    },
+    {
+      "key": "amounts",
+      "statement": "The cap, actual fee and individual loan are different. LLE loans depend on credits and eligibility.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Approved (fee cap) providers with a TEF award and with an APP; Lifelong Learning Entitlement",
+          "note": "Explains which providers, year and course type the £10,050 figure covers.",
+          "sourceKey": "tuition"
+        },
+        {
+          "excerpt": null,
+          "locator": "Tuition Fee Loans and Maintenance Loans",
+          "note": "Verify the principle of calculation based on credits.",
+          "sourceKey": "lle"
+        },
+        {
+          "excerpt": null,
+          "locator": "Your previous study or qualifications",
+          "note": "Previous funding may reduce the remaining entitlement.",
+          "sourceKey": "eligibility"
+        },
+        {
+          "excerpt": null,
+          "locator": "Household income",
+          "note": "Verify the living expenses assessment materials.",
+          "sourceKey": "income"
+        },
+        {
+          "excerpt": null,
+          "locator": "Tuition fees and credit-based fee limits",
+          "note": "The maximum fee for eligible LLE courses can be calculated based on study credits and the annual applicable amount for the course; the example amounts are not considered as individual loans.",
+          "sourceKey": "lle-fee-limits"
+        }
+      ]
+    },
+    {
+      "key": "application",
+      "statement": "Applications for autumn 2027 are expected to open in spring. A confirmed offer is unnecessary, and LLE has its own application deadline.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Opening dates and deadlines",
+          "note": "Check the 1 August course-start boundary, the spring opening and how to calculate the deadline.",
+          "sourceKey": "when-lle"
+        },
+        {
+          "excerpt": null,
+          "locator": "How to apply; Change an application",
+          "note": "Covers the evidence and updating an application after changing course.",
+          "sourceKey": "apply-lle"
+        },
+        {
+          "excerpt": null,
+          "locator": "Household income",
+          "note": "Provide proof of family income if required.",
+          "sourceKey": "income"
+        }
+      ]
+    },
+    {
+      "key": "repayment",
+      "statement": "The Plan 5 annual threshold is £26,025 from 6 April 2027 to 5 April 2028. Check the relevant tax year when repayments begin.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "When you’ll repay your loans",
+          "note": "The overview still shows £25,000. For the specified tax year, use the Plan 5 figure in the separate announcement of 12 November 2026.",
+          "sourceKey": "lle"
+        },
+        {
+          "excerpt": null,
+          "locator": "Student Loans Repayment Threshold Announcement, 12 November 2026",
+          "note": "Check the updated Plan 5 threshold and which tax year it covers.",
+          "sourceKey": "repayment"
+        }
+      ]
+    }
+  ],
+  "publishedAt": null,
+  "slug": "student-finance-england-undergraduate",
+  "sources": [
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "lle",
+      "organisation": "DfE / GOV.UK",
+      "title": "Student finance from January 2027",
+      "url": "https://www.gov.uk/student-finance-on-or-after-1-january-2027"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "home-nations",
+      "organisation": "GOV.UK",
+      "title": "Student finance: how to apply",
+      "url": "https://www.gov.uk/apply-for-student-finance"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "eligibility",
+      "organisation": "DfE / GOV.UK",
+      "title": "Student finance from January 2027: Eligibility",
+      "url": "https://www.gov.uk/student-finance-on-or-after-1-january-2027/eligibility"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "tuition",
+      "organisation": "DfE",
+      "title": "Changes to tuition fees: 2026/27 and 2027/28",
+      "url": "https://www.gov.uk/government/publications/tuition-fees-and-student-support-2026-to-2027-academic-year/changes-to-tuition-fees-2026-to-2027-academic-year-and-2027-to-2028-academic-year"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "income",
+      "organisation": "Student Finance England",
+      "title": "Household income for LLE funding",
+      "url": "https://www.gov.uk/apply-for-student-finance-lifelong-learning-entitlement/household-income"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "when-lle",
+      "organisation": "Student Finance England",
+      "title": "When to apply for LLE funding",
+      "url": "https://www.gov.uk/apply-for-student-finance-lifelong-learning-entitlement/when-to-apply"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "apply-lle",
+      "organisation": "Student Finance England",
+      "title": "How to apply for LLE funding",
+      "url": "https://www.gov.uk/apply-for-student-finance-lifelong-learning-entitlement"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "repayment",
+      "organisation": "DfE / Welsh Government",
+      "title": "Student Loans Repayment Threshold Announcement",
+      "url": "https://www.gov.uk/government/news/student-loans-repayment-threshold-announcement"
+    },
+    {
+      "accessedAt": "2026-11-18T19:32:37Z",
+      "key": "residency-check",
+      "organisation": "GOV.UK",
+      "title": "Check what student finance you can apply for depending on your nationality and residency",
+      "url": "https://www.gov.uk/check-student-finance-eligibility-nationality-residency"
+    },
+    {
+      "accessedAt": "2026-11-18T19:32:37Z",
+      "key": "lle-fee-limits",
+      "organisation": "DfE",
+      "title": "Lifelong learning entitlement: guidance for providers",
+      "url": "https://www.gov.uk/government/publications/lifelong-learning-entitlement-lle-guidance-for-providers/lifelong-learning-entitlement-lle-guidance-for-providers"
+    }
+  ],
+  "status": "DRAFT",
+  "summary": "Check your ordinary residence, status, course and start date before applying for undergraduate student finance through the 2027 Lifelong Learning Entitlement.",
+  "title": "Student Finance England: eligibility, loans and how to apply",
+  "updatedAt": "2026-11-18T19:32:37Z"
+}

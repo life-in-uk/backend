@@ -1,0 +1,288 @@
+{
+  "category": "university-applications-student-visas",
+  "content": "# The UK Student visa: eligibility, application, fees and documents\n\nAfter receiving a university offer, first check whether you already have the right to study in the UK. Student is a UK immigration route decided by UK Visas and Immigration (UKVI). The route applies across all four UK nations. Admission, tuition fee status and student finance have separate rules.\n\n## Who usually does not need to apply for a Student Visa?\n\nBritish citizens, Irish citizens and people already settled in the UK, for example with indefinite leave to remain (ILR) or EU Settlement Scheme settled status, can normally study for a degree without a Student visa. If you already have another UK permission, check whether it allows study and covers the period you need. Previous UK residence, a Chinese passport or current attendance at a UK secondary school does not by itself determine which route to use. Visitors may be allowed to study for a short period at an accredited institution, normally up to six months, but cannot start a normal multi-year undergraduate degree on that basis or switch to Student in the UK. If unsure, check your status and course with the GOV.UK visa checker and the university’s international student advisers. [See evidence](#guide-evidence-need)\n\n## Eligibility: what you need beyond the university offer\n\nYou must be at least 16 when you apply. You need an unconditional offer for an eligible course from a licensed student sponsor and a separate CAS, the Confirmation of Acceptance for Studies reference issued by that sponsor. Check the English language, financial and document requirements. Normally, prepare the qualifications or references used for your offer. Exceptions to providing them with the application include degree-level study or above with a higher education provider with a track record of compliance, and where the ST 22.1 differential evidence requirement applies. Ask the university when it checks the offer conditions and issues the CAS. If you finished a UK course in the last twelve months and a government or international scholarship agency covered both fees and living costs, check whether you need that sponsor’s written consent. Applicants aged 16 or 17 usually need written consent from both parents or legal guardians, or from one person if they have sole legal responsibility. Check the requirements for consent to the application, care and accommodation, and travel, and provide the required evidence of the relationship or guardianship. [See evidence](#guide-evidence-eligibility)\n\n## Apply from overseas: travel after the grant and within your permission\n\nThe earliest you can apply from outside the UK is six months before the course start date on the CAS. Have a valid travel document, CAS and any required tuberculosis (TB) certificate. If you are coming for six months or more, have lived for six months or more in a listed country or territory, and were living in a listed location within the last six months, check whether you need testing at an approved clinic. This depends on residence history. Check ATAS for relevant courses. Verify your identity as instructed, and give fingerprints, a photo and documents if required. A decision typically takes about three weeks from completing the identity app steps including submitting documents, or from giving biometrics at a visa application centre. This is not guaranteed. Under the current visa brake, Student entry clearance applications from outside the UK will be refused when the main applicant applies as a national of Afghanistan, Cameroon, Myanmar or Sudan. The rule depends on the nationality used in the application, regardless of residence. If you have more than one nationality, follow the current UKVI guidance in the sources below. [See evidence](#guide-evidence-overseas)\n\n## Apply in the UK: check whether you can switch or extend\n\nEligible applicants in the UK can apply up to three months before their course starts. If you are switching or extending while your current permission remains valid, apply before it expires. Under ST 4.3 the new course must start no later than 28 days after expiry of the previous permission. People on the Visitor, Short-term Student, Parent of a Child Student, Seasonal Worker and Domestic Worker in a Private Household routes, or with permission outside the Immigration Rules, cannot switch in the UK. If extending Student permission, check academic progression and any exceptions. A decision typically takes around eight weeks from completing the app identity and document steps or providing biometrics at the designated UKVCAS or SSC point. This is not guaranteed.\n\nWhile your in-country application is pending, travelling outside the Common Travel Area (the UK, Republic of Ireland, Channel Islands and Isle of Man) means that the application is treated as withdrawn. A separate rule applies after previous permission expires if section 3C of the Immigration Act 1971 is extending it. **Section 3C leave lapses when you leave the UK**, even if you only go to the Republic of Ireland or another part of the Common Travel Area. If you rely on section 3C, wait for the decision before travelling, or check special circumstances with the university visa adviser or a regulated immigration adviser first. [See evidence](#guide-evidence-inside)\n\n## How much does it cost?\n\nThe current standard fee is **£558** for Student applications made outside the UK and for switching or extending in the UK. Most applicants also pay the immigration health surcharge (IHS). The current student rate is **£776 per year**. The amount is based on the length of permission granted and may include part-year charging or an applicable exemption. It is separate from tuition fees and the maintenance balance you may need to evidence. Check local charges for a TB test or optional priority service if applicable. Recheck the official fee and IHS pages on the day you submit. [See evidence](#guide-evidence-fees)\n\n## Before you apply\n\n- Check your right to study, sponsorship, the last date for enrolment and the application window separately.\n- Make a checklist for passport, CAS, English, funds and any other required evidence; check the names and dates match.\n- Confirm fees and time before paying. Wait for the decision and arrange travel in line with your permission.\n\n**Last updated: 18 November 2026.** Admissions arrangements and policies can change. Check the official pages and the institution’s written requirements before acting.\n",
+  "evidence": [
+    {
+      "key": "need",
+      "statement": "Visa requirements depend on citizenship, existing permits, and courses; visitor study rules only apply to specified situations.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Check if you need a UK visa",
+          "note": "Verify the required visa based on individual circumstances.",
+          "sourceKey": "check-visa"
+        },
+        {
+          "excerpt": null,
+          "locator": "Study for up to 6 months",
+          "note": "Visitor studies have course and institution restrictions.",
+          "sourceKey": "visitor"
+        },
+        {
+          "excerpt": null,
+          "locator": "ST 1.4A; ST 3.1",
+          "note": "Visitors cannot switch paths within the country; approval must be obtained before entering as a Student.",
+          "sourceKey": "student-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "If you’re a dual citizen",
+          "note": "British and Irish citizens do not rely on eVisas.",
+          "sourceKey": "evisa"
+        }
+      ]
+    },
+    {
+      "key": "eligibility",
+      "statement": "Check the Student route’s age, CAS, English, financial and evidence for minors requirements separately.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Overview; Check if this visa is right for you",
+          "note": "Verify the applicable study and age ranges.",
+          "sourceKey": "visa"
+        },
+        {
+          "excerpt": null,
+          "locator": "ST 1.2–1.5; ST 7; ST 12–13; ST 20–22",
+          "note": "Check the age, funding agreement, qualification or recommendation letter requirements, and any applicable exceptions.",
+          "sourceKey": "student-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "If you’re under 18",
+          "note": "Prepare the parental or guardian consent and relationship proof.",
+          "sourceKey": "docs"
+        },
+        {
+          "excerpt": null,
+          "locator": "Your course; Confirmation of Acceptance for Studies",
+          "note": "An unconditional offer from a licensed student sponsor and the CAS are separate.",
+          "sourceKey": "course"
+        }
+      ]
+    },
+    {
+      "key": "overseas",
+      "statement": "Apply from overseas no more than six months early. The usual decision time is three weeks. Affected applications for Student entry clearance by main applicants are refused under the visa brake.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "ST 3.1–4.1",
+          "note": "A Student applicant from overseas needs entry clearance first. Check the application window and nationality rules.",
+          "sourceKey": "student-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "Applying from outside the UK",
+          "note": "Check the usual processing times.",
+          "sourceKey": "visa"
+        },
+        {
+          "excerpt": null,
+          "locator": "Who the visa brake applies to",
+          "note": "Verify by route, application location, and declared nationality.",
+          "sourceKey": "brake"
+        },
+        {
+          "excerpt": null,
+          "locator": "Documents you’ll need to apply",
+          "note": "Check individual documents such as TB and ATAS.",
+          "sourceKey": "docs"
+        },
+        {
+          "excerpt": null,
+          "locator": "Check if you need a TB test for your visa application",
+          "note": "Check the stay period, previous residence areas, and testing arrangements.",
+          "sourceKey": "tb"
+        },
+        {
+          "excerpt": null,
+          "locator": "When your application processing time starts; Study visas",
+          "note": "Verify the starting point and current standards by the identity process used.",
+          "sourceKey": "processing-outside"
+        }
+      ]
+    },
+    {
+      "key": "inside",
+      "statement": "A pending application for permission to stay is treated as withdrawn when you leave the Common Travel Area. Section 3C leave is separate: it lapses on leaving the UK itself, even for a destination within the Common Travel Area.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Who cannot switch; When to apply; How long it takes",
+          "note": "Check the in-country application window, 28-day limit, times and effects of travel.",
+          "sourceKey": "switch"
+        },
+        {
+          "excerpt": null,
+          "locator": "Eligibility; Academic progress",
+          "note": "Verify renewals and exceptions for those already holding Student status.",
+          "sourceKey": "extend"
+        },
+        {
+          "excerpt": null,
+          "locator": "ST 1.4A; ST 4.2–4.3; ST 14",
+          "note": "Check the rules on switching and academic progression.",
+          "sourceKey": "student-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "When your application processing time starts; Study visas",
+          "note": "Time runs from the relevant identity and evidence steps or biometric appointment, not from receiving an offer.",
+          "sourceKey": "processing-inside"
+        },
+        {
+          "excerpt": null,
+          "locator": "Paragraphs 15 and 34K",
+          "note": "If you leave the common travel area while an application is unresolved, the application is considered withdrawn.",
+          "sourceKey": "cta-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "Section 3C leave extended when an in-time application is made; leaving the UK",
+          "note": "Section 3C leave lapses on leaving the UK. This is separate from paragraph 34K.",
+          "sourceKey": "section-3c"
+        }
+      ]
+    },
+    {
+      "key": "fees",
+      "statement": "The current standard Student fee is £558; the annual student IHS rate is £776, subject to the permission length and exemptions.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Fees; Healthcare surcharge",
+          "note": "Check the domestic and overseas standard visa application fees.",
+          "sourceKey": "visa"
+        },
+        {
+          "excerpt": null,
+          "locator": "How much you have to pay; If you’re applying for part of a year",
+          "note": "Check the student IHS rate and rules for part years.",
+          "sourceKey": "ihs"
+        }
+      ]
+    }
+  ],
+  "publishedAt": null,
+  "slug": "uk-student-visa-application",
+  "sources": [
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "check-visa",
+      "organisation": "UKVI",
+      "title": "Check if you need a UK visa",
+      "url": "https://www.gov.uk/check-uk-visa"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "visitor",
+      "organisation": "UKVI",
+      "title": "Standard Visitor: Visit to study",
+      "url": "https://www.gov.uk/standard-visitor/visit-to-study"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "student-rules",
+      "organisation": "Home Office",
+      "title": "Immigration Rules: Appendix Student",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "evisa",
+      "organisation": "UKVI",
+      "title": "Travel with your eVisa",
+      "url": "https://www.gov.uk/evisa/travel-with-evisa"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "visa",
+      "organisation": "UKVI",
+      "title": "Student visa: Overview",
+      "url": "https://www.gov.uk/student-visa"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "docs",
+      "organisation": "UKVI",
+      "title": "Student visa: Documents you’ll need to apply",
+      "url": "https://www.gov.uk/student-visa/documents-you-must-provide"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "brake",
+      "organisation": "Home Office",
+      "title": "Visa brake: changes to the UK visa system",
+      "url": "https://www.gov.uk/guidance/visa-brake-changes-to-the-uk-visa-system"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "switch",
+      "organisation": "UKVI",
+      "title": "Student visa: Switch to this visa",
+      "url": "https://www.gov.uk/student-visa/switch-to-this-visa"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "extend",
+      "organisation": "UKVI",
+      "title": "Student visa: Extend your visa",
+      "url": "https://www.gov.uk/student-visa/extend-your-visa"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "ihs",
+      "organisation": "UKVI",
+      "title": "Immigration health surcharge: How much you have to pay",
+      "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "tb",
+      "organisation": "UKVI",
+      "title": "Tuberculosis tests for visa applicants",
+      "url": "https://www.gov.uk/tb-test-visa"
+    },
+    {
+      "accessedAt": "2026-11-18T19:32:37Z",
+      "key": "course",
+      "organisation": "UKVI",
+      "title": "Student visa: Your course",
+      "url": "https://www.gov.uk/student-visa/course"
+    },
+    {
+      "accessedAt": "2026-11-18T19:32:37Z",
+      "key": "processing-outside",
+      "organisation": "UKVI",
+      "title": "Visa processing times: applications outside the UK",
+      "url": "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk"
+    },
+    {
+      "accessedAt": "2026-11-18T19:32:37Z",
+      "key": "processing-inside",
+      "organisation": "UKVI",
+      "title": "Visa processing times: applications inside the UK",
+      "url": "https://www.gov.uk/guidance/visa-processing-times-applications-inside-the-uk"
+    },
+    {
+      "accessedAt": "2026-11-18T19:32:37Z",
+      "key": "cta-rules",
+      "organisation": "Home Office",
+      "title": "Immigration Rules Part 1",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-part-1-leave-to-enter-or-stay-in-the-uk"
+    },
+    {
+      "accessedAt": "2026-11-18T19:32:37Z",
+      "key": "section-3c",
+      "organisation": "Home Office",
+      "title": "3C and 3D leave",
+      "url": "https://www.gov.uk/government/publications/3c-and-3d-leave/3c-and-3d-leave-accessible"
+    }
+  ],
+  "status": "DRAFT",
+  "summary": "First, determine whether a Student visa is required, then confirm sponsorship, evidence, fees, application timing, and processing time either within the UK or overseas.",
+  "title": "The UK Student visa: eligibility, application, fees and documents",
+  "updatedAt": "2026-11-18T20:47:14Z"
+}

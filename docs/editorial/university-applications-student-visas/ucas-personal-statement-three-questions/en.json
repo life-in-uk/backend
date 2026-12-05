@@ -1,0 +1,120 @@
+{
+  "category": "university-applications-student-visas",
+  "content": "# The UCAS personal statement: answering the three questions for 2027 entry\n\nThe first sentence can be the hardest to write. Start with a question you genuinely wanted to explore, such as why two sets of measurements disagreed, and recall how you tried to find out. An example like this tells the reader more about your interests than saying you have loved the subject since childhood.\n\n## Three answers share a 4,000-character limit\n\nThe three-question format continues for 2027: why do you want to study the course or subject, how have your studies and qualifications prepared you, and what have you done outside formal education and why was it useful? The Chinese source guide explains what the questions mean. Applications are generally completed in English. If you want to apply in Welsh, read UCAS’s guidance for Welsh institutions and for applications that also include providers elsewhere. Each answer needs at least **350 characters**, and the three together can use no more than **4,000 characters including spaces**. This is a character count, not a word count. Allocate space according to what you have to say, and use the counter in the UCAS form as the final check. [See evidence](#guide-evidence-format)\n\n## Question one: where did your interest start?\n\nUse a short example to show what you want to study and what you’d like to explore next. For urban geography, you might explain how you compared walking times from two neighbourhoods to public transport stops and why somewhere that looks close may take longer to reach on foot. Avoid writing a pitch full of city names and course codes that fits just one choice. For the standard UCAS application, the statement needs to make sense across your choices. [See evidence](#guide-evidence-motivation)\n\n## Question two: explain how you learn\n\nChoose a specific action from a course, report or formal project. How did you check written sources, decide which evidence was stronger, or revise your work after feedback? Your grades are already in the qualifications section. Use this space to explain how you learned. If you studied overseas, one sentence can explain the background to the task; focus on what you did and what you took from it. [See evidence](#guide-evidence-study)\n\n## Question three: what did you gain outside the classroom?\n\nDraw on real experiences such as a part-time job, caring for family, a self-directed project, a club, reading or volunteering. You do not need an expensive programme. If you helped a club manage bookings, how did you trace a duplicate booking to a recording error? Instead of listing activities, take a couple of sentences to explain what happened, what you did and what you would do next time. Then relate what you learned to the subject. Leave out details that would disclose someone else’s private information. [See evidence](#guide-evidence-outside)\n\n## The student should do the final read-through\n\nA parent or teacher can read the answers and point out unclear sentences. The student should do the rewriting. Don’t invent experiences or copy a model answer. If the same example appears under two questions, keep it where it fits best. Make sure you can explain it yourself at an interview, then paste your answers into UCAS Hub to check the character count, paragraph breaks and school submission deadline. [See evidence](#guide-evidence-final-check)\n\n## Before you submit\n\n- Use an example in each answer that you can explain in your own words.\n- Meet the minimum character count in each answer and stay within the overall limit.\n- Avoid repeating your transcript or asking someone to write for you, and send the draft for school review by its deadline.\n\n**Last updated: 18 November 2026.** Admissions arrangements and policies can change. Check the official pages and the institution’s written requirements before acting.\n",
+  "evidence": [
+    {
+      "key": "format",
+      "statement": "Each of the three answers must have at least 350 characters, with a combined maximum of 4,000 including spaces. Follow UCAS’s specific guidance if submitting in Welsh.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Has the personal statement format changed?; The three questions",
+          "note": "Explains the focus of the questions and the character limits.",
+          "sourceKey": "statement"
+        },
+        {
+          "excerpt": null,
+          "locator": "How to apply in Welsh",
+          "note": "There is separate guidance for applications in Welsh. For a mix of providers, check whether an additional translation is needed.",
+          "sourceKey": "welsh"
+        }
+      ]
+    },
+    {
+      "key": "motivation",
+      "statement": "Question one uses examples to show motivation for the subject. A standard application uses one statement.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Question 1: Why do you want to study this course or subject?",
+          "note": "Shows how to explain motivation and understanding of the subject.",
+          "sourceKey": "statement"
+        },
+        {
+          "excerpt": null,
+          "locator": "Write your personal statement",
+          "note": "The same application materials go to the selected courses.",
+          "sourceKey": "apply"
+        }
+      ]
+    },
+    {
+      "key": "study",
+      "statement": "Question two explains how formal education prepared the applicant for the course.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Question 2: How have your qualifications and studies helped you to prepare?",
+          "note": "Connects how you learned with the course you want to take.",
+          "sourceKey": "statement"
+        }
+      ]
+    },
+    {
+      "key": "outside",
+      "statement": "Question three explains how experiences outside education helped prepare you for the course.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Question 3: What else have you done to prepare outside of education?",
+          "note": "Examples may come from responsibilities or activities outside class. Explain why they matter.",
+          "sourceKey": "statement"
+        }
+      ]
+    },
+    {
+      "key": "final-check",
+      "statement": "Use your own real experiences, then check for repetition, clarity and the form limits.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "How to write your personal statement; Top tips",
+          "note": "Use your own words and specific examples.",
+          "sourceKey": "statement"
+        },
+        {
+          "excerpt": null,
+          "locator": "2027 entry application deadlines",
+          "note": "Leave time for an internal review if you’re applying through a school.",
+          "sourceKey": "dates"
+        }
+      ]
+    }
+  ],
+  "publishedAt": null,
+  "slug": "ucas-personal-statement-three-questions",
+  "sources": [
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "statement",
+      "organisation": "UCAS",
+      "title": "How to write your personal statement",
+      "url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "apply",
+      "organisation": "UCAS",
+      "title": "Filling in your UCAS application",
+      "url": "https://www.ucas.com/applying/applying-to-university/filling-in-your-ucas-application"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "dates",
+      "organisation": "UCAS",
+      "title": "Dates and deadlines for uni applications",
+      "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+    },
+    {
+      "accessedAt": "2026-11-18T19:32:37Z",
+      "key": "welsh",
+      "organisation": "UCAS",
+      "title": "How to apply in Welsh",
+      "url": "https://www.ucas.com/applying/applying-to-university/students-with-individual-needs/sut-i-ymgeisio/how-to-apply-in-welsh"
+    }
+  ],
+  "status": "DRAFT",
+  "summary": "Prepare each answer for your 2027 UCAS personal statement. Use specific experiences to show how they relate to the course, then check the individual and total character limits.",
+  "title": "The UCAS personal statement: answering the three questions for 2027 entry",
+  "updatedAt": "2026-11-18T19:32:37Z"
+}

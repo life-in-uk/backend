@@ -1,0 +1,198 @@
+{
+  "category": "university-applications-student-visas",
+  "content": "# Student Finance England：申請資格、貸款與辦理流程\n\n拿到錄取後，把預算分成三項：院校給你的學費分類和報價、資助機構核定的貸款、家庭仍要承擔的金額。另問是否需要 Student 簽證。四項可能分別由不同機構決定：即使能合法讀書或按本地學生費率付費，也不能直接推斷能拿到英格蘭貸款。\n\n## 先確認平時居住地與開課時間\n\n通常居住地在英格蘭，先看 Student Finance England。通常住在蘇格蘭、威爾士或北愛爾蘭，則查相應資助機關，即使準備去英格蘭讀書；只為上學搬到英格蘭不能直接作為資格判斷。英格蘭多數符合條件的新課程自 **2027 年 1 月 1 日**起走 Lifelong Learning Entitlement（LLE，終身學習資助）。更早已開始並繼續同一課程，通常走原方式。跨境就學、改課、重讀或已借過學費貸款，先請資助機構確認路徑，別從開學年份直接推斷。 [檢視依據](#guide-evidence-jurisdiction)\n\n## 資格要看身分和居住記錄\n\n先在 GOV.UK 的國籍與居住資格查詢中選自己的類別，再向大學要書面的本地或海外學費分類。英國或愛爾蘭公民及已定居者，申請學費與生活費兩類貸款（full support）的一個常見類別是：以英格蘭為家，並在課程開始月份的第一天前連續在英國、海峽群島或馬恩島住滿三年；暫時離開如度假按規則判斷。還有其他資格類別。曾在海外居住的回英家庭、持預定居身分的人，以及持其他許可的家屬，應分別查適用類別，可能獲得兩類貸款、僅學費貸款，或不符合資格。只為求學搬到英格蘭的人應先查其原居住地區的資助機關。護照、英國就學經歷和本地學費資格都不能直接推斷兩類貸款資格。申請前把入離境、住址及身分記錄整理給資助機構，並另確認課程、院校、年齡和以往資助。 [檢視依據](#guide-evidence-eligibility)\n\n## 分開看學費上限與實際貸款額\n\nTuition Fee Loan 用於學費，Maintenance Loan 幫補生活開支。LLE 的貸款會考慮學分及資格，生活費也可能受家庭收入等因素影響，過去獲得的資助可能減少餘額。DfE 列出的 **2027/28 年度 £10,050** 是英格蘭獲批且受學費上限約束、持有 TEF 評級並有 APP（准入與參與計劃）的院校，標準全日制課程的上限。LLE 收費上限另按適用規則考慮收費學分、課程型別及院校情況。該數不代表海外學費，也不能作為你的貸款承諾。向大學要實際收費，向 SFE 確認可借款，再用住宿和通勤成本做預算。 [檢視依據](#guide-evidence-amounts)\n\n## 秋季 2027：不用等錄取確認\n\n課程於 **2027 年 8 月 1 日**起開始時，官方列出的申請開放時間是 **2027 年春季**。不必等確認錄取。準備身分、住址歷史、課程和銀行資料；系統要求家庭收入時，依指引請家長或伴侶提交。課程改為 Insurance 或透過 Clearing 錄取的課程，要更新資助申請並檢查新課程可獲資助。LLE 最遲申請日期是課程年度第九個月最後一天與課程結束日兩者中的較早日；別等到末日才申請。 [檢視依據](#guide-evidence-application)\n\n## 依還款方案及稅務年度確認門檻\n\n貸款要按相應計劃還款。DfE 在 **2026 年 11 月 12 日**的專門公告確認，Plan 5 的年還款門檻在 **2027 年 4 月 6 日至 2028 年 4 月 5 日**為 **£26,025**。這是指定稅務期間的門檻，不是承諾你畢業時適用的門檻。開始還款前按自己的計劃和當時公佈的門檻確認。 [檢視依據](#guide-evidence-repayment)\n\n## 送件前自我檢查\n\n- 確認通常居住地、身分、三年住址記錄和課程開始時間。\n- 拿到院校費用及 SFE 評估，再算家庭自付額。\n- 更換課程或住址後檢查資助申請；需要簽證時另核實 UKVI 資金。\n\n**最後更新：2026 年 11 月 18 日。** 入學安排和政策可能變化；辦理前請再查閱官方頁面及院校的書面要求。\n",
+  "evidence": [
+    {
+      "key": "jurisdiction",
+      "statement": "LLE 對英格蘭多數 2027 年 1 月起的新課程適用，具體先分居住地與課程。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Overview; When you need to apply through LLE funding",
+          "note": "確認課程日期及英格蘭制度範圍。",
+          "sourceKey": "lle"
+        },
+        {
+          "excerpt": null,
+          "locator": "How to apply; If you live in Scotland, Wales or Northern Ireland",
+          "note": "到相應地區的學生資助服務確認。",
+          "sourceKey": "home-nations"
+        }
+      ]
+    },
+    {
+      "key": "eligibility",
+      "statement": "根據國籍、身分、通常居住地和其他條件判斷是否可借學費及生活費；大學書面學費分類獨立於資助機構的決定。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Your nationality and residency status; Your course; Previous study; Your age",
+          "note": "英國、愛爾蘭和定居申請人也須確認居住記錄與其他條件。",
+          "sourceKey": "eligibility"
+        },
+        {
+          "excerpt": null,
+          "locator": "Check what you can apply for based on nationality and residency",
+          "note": "不同身分、往返海外居住及家庭關係可能產生不同貸款結果。",
+          "sourceKey": "residency-check"
+        }
+      ]
+    },
+    {
+      "key": "amounts",
+      "statement": "學費上限、院校實際收費和個人貸款是不同數值；LLE 貸款按學分及資格評估。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Approved (fee cap) providers with a TEF award and with an APP; Lifelong Learning Entitlement",
+          "note": "說明 £10,050 的院校、年度和課程範圍。",
+          "sourceKey": "tuition"
+        },
+        {
+          "excerpt": null,
+          "locator": "Tuition Fee Loans and Maintenance Loans",
+          "note": "確認按學分計算的原則。",
+          "sourceKey": "lle"
+        },
+        {
+          "excerpt": null,
+          "locator": "Your previous study or qualifications",
+          "note": "既有資助可能扣減可用餘額。",
+          "sourceKey": "eligibility"
+        },
+        {
+          "excerpt": null,
+          "locator": "Household income",
+          "note": "確認生活費評估資料。",
+          "sourceKey": "income"
+        },
+        {
+          "excerpt": null,
+          "locator": "Tuition fees and credit-based fee limits",
+          "note": "符合條件的 LLE 課程收費上限可由學習學分及課程年適用金額計算；不把示例金額當作個別貸款。",
+          "sourceKey": "lle-fee-limits"
+        }
+      ]
+    },
+    {
+      "key": "application",
+      "statement": "秋季 2027 通道預計春季開放，無確認錄取也可申請；LLE 有明確申請時限。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Opening dates and deadlines",
+          "note": "確認 8 月 1 日界線、春季開放和截止演算法。",
+          "sourceKey": "when-lle"
+        },
+        {
+          "excerpt": null,
+          "locator": "How to apply; Change an application",
+          "note": "說明申請資料與轉課後更新。",
+          "sourceKey": "apply-lle"
+        },
+        {
+          "excerpt": null,
+          "locator": "Household income",
+          "note": "有需要時提供家庭收入證明。",
+          "sourceKey": "income"
+        }
+      ]
+    },
+    {
+      "key": "repayment",
+      "statement": "Plan 5 在 2027 年 4 月 6 日至 2028 年 4 月 5 日的年還款門檻為 £26,025；開始還款時確認對應稅年。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "When you’ll repay your loans",
+          "note": "總覽仍列 £25,000；此處指定稅年採用 2026 年 11 月 12 日專門公告的 Plan 5 更新。",
+          "sourceKey": "lle"
+        },
+        {
+          "excerpt": null,
+          "locator": "Student Loans Repayment Threshold Announcement, 12 November 2026",
+          "note": "確認 Plan 5 的新數值和適用稅務期間。",
+          "sourceKey": "repayment"
+        }
+      ]
+    }
+  ],
+  "publishedAt": null,
+  "slug": "student-finance-england-undergraduate",
+  "sources": [
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "lle",
+      "organisation": "DfE / GOV.UK",
+      "title": "Student finance from January 2027",
+      "url": "https://www.gov.uk/student-finance-on-or-after-1-january-2027"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "home-nations",
+      "organisation": "GOV.UK",
+      "title": "Student finance: how to apply",
+      "url": "https://www.gov.uk/apply-for-student-finance"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "eligibility",
+      "organisation": "DfE / GOV.UK",
+      "title": "Student finance from January 2027: Eligibility",
+      "url": "https://www.gov.uk/student-finance-on-or-after-1-january-2027/eligibility"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "tuition",
+      "organisation": "DfE",
+      "title": "Changes to tuition fees: 2026/27 and 2027/28",
+      "url": "https://www.gov.uk/government/publications/tuition-fees-and-student-support-2026-to-2027-academic-year/changes-to-tuition-fees-2026-to-2027-academic-year-and-2027-to-2028-academic-year"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "income",
+      "organisation": "Student Finance England",
+      "title": "Household income for LLE funding",
+      "url": "https://www.gov.uk/apply-for-student-finance-lifelong-learning-entitlement/household-income"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "when-lle",
+      "organisation": "Student Finance England",
+      "title": "When to apply for LLE funding",
+      "url": "https://www.gov.uk/apply-for-student-finance-lifelong-learning-entitlement/when-to-apply"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "apply-lle",
+      "organisation": "Student Finance England",
+      "title": "How to apply for LLE funding",
+      "url": "https://www.gov.uk/apply-for-student-finance-lifelong-learning-entitlement"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "repayment",
+      "organisation": "DfE / Welsh Government",
+      "title": "Student Loans Repayment Threshold Announcement",
+      "url": "https://www.gov.uk/government/news/student-loans-repayment-threshold-announcement"
+    },
+    {
+      "accessedAt": "2026-11-18T19:32:37Z",
+      "key": "residency-check",
+      "organisation": "GOV.UK",
+      "title": "Check what student finance you can apply for depending on your nationality and residency",
+      "url": "https://www.gov.uk/check-student-finance-eligibility-nationality-residency"
+    },
+    {
+      "accessedAt": "2026-11-18T19:32:37Z",
+      "key": "lle-fee-limits",
+      "organisation": "DfE",
+      "title": "Lifelong learning entitlement: guidance for providers",
+      "url": "https://www.gov.uk/government/publications/lifelong-learning-entitlement-lle-guidance-for-providers/lifelong-learning-entitlement-lle-guidance-for-providers"
+    }
+  ],
+  "status": "DRAFT",
+  "summary": "按通常居住地、身分、開始時間和課程檢查英格蘭大學部資助，瞭解 2027 年 LLE 申請與貸款。",
+  "title": "Student Finance England：申請資格、貸款與辦理流程",
+  "updatedAt": "2026-11-18T19:32:37Z"
+}

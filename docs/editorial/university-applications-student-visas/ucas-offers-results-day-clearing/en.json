@@ -1,0 +1,147 @@
+{
+  "category": "university-applications-student-visas",
+  "content": "# UK university offers: Firm, Insurance, results and Clearing\n\nWhen an offer arrives, open UCAS Hub and read all the conditions. Write down the grades, required subjects, English evidence, deadline for submitting it and the campus in one place. Your exam results and the confirmation of your place are separate: check what the provider decides once results are out.\n\n## Choose Firm and Insurance places you would want to take\n\nFirm is your first choice. If it is conditional, you can also choose an Insurance offer you would be happy to take, usually from a course whose conditions you are more likely to meet. Once you meet your Firm conditions and the place is confirmed, Insurance is not a second option that you can freely choose on results day. If you accept an unconditional Firm offer, there is no Insurance choice. The university may still need to check your identity and complete enrolment. If your Firm offer is AAB including A in maths and Insurance is ABB but also asks for A in maths, the backup may not reduce the risk you are most concerned about. [See evidence](#guide-evidence-offers)\n\n## Follow the reply deadline in UCAS Hub\n\nFor 2027, if you receive your last decision by **31 March**, the usual reply deadline is **5 May**; by **12 May**, it is **2 June**; and by **14 July**, it is **21 July**. The first two dates do not apply if you are using Extra to find a place; the last includes Extra. Follow your personal Hub deadline. Offers may be declined on your behalf if you miss it. If you have used all five choices and hold no offers, check if you are eligible for Extra, which runs from **25 February to 1 July** in 2027. It lets you consider one new choice at a time. [See evidence](#guide-evidence-reply-dates)\n\n## What to check on results day\n\nAQA lists **12 August 2027** as the date candidates receive A level and AS Level results in its June 2027 series. This applies to that series; check your own awarding body for Scottish qualifications, IB, overseas examinations or a different exam series. UCAS receives results directly from many awarding bodies, but not for every qualification. If you have an overseas qualification, ask the provider in advance how to send your results. If you narrowly miss a grade, wait for the provider's decision and follow its contact instructions. If a document is missing, send it as the institution directs. A results notification is separate from confirmation of a place. [See evidence](#guide-evidence-results)\n\n## Clearing: ask before adding a choice\n\nClearing opens on **2 July** in 2027 and **18 October** is the final day to add a choice. Individual courses may fill earlier. If you have no confirmed place and meet UCAS’s eligibility conditions, look for official vacancies. Have your Personal ID, Clearing number, grades and course code ready. Ask the provider for permission before adding the choice in Hub. Adding a choice is your acceptance of the offer, subject to the provider confirming the place in Hub. You can add only one at a time; it is not a way to hold a place while deciding. If you already have a confirmed Firm place, clicking and confirming “Decline my place” to enter Clearing gives it up. The place is not automatically restored, and you are not moved to Insurance. Ask the new provider about vacancies and check what happens to existing accommodation and deposits before deciding. [See evidence](#guide-evidence-clearing)\n\n## Timing for overseas applicants\n\nOnce your place is confirmed, ask the university for its latest CAS issue date and enrolment deadline, whether it accepts late arrivals and whether accommodation is available. Overseas applicants need time for a visa decision and travel preparations. People already in the UK with other immigration status should check whether their current permission allows them to study. A university offer cannot replace a visa. If you change institutions, recheck finance and sponsorship. [See evidence](#guide-evidence-international)\n\n## Before you submit\n\n- Save or note your Hub conditions and deadlines and keep written replies from providers.\n- Before results day, check your awarding body’s date and who will send your results.\n- Get the provider’s permission before adding a Clearing choice, and wait for confirmation before arranging accommodation, finance, your CAS and travel.\n\n**Last updated: 18 November 2026.** Admissions arrangements and policies can change. Check the official pages and the institution’s written requirements before acting.\n",
+  "evidence": [
+    {
+      "key": "offers",
+      "statement": "Firm and Insurance have a fixed order. An unconditional Firm acceptance has no Insurance choice.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Types of reply; Firm acceptance; Insurance acceptance",
+          "note": "Explains the priority and the difference between conditional and unconditional offers.",
+          "sourceKey": "offers"
+        }
+      ]
+    },
+    {
+      "key": "reply-dates",
+      "statement": "2027 reply dates depend on when you receive the last decision and whether you use Extra. Extra has its own dates.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "2027 entry applications; Reply dates",
+          "note": "Check each usual reply deadline for 2027.",
+          "sourceKey": "offers"
+        },
+        {
+          "excerpt": null,
+          "locator": "Extra opens; Last day to add an Extra choice",
+          "note": "Check Extra eligibility and dates.",
+          "sourceKey": "dates"
+        }
+      ]
+    },
+    {
+      "key": "results",
+      "statement": "The AQA A level and AS Level results date applies to its exam series. Some results have to be sent by the applicant.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Exam results we receive; Exam results we don’t receive",
+          "note": "Check how to send overseas qualifications or certificates.",
+          "sourceKey": "results"
+        },
+        {
+          "excerpt": null,
+          "locator": "June 2027: A-level and AS Level",
+          "note": "Distinguishes AQA’s 12 August 2027 date from other years, qualifications and awarding bodies.",
+          "sourceKey": "aqa"
+        }
+      ]
+    },
+    {
+      "key": "clearing",
+      "statement": "Use the 2027 calendar for Clearing dates. Adding the choice is the applicant’s acceptance, subject to the provider confirming the place. Releasing Firm does not move you to Insurance.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Clearing opens; Last date to add a Clearing choice",
+          "note": "Gives the 2027 dates.",
+          "sourceKey": "dates"
+        },
+        {
+          "excerpt": null,
+          "locator": "Add your Clearing choice; Can I change my mind about my firm choice?",
+          "note": "Only add a choice with permission. After giving up a confirmed Firm place, check whether your former Insurance provider will take you through Clearing.",
+          "sourceKey": "clearing"
+        }
+      ]
+    },
+    {
+      "key": "international",
+      "statement": "University confirmation of a place, the institution issuing the CAS and UKVI granting immigration permission are three separate steps.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "When to apply; How long it takes",
+          "note": "Visas have separate requirements and processing times.",
+          "sourceKey": "visa"
+        },
+        {
+          "excerpt": null,
+          "locator": "Confirmation of Acceptance for Studies",
+          "note": "If you need a visa, use the CAS issued by the relevant institution.",
+          "sourceKey": "course"
+        }
+      ]
+    }
+  ],
+  "publishedAt": null,
+  "slug": "ucas-offers-results-day-clearing",
+  "sources": [
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "offers",
+      "organisation": "UCAS",
+      "title": "Replying to your offers",
+      "url": "https://www.ucas.com/applying/after-you-apply/types-of-offers/replying-to-your-offers"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "dates",
+      "organisation": "UCAS",
+      "title": "Dates and deadlines for uni applications",
+      "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "results",
+      "organisation": "UCAS",
+      "title": "Sending exam results",
+      "url": "https://www.ucas.com/applying/after-you-apply/clearing-and-results-day/results-day/sending-exam-results"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "clearing",
+      "organisation": "UCAS",
+      "title": "What is Clearing?",
+      "url": "https://www.ucas.com/applying/after-you-apply/clearing-and-results-day/what-is-clearing"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "visa",
+      "organisation": "UKVI",
+      "title": "Student visa: Overview",
+      "url": "https://www.gov.uk/student-visa"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "course",
+      "organisation": "UKVI",
+      "title": "Student visa: Your course",
+      "url": "https://www.gov.uk/student-visa/course"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "aqa",
+      "organisation": "AQA",
+      "title": "Results days",
+      "url": "https://www.aqa.org.uk/exams-administration/results-days"
+    }
+  ],
+  "status": "DRAFT",
+  "summary": "Tell conditional and unconditional offers apart, respond in UCAS Hub, and understand how places are confirmed and what to do in Extra or Clearing.",
+  "title": "UK university offers: Firm, Insurance, results and Clearing",
+  "updatedAt": "2026-11-18T20:47:14Z"
+}

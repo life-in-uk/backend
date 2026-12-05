@@ -1,0 +1,36 @@
+{
+  "category": "university-applications-student-visas",
+  "slug": "uk-student-visa-application",
+  "variants": [
+    {
+      "contentSha256": "3d7b3215990e2c4e7b78cf3991c9cddff0932030673b13a94f41a8281f3ff2b9",
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "55fbc7089c2e3d8dff1cc3321b072ec0ac53c650582d9b62291bb47cbd175d37"
+    },
+    {
+      "contentSha256": "d8ea143d5ec66e836371c255581b327360d5d5edab43a9a6f807dd4c926c6abc",
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "251e9deff6480e3f2315700ede118ceabcc17f3ecb090d294eaf1bf4bb934a2c"
+    },
+    {
+      "contentSha256": "275d7f28aa40e0a57c42c90cd907ce1cec0995564461d5533bbc3cbdc72cf694",
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "fb33b0d58b5f22ff59eb7aa445921cd197779612b8d0c98bc01b3cbe1db76e31"
+    },
+    {
+      "contentSha256": "2978c104f8e5b2e45efa0388dc42d360777250a37610eb19ce6173c361a0e1b1",
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "ac065e3ddf3cbea894a3c1d4e497579ff386fd674d26def0f9e2fbe9c419433b"
+    },
+    {
+      "contentSha256": "7a77f3c4788df5a62a2e6fee5dcebc0955b145aee4ed926d1d4a1a427f5f6368",
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "a3c4d0aed252cd9c0bfabfbf71ee44b5b7ca3721edd7641a6132dd31c702461f"
+    }
+  ]
+}

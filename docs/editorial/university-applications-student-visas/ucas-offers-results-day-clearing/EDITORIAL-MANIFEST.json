@@ -1,0 +1,36 @@
+{
+  "category": "university-applications-student-visas",
+  "slug": "ucas-offers-results-day-clearing",
+  "variants": [
+    {
+      "contentSha256": "f11f536e573338c98098aa0c50da87933d97f74350de8a01f1598d7dd1369ac3",
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "4274aca7d444f5e51840c3d069e463d6e106627f2403955f3c9ccedec0cecf91"
+    },
+    {
+      "contentSha256": "c53859ba25398ef3714c6695b126aa1216afe6fccec4a66b71d3680c4b46bc22",
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "2a2b2e57b57692effa128f8958249e25e0e5b510a1596fdb1ec3bac494116eb1"
+    },
+    {
+      "contentSha256": "c019130f511bef583a639a7180bfd0aee285a8590e218a3191915397a1be2540",
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "dbcb8dc471a6d39a1bfd33eabcc4065651dfc73459e87b493b2dbb721c0d6ede"
+    },
+    {
+      "contentSha256": "a176148f47c4e6a44defcaece65db14a7b1bcad50e974a6a44c5c15cd277fa4b",
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "10c6bcdcfff414182d1075584b6cae6fbc6db4ba1b09daa20dc40aff2362da17"
+    },
+    {
+      "contentSha256": "94e513f1196d5847b2585455c30ead60d78a571e97b8218c836d83c7ecfcbb01",
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "1dc06506a13dc6a7685e9dc4a93b3b8cabf0865e536e2887de78e5019358fd1b"
+    }
+  ]
+}

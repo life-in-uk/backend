@@ -1,0 +1,147 @@
+{
+  "category": "university-applications-student-visas",
+  "content": "# 英國大學錄取：Firm、Insurance、放榜與 Clearing\n\n收到錄取提議（offer）後，先在 UCAS Hub 看完整條件。把成績、指定科目、英語證明、最晚交件日和校區寫在一起。考得如何和名額是否確認是兩回事：放榜後還要看院校的決定。\n\n## 選擇你確實願意就讀的 Firm 和 Insurance\n\nFirm 是第一志願。若 Firm 有條件，可以另選一所你願意就讀的 Insurance（備選），通常挑條件較有機會達成的課程。符合 Firm 條件且名額確認後，放榜時不能再把 Insurance 當作可以自由二選一的選項。接受無條件 Firm 後不會再有 Insurance；院校仍可能要核對身分、辦理註冊。假如 AAB 的第一志願要求數學 A，而 ABB 的備選也要求數學 A，這個備選不一定能減少你最擔心的風險。 [查看依據](#guide-evidence-offers)\n\n## 回覆期限以 UCAS Hub 為準\n\n2027 年一般安排是：最後一項決定在 **3 月 31 日**或之前收到，通常 **5 月 5 日**前回覆；在 **5 月 12 日**或之前收到，通常 **6 月 2 日**前回覆；在 **7 月 14 日**或之前收到，通常 **7 月 21 日**前回覆。前兩組不適用於正用 Extra 尋找名額的人，最後一組包含 Extra。以個人 Hub 顯示的日期為準；逾期可能由系統代為拒絕。五個志願都用完且沒有保留任何錄取時，可查看自己是否符合 Extra。2027 年期間為 **2 月 25 日至 7 月 1 日**，每次只處理一個新志願。 [查看依據](#guide-evidence-reply-dates)\n\n## 放榜當天看什麼？\n\nAQA 訂 **2027 年 8 月 12 日**為其 2027 年 6 月考試系列的 A-level 和 AS Level 考生成績公布日。這只適用於該次考試；蘇格蘭資格、IB、海外考試或其他考試系列都要查自己的頒發機構。UCAS 與許多考試機構直接交換成績，但不涵蓋所有資格，海外資格尤其應先問院校如何送分。若成績略低於要求，等院校決定並依通知聯繫；少交資料就按院校指定方式補件。收到成績通知還不等於名額已確認。 [查看依據](#guide-evidence-results)\n\n## Clearing：先問院校，再加入志願\n\n2027 年 Clearing **7 月 2 日**開放，**10 月 18 日**是加入志願的最後一天，個別課程可能提早額滿。未取得確認名額且符合 UCAS 條件時，可以查官方缺額。備好個人 ID、Clearing 編號、成績和課程代碼。先取得院校同意，再在 Hub 加入志願。加入表示你接受該錄取提議，但仍須由院校在 Hub 確認；每次只能加一個，不能先拿來保留名額。已有確認的 Firm 名額又想進入 Clearing，點選並確認「Decline my place」就會放棄該名額，既不會自動復原，也不會自動轉到 Insurance。決定前先問新院校是否有缺額，以及原本的住宿和押金怎麼處理。 [查看依據](#guide-evidence-clearing)\n\n## 海外申請者要多留時間\n\n錄取確認後，還要問院校最晚何時能發 CAS、何時必須報到、可否延後抵達及是否有住宿。海外申請者要預留等待英國簽證和準備行程的時間；已經在英國並持有其他身分的人，也要核對目前許可是否准許就讀。院校錄取不能替代簽證，換校也應重新核對學生資助和簽證擔保。 [查看依據](#guide-evidence-international)\n\n## 送出前自我檢查\n\n- 截圖或記下 Hub 的條件和回覆期限，保留院校的書面答覆。\n- 放榜前查自己的考試機構日期和送分方式。\n- 先取得院校允許，再加 Clearing 志願；等確認後才處理住宿、資助、CAS 和行程。\n\n**最後更新：2026 年 11 月 18 日。** 入學安排與政策可能變動；辦理前請再次查閱官方網頁和院校的書面要求。\n",
+  "evidence": [
+    {
+      "key": "offers",
+      "statement": "Firm 與 Insurance 有固定優先順序；接受無條件 Firm 後不另設 Insurance。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Types of reply; Firm acceptance; Insurance acceptance",
+          "note": "說明優先順序及有條件與無條件的差別。",
+          "sourceKey": "offers"
+        }
+      ]
+    },
+    {
+      "key": "reply-dates",
+      "statement": "2027 年 UCAS 回覆日期取決於收到最後決定的時間和是否使用 Extra；Extra 另有日期。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "2027 entry applications; Reply dates",
+          "note": "逐項核對 2027 年的一般回覆期限。",
+          "sourceKey": "offers"
+        },
+        {
+          "excerpt": null,
+          "locator": "Extra opens; Last day to add an Extra choice",
+          "note": "查看 Extra 資格和日期。",
+          "sourceKey": "dates"
+        }
+      ]
+    },
+    {
+      "key": "results",
+      "statement": "AQA 的 A-level、AS Level 放榜日僅適用於該次考試；部分結果須自行送分。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Exam results we receive; Exam results we don’t receive",
+          "note": "確認如何送交海外資格或證明。",
+          "sourceKey": "results"
+        },
+        {
+          "excerpt": null,
+          "locator": "June 2027: A-level and AS Level",
+          "note": "把 2027 年 8 月 12 日和其他年度、考試種類及機構區分。",
+          "sourceKey": "aqa"
+        }
+      ]
+    },
+    {
+      "key": "clearing",
+      "statement": "以 2027 年日程為準；加入 Clearing 志願是申請者接受提議，仍須院校確認，放棄 Firm 並不會自動轉到 Insurance。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Clearing opens; Last date to add a Clearing choice",
+          "note": "記載 2027 年日程。",
+          "sourceKey": "dates"
+        },
+        {
+          "excerpt": null,
+          "locator": "Add your Clearing choice; Can I change my mind about my firm choice?",
+          "note": "經院校同意才加入；放棄已確認的 Firm 後，如果想讀原本的 Insurance，要問對方是否會透過 Clearing 接收。",
+          "sourceKey": "clearing"
+        }
+      ]
+    },
+    {
+      "key": "international",
+      "statement": "大學確認錄取名額、院校簽發 CAS 和 UKVI 核准移民許可是三個不同步驟。",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "When to apply; How long it takes",
+          "note": "簽證另有處理時間及要求。",
+          "sourceKey": "visa"
+        },
+        {
+          "excerpt": null,
+          "locator": "Confirmation of Acceptance for Studies",
+          "note": "需要簽證者須使用相應院校發給的 CAS。",
+          "sourceKey": "course"
+        }
+      ]
+    }
+  ],
+  "publishedAt": null,
+  "slug": "ucas-offers-results-day-clearing",
+  "sources": [
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "offers",
+      "organisation": "UCAS",
+      "title": "Replying to your offers",
+      "url": "https://www.ucas.com/applying/after-you-apply/types-of-offers/replying-to-your-offers"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "dates",
+      "organisation": "UCAS",
+      "title": "Dates and deadlines for uni applications",
+      "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "results",
+      "organisation": "UCAS",
+      "title": "Sending exam results",
+      "url": "https://www.ucas.com/applying/after-you-apply/clearing-and-results-day/results-day/sending-exam-results"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "clearing",
+      "organisation": "UCAS",
+      "title": "What is Clearing?",
+      "url": "https://www.ucas.com/applying/after-you-apply/clearing-and-results-day/what-is-clearing"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "visa",
+      "organisation": "UKVI",
+      "title": "Student visa: Overview",
+      "url": "https://www.gov.uk/student-visa"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "course",
+      "organisation": "UKVI",
+      "title": "Student visa: Your course",
+      "url": "https://www.gov.uk/student-visa/course"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "aqa",
+      "organisation": "AQA",
+      "title": "Results days",
+      "url": "https://www.aqa.org.uk/exams-administration/results-days"
+    }
+  ],
+  "status": "DRAFT",
+  "summary": "分辨有條件和無條件錄取，透過 UCAS Hub 回覆，了解放榜後確認名額以及 Extra 或 Clearing 的做法與期限。",
+  "title": "英國大學錄取：Firm、Insurance、放榜與 Clearing",
+  "updatedAt": "2026-11-18T20:47:14Z"
+}

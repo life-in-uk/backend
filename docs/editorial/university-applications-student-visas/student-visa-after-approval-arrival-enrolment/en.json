@@ -1,0 +1,184 @@
+{
+  "category": "university-applications-student-visas",
+  "content": "# After a Student visa grant: eVisa, entry, enrolment, work and dependants\n\nYour decision email, eVisa (digital immigration status) and university enrolment serve different purposes. If coming from overseas, check your immigration record and travel document first. If you have switched or extended in the UK, check the new permission and enrolment steps. If you are studying as a British or Irish citizen, as a settled person or on another permission, use the evidence and conditions that apply to you rather than assuming the Student route work and dependant limits apply.\n\n## Check the eVisa against the passport you will travel with\n\nFollow the decision instructions and check your name, linked passport, permission category, start and end dates, and work and study conditions in the UKVI account. Check the course and sponsor separately using the CAS, decision notice and institution’s records. Travel with the linked valid passport or travel document. Update it if you change passport and report discrepancies as instructed. Follow the **permission start date** shown on your UKVI decision notice and eVisa. Do not travel to the UK before that date. The timing of the grant, the course length and whether it is pre-sessional can affect that date. See ST 25.3 for the detailed early-entry rules. Save your decision letter and the university’s address and contact details, and be ready to show identity or travel evidence if asked. [See evidence](#guide-evidence-travel)\n\n## Plan your arrival, enrolment and first classes together\n\nBefore travelling, confirm the latest enrolment date, campus, online pre-enrolment and in-person checks. As instructed, prepare identity documents, evidence of eVisa status such as a share code if required, original qualifications and fee arrangements. If delayed, ask the international student team whether late arrival is permitted. A valid visa alone is not a reason to assume you can arrive late. After enrolment, save term dates, status evidence and sponsor contacts, and report attendance or engagement problems promptly. [See evidence](#guide-evidence-enrolment)\n\n## Check your own work conditions and the provider’s term dates\n\nFor full-time degree-level study or above with a higher education sponsor with a track record of compliance, the usual limit is **20 hours per week** in term time. Full-time study below degree level with such a sponsor usually allows **10 hours**. Other ordinary courses, including part-time ones, do not allow normal employment. Certain short overseas exchanges or qualifying course placements have their own rules. If your permission allows work, full-time employment is normally possible outside official term time, subject to limits on the type of work and your conditions.\n\nCount the hours **Monday to Sunday** across all employers. Include paid work and unpaid voluntary work that counts towards the limit, without averaging over several weeks. Genuine volunteering is different from unpaid work with duties to perform. An organisation’s use of the word “volunteer” does not settle whether the hours count. Use the provider’s confirmed term dates and ask if unsure. You generally cannot be self-employed or engage in business activity, work as an entertainer, professional sportsperson or coach, or fill a permanent full-time vacancy. Only narrow exceptions apply, for example in specified switching circumstances. Check before taking platform work, a placement or a permanent full-time job after graduation. [See evidence](#guide-evidence-work)\n\n## Most undergraduates cannot bring new dependants\n\nThe main categories cover students with a government scholarship or sponsorship on a full-time course of at least **6 months**, or students on a full-time postgraduate course of at least **9 months** with a higher education provider with a track record of compliance. If the latter course starts on or after **1 January 2024**, the institution must confirm it is a doctorate or research-based higher degree. A normal undergraduate offer does not itself create dependant eligibility.\n\nFor continuing dependants, ST 31.1(d) requires the Student to hold or have held within the three months before application Student permission for a full-time course of at least six months and to be applying for another full-time course of at least six months. An existing dependant must hold or have held relevant dependant permission within the same three-month period. A child born since the last grant can also qualify under this provision if applying at the same time as the Student. Check ST 31.2 separately for certain children born during current full-time permission, during resits or repeats, or within the specified period after permission ended. Birthplace alone does not determine eligibility.\n\nEach eligible dependant normally needs an additional **£845 per month in London** or **£680 per month elsewhere**, for up to nine months or the shorter permission period applied for. Bank funds normally need to be held for 28 consecutive days and meet the 31-day evidence rule. Qualifying official government or international scholarship funding must cover the living costs of both the Student and that dependant. A dependant applying in the UK who has lived here with permission for at least 12 months should check ST 33.1 and related rules. Someone applying at the same time as the Student under the applicable differential evidence arrangements may be able to omit initial documents but still must meet the requirement and keep evidence available. Check the relationship, immigration and other conditions separately for each partner or child. [See evidence](#guide-evidence-family)\n\n## Ask before leaving, changing course or provider, or extending\n\nStudent permission is usually linked to the sponsor and course on the CAS. There are limited exceptions for changing course at the same provider. A transfer, delayed completion or interruption may need a new CAS or application, or a report by the provider. Check whether your UKVI account needs updating when you move or change passport. Ask the sponsor team for written confirmation before changing anything and note when permission expires. Do not assume a break or a transfer extends it. [See evidence](#guide-evidence-changes)\n\n## Before you travel and enrol\n\n- Check your eVisa, linked travel document, permitted dates and university enrolment date before travel.\n- Keep the provider’s official term dates and the sponsor team’s contact details.\n- Verify according to your own permission and current rules before working, transferring courses, or arranging for family members.\n\n**Last updated: 18 November 2026.** Admissions arrangements and policies can change. Check official pages and your provider’s written requirements before acting.\n",
+  "evidence": [
+    {
+      "key": "travel",
+      "statement": "Travel within the permission dates using a valid document linked to the UKVI account.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Before you travel; Travel with your eVisa",
+          "note": "Check documents and personal details and report discrepancies.",
+          "sourceKey": "evisa"
+        },
+        {
+          "excerpt": null,
+          "locator": "ST 25.2–25.3",
+          "note": "The permission covers the course duration and the time before and after it is scheduled by course category.",
+          "sourceKey": "student-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "When you can travel to the UK",
+          "note": "Do not arrive before your permission starts.",
+          "sourceKey": "visa"
+        },
+        {
+          "excerpt": null,
+          "locator": "What an eVisa is",
+          "note": "Verify identity, immigration permits, work and study conditions; refer to CAS and school records for courses.",
+          "sourceKey": "evisa-details"
+        }
+      ]
+    },
+    {
+      "key": "enrolment",
+      "statement": "Providers verify identity and enrolment and monitor engagement. Discuss late arrival with them.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Student sponsor duties; Reporting student activity and non-enrolment",
+          "note": "Verify registration, absence from registration and subsequent student records.",
+          "sourceKey": "sponsor"
+        },
+        {
+          "excerpt": null,
+          "locator": "Period and conditions of grant",
+          "note": "Verify approved deadlines and conditions.",
+          "sourceKey": "caseworker"
+        }
+      ]
+    },
+    {
+      "key": "work",
+      "statement": "Term-time hours and out-of-term arrangements depend on your course, sponsor and permission. Count the relevant work Monday to Sunday and check the prohibited occupations and activities.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "ST 25; ST 26.1–26.8",
+          "note": "Check according to visa conditions for 20 hours, 10 hours, zero hours, and prohibited categories.",
+          "sourceKey": "student-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "Work conditions; Voluntary work",
+          "note": "Paid work and counted unpaid voluntary work share the same term-time limit. One distinction from volunteering is whether you are obliged to perform work.",
+          "sourceKey": "caseworker"
+        },
+        {
+          "excerpt": null,
+          "locator": "Definition of “Week” and “Voluntary work”",
+          "note": "A week starts on Monday; check how the rules distinguish work and volunteering.",
+          "sourceKey": "rule-definitions"
+        }
+      ]
+    },
+    {
+      "key": "family",
+      "statement": "Check course and continuation eligibility under ST 31. Financial evidence depends on the person’s residence, differential evidence for simultaneous applications, official funding and 28/31-day rules.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "ST 31.1–31.2; ST 33.1–33.5; ST 37; ST 39",
+          "note": "Check existing and certain newborn dependants, each person’s finances and the 12-month in-country rule.",
+          "sourceKey": "student-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "Who can apply; Money they need to support themselves",
+          "note": "Check family qualifications and individual funding; no presumption based on undergraduate admission.",
+          "sourceKey": "family"
+        }
+      ]
+    },
+    {
+      "key": "changes",
+      "statement": "Changes to course, sponsor or engagement can affect permission and sponsor reporting.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "ST 27; ST 14",
+          "note": "Transfers are subject to conditions and sometimes require a new application.",
+          "sourceKey": "student-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "Reporting student activity and changes in circumstances",
+          "note": "Contact the sponsor team if you do not enrol, stop studying or change details.",
+          "sourceKey": "sponsor"
+        },
+        {
+          "excerpt": null,
+          "locator": "If your passport or personal details change",
+          "note": "Travel documents and identity information should be updated as needed.",
+          "sourceKey": "evisa"
+        }
+      ]
+    }
+  ],
+  "publishedAt": null,
+  "slug": "student-visa-after-approval-arrival-enrolment",
+  "sources": [
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "evisa",
+      "organisation": "UKVI",
+      "title": "Travel with your eVisa",
+      "url": "https://www.gov.uk/evisa/travel-with-evisa"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "student-rules",
+      "organisation": "Home Office",
+      "title": "Immigration Rules: Appendix Student",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "visa",
+      "organisation": "UKVI",
+      "title": "Student visa: Overview",
+      "url": "https://www.gov.uk/student-visa"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "sponsor",
+      "organisation": "UKVI",
+      "title": "Student sponsor guidance: Sponsorship duties",
+      "url": "https://www.gov.uk/government/publications/student-sponsor-guidance/sponsorship-duties-accessible"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "caseworker",
+      "organisation": "UKVI",
+      "title": "Student and Child Student caseworker guidance",
+      "url": "https://www.gov.uk/government/publications/student-route-caseworker-guidance/student-and-child-student"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "family",
+      "organisation": "UKVI",
+      "title": "Student visa: Your partner and children",
+      "url": "https://www.gov.uk/student-visa/family-members"
+    },
+    {
+      "accessedAt": "2026-11-18T19:32:37Z",
+      "key": "evisa-details",
+      "organisation": "UKVI",
+      "title": "What an eVisa is",
+      "url": "https://www.gov.uk/evisa/what-an-evisa-is"
+    },
+    {
+      "accessedAt": "2026-11-18T19:32:37Z",
+      "key": "rule-definitions",
+      "organisation": "Home Office",
+      "title": "Immigration Rules: Introduction",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-introduction"
+    }
+  ],
+  "status": "DRAFT",
+  "summary": "Check your eVisa and travel document, prepare for entry and enrolment, and understand study conditions, work limits and dependant rules.",
+  "title": "After a Student visa grant: eVisa, entry, enrolment, work and dependants",
+  "updatedAt": "2026-11-18T20:47:14Z"
+}

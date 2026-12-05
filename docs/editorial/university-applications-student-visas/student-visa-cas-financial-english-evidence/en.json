@@ -1,0 +1,197 @@
+{
+  "category": "university-applications-student-visas",
+  "content": "# CAS, financial evidence, the 28-day rule and English requirements\n\nA CAS is an electronic record assigned by a licensed sponsor. Enter its reference number when you apply. After receiving an offer or paying a tuition deposit, ask when the sponsor can assign it. Do not guess which campus or course fee will appear on it. This guide covers the usual Student route. The Child Student route has separate rules, as does eligibility for student finance in England.\n\n## First verify the CAS\n\nAsk the institution to confirm that you meet the requirements for assigning a CAS. Check your name, passport, institution, course and location, the start date, fees due and already paid, and the English assessment record. Ask the institution to correct any errors. At application your CAS must have been assigned no more than six months earlier, and you must also meet the separate in-country or overseas course-start application window. Before changing provider or course, ask your sponsor about a new CAS and the permission you need. [See evidence](#guide-evidence-cas)\n\n## Calculate based on the remaining tuition balance plus living expenses\n\nStart with unpaid course fees shown on the CAS, generally for one academic year. Maintenance is based on where you study, not where you live. UKVI applies the London rate if more than half of your course is taught in the City of London or the 32 London boroughs. The rates are **£1,570 per month in London** and **£1,203 per month elsewhere**, for up to nine months. Round a partial month up. Nine months come to **£14,130** and **£10,827** respectively. For example, with nine months of study outside London and £12,000 still due according to your CAS, you need to show **£22,827** before any applicable deduction. Evidence tuition payments through the CAS or a receipt from the sponsor. Only an accommodation deposit paid to the sponsor for accommodation it arranges may count as an accommodation deduction, currently capped at £1,570. Money paid to a private landlord does not qualify. These amounts and the accommodation deposit cap apply to applications made on or after 30 November 2026. Earlier applications are decided under the Immigration Rules in force on 29 November 2026. [See evidence](#guide-evidence-calculate)\n\n## The 28 consecutive days and the 31-day evidence date\n\nIf using bank funds, hold at least the required balance on each of **28 consecutive days**. That period must end no more than **31 days** before the application date. The latest financial evidence must also be dated within **31 days** before you apply. UKVI counts back 28 days from the closing balance date shown on that evidence. The evidence must cover the entire period. If a withdrawal on day 20 takes you below the amount, start building a new qualifying period when the balance recovers. Keep formal evidence with the account holder’s name, institution, date and balance. The bank must meet regulatory, electronic record and verification rules, and the money must be immediately accessible. Shares, credit limits and funds you cannot withdraw immediately do not count. Allow a margin for currency movements and use the application-date conversion rules in Appendix Finance. [See evidence](#guide-evidence-bank-days)\n\n## Exemptions, different types of evidence and documents to keep ready\n\nFor an in-country extension or switch, ST 12.1 treats the financial requirement as met if you have been living in the UK with permission for at least 12 months at application. You still owe any tuition fees, and this does not apply to an overseas application. Eligible student union sabbatical officers have a separate rule under ST 12.2.\n\nBank funds normally come from an account in your name, including a joint account. If relying on a parent’s or legal guardian’s account, they must control it. Provide relationship evidence and written consent. If relying on a partner’s account, check whether they are applying for entry clearance or permission to stay at the same time, or already hold permission, and who controls the account. A qualifying government, government-sponsored or educational scheme loan needs a compliant letter dated within six months before application, covering the amount, when funds are available and the applicable conditions. Official sponsorship has its own evidence rules. Qualifying funding does not need to be held separately as cash for 28 days; any shortfall you cover with bank funds still follows the 28-day and 31-day rules.\n\nEligible applicants, including qualifying Chinese nationals, can use ST 22.1 when applying in the UK or from their country or territory of residence. It lets them omit the relevant financial and offer-qualification documents at application. It does not remove the financial requirement. Keep documents ready for UKVI if requested. Nationality or short-term presence in a third country alone does not determine eligibility. [See evidence](#guide-evidence-exceptions)\n\n## English: ask what the sponsor will record on the CAS\n\nUK bachelor’s courses and above normally require reading, writing, listening and speaking at **CEFR B2**; below degree level it is usually **B1**. Pre-sessional English and combined courses have their own rules. A higher education provider with a track record of compliance sponsoring degree-level study or above may assess English as permitted and record the method and result on the CAS. If a test is required, check whether it must be a UKVI-approved Secure English Language Test (SELT). The university’s admissions list alone is insufficient. Certain nationalities, a qualifying English level shown in a previous successful immigration application, eligible English-taught degrees or specified school qualifications obtained in the UK can meet the rules. Ask the sponsor to confirm the evidence. If an approved test provider exempted a component because of a disability, the sponsor must confirm under EL 8.3 that your English is sufficient for the course. [See evidence](#guide-evidence-english)\n\n## Before you apply\n\n- Calculate using actual location, number of months, and CAS amount. Family members' thresholds are calculated separately.\n- Record the start and end of the 28-day period, the latest balance date and the application date together.\n- Ask the sponsor to confirm the financial and English evidence records. Check the current rules if unsure.\n\n**Last updated: 5 December 2026.** Admissions arrangements and policies can change. Check official pages and your provider’s written requirements before acting.\n",
+  "evidence": [
+    {
+      "key": "cas",
+      "statement": "A licensed sponsor assigns the CAS. It must be no more than six months old when you apply, and a separate application window also applies.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "Assigning a CAS; Using the Sponsorship Management System",
+          "note": "Confirming corrections and records with the issuing institution.",
+          "sourceKey": "sponsor"
+        },
+        {
+          "excerpt": null,
+          "locator": "ST 1.2(d); ST 4; ST 7",
+          "note": "Check CAS validity and the application window before the course starts.",
+          "sourceKey": "student-rules"
+        }
+      ]
+    },
+    {
+      "key": "calculate",
+      "statement": "The common Student funds consist of unpaid course fees and living expenses in London or other regions, with a maximum deduction for accommodation.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "ST 12.3–12.5",
+          "note": "Verify evidence for rounding, accommodation deductions, and paid tuition fees.",
+          "sourceKey": "student-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "Course fee; Financial requirement",
+          "note": "Confirm London definitions, months, and common scenarios.",
+          "sourceKey": "money"
+        },
+        {
+          "excerpt": null,
+          "locator": "Financial requirement; London living costs",
+          "note": "Use the London rate if more than half of the course is taught in Greater London. Your home address does not set the rate.",
+          "sourceKey": "caseworker"
+        },
+        {
+          "excerpt": null,
+          "locator": "Implementation; APP ST8–APP ST10",
+          "note": "These amounts and the accommodation deposit cap apply to applications made on or after 30 November 2026. Earlier applications are decided under the Immigration Rules in force on 29 November 2026.",
+          "sourceKey": "hc-584"
+        }
+      ]
+    },
+    {
+      "key": "bank-days",
+      "statement": "Bank funds must meet the minimum on 28 consecutive days. The period end and latest evidence date must each meet the 31-day requirement.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "FIN 1–2; FIN 5; FIN 7.1–7.3; FIN 8",
+          "note": "Count back from the latest evidence’s closing balance date. Check the issue date and that the evidence covers the full required period.",
+          "sourceKey": "finance-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "Your own money, or your parent’s or partner’s money",
+          "note": "Backtrack based on the ending balance, and retain compliant documents.",
+          "sourceKey": "bank"
+        },
+        {
+          "excerpt": null,
+          "locator": "Financial requirement: 28-day holding period and 31-day end date",
+          "note": "The qualifying 28-day period must end no more than 31 days before applying.",
+          "sourceKey": "caseworker"
+        }
+      ]
+    },
+    {
+      "key": "exceptions",
+      "statement": "The applicable circumstances for ST 12.1, ST 12.2, and ST 22.1 vary. When funded by parents, guardians, or partners, or with loans or proof of funding, the ownership and certification requirements of Appendix Finance shall apply.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "ST 12.1–12.2; ST 12.6; ST 22.1",
+          "note": "Distinguish the in-country residence rule, student union sabbatical officer exception, official sponsorship and differential evidence, and check the place of application.",
+          "sourceKey": "student-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "FIN 5.1–5.3; FIN 8.3; FIN 9.1–9.2",
+          "note": "Check ownership or control, relationship evidence and consent. A loan letter must be dated within six months and meet conditions on amount and availability.",
+          "sourceKey": "finance-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "When you do not need to prove you have money to support yourself; Differential evidence requirement",
+          "note": "Verify nationality and applicable conditions, and prepare the necessary documents.",
+          "sourceKey": "money"
+        }
+      ]
+    },
+    {
+      "key": "english",
+      "statement": "Undergraduate courses usually require B2 in all four components. A higher education sponsor with a track record of compliance can make the relevant assessment. Alternative evidence and disability exemptions have separate conditions.",
+      "supports": [
+        {
+          "excerpt": null,
+          "locator": "ST 13; ST 15",
+          "note": "Verify B2, B1, CAS records, and exceptions for preparatory courses.",
+          "sourceKey": "student-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "EL 3–8",
+          "note": "Check nationality, prior applications, degrees, school qualifications and the sponsor’s assessment.",
+          "sourceKey": "english-rules"
+        },
+        {
+          "excerpt": null,
+          "locator": "Level of English; When you do not need to prove your English",
+          "note": "Compare with official methods and exceptions.",
+          "sourceKey": "english"
+        }
+      ]
+    }
+  ],
+  "publishedAt": null,
+  "slug": "student-visa-cas-financial-english-evidence",
+  "sources": [
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "sponsor",
+      "organisation": "UKVI",
+      "title": "Student sponsor guidance: Sponsorship duties",
+      "url": "https://www.gov.uk/government/publications/student-sponsor-guidance/sponsorship-duties-accessible"
+    },
+    {
+      "accessedAt": "2026-12-05T21:57:03Z",
+      "key": "student-rules",
+      "organisation": "Home Office",
+      "title": "Immigration Rules: Appendix Student",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student"
+    },
+    {
+      "accessedAt": "2026-12-05T21:57:03Z",
+      "key": "money",
+      "organisation": "UKVI",
+      "title": "Student visa: Money you need",
+      "url": "https://www.gov.uk/student-visa/money"
+    },
+    {
+      "accessedAt": "2026-12-05T21:57:03Z",
+      "key": "finance-rules",
+      "organisation": "Home Office",
+      "title": "Immigration Rules: Appendix Finance",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-finance"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "bank",
+      "organisation": "UKVI",
+      "title": "Financial evidence for Student and Child Student visa applicants",
+      "url": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "english-rules",
+      "organisation": "Home Office",
+      "title": "Immigration Rules: Appendix English Language",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-english-language"
+    },
+    {
+      "accessedAt": "2026-11-18T14:17:40Z",
+      "key": "english",
+      "organisation": "UKVI",
+      "title": "Student visa: Knowledge of English",
+      "url": "https://www.gov.uk/student-visa/knowledge-of-english"
+    },
+    {
+      "accessedAt": "2026-11-18T19:32:37Z",
+      "key": "caseworker",
+      "organisation": "UKVI",
+      "title": "Student and Child Student caseworker guidance",
+      "url": "https://www.gov.uk/government/publications/student-route-caseworker-guidance/student-and-child-student"
+    },
+    {
+      "accessedAt": "2026-12-05T21:57:03Z",
+      "key": "hc-584",
+      "organisation": "Home Office",
+      "title": "Statement of changes to the Immigration Rules: HC 584, 3 September 2026",
+      "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026/statement-of-changes-to-the-immigration-rules-hc-584-3-september-2026-accessible"
+    }
+  ],
+  "status": "DRAFT",
+  "summary": "Check your CAS, course fees and maintenance funds, how long to hold funds and when documents must be dated. Separate admission English from UKVI’s requirements.",
+  "title": "CAS, financial evidence, the 28-day rule and English requirements",
+  "updatedAt": "2026-12-05T21:57:03Z"
+}

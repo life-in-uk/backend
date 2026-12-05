@@ -1,0 +1,36 @@
+{
+  "category": "university-applications-student-visas",
+  "slug": "student-visa-after-approval-arrival-enrolment",
+  "variants": [
+    {
+      "contentSha256": "da72d758a66ebba1684a182e424c7c80c6aac3c7cf912537466e0fc4c4cd4c7a",
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "7cf5dd97d3dfb453aac024c23bd1f8a3bae9c4359b698593c0137a8b6a3481f9"
+    },
+    {
+      "contentSha256": "2d4629599d0826bc3f77e1fc683d9a2bf8487c5c2710288935c94ecd3201c888",
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "0706aee840b34dabd58d335c34e97a4dc044ef791f503a3cac1422bb8164e1fd"
+    },
+    {
+      "contentSha256": "2ed199f4fe634cbec9e444ea921dd1d482378f55f319f9e0a1e3d687f48adaf1",
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "9284f375d7ccd96c19602874d3a351b2aded4f607a9baf45cc89088d11487d83"
+    },
+    {
+      "contentSha256": "355910e2001e19bb7328c0ae17b39fd576c365d68df0f79591b6c569a72f733d",
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "0efb709d591e297e31db0e72327a6d5f62884cf0f267a8aa20f8d92c73666167"
+    },
+    {
+      "contentSha256": "b8828b1db1fefbfe5d0fd09b758936302666404f6b051460888cd5edbbc479f9",
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "817da6e7e71ea17329703f9475902f2041730a206bb2db6dd6e0b0a33c085f03"
+    }
+  ]
+}

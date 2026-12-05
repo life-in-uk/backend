@@ -1,0 +1,147 @@
+{
+  "slug": "ucas-offers-results-day-clearing",
+  "category": "university-applications-student-visas",
+  "title": "英国大学录取：Firm、Insurance、出分和 Clearing",
+  "summary": "区分有条件和无条件录取，按 UCAS Hub 回复，了解出分后确认录取名额、Extra 或 Clearing 的操作与期限。",
+  "content": "# 英国大学录取：Firm、Insurance、出分和 Clearing\n\n收到 offer 后，先打开 UCAS Hub 读完整条件。把成绩、指定科目、英语证明、最后交证时间和校区写在同一张纸上。考得怎样和录取名额是否确认是两个问题：出分后要再看院校怎样处理。\n\n## 先选真正愿意读的 Firm 和 Insurance\n\nFirm 是首选。首选有条件时，可以另选一个自己愿意就读的 Insurance（备选），通常挑自己更可能满足条件的课程。达到 Firm 条件并确认后，不能把 Insurance 当成出分时从容二选一。接受无条件 Firm 后不再有 Insurance；大学仍可能要求完成身份和注册手续。假如 AAB 的首选要求数学 A，而 ABB 的备选也要求数学 A，这个备选未必降低了你最担心的风险。 [查看依据](#guide-evidence-offers)\n\n## 回复时限以 UCAS Hub 为准\n\n2027 年常规安排中，最后一个决定在 **3 月 31 日**或之前收到，通常 **5 月 5 日**回复；在 **5 月 12 日**或之前收到，通常 **6 月 2 日**；在 **7 月 14 日**或之前收到，通常 **7 月 21 日**。前两档不适用于正使用 Extra 找录取名额的申请，最后一档包括 Extra。以个人 Hub 日期为准；错过期限可能被系统代拒。没持有录取且五个志愿都用完，可查是否符合 Extra，2027 年为 **2 月 25 日至 7 月 1 日**，一次处理一个新志愿。 [查看依据](#guide-evidence-reply-dates)\n\n## 出分当天看什么\n\nAQA 的 2027 年 6 月考试系列把 A-level 和 AS Level 成绩发给考生的日期列为 **2027 年 8 月 12 日**。这是该考试系列的日期；苏格兰资格、IB、海外考试或其他考试系列要看自己的考试机构。UCAS 与许多考试机构直接交换成绩，但不是每项资格都这样，尤其海外资格应提前向院校确认送分。若成绩略差，等院校决定并按通知联系；若缺文件，按院校指定方式补交，勿把成绩通知和录取确认混为一谈。 [查看依据](#guide-evidence-results)\n\n## Clearing：先询问，再添加志愿\n\n2027 年 Clearing **7 月 2 日**开放，**10 月 18 日**是添加志愿最后一天，课程可能更早满员。没有确认录取名额、且符合 UCAS 条件时，可查看官方空位。备好个人 ID、Clearing 编号、成绩与课程代码。先联系院校取得许可，再在 Hub 加入志愿。添加表示你接受该录取提议，仍需等院校在 Hub 确认；一次只能添加一项，不能当作占位。已有确认的 Firm 名额却想进入 Clearing，点击并确认「Decline my place」会放弃该名额。原名额不会自动恢复，也不会自动转到 Insurance。先问新院校是否有空位、原住宿及押金怎样处理，再做决定。 [查看依据](#guide-evidence-clearing)\n\n## 海外申请者的时间差\n\n录取确认后还要问大学最晚何时发 CAS、何时必须报到、是否接受稍晚入学、有无住宿。海外申请人要留出英国签证等候和出发准备；在英国已有其他身份的人也应检查现有许可是否允许就读。大学同意录取不能代替签证，换学校也要重新检查学生资助和担保。 [查看依据](#guide-evidence-international)\n\n## 提交前自查\n\n- 截图或抄录 Hub 的条件与回复期限，保留院校书面回复。\n- 出分前查阅本人的考试机构日期和送分方式。\n- Clearing 先向院校取得许可，确认后再处理住宿、资助、CAS 和行程。\n\n**最后更新：2026 年 11 月 18 日。** 入学安排和政策可能变化；办理前请重新核对官方页面及院校书面要求。\n",
+  "status": "DRAFT",
+  "publishedAt": null,
+  "updatedAt": "2026-11-18T20:47:14Z",
+  "sources": [
+    {
+      "key": "offers",
+      "organisation": "UCAS",
+      "title": "Replying to your offers",
+      "url": "https://www.ucas.com/applying/after-you-apply/types-of-offers/replying-to-your-offers",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "dates",
+      "organisation": "UCAS",
+      "title": "Dates and deadlines for uni applications",
+      "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "results",
+      "organisation": "UCAS",
+      "title": "Sending exam results",
+      "url": "https://www.ucas.com/applying/after-you-apply/clearing-and-results-day/results-day/sending-exam-results",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "clearing",
+      "organisation": "UCAS",
+      "title": "What is Clearing?",
+      "url": "https://www.ucas.com/applying/after-you-apply/clearing-and-results-day/what-is-clearing",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "visa",
+      "organisation": "UKVI",
+      "title": "Student visa: Overview",
+      "url": "https://www.gov.uk/student-visa",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "course",
+      "organisation": "UKVI",
+      "title": "Student visa: Your course",
+      "url": "https://www.gov.uk/student-visa/course",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    },
+    {
+      "key": "aqa",
+      "organisation": "AQA",
+      "title": "Results days",
+      "url": "https://www.aqa.org.uk/exams-administration/results-days",
+      "accessedAt": "2026-11-18T14:17:40Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "offers",
+      "statement": "Firm 与 Insurance 有明确优先顺序；无条件 Firm 不另设 Insurance。",
+      "supports": [
+        {
+          "sourceKey": "offers",
+          "locator": "Types of reply; Firm acceptance; Insurance acceptance",
+          "excerpt": null,
+          "note": "解释优先顺序和有条件与无条件的差别。"
+        }
+      ]
+    },
+    {
+      "key": "reply-dates",
+      "statement": "UCAS 2027 年回复批次因最后决定和 Extra 而异；Extra 有独立日期。",
+      "supports": [
+        {
+          "sourceKey": "offers",
+          "locator": "2027 entry applications; Reply dates",
+          "excerpt": null,
+          "note": "逐项记录 2027 年通常回复时限。"
+        },
+        {
+          "sourceKey": "dates",
+          "locator": "Extra opens; Last day to add an Extra choice",
+          "excerpt": null,
+          "note": "核对 Extra 的资格和日期。"
+        }
+      ]
+    },
+    {
+      "key": "results",
+      "statement": "AQA 的 A-level 与 AS Level 出分日期只适用于该考试系列；部分结果必须自行送分。",
+      "supports": [
+        {
+          "sourceKey": "results",
+          "locator": "Exam results we receive; Exam results we don’t receive",
+          "excerpt": null,
+          "note": "确认海外资格或证书如何传送。"
+        },
+        {
+          "sourceKey": "aqa",
+          "locator": "June 2027: A-level and AS Level",
+          "excerpt": null,
+          "note": "将 AQA 的 2027 年 8 月 12 日与其他年份、考试类别和考试机构区分。"
+        }
+      ]
+    },
+    {
+      "key": "clearing",
+      "statement": "2027 年 Clearing 日期用本轮日历。添加代表申请人接受，院校确认后才有录取名额；放弃 Firm 不会自动转 Insurance。",
+      "supports": [
+        {
+          "sourceKey": "dates",
+          "locator": "Clearing opens; Last date to add a Clearing choice",
+          "excerpt": null,
+          "note": "记录 2027 年档期。"
+        },
+        {
+          "sourceKey": "clearing",
+          "locator": "Add your Clearing choice; Can I change my mind about my firm choice?",
+          "excerpt": null,
+          "note": "取得许可才添加；放弃已确认的 Firm 后，若想读原 Insurance，也须确认对方愿意通过 Clearing 接收。"
+        }
+      ]
+    },
+    {
+      "key": "international",
+      "statement": "大学确认录取名额、院校签发 CAS 和 UKVI 批准移民许可是三个独立步骤。",
+      "supports": [
+        {
+          "sourceKey": "visa",
+          "locator": "When to apply; How long it takes",
+          "excerpt": null,
+          "note": "签证另有处理时间和要求。"
+        },
+        {
+          "sourceKey": "course",
+          "locator": "Confirmation of Acceptance for Studies",
+          "excerpt": null,
+          "note": "需要签证的人必须使用对应院校给的 CAS。"
+        }
+      ]
+    }
+  ]
+}
