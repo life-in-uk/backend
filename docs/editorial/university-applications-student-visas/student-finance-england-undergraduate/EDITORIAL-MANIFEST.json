@@ -27,10 +27,10 @@
       "sha256": "daf68efb1805ff46b135895053a6e9175d45a87ebaf114d5a8f06d45e4983ad9"
     },
     {
-      "contentSha256": "d096d10d8462af2e6d3c791f8c1941d750244c00a87ac8df040093bf668b3cbb",
+      "contentSha256": "82ac5facc18039ecbfcdeb1fcb8e3b98c277fd0cb39039fd38b76327e14dc814",
       "locale": "hi",
       "path": "hi.json",
-      "sha256": "f58571f66e5b71ae7a68553fa58771ae501c5496192b20e1a65709fce51e4b9d"
+      "sha256": "155fc401327ccb700c97147dfed6e7a32f261bdd70641059082445e6fe651a8c"
     }
   ]
 }
