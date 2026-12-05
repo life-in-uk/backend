@@ -186,6 +186,16 @@ Every source URL in the consolidated backlog, with how it was verified. A *verif
 | 2026-11-13 | QR-065 | R1-67 R3-6 | https://forums.moneysavingexpert.com/discussion/6690551/new-thin-credit-file-but-not-bad-credit-help |  | Round 1 (opening post read) |
 | 2026-09-13 | QR-066 | R2-7 R1-71 | https://forums.moneysavingexpert.com/discussion/6683128/can-someone-please-confirm-if-i-need-a-visa-eta |  | Round 1 (opening post read) |
 | 2026-11-28 | QR-066 | R2-7 R1-71 | https://bbs.fcgvisa.com/t/bivs-2026/71751 | 飞出国论坛: Chinese passport holders with a UK visa flying to Ireland; waiver without BIVS said to end at the end of 2026 (opening post read, no replies) | Round 2 (opening post read) |
+| 2024-11-28 | QR-067 | R2-1 | https://www.immigrationboards.com/evisa-status-update-after-naturalisation-t351713.html | Newly naturalised, ILR BRP expiring December 2024: when does the eVisa change, could a return flight be refused (12 posts) | Phase 4 (immigrationboards.com, opening post read 5 Dec 2026) |
+| 2025-01-15 | QR-067 | R2-1 | https://www.immigrationboards.com/viewtopic.php?f=3&t=352410&start=0 | ILR holder cannot add a passport to the UKVI account; asks whether to fix it before travelling or rely on share codes (6 posts) | Phase 4 (immigrationboards.com, opening post read 5 Dec 2026) |
+| 2020-12-07 | QR-069 | R2-2 | https://www.immigrationboards.com/one-parent-ilr-and-the-other-tier-dependent-nrpf-child-benefit-hrs-childcare-t309614.html | One parent with ILR, partner and child on dependant visas: Child Benefit and 30 hours childcare (20 posts) | Phase 4 (opening post read) |
+| 2021-10-21 | QR-069 | R2-2 | http://www.immigrationboards.com/claiming-benefits/child-benefit-on-skilled-worker-visa-t322134.html | Skilled Worker dependant filled in a Child Benefit form after a birth; HMRC said it is a public fund (7 posts) | Phase 4 (opening post read) |
+| 2023-01-09 | QR-069 | R2-2 | https://www.immigrationboards.com/mistakenly-applied-received-the-child-benefit-how-redo-t334754.html | Skilled Worker household received Child Benefit by mistake; how to repay without harming future applications (29 posts) | Phase 4 (opening post read) |
+| 2018-08-18 | QR-070 | R2-3 | https://www.immigrationboards.com/newly-arrived-in-uk-general-how-to-queries-no-immigration-queries/uk-driving-liscence-t261899.html | Partner just arrived with a foreign licence: how to get a UK licence (5 posts) | Phase 4 (opening post read) |
+| 2018-11-01 | QR-071 | R2-5 | https://www.immigrationboards.com/claiming-benefits/is-tax-free-childcare-public-funds-t266954.html | Tier 2 holder with NRPF: is Tax-Free Childcare a public fund (12 posts) | Phase 4 (opening post read) |
+| 2020-12-07 | QR-071 | R2-5 | https://www.immigrationboards.com/one-parent-ilr-and-the-other-tier-dependent-nrpf-child-benefit-hrs-childcare-t309614.html | Mixed-status household asks about 30 hours childcare (shared with QR-069) | Phase 4 (opening post read) |
+| 2024-03-14 | QR-071 | R2-5 | https://forums.moneysavingexpert.com/discussion/6513186/2-year-childcare-eligibility-for-people-on-work-visa | Skilled Worker visa holder: is funded childcare for two-year-olds a public fund (MoneySavingExpert) | Phase 4 (opening post read) |
+| 2026-11-06 | QR-072 | R2-6 | https://www.immigrationboards.com/viewtopic.php?p=2210578 | Switched from Skilled Worker to BN(O): does the ILR clock reset (3 posts) | Phase 4 (opening post read) |
 | 2016-10-19 | QR-073 | R3-1 | https://www.mumsnet.com/talk/holidays/2759756-in-laws-visiting-us-in-uk-how-can-i-cover-medical-needs-insurance | Insurance for in-laws visiting from India (older) | Round 3 (opening post read) |
 | 2023-11-17 | QR-073 | R3-1 | https://www.mumsnet.com/talk/cost_of_living/4944956-nhs-bill-for-ps1000 | Visiting 80-year-old father billed £1,000 after A&E (254 replies per metadata) | Round 3 (opening post read) |
 | 2024-08-13 | QR-073 | R3-1 | https://forums.moneysavingexpert.com/discussion/6547527/nhs-debt-unsure | £4,000 bill for a visiting relative after A&E and two nights; insurance claim window passed | Round 3 (opening post read) |
@@ -198,22 +208,12 @@ Every source URL in the consolidated backlog, with how it was verified. A *verif
 | 2025-10-12 | QR-075 | R3-3 | https://forums.moneysavingexpert.com/discussion/6633912/deferring-pension-when-moving-abroad | Deferring the State Pension when moving outside the EU, CH, NZ or CA | Round 3 (opening post read) |
 | year not shown | QR-076 | R3-7 | https://forums.moneysavingexpert.com/discussion/6652111/right-to-rent | Landlord asks about letting to someone whose permission ends on a set date ('25 January', year not shown) | Round 3 (opening post read) |
 
-181 verified thread references (some threads support merged items through several raw records).
+191 verified thread references (some threads support merged items through several raw records).
 
 ## Unverified leads (not evidence)
 
 | Item | URL |
 |---|---|
-| QR-067 | https://www.immigrationboards.com/changes-to-requirements-for-british-dual-nationals-entering-the-uk-from-25th-february-2026-t358932.html |
-| QR-067 | https://www.immigrationboards.com/viewtopic.php?f=3&t=352410&start=0 |
-| QR-067 | https://www.immigrationboards.com/evisa-status-update-after-naturalisation-t351713.html |
-| QR-069 | https://www.immigrationboards.com/mistakenly-applied-received-the-child-benefit-how-redo-t334754.html |
-| QR-069 | http://www.immigrationboards.com/claiming-benefits/child-benefit-on-skilled-worker-visa-t322134.html |
-| QR-069 | https://www.immigrationboards.com/one-parent-ilr-and-the-other-tier-dependent-nrpf-child-benefit-hrs-childcare-t309614.html |
-| QR-070 | https://www.immigrationboards.com/newly-arrived-in-uk-general-how-to-queries-no-immigration-queries/uk-driving-liscence-t261899.html |
-| QR-071 | https://www.immigrationboards.com/claiming-benefits/is-tax-free-childcare-public-funds-t266954.html |
-| QR-071 | https://forums.moneysavingexpert.com/discussion/6513186/2-year-childcare-eligibility-for-people-on-work-visa |
-| QR-072 | https://www.immigrationboards.com/viewtopic.php?p=2210578 |
 
 ## Official sources and indirect signals
 
@@ -230,6 +230,7 @@ Every source URL in the consolidated backlog, with how it was verified. A *verif
 | QR-067 | the3million eVisa problem reports 2026 Q1 (8 May 2026) and Q2 (3 Sep 2026) (indirect signal) |
 | QR-067 | Home Office eVisa error-correction data (about 7,400 corrections a month, Sep 2025 to Apr 2026, as reported by Morgan Smith) (indirect signal) |
 | QR-067 | ILPA and Computer Weekly reporting (indirect signal) |
+| QR-067 | immigrationboards.com moderator notice, 16 Jan 2026: ETA and boarding rules for British dual nationals from 25 Feb 2026 (15 posts; announcement, not a user question) (indirect signal) |
 | QR-068 | https://www.gov.uk/biometric-residence-permits |
 | QR-068 | https://www.gov.uk/uk-residence-card/if-you-have-presettled-or-settled-status |
 | QR-069 | https://assets.publishing.service.gov.uk/media/67e29cb074e40de685195b28/Public+funds.pdf |
