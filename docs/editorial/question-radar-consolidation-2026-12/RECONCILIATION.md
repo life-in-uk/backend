@@ -79,7 +79,7 @@ Each raw record from the three rounds and where it went. No original evidence wa
 | R2-2 | QR-069 | New Guide |
 | R2-3 | QR-070 | New Guide |
 | R2-4 | QR-064 | Lead record of merged QR-064 (New Guide) |
-| R2-5 | QR-071 | Deferred or insufficient evidence |
+| R2-5 | QR-071 | New Guide |
 | R2-6 | QR-072 | Deferred or insufficient evidence |
 | R2-7 | QR-066 | Lead record of merged QR-066 (Deferred or insufficient evidence) |
 | R3-1 | QR-073 | Existing Guide improvement |

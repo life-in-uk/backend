@@ -1,5 +1,9 @@
 # Question Radar: priority roadmap
 
+> **Updated 5 December 2026 (owner decision after PR #104).** Broad discovery is closed for this cycle; this backlog is the editorial planning baseline. QR-068 is a separate corrective batch (see [`QR-068-CORRECTION-PROPOSAL.md`](QR-068-CORRECTION-PROPOSAL.md)). The order of the next four items is set by the owner (see *Owner-set order* below). Targeted verification results are in [`EVIDENCE-VERIFICATION-2026-12-05.md`](EVIDENCE-VERIFICATION-2026-12-05.md).
+>
+> **Erratum.** The first version of this roadmap said `partner-visa-application-process` presents an expired BRP as an alternative proof of status "which GOV.UK does not support". That was wrong. The passage is an application evidence list, and it matches GOV.UK's family visa evidence page. No BRP passage is currently incorrect; four Guides become outdated after 31 December 2026.
+
 5 December 2026. Based on [`CONSOLIDATED-BACKLOG.md`](CONSOLIDATED-BACKLOG.md) (76 unique items from 85 raw records). This is an editorial recommendation for owner review. It authorizes no drafting, staging or publication, and it does not change any publication gate.
 
 Priority weighs real user impact, evidence strength, the size of the content gap and whether review is feasible. Evidence confidence is recorded separately for every item and is not inflated by priority.
@@ -11,13 +15,13 @@ Priority weighs real user impact, evidence strength, the size of the content gap
 - **PR #98** (draft): five Round 1 Guides are drafted there (QR-001 to QR-005). Parking (QR-002) and court/CCJ (QR-003) are on hold for legal review. They stay on PR #98's own owner gate and are not part of the new batch.
 - **F5**: the corrected bank-account Guide is accepted but not published. Items that touch it (QR-058, QR-063) wait for it.
 
-## First editorial batch (recommended)
+## First editorial batch (original recommendation; order superseded by the owner-set order below, QR-068 now a separate corrective batch)
 
 Small, high-impact, well-evidenced, with feasible review:
 
 | Order | Item | Type | Why now | Evidence | Review |
 |---|---|---|---|---|---|
-| 1 | **QR-068** expired-BRP wording | Time-limited correction | The rule ends on **31 December 2026**. `partner-visa-application-process` presents an expired BRP as an alternative proof of status, which GOV.UK does not support; `settlement-after-ilr` omits the three permitted uses. | Rule verified on GOV.UK (5 Dec 2026) | Immigration adviser check of wording |
+| 1 | **QR-068** expired-BRP wording | Separate corrective batch | The rule ends on **31 December 2026**. Four Guides (20 locale variants) become outdated after that date; `settlement-documents-evidence` omits the general limit now. A wording valid before and after the date is proposed. | Rule verified on GOV.UK (5 Dec 2026) | Immigration adviser check of wording |
 | 2 | **QR-073** "if you receive an NHS bill" | Improvement to `visiting-parents-healthcare-england` | Bills of £1,000 to £4,000 and a future visa risk; a strong gap in an existing Guide | High: 3 verified threads 2023–2025 (one with 254 replies), plus one older | NHS overseas-visitor charging specialist |
 | 3 | **QR-012** water bills, meters and leaks | New Guide (household) | Practical, recurring, low legal risk, clear regulator routes | High: 3 verified threads, Sep–Nov 2026 | Standard editorial checks |
 | 4 | **QR-009** flight cancellations, delays and booking-site failures | New Guide | Recurring, clear official rules (CAA, UK261) | High: 4 + 1 verified threads | Standard checks; **needs an owner decision on its section** (no current category fits) |
@@ -25,12 +29,31 @@ Small, high-impact, well-evidenced, with feasible review:
 
 If capacity is limited, do 1 and 2 first: one is time-limited and the other improves an existing Guide.
 
+## Owner-set order (5 December 2026)
+
+After the QR-068 corrective batch, in this order. Drafting has **not** started.
+
+| Order | Item | Type | Review |
+|---|---|---|---|
+| 1 | QR-012 water bills, meters and leaks | New Guide | Standard editorial checks |
+| 2 | QR-009 flight disruption, cancellations and refunds | New Guide | Standard checks; placement below |
+| 3 | QR-073 NHS bills received by visiting relatives | Improvement to `visiting-parents-healthcare-england` | NHS overseas-visitor charging specialist |
+| 4 | QR-067 evergreen eVisa troubleshooting | New Guide | Immigration adviser (OISC/IAA) |
+
+### QR-009 placement within Travel & Transport
+
+- **Today:** the *Transport & Travel* navigation group holds one link, the `/travel` tools page (Underground, Roads, Rail). The frontend's Guide sections (`src/guides/domains.ts` on frontend main `fe7a6cc`) are health, family visa, money, work visa, settlement, renting, university, education and household services. There is no travel Guide section, so a travel Guide has no hub, route or sitemap entry to sit in.
+- **Option A: a Travel Guide section under Transport & Travel** (recommended). It would hold QR-009 and later travel items: QR-024 Delay Repay, QR-046 hire-car damage, and possibly QR-070 foreign driving licences and QR-066 outbound travel. It keeps the existing navigation group and adds a hub next to the tools page. This needs frontend and backend work (section definition, hub page, navigation entry, SEO inventory, backend category), which is an engineering change for a separate owner decision before QR-009 can publish.
+- **Option B: place QR-009 in an existing section.** Household services is the closest, but flights are not a household service, and the Guide would be hard to find from Transport & Travel. Not recommended.
+- **Option C: link from the `/travel` page** to a Guide placed elsewhere. This keeps navigation consistent, but it depends on Option B's placement and adds tool-page copy.
+- **Recommendation:** decide Option A before QR-009 is drafted. The draft itself does not depend on the placement.
+
 ## Next (after the first batch)
 
 - **P2 QR-007** unpaid final wages, holiday pay and agency/umbrella pay (high evidence, high impact). Employment-law review. Pair later with **QR-074** (care workers on sponsored visas: travel time, short hours, safe reporting), which needs employment-law **and** immigration review.
 - **P3** consumer, household and motoring items with good evidence: QR-010, QR-011, QR-013, QR-016, QR-021 (check the subscription-rules commencement first), QR-042, QR-047, QR-049.
 - **P3 with specialist review**: QR-015 redundancy, QR-018 rent increases (new 2026 regime: housing law), QR-023 Universal Credit (benefits and NRPF), QR-025 recovery and bailiff letters, QR-031 notices of intended prosecution.
-- **P3 (verify evidence first)**: QR-069 no recourse to public funds. High impact, but the evidence is unverified forum leads. Verify before scheduling; immigration and welfare review are required.
+- **P2 (after verification)**: QR-069 no recourse to public funds now has three verified threads (2020–2023). Immigration and welfare review are required. **P3**: QR-071 childcare for visa holders (three verified threads, 2018–2024).
 
 ## Held by Money restrictions
 
@@ -53,11 +76,11 @@ No item has had fluent human-language review in any locale. That review is recom
 
 | Gap | Items affected | Would a targeted round help? |
 |---|---|---|
-| Immigration questions rest on unverified forum leads | QR-067, QR-069, QR-071, QR-072 | **Yes, materially**, if the owner allows read-only page fetches of immigrationboards.com. That would turn unverified leads into dated, verified threads. |
-| Foreign driving licences: which countries can exchange | QR-070 | **Yes, cheaply**: an official-source check of the GOV.UK designated-country list. It needs no community research. Until then, do not widen beyond mainland China and Hong Kong. |
+| Immigration questions rested on unverified forum leads | QR-067, QR-069, QR-071, QR-072 | **Done (5 Dec 2026)**: ten threads verified; see EVIDENCE-VERIFICATION-2026-12-05.md. QR-069 and QR-071 evidence is older (2018–2023). |
+| Foreign driving licences: which countries can exchange | QR-070 | **Done (5 Dec 2026)**: GOV.UK designated list (23) verified; mainland China, India, Pakistan, Bangladesh, Sri Lanka and Nepal cannot exchange; Hong Kong and Taiwan can, within 5 years. |
 | Care-worker evidence is thin and mostly not visa-specific | QR-074 | **Somewhat**: union, Acas and enforcement-body reports would add indirect evidence; accessible forums are limited. |
 | Hindi and Urdu community questions | All | **Unlikely** without a public, dated Q&A source that allows automated reading. None was found in Round 3. |
 | Recency of the inbound-transfer and frozen-account evidence | QR-063 | **Low value** while Money is on hold. |
 | Single-thread Round 1 items (deferred) | QR-014, QR-017, QR-020, QR-028, QR-034, QR-035, QR-037, QR-039, QR-040, QR-044, QR-048 | **Moderately**: a narrow MoneySavingExpert re-check could promote the strongest (QR-014 bank impersonation scams, QR-017 dismissal) if recurring threads exist. |
 
-Recommendation: no broad discovery round. If any research is authorized, limit it to (1) the immigrationboards.com verification for the four immigration items, if permitted, and (2) the GOV.UK designated-country check for QR-070.
+Broad discovery is closed for this cycle. Both targeted checks recommended earlier have been completed.

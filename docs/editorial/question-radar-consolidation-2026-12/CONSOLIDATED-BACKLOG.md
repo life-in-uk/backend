@@ -16,12 +16,12 @@ Consolidated 5 December 2026 from **85 raw records** (Round 1: 71, Round 2: 7, R
 
 | Classification | Items |
 |---|---|
-| New Guide | 39 |
+| New Guide | 40 |
 | Existing Guide improvement | 12 |
 | Cross-linking opportunity | 1 |
 | Policy watch or time-sensitive update | 3 |
 | Duplicate or merged candidate | 7 |
-| Deferred or insufficient evidence | 14 |
+| Deferred or insufficient evidence | 13 |
 | **Total unique items** | **76** |
 
 | Editorial priority | Items |
@@ -29,12 +29,12 @@ Consolidated 5 December 2026 from **85 raw records** (Round 1: 71, Round 2: 7, R
 | In progress (PR #98 owner gate) | 5 |
 | P1 (time-limited, before 31 Dec 2026) | 1 |
 | P1 | 4 |
-| P2 | 1 |
-| P3 | 14 |
-| P3 (verify evidence first) | 1 |
+| P2 | 2 |
+| P3 | 15 |
+| P3 (verify evidence first) | 0 |
 | P4 | 13 |
 | Hold (Money restrictions) | 16 |
-| Not scheduled | 21 |
+| Not scheduled | 20 |
 
 ## Summary table
 
@@ -106,12 +106,12 @@ Consolidated 5 December 2026 from **85 raw records** (Round 1: 71, Round 2: 7, R
 | [QR-064](#qr-064) | R2-4 R3-5 R1-52 | New Guide | Hold (Money restrictions) | Low | High | Medium: FIG regime from April 2025; four-year window per resident | Yes | Do I need to declare interest on savings I keep abroad, and should I claim the FIG regime as a new arrival? Includes HMRC letters about Indian NRE interest and tax after closing a foreign pension. |
 | [QR-065](#qr-065) | R1-67 R3-6 | Duplicate or merged candidate | Not scheduled | High | Medium | Evergreen | Yes | Thin UK credit file / I am new to the UK and keep being refused credit cards. |
 | [QR-066](#qr-066) | R2-7 R1-71 | Deferred or insufficient evidence | Not scheduled | Low | Low | High if pursued: Irish waiver arrangement said to end at the end of 2026 (unverified) | No | I hold a Chinese passport and a UK visa: can I travel to Ireland or Europe? / Do I need a visa or ETA to travel to France? |
-| [QR-067](#qr-067) | R2-1 | New Guide | P1 | Medium (indirect: NGO reports and official error data; no verified user thread) | High | Evergreen | No | My eVisa, share code or UKVI account does not work, or an airline will not accept my eVisa: how do I fix it? |
+| [QR-067](#qr-067) | R2-1 | New Guide | P1 | Medium (two verified user threads, 2024-2025, plus NGO reports and official error data) | High | Evergreen | No | My eVisa, share code or UKVI account does not work, or an airline will not accept my eVisa: how do I fix it? |
 | [QR-068](#qr-068) | R2-1 | Policy watch or time-sensitive update | P1 (time-limited, before 31 Dec 2026) | Rule: High (GOV.UK wording fetched 5 Dec 2026). Demand: not measured | Medium (limited group) | Deadline: 31 December 2026 | No | My BRP has expired: can I still use it to reach my eVisa? |
-| [QR-069](#qr-069) | R2-2 | New Guide | P3 (verify evidence first) | Low (forum leads, dates unverified) | High | Evergreen | No | Can I claim Child Benefit or other help on a visa with no recourse to public funds, and what if I claimed by mistake? |
-| [QR-070](#qr-070) | R2-3 | New Guide | P4 | Low (no verified user thread; Chinese-language guide articles) | Medium | Evergreen | No | Can I keep driving on my Chinese, Hong Kong or other foreign licence, and can I exchange it? |
-| [QR-071](#qr-071) | R2-5 | Deferred or insufficient evidence | Not scheduled | Low (forum leads conflict; dates unverified) | Medium | Evergreen | No | Can I get free childcare hours or Tax-Free Childcare on my visa? |
-| [QR-072](#qr-072) | R2-6 | Deferred or insufficient evidence | Not scheduled | Low (one unverified forum lead; news) | Medium | Medium: settlement reform | No | How do I apply for, extend or switch into the BN(O) visa, and what about my dependants? |
+| [QR-069](#qr-069) | R2-2 | New Guide | P2 | High by thread count (three verified threads, 2020-2023; none verified from 2025-2026) | High | Evergreen | No | Can I claim Child Benefit or other help on a visa with no recourse to public funds, and what if I claimed by mistake? |
+| [QR-070](#qr-070) | R2-3 | New Guide | P4 | Low (one verified thread, 2018; Chinese-language guide articles). Rules verified on GOV.UK 5 Dec 2026 | Medium | Evergreen | No | Can I keep driving on my Chinese, Hong Kong or other foreign licence, and can I exchange it? |
+| [QR-071](#qr-071) | R2-5 | New Guide | P3 | High by thread count (three verified threads, 2018-2024; older) | Medium | Evergreen | No | Can I get free childcare hours or Tax-Free Childcare on my visa? |
+| [QR-072](#qr-072) | R2-6 | Deferred or insufficient evidence | Not scheduled | Low (one verified thread, 6 Nov 2026; news) | Medium | Medium: settlement reform | No | How do I apply for, extend or switch into the BN(O) visa, and what about my dependants? |
 | [QR-073](#qr-073) | R3-1 | Existing Guide improvement | P1 | High | High | Evergreen | No | A relative visiting the UK received an NHS bill after A&E: what can we do? |
 | [QR-074](#qr-074) | R3-2 | New Guide | P3 | Medium (two verified threads; one recent, visa status not stated) | High | Evergreen | No | I am a care worker on a sponsored visa: unpaid travel time and short hours. What can I do without risking my visa? |
 | [QR-075](#qr-075) | R3-3 | New Guide | Hold (Money restrictions) | Medium (four verified 2025 threads; not newcomer-specific) | Medium | Evergreen | Yes | What happens to my workplace pension and State Pension if I leave the UK? |
@@ -1354,11 +1354,12 @@ Consolidated 5 December 2026 from **85 raw records** (Round 1: 71, Round 2: 7, R
 - **Intended audience**: All non-British visa and status holders
 - **Existing Guide coverage**: eVisa mentioned in settlement-after-ilr, partner-visa-application-process, graduate-visa-uk, nhs-ihs-costs-england; no troubleshooting Guide
 - **Unresolved content gap**: No task-based troubleshooting: share-code types, updating passport details, reporting an eVisa error, carrier refusals.
-- **Direct user-question evidence**: none verified
-- **Unverified leads** (search results only; not evidence): https://www.immigrationboards.com/changes-to-requirements-for-british-dual-nationals-entering-the-uk-from-25th-february-2026-t358932.html · https://www.immigrationboards.com/viewtopic.php?f=3&t=352410&start=0 · https://www.immigrationboards.com/evisa-status-update-after-naturalisation-t351713.html
-- **Indirect demand evidence**: the3million eVisa problem reports 2026 Q1 (8 May 2026) and Q2 (3 Sep 2026); Home Office eVisa error-correction data (about 7,400 corrections a month, Sep 2025 to Apr 2026, as reported by Morgan Smith); ILPA and Computer Weekly reporting
+- **Direct user-question evidence** (opening post read):
+  - 2025-01-15 · https://www.immigrationboards.com/viewtopic.php?f=3&t=352410&start=0 · ILR holder cannot add a passport to the UKVI account; asks whether to fix it before travelling or rely on share codes (6 posts) · Phase 4 (immigrationboards.com, opening post read 5 Dec 2026)
+  - 2024-11-28 · https://www.immigrationboards.com/evisa-status-update-after-naturalisation-t351713.html · Newly naturalised, ILR BRP expiring December 2024: when does the eVisa change, could a return flight be refused (12 posts) · Phase 4 (immigrationboards.com, opening post read 5 Dec 2026)
+- **Indirect demand evidence**: the3million eVisa problem reports 2026 Q1 (8 May 2026) and Q2 (3 Sep 2026); Home Office eVisa error-correction data (about 7,400 corrections a month, Sep 2025 to Apr 2026, as reported by Morgan Smith); ILPA and Computer Weekly reporting; immigrationboards.com moderator notice, 16 Jan 2026: ETA and boarding rules for British dual nationals from 25 Feb 2026 (15 posts; announcement, not a user question)
 - **Official or indirect source URLs**: https://the3million.org.uk/sites/default/files/documents/t3m-report-evisa-problems-2026-Q2-03Sep2026..pdf · https://the3million.org.uk/sites/default/files/documents/t3m-report-evisa-problems-2026-Q1-08May2026.pdf · https://www.gov.uk/view-prove-immigration-status/get-share-code · https://www.gov.uk/biometric-residence-permits
-- **Evidence confidence**: Medium (indirect: NGO reports and official error data; no verified user thread) · **User impact**: High · **Time sensitivity**: Evergreen
+- **Evidence confidence**: Medium (two verified user threads, 2024-2025, plus NGO reports and official error data) · **User impact**: High · **Time sensitivity**: Evergreen
 - **Editorial priority**: P1
 - **Official sources requiring verification**: GOV.UK get a share code; GOV.UK eVisa; GOV.UK BRPs; report an error with your eVisa; UKCISA eVisas
 - **Specialist review**: Immigration adviser (OISC/IAA) review · **Human-language review**: Fluent review of all five locales recommended before publication; not done; must not be claimed
@@ -1370,8 +1371,8 @@ Consolidated 5 December 2026 from **85 raw records** (Round 1: 71, Round 2: 7, R
 - **Classification**: Policy watch or time-sensitive update · **Status**: Split from R2-1 (time-limited part); scope corrected in Round 3
 - **Original user question**: My BRP has expired: can I still use it to reach my eVisa?
 - **Intended audience**: Only people who still rely on an expired BRP to sign in to their UKVI account, create one, or apply to extend
-- **Existing Guide coverage**: settlement-after-ilr states the 24-month / 31 December 2026 limit but not the three permitted uses; partner-visa-application-process lists an expired BRP (with the same limit) as an alternative proof of status, which GOV.UK does not support (eVisa for any other purpose). graduate-visa-uk's 31 December 2026 is the Graduate-route cutoff, not the BRP date.
-- **Unresolved content gap**: Verified scope (GOV.UK, 5 Dec 2026): an expired BRP can be used for 24 months after its printed expiry or until 31 December 2026, whichever is first, only to sign in and get a share code, create a UKVI account, or apply to extend. Not for travel. Does not apply to UK residence cards/BRCs (EUSS), which follow 'until it expires' and 'expired less than 5 years ago' rules. Editorial check needed before 31 December 2026: partner-visa-application-process wording (possible inaccuracy) and adding the permitted uses to settlement-after-ilr.
+- **Existing Guide coverage**: Corrected 5 Dec 2026 (see QR-068-CORRECTION-PROPOSAL.md): four Guides mention the expired-BRP limit, each consistent with the GOV.UK page it cites: partner-visa-application-process (application evidence list, matching GOV.UK family visa 'provide information'), settlement-after-ilr, settlement-documents-evidence (no limit stated, matching GOV.UK long residence) and settlement-english-life-in-uk-test. None is currently incorrect; all four become outdated after 31 December 2026. The earlier note that partner-visa-application-process was unsupported by GOV.UK was wrong.
+- **Unresolved content gap**: Verified scope (GOV.UK, 5 Dec 2026): an expired BRP can be used for 24 months after its printed expiry or until 31 December 2026, whichever is first, only to sign in and get a share code, create a UKVI account, or apply to extend. Not for travel. Does not apply to UK residence cards/BRCs (EUSS), which follow 'until it expires' and 'expired less than 5 years ago' rules. A time-proof wording for the four Guides is proposed in QR-068-CORRECTION-PROPOSAL.md.
 - **Direct user-question evidence**: none verified
 - **Indirect demand evidence**: none recorded
 - **Official or indirect source URLs**: https://www.gov.uk/biometric-residence-permits · https://www.gov.uk/uk-residence-card/if-you-have-presettled-or-settled-status
@@ -1379,22 +1380,24 @@ Consolidated 5 December 2026 from **85 raw records** (Round 1: 71, Round 2: 7, R
 - **Editorial priority**: P1 (time-limited, before 31 Dec 2026)
 - **Official sources requiring verification**: GOV.UK biometric residence permits; GOV.UK UK residence cards; GOV.UK eVisa
 - **Specialist review**: Immigration adviser check of wording · **Human-language review**: Fluent review of all five locales recommended before publication; not done; must not be claimed
-- **Related Guides and candidates**: settlement-after-ilr; partner-visa-application-process; QR eVisa troubleshooting item
+- **Related Guides and candidates**: partner-visa-application-process; settlement-after-ilr; settlement-documents-evidence; settlement-english-life-in-uk-test; QR-067
 
 ### QR-069
 
 - **Raw records**: R2-2
-- **Classification**: New Guide · **Status**: Round 2 (preliminary)
+- **Classification**: New Guide · **Status**: Round 2 (preliminary); evidence verified in Phase 4, 5 Dec 2026
 - **Original user question**: Can I claim Child Benefit or other help on a visa with no recourse to public funds, and what if I claimed by mistake?
 - **Intended audience**: Visa holders with NRPF and mixed-status households
 - **Existing Guide coverage**: 'public funds' named in 7 Guides but never explained; Child Benefit and childcare 0 mentions
 - **Unresolved content gap**: No Guide explains what counts as a public fund, mixed-status households, or correcting a mistaken claim.
-- **Direct user-question evidence**: none verified
-- **Unverified leads** (search results only; not evidence): https://www.immigrationboards.com/mistakenly-applied-received-the-child-benefit-how-redo-t334754.html · http://www.immigrationboards.com/claiming-benefits/child-benefit-on-skilled-worker-visa-t322134.html · https://www.immigrationboards.com/one-parent-ilr-and-the-other-tier-dependent-nrpf-child-benefit-hrs-childcare-t309614.html
+- **Direct user-question evidence** (opening post read):
+  - 2023-01-09 · https://www.immigrationboards.com/mistakenly-applied-received-the-child-benefit-how-redo-t334754.html · Skilled Worker household received Child Benefit by mistake; how to repay without harming future applications (29 posts) · Phase 4 (opening post read)
+  - 2021-10-21 · http://www.immigrationboards.com/claiming-benefits/child-benefit-on-skilled-worker-visa-t322134.html · Skilled Worker dependant filled in a Child Benefit form after a birth; HMRC said it is a public fund (7 posts) · Phase 4 (opening post read)
+  - 2020-12-07 · https://www.immigrationboards.com/one-parent-ilr-and-the-other-tier-dependent-nrpf-child-benefit-hrs-childcare-t309614.html · One parent with ILR, partner and child on dependant visas: Child Benefit and 30 hours childcare (20 posts) · Phase 4 (opening post read)
 - **Indirect demand evidence**: none recorded
 - **Official or indirect source URLs**: https://assets.publishing.service.gov.uk/media/67e29cb074e40de685195b28/Public+funds.pdf · https://www.gov.uk/child-benefit-move-to-uk
-- **Evidence confidence**: Low (forum leads, dates unverified) · **User impact**: High · **Time sensitivity**: Evergreen
-- **Editorial priority**: P3 (verify evidence first)
+- **Evidence confidence**: High by thread count (three verified threads, 2020-2023; none verified from 2025-2026) · **User impact**: High · **Time sensitivity**: Evergreen
+- **Editorial priority**: P2
 - **Official sources requiring verification**: Home Office public funds guidance; GOV.UK Child Benefit if you move to the UK; Immigration Rules (public funds definition)
 - **Specialist review**: Immigration adviser (OISC/IAA) and welfare benefits review required · **Human-language review**: Fluent review of all five locales recommended before publication; not done; must not be claimed
 - **Related Guides and candidates**: see coverage
@@ -1402,34 +1405,36 @@ Consolidated 5 December 2026 from **85 raw records** (Round 1: 71, Round 2: 7, R
 ### QR-070
 
 - **Raw records**: R2-3
-- **Classification**: New Guide · **Status**: Round 2 (preliminary)
+- **Classification**: New Guide · **Status**: Round 2 (preliminary); evidence verified in Phase 4, 5 Dec 2026
 - **Original user question**: Can I keep driving on my Chinese, Hong Kong or other foreign licence, and can I exchange it?
 - **Intended audience**: Newcomers who drive, especially zh-CN and zh-TW readers
 - **Existing Guide coverage**: 0 mentions of driving licences in production Guides
 - **Unresolved content gap**: No Guide covers the 12-month rule, exchange eligibility or provisional licence and tests.
-- **Direct user-question evidence**: none verified
-- **Unverified leads** (search results only; not evidence): https://www.immigrationboards.com/newly-arrived-in-uk-general-how-to-queries-no-immigration-queries/uk-driving-liscence-t261899.html
+- **Direct user-question evidence** (opening post read):
+  - 2018-08-18 · https://www.immigrationboards.com/newly-arrived-in-uk-general-how-to-queries-no-immigration-queries/uk-driving-liscence-t261899.html · Partner just arrived with a foreign licence: how to get a UK licence (5 posts) · Phase 4 (opening post read)
 - **Indirect demand evidence**: Chinese-language 2026 driving-licence guide articles (chinesehub.uk, circle-vision.org)
 - **Official or indirect source URLs**: https://www.gov.uk/exchange-foreign-driving-licence/y/no · https://www.gov.uk/exchange-foreign-driving-licence/y/yes/car-or-motorcycle/a-designated-country-or-territory-countries-or-territories-with-exchange-agreements-with-great-britain/hong-kong
-- **Evidence confidence**: Low (no verified user thread; Chinese-language guide articles) · **User impact**: Medium · **Time sensitivity**: Evergreen
+- **Evidence confidence**: Low (one verified thread, 2018; Chinese-language guide articles). Rules verified on GOV.UK 5 Dec 2026 · **User impact**: Medium · **Time sensitivity**: Evergreen
 - **Editorial priority**: P4
 - **Official sources requiring verification**: GOV.UK exchange a non-GB driving licence; GOV.UK driving in GB on a non-GB licence; DVSA tests
-- **Specialist review**: None beyond official-rule verification; do not widen beyond mainland China and Hong Kong until the GOV.UK designated list is verified · **Human-language review**: Fluent review of all five locales recommended before publication; not done; must not be claimed
+- **Specialist review**: None beyond official-rule checks. GOV.UK (5 Dec 2026): 23 designated countries and territories, including Hong Kong and Taiwan, can exchange within 5 years of residence if the licence is valid; mainland China, India, Pakistan, Bangladesh, Sri Lanka and Nepal are not designated: drive 12 months, then provisional licence and both tests · **Human-language review**: Fluent review of all five locales recommended before publication; not done; must not be claimed
 - **Related Guides and candidates**: see coverage
 
 ### QR-071
 
 - **Raw records**: R2-5
-- **Classification**: Deferred or insufficient evidence · **Status**: Round 2 (preliminary)
+- **Classification**: New Guide · **Status**: Round 2 (preliminary); evidence verified in Phase 4, 5 Dec 2026
 - **Original user question**: Can I get free childcare hours or Tax-Free Childcare on my visa?
 - **Intended audience**: Working parents on visas
 - **Existing Guide coverage**: 0 mentions of childcare in production Guides
 - **Unresolved content gap**: No Guide covers childcare eligibility for visa holders.
-- **Direct user-question evidence**: none verified
-- **Unverified leads** (search results only; not evidence): https://www.immigrationboards.com/claiming-benefits/is-tax-free-childcare-public-funds-t266954.html · https://forums.moneysavingexpert.com/discussion/6513186/2-year-childcare-eligibility-for-people-on-work-visa
+- **Direct user-question evidence** (opening post read):
+  - 2024-03-14 · https://forums.moneysavingexpert.com/discussion/6513186/2-year-childcare-eligibility-for-people-on-work-visa · Skilled Worker visa holder: is funded childcare for two-year-olds a public fund (MoneySavingExpert) · Phase 4 (opening post read)
+  - 2020-12-07 · https://www.immigrationboards.com/one-parent-ilr-and-the-other-tier-dependent-nrpf-child-benefit-hrs-childcare-t309614.html · Mixed-status household asks about 30 hours childcare (shared with QR-069) · Phase 4 (opening post read)
+  - 2018-11-01 · https://www.immigrationboards.com/claiming-benefits/is-tax-free-childcare-public-funds-t266954.html · Tier 2 holder with NRPF: is Tax-Free Childcare a public fund (12 posts) · Phase 4 (opening post read)
 - **Indirect demand evidence**: none recorded
-- **Evidence confidence**: Low (forum leads conflict; dates unverified) · **User impact**: Medium · **Time sensitivity**: Evergreen
-- **Editorial priority**: Not scheduled
+- **Evidence confidence**: High by thread count (three verified threads, 2018-2024; older) · **User impact**: Medium · **Time sensitivity**: Evergreen
+- **Editorial priority**: P3
 - **Official sources requiring verification**: GOV.UK Childcare Choices; 30 hours free childcare; Tax-Free Childcare (not opened in Round 2)
 - **Specialist review**: Childcare and immigration eligibility review · **Human-language review**: Fluent review of all five locales recommended before publication; not done; must not be claimed
 - **Related Guides and candidates**: see coverage
@@ -1437,16 +1442,16 @@ Consolidated 5 December 2026 from **85 raw records** (Round 1: 71, Round 2: 7, R
 ### QR-072
 
 - **Raw records**: R2-6
-- **Classification**: Deferred or insufficient evidence · **Status**: Round 2 (preliminary)
+- **Classification**: Deferred or insufficient evidence · **Status**: Round 2 (preliminary); evidence verified in Phase 4, 5 Dec 2026
 - **Original user question**: How do I apply for, extend or switch into the BN(O) visa, and what about my dependants?
 - **Intended audience**: Hong Kong BN(O) households (zh-TW readers)
 - **Existing Guide coverage**: BN(O) settlement covered in settlement-other-routes section 4 and the Earned Settlement tracker (checked 15 Nov 2026); the visa stage is not covered
 - **Unresolved content gap**: BN(O) visa application, extension and dependants not covered (settlement stage is covered).
-- **Direct user-question evidence**: none verified
-- **Unverified leads** (search results only; not evidence): https://www.immigrationboards.com/viewtopic.php?p=2210578
+- **Direct user-question evidence** (opening post read):
+  - 2026-11-06 · https://www.immigrationboards.com/viewtopic.php?p=2210578 · Switched from Skilled Worker to BN(O): does the ILR clock reset (3 posts) · Phase 4 (opening post read)
 - **Indirect demand evidence**: HKFP 4 Nov 2026 and SCMP reporting on the settlement exemption
 - **Official or indirect source URLs**: https://www.gov.uk/british-national-overseas-bno-visa/settle-in-the-uk
-- **Evidence confidence**: Low (one unverified forum lead; news) · **User impact**: Medium · **Time sensitivity**: Medium: settlement reform
+- **Evidence confidence**: Low (one verified thread, 6 Nov 2026; news) · **User impact**: Medium · **Time sensitivity**: Medium: settlement reform
 - **Editorial priority**: Not scheduled
 - **Official sources requiring verification**: GOV.UK British National (Overseas) visa
 - **Specialist review**: Immigration adviser review · **Human-language review**: Fluent review of all five locales recommended before publication; not done; must not be claimed
