@@ -48,6 +48,30 @@ After the QR-068 corrective batch, in this order. Drafting has **not** started.
 - **Option C: link from the `/travel` page** to a Guide placed elsewhere. This keeps navigation consistent, but it depends on Option B's placement and adds tool-page copy.
 - **Recommendation:** decide Option A before QR-009 is drafted. The draft itself does not depend on the placement.
 
+## Owner decisions after PR #105 (5 December 2026)
+
+Recorded as planning decisions. Nothing here authorizes drafting, engineering work, production writes or publication.
+
+**QR-068 (expired-BRP wording): accepted for future editorial work, implementation on hold.**
+- Scope: up to 20 locale variants in `partner-visa-application-process`, `settlement-after-ilr`, `settlement-documents-evidence` and `settlement-english-life-in-uk-test`, subject to exact passage-level verification on the day.
+- Keep the distinction between **general proof of immigration status** (eVisa and share code) and **documents accepted as evidence for a specific application** (an expired BRP within the GOV.UK limit, where the route's page allows it).
+- The conflict between GOV.UK sources on settlement evidence is **unresolved**. The long-residence page says an expired BRP "can be expired" with no limit; the general BRP page sets 24 months or 31 December 2026. It must not be silently removed or generalised; the adviser question in `QR-068-CORRECTION-PROPOSAL.md` stays open.
+- Target: complete the controlled correction before **31 December 2026**, through the review and release procedure in the proposal, with separate owner authorization at each gate.
+
+**Travel Guides section: supported in principle (product direction only).**
+- A Travel Guides section is to sit alongside the existing live transport tools (`/travel`) under *Transport & Travel*.
+- Prefer reuse of the existing Guide architecture. No new database structures, publishers or frontend infrastructure at this stage; engineering needs a separate authorization.
+- Proposed placement:
+
+| Item | Placement |
+|---|---|
+| QR-009 flight disruption, cancellations and refunds | First Guide in the future Travel Guides section |
+| QR-070 driving in Great Britain on a foreign licence | Travel Guides section, within the GOV.UK rules verified on 5 December 2026 |
+
+- Possible later items in the same section, not scheduled: QR-024 Delay Repay, QR-046 hire-car damage, QR-066 outbound travel.
+
+**Question Radar implementation: paused** after this record. The next priority is the University independent editorial review.
+
 ## Next (after the first batch)
 
 - **P2 QR-007** unpaid final wages, holiday pay and agency/umbrella pay (high evidence, high impact). Employment-law review. Pair later with **QR-074** (care workers on sponsored visas: travel time, short hours, safe reporting), which needs employment-law **and** immigration review.
