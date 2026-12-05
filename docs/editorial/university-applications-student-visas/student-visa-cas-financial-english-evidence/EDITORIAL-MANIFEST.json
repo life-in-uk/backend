@@ -21,16 +21,16 @@
       "sha256": "c1675e2a6bceb80a9854e2d90cfae0b06a7de03265d034bdd7ee9a6ca3b148ec"
     },
     {
-      "contentSha256": "873982dc49fc71fe0d7eadcc76c382ff187abb2d14e1dc0aecda5c9b4479433a",
+      "contentSha256": "64630d0d2639d4c93a1efb776b453e25f75b986bb93140b01db66ee9f677e413",
       "locale": "ur",
       "path": "ur.json",
-      "sha256": "f8f8b1fe1bc3bc5b47ed4bf5ffac6f71e3080f99005c868176f7f39c33290474"
+      "sha256": "e226829e3822de587fd817d03fa3501cfc72a6848039531878541a2d0640f704"
     },
     {
-      "contentSha256": "022e195ddfeeb9ccdbb55bf701b3b1c08658a022a9f423e472ded4444a6e4f05",
+      "contentSha256": "58ffec76a38b7621b83dec3fc901aff140b0ffdd8d2ffa8e956dbf2a622567db",
       "locale": "hi",
       "path": "hi.json",
-      "sha256": "8b0807b401891a436c517901493f85932f07147afa450f3d6d4bea0901bd2c32"
+      "sha256": "b2f802d6e21ae1fa509003e27fc735a1b2a30dd40107a01cfd5baf519bc82ece"
     }
   ]
 }
