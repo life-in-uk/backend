@@ -1,0 +1,3021 @@
+{
+ "generated": "2026-12-05",
+ "raw_records": 85,
+ "unique_items": 76,
+ "items": [
+  {
+   "id": "QR-001",
+   "sources": [
+    "R1-1",
+    "R1-4"
+   ],
+   "classification": "New Guide",
+   "question": "Faulty goods: seller refuses refund, repair or replacement (merged: Order never arrived or courier failed)",
+   "audience": "All consumers",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-30",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692779/dishwasher-bought-in-may-repaired-once-already-now-what",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-23",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691807/shower-gone-fault-in-under-a-year-where-do-i-stand-on-supplier-covering-the-plumber-s-labour-costs",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-23",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691730/currys-faulty-dishwasher",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-14",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690658/samsung-fridge-freezer",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-07",
+     "url": "https://forums.moneysavingexpert.com/discussion/6689806/returning-faulty-goods",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-30",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692654/online-retailer-missed-a-paid-for-delivery-date-then-ignored-my-follow-up-what-are-my-options",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-26",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692206/failed-delivery-loss-of-income",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-19",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691341/who-is-responsible-evri-or-retailer",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-17",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691020/evri",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "High",
+   "time": "Evergreen",
+   "status": "Drafted in PR #98 (draft; not merged)",
+   "official": "Consumer Rights Act 2015, Citizens Advice, Business Companion",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 97,
+   "priority": "In progress (PR #98 owner gate)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-002",
+   "sources": [
+    "R1-2"
+   ],
+   "classification": "New Guide",
+   "question": "Private parking charge received: pay, appeal or ignore?",
+   "audience": "Drivers and registered keepers",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-30",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692767/manchester-airport-parking",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-30",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692743/sip-parking-notice-to-keeper",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-30",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692733/pcn-hilton-garden-inn-lhr-t2",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-30",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692619/whats-an-unfair-parking-fine",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692331/appeal-against-pcn-from-parking-eye",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "High",
+   "time": "Evergreen",
+   "status": "Drafted in PR #98; on hold pending legal review",
+   "official": "GOV.UK, Citizens Advice, POFA 2012, POPLA/IAS",
+   "specialist": "legal (parking/POFA)",
+   "money": false,
+   "round1_score": 94,
+   "priority": "In progress (PR #98 owner gate)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-003",
+   "sources": [
+    "R1-3",
+    "R1-5"
+   ],
+   "classification": "New Guide",
+   "question": "Parking company has issued a county court claim (merged: CCJ found, often sent to an old address)",
+   "audience": "Drivers, people who moved",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-30",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692782/dcb-legal-claim-form-parking-eye-hospital-visitors-car-park",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-28",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692472/dcb-legal-ecp-claim-form-2",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692372/smart-parking-claim-allocated-to-small-claims-what-do-i-need-to-send-by-the-4-december-deadline",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-23",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691735/parkingeye-claim-form",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-20",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691477/cel-ccj-set-aside-worth-pursuing",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-18",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691199/ccj-dbsl-and-credit-problems",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-31",
+     "url": "https://forums.moneysavingexpert.com/discussion/6688781/ccj-sent-to-old-address-after-moving-to-scotland-advice-on-setting-aside",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-21",
+     "url": "https://forums.moneysavingexpert.com/discussion/6687616/requesting-advice-for-unexpected-ccj",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "High",
+   "time": "Evergreen",
+   "status": "Drafted in PR #98; on hold pending legal review",
+   "official": "GOV.UK, Civil Procedure Rules",
+   "specialist": "legal (civil procedure)",
+   "money": false,
+   "round1_score": 93,
+   "priority": "In progress (PR #98 owner gate)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-004",
+   "sources": [
+    "R1-6",
+    "R1-11"
+   ],
+   "classification": "New Guide",
+   "question": "Wrong, missing, estimated or back-dated energy bill (merged: Energy Direct Debit raised sharply)",
+   "audience": "Householders",
+   "coverage": "uk-energy-tariffs-switching (one sentence), renting-energy (set-up)",
+   "gap": "Existing content is partial: uk-energy-tariffs-switching (one sentence), renting-energy (set-up). The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-30",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692659/reputable-legal-advice-on-potential-dispute-over-misregistered-gas-meter",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-26",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692178/billed-for-a-faulty-meter",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-26",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692156/octopus-energy-no-bill-for-electric",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-28",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692510/british-gas-direct-debit-increase",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692409/ovo-dd-sharp-rise",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-25",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692064/huge-hike-in-direct-debit-by-british-gas",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "High",
+   "time": "Evergreen",
+   "status": "Drafted in PR #98 (draft; not merged)",
+   "official": "Ofgem, Citizens Advice, Energy Ombudsman",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 90,
+   "priority": "In progress (PR #98 owner gate)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-005",
+   "sources": [
+    "R1-7"
+   ],
+   "classification": "New Guide",
+   "question": "HMRC P800 or Simple Assessment looks wrong or unexpected",
+   "audience": "Employees, pensioners, savers",
+   "coverage": "uk-paye-tax-codes (refund signpost)",
+   "gap": "Existing content is partial: uk-paye-tax-codes (refund signpost). The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-23",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691761/pa302-hmrc-demanding-payment-advice",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-11",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690202/received-p800-but-no-tax-code-notification",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-08",
+     "url": "https://forums.moneysavingexpert.com/discussion/6689901/another-simple-assessment-query",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-06",
+     "url": "https://forums.moneysavingexpert.com/discussion/6689634/simple-assessment-do-not-understand",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-19",
+     "url": "https://forums.moneysavingexpert.com/discussion/6687290/simple-assessment-thats-completely-wrong",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "High",
+   "time": "Annual: P800/Simple Assessment season",
+   "status": "Drafted in PR #98 (draft; not merged)",
+   "official": "GOV.UK / HMRC",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": true,
+   "round1_score": 89,
+   "priority": "In progress (PR #98 owner gate)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-006",
+   "sources": [
+    "R1-8"
+   ],
+   "classification": "New Guide",
+   "question": "Debt collector chasing a debt that is not yours or not recognised",
+   "audience": "Newcomers, movers",
+   "coverage": "uk-credit-history (errors)",
+   "gap": "Existing content is partial: uk-credit-history (errors). The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-18",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691152/false-bill-from-thames-water-and-advantis",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-17",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690981/moriarty-debt-not-in-my-name",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-09-19",
+     "url": "https://forums.moneysavingexpert.com/discussion/6683889/aci-debt-collection-obo-ee-chasing-an-account-that-wasnt-mine",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "High",
+   "time": "Evergreen",
+   "status": "NEW (batch 2)",
+   "official": "Citizens Advice, FCA, National Debtline",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": true,
+   "round1_score": 88,
+   "priority": "Hold (Money restrictions)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-007",
+   "sources": [
+    "R1-9",
+    "R1-49"
+   ],
+   "classification": "New Guide",
+   "question": "Final wages, holiday pay or hours not paid (merged: Umbrella or agency pay lower than quoted)",
+   "audience": "Employees, agency and zero-hours workers",
+   "coverage": "uk-paye-tax-codes (deductions only)",
+   "gap": "Existing content is partial: uk-paye-tax-codes (deductions only). The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-10-29",
+     "url": "https://forums.moneysavingexpert.com/discussion/6688526/holiday-pay-sick-leave",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-21",
+     "url": "https://forums.moneysavingexpert.com/discussion/6687499/underpaid-on-my-final-months-wage",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-09-29",
+     "url": "https://forums.moneysavingexpert.com/discussion/6684911/calculation-of-holiday-topup",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-09-15",
+     "url": "https://forums.moneysavingexpert.com/discussion/6683461/zero-hours-contract-entitled-to-pay-for-booked-shifts",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692334/umbrella-company-vs-paye-hourly-rate-and-holiday-pay-confusion",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "High",
+   "time": "Evergreen",
+   "status": "NEW (batch 2)",
+   "official": "Acas, GOV.UK",
+   "specialist": "employment law",
+   "money": false,
+   "round1_score": 88,
+   "priority": "P2",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-008",
+   "sources": [
+    "R1-10"
+   ],
+   "classification": "New Guide",
+   "question": "Debts unmanageable: which solution?",
+   "audience": "Households in debt",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-30",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692690/drowning-in-debt-each-month-not-sure-what-to-do",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-10",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690122/struggling-with-debt",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-04",
+     "url": "https://forums.moneysavingexpert.com/discussion/6689383/debt-management-plan-help-so-worried-and-ashamed",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-01",
+     "url": "https://forums.moneysavingexpert.com/discussion/6688932/is-a-dro-an-option",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "High",
+   "time": "Evergreen",
+   "status": "NEW (specialist review)",
+   "official": "MoneyHelper, StepChange, GOV.UK",
+   "specialist": "debt advice",
+   "money": true,
+   "round1_score": 87,
+   "priority": "Hold (Money restrictions)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-009",
+   "sources": [
+    "R1-12",
+    "R1-35"
+   ],
+   "classification": "New Guide",
+   "question": "Cancelled, delayed or denied-boarding flight: what to claim (merged: Booking site or airline failure: refund)",
+   "audience": "Travellers, visiting families",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-28",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692432/hainan-airlines-cancelled-1-of-4-flights",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-31",
+     "url": "https://forums.moneysavingexpert.com/discussion/6688751/15-hour-ryanair-delay-with-3-kids-man-to-copenhagen",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-13",
+     "url": "https://forums.moneysavingexpert.com/discussion/6686660/easyjet-refused-to-provide-proof-of-denied-boarding-now-refusing-compensation",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-09-29",
+     "url": "https://forums.moneysavingexpert.com/discussion/6684917/ryanair-flight-compensation-am-i-entitled",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-19",
+     "url": "https://forums.moneysavingexpert.com/discussion/6687251/lastminute-com-i-left-it-to-the-last-minute-and-so-did-they",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "NEW (batch 2; needs a suitable category)",
+   "official": "CAA, UK261, Citizens Advice",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 86,
+   "priority": "P1",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-010",
+   "sources": [
+    "R1-14"
+   ],
+   "classification": "New Guide",
+   "question": "Bought from a misleading online shop or ad",
+   "audience": "All consumers",
+   "coverage": "sending-money-abroad (transfers)",
+   "gap": "Existing content is partial: sending-money-abroad (transfers). The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-30",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692668/scamming-and-lack-of-fraud-teams-in-online-retail",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-28",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692455/olyndra-london-warning",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-17",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691013/items-bought-online-hugely-misrepresented",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "NEW (batch 2)",
+   "official": "Citizens Advice, Report Fraud, banks",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 82,
+   "priority": "P3",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-011",
+   "sources": [
+    "R1-15"
+   ],
+   "classification": "New Guide",
+   "question": "Used car faulty after purchase or on finance",
+   "audience": "Car buyers",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-30",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692673/faulty-car-on-finance-through-broker",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-18",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691117/faulty-car-consumer-right-act-2015",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-09",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690004/pentagon-derby-sold-me-a-car-with-extensive-body-work-repair",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "NEW (batch 3)",
+   "official": "Consumer Rights Act, Citizens Advice, FOS",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 81,
+   "priority": "P3",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-012",
+   "sources": [
+    "R1-16"
+   ],
+   "classification": "New Guide",
+   "question": "Water bill too high, meter, leak or wrong meter",
+   "audience": "Householders",
+   "coverage": "renting-water (set-up)",
+   "gap": "Existing content is partial: renting-water (set-up). The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-17",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690993/leak-after-thames-water-works-outside-house",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-11",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690195/severn-trent-installed-a-meter-didnt-tell-us-and-increased-bill-by-114",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-09-26",
+     "url": "https://forums.moneysavingexpert.com/discussion/6684605/southern-water-has-been-billing-me-for-he-wrong-meter",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "NEW (batch 2)",
+   "official": "Ofwat, CCW, Citizens Advice",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 80,
+   "priority": "P1",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-013",
+   "sources": [
+    "R1-17"
+   ],
+   "classification": "New Guide",
+   "question": "Council or bus-lane PCN: challenge route",
+   "audience": "Drivers",
+   "coverage": "None (signposted in parking draft)",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-14",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690656/two-council-pcns-on-a-leased-car-total-motion-says-it-never-received-the-original-notices",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-05",
+     "url": "https://forums.moneysavingexpert.com/discussion/6685785/bexley-council-pcn-wrong-parking-permit",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-02",
+     "url": "https://forums.moneysavingexpert.com/discussion/6685335/council-pcn-issued-despite-full-payment-on-app",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "NEW (batch 3)",
+   "official": "GOV.UK, tribunals",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 80,
+   "priority": "P3",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-014",
+   "sources": [
+    "R1-18"
+   ],
+   "classification": "Deferred or insufficient evidence",
+   "question": "Sent money to a bank impersonation scam",
+   "audience": "Bank customers",
+   "coverage": "sending-money-abroad (overseas)",
+   "gap": "Existing content is partial: sending-money-abroad (overseas). The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-09",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690015/caught-out-by-scammers",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Low",
+   "impact": "High",
+   "time": "Evergreen",
+   "status": "Single verified thread; Round 1 action was 'NEW (batch 2)'",
+   "official": "PSR, FOS",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": true,
+   "round1_score": 80,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-015",
+   "sources": [
+    "R1-19"
+   ],
+   "classification": "New Guide",
+   "question": "Redundancy rights and tax",
+   "audience": "Employees",
+   "coverage": "skilled-worker-job-loss (visa only)",
+   "gap": "Existing content is partial: skilled-worker-job-loss (visa only). The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-18",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691169/facing-redundancy-whilst-on-secondment-and-just-returned-from-maternity-leave",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-09-22",
+     "url": "https://forums.moneysavingexpert.com/discussion/6684159/voluntary-redundancy-and-anxiety",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "High",
+   "time": "Evergreen",
+   "status": "NEW (specialist review)",
+   "official": "Acas, GOV.UK",
+   "specialist": "employment law",
+   "money": false,
+   "round1_score": 80,
+   "priority": "P3",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-016",
+   "sources": [
+    "R1-20"
+   ],
+   "classification": "New Guide",
+   "question": "After a car accident: who to call, excess and premium",
+   "audience": "Drivers",
+   "coverage": "uk-car-insurance (before driving; accident Guide planned)",
+   "gap": "Existing content is partial: uk-car-insurance (before driving; accident Guide planned). The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-28",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692477/urgent-request-for-help-after-car-accident-no-liability-insurance-process-total-muddle",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-27",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692342/amazon-hit-and-run-driver",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-16",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690933/excess-withheld-following-no-fault-car-accident",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-31",
+     "url": "https://forums.moneysavingexpert.com/discussion/6688780/car-insurance-premium-rises-500-after-no-fault-accident",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "NEW (batch 3, planned slug exists)",
+   "official": "GOV.UK, FOS, MIB",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 79,
+   "priority": "P3",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-017",
+   "sources": [
+    "R1-21"
+   ],
+   "classification": "Deferred or insufficient evidence",
+   "question": "Dismissed or facing unfair treatment at work",
+   "audience": "Employees",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-09-21",
+     "url": "https://forums.moneysavingexpert.com/discussion/6684057/just-been-fired-advice-please",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Low",
+   "impact": "High",
+   "time": "Evergreen",
+   "status": "Single verified thread; Round 1 action was 'NEW (specialist review)'",
+   "official": "Acas, GOV.UK",
+   "specialist": "employment law",
+   "money": false,
+   "round1_score": 79,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-018",
+   "sources": [
+    "R1-22"
+   ],
+   "classification": "New Guide",
+   "question": "Large rent increase",
+   "audience": "Tenants in England",
+   "coverage": "Tenancy agreement Guide (brief)",
+   "gap": "Existing content is partial: Tenancy agreement Guide (brief). The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-10-11",
+     "url": "https://forums.moneysavingexpert.com/discussion/6686386/rent-increase-after-11-years-at-same-level",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-09",
+     "url": "https://forums.moneysavingexpert.com/discussion/6686202/30-rent-increase",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "High",
+   "time": "High: new 2026 rent-increase regime",
+   "status": "NEW (batch 2; new 2026 regime)",
+   "official": "GOV.UK, First-tier Tribunal",
+   "specialist": "housing law",
+   "money": false,
+   "round1_score": 78,
+   "priority": "P3",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-019",
+   "sources": [
+    "R1-23"
+   ],
+   "classification": "New Guide",
+   "question": "High Income Child Benefit Charge",
+   "audience": "Parents",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-10-18",
+     "url": "https://forums.moneysavingexpert.com/discussion/6687159/child-benefit-charge",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-09-15",
+     "url": "https://forums.moneysavingexpert.com/discussion/6683389/paying-back-child-benefit-and-tax-code",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Medium",
+   "time": "Annual: tax year",
+   "status": "NEW (later)",
+   "official": "HMRC",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": true,
+   "round1_score": 77,
+   "priority": "Hold (Money restrictions)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-020",
+   "sources": [
+    "R1-24"
+   ],
+   "classification": "Deferred or insufficient evidence",
+   "question": "Probate timing",
+   "audience": "Bereaved families",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-26",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692200/probate-timing",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Low",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "Single verified thread; Round 1 action was 'NEW (specialist review)'",
+   "official": "GOV.UK",
+   "specialist": "probate/legal",
+   "money": false,
+   "round1_score": 77,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-021",
+   "sources": [
+    "R1-25"
+   ],
+   "classification": "Policy watch or time-sensitive update",
+   "question": "Cannot cancel or was signed up to a subscription",
+   "audience": "All consumers",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-15",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690779/urgent-need-to-cancel-2-impossible-to-cancel-subscriptions",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-23",
+     "url": "https://forums.moneysavingexpert.com/discussion/6687806/linkedin-refusing-refund-for-annual-subscription-what-can-i-do",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-16",
+     "url": "https://forums.moneysavingexpert.com/discussion/6686986/complete-savings",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "Medium",
+   "time": "High: DMCC Act subscription rules commencement to be checked",
+   "status": "NEW (batch 2; check commencement)",
+   "official": "GOV.UK DMCC Act, Citizens Advice",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 76,
+   "priority": "P3",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-022",
+   "sources": [
+    "R1-26"
+   ],
+   "classification": "New Guide",
+   "question": "Tax on savings interest",
+   "audience": "Savers",
+   "coverage": "Planned in tax programme",
+   "gap": "Existing content is partial: Planned in tax programme. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-24",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691914/income-tax-on-a-state-pensioners-savings-interest",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-13",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690489/missing-bank-interest-on-p800",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "NEW (planned)",
+   "official": "HMRC",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": true,
+   "round1_score": 76,
+   "priority": "Hold (Money restrictions)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-023",
+   "sources": [
+    "R1-27"
+   ],
+   "classification": "New Guide",
+   "question": "Universal Credit stopped or details review",
+   "audience": "Claimants",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-15",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690759/universal-credit-stopped",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-29",
+     "url": "https://forums.moneysavingexpert.com/discussion/6688582/universal-credit-check-and-confirm-your-details-advice-needed",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "High",
+   "time": "Evergreen",
+   "status": "NEW (specialist review; NRPF risk)",
+   "official": "GOV.UK, Citizens Advice",
+   "specialist": "welfare benefits and immigration (NRPF)",
+   "money": false,
+   "round1_score": 76,
+   "priority": "P3",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-024",
+   "sources": [
+    "R1-28"
+   ],
+   "classification": "New Guide",
+   "question": "Delay Repay refused or complicated",
+   "audience": "Rail users",
+   "coverage": "/travel rail tool only",
+   "gap": "Existing content is partial: /travel rail tool only. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-06",
+     "url": "https://forums.moneysavingexpert.com/discussion/6689640/delay-repay-woes",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-16",
+     "url": "https://forums.moneysavingexpert.com/discussion/6686950/train-cancelled-refund-refused",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-09-08",
+     "url": "https://forums.moneysavingexpert.com/discussion/6682653/northern-delay-repay-with-split-tickets-system-doesnt-let-me-pick-money",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "NEW (batch 2)",
+   "official": "National Rail, Rail Ombudsman",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 76,
+   "priority": "P4",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-025",
+   "sources": [
+    "R1-29"
+   ],
+   "classification": "New Guide",
+   "question": "Letters threatening further recovery or bailiffs",
+   "audience": "People with debts",
+   "coverage": "CCJ draft section",
+   "gap": "Existing content is partial: CCJ draft section. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-17",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691048/2-ccj-letters-from-dcbl",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-15",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690787/further-recovery-action-help",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "NEW (batch 3)",
+   "official": "GOV.UK, Citizens Advice",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 75,
+   "priority": "P3",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-026",
+   "sources": [
+    "R1-30"
+   ],
+   "classification": "New Guide",
+   "question": "Identity fraud or Cifas marker",
+   "audience": "Account applicants",
+   "coverage": "uk-credit-history (brief)",
+   "gap": "Existing content is partial: uk-credit-history (brief). The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-18",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691248/cifas-where-to-turn",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-16",
+     "url": "https://forums.moneysavingexpert.com/discussion/6686951/cifas-identity-theft-marker-still-unresolved-after-months-has-anyone-experienced-this",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-09-09",
+     "url": "https://forums.moneysavingexpert.com/discussion/6682777/jd-williams-account-created-under-my-name-fraud",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "High",
+   "time": "Evergreen",
+   "status": "NEW (batch 3)",
+   "official": "Cifas, ICO, FOS",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": true,
+   "round1_score": 75,
+   "priority": "Hold (Money restrictions)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-027",
+   "sources": [
+    "R1-31"
+   ],
+   "classification": "New Guide",
+   "question": "DBS checks, sharing results with an employer",
+   "audience": "Job applicants",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-10-23",
+     "url": "https://forums.moneysavingexpert.com/discussion/6687801/employment-dbs-checks",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-09-04",
+     "url": "https://forums.moneysavingexpert.com/discussion/6682144/cant-get-share-code-for-dbs-check",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "NEW (small)",
+   "official": "GOV.UK DBS",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 75,
+   "priority": "P4",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-028",
+   "sources": [
+    "R1-32"
+   ],
+   "classification": "Deferred or insufficient evidence",
+   "question": "Maternity Allowance or SMP",
+   "audience": "Pregnant workers",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-30",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692732/maternity-allowance-v-stat-maternity-allowance",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Low",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "Single verified thread; Round 1 action was 'NEW (specialist review)'",
+   "official": "GOV.UK",
+   "specialist": "employment and benefits",
+   "money": false,
+   "round1_score": 75,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-029",
+   "sources": [
+    "R1-33"
+   ],
+   "classification": "Duplicate or merged candidate",
+   "question": "Chargeback or Section 75 refused by the bank",
+   "audience": "Card users",
+   "coverage": "Staged uk-first-credit-card covers Section 75",
+   "gap": "Existing content is partial: Staged uk-first-credit-card covers Section 75. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-17",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691059/bon-charge-won-t-refund-barclaycard-have-told-me-where-to-go",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-08",
+     "url": "https://forums.moneysavingexpert.com/discussion/6686047/hsbc-refusing-visa-debit-chargeback-looking-for-advice-on-their-reason-for-refusing",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-09-29",
+     "url": "https://forums.moneysavingexpert.com/discussion/6684905/chargeback-for-invisalign-treatment-not-delievered",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "Covered: Staged uk-first-credit-card covers Section 75 (NO ACTION now: Money package is staged; section in faulty-goods)",
+   "official": "FOS, Citizens Advice, Consumer Credit Act",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": true,
+   "round1_score": 74,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-030",
+   "sources": [
+    "R1-34"
+   ],
+   "classification": "New Guide",
+   "question": "Marriage Allowance",
+   "audience": "Couples",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-29",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692531/marriage-tax-allowance",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-15",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690760/using-my-spouses-unused-tax-allowance",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "NEW (small)",
+   "official": "HMRC",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": true,
+   "round1_score": 74,
+   "priority": "Hold (Money restrictions)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-031",
+   "sources": [
+    "R1-36"
+   ],
+   "classification": "New Guide",
+   "question": "Notice of intended prosecution: wrong details",
+   "audience": "Drivers",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-14",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690688/multiple-copies-of-notice-of-intended-prosecution-with-identical-details",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-30",
+     "url": "https://forums.moneysavingexpert.com/discussion/6688688/speeding-fine-wrong-details",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "NEW (specialist review)",
+   "official": "GOV.UK, police",
+   "specialist": "motoring law",
+   "money": false,
+   "round1_score": 73,
+   "priority": "P3",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-032",
+   "sources": [
+    "R1-37"
+   ],
+   "classification": "New Guide",
+   "question": "Voluntary National Insurance",
+   "audience": "Workers, returners",
+   "coverage": "national-insurance-number (number only)",
+   "gap": "Existing content is partial: national-insurance-number (number only). The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-24",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691887/self-assessment-tax-return-and-voluntary-class-2-national-insurance",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-19",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691340/extra-ni-contributions",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "NEW (later)",
+   "official": "HMRC",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": true,
+   "round1_score": 73,
+   "priority": "Hold (Money restrictions)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-033",
+   "sources": [
+    "R1-38"
+   ],
+   "classification": "New Guide",
+   "question": "Making Tax Digital for Income Tax",
+   "audience": "Sole traders, landlords",
+   "coverage": "uk-self-assessment (identifies route)",
+   "gap": "Existing content is partial: uk-self-assessment (identifies route). The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-05",
+     "url": "https://forums.moneysavingexpert.com/discussion/6689493/mtd-as-a-sole-trader-and-a-landlord",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-08-07",
+     "url": "https://forums.moneysavingexpert.com/discussion/6679039/cant-register-with-making-tax-digital",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Medium",
+   "time": "Medium: Making Tax Digital phased start",
+   "status": "NEW (planned area)",
+   "official": "HMRC",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": true,
+   "round1_score": 72,
+   "priority": "Hold (Money restrictions)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-034",
+   "sources": [
+    "R1-39"
+   ],
+   "classification": "Deferred or insufficient evidence",
+   "question": "Council Tax band challenge",
+   "audience": "Householders",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-23",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691784/council-tax-rebanding-with-no-similar-properties-nearby",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Low",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "Single verified thread; Round 1 action was 'NEW (small)'",
+   "official": "VOA",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 72,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-035",
+   "sources": [
+    "R1-40"
+   ],
+   "classification": "Deferred or insufficient evidence",
+   "question": "Landlord's arrears figure is wrong",
+   "audience": "Social and private tenants",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-13",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690541/housing-association-pinnacle-claiming-2-750-rent-arrears",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Low",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "Single verified thread; Round 1 action was 'NEW (batch 3)'",
+   "official": "Shelter, Housing Ombudsman",
+   "specialist": "housing law",
+   "money": false,
+   "round1_score": 72,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-036",
+   "sources": [
+    "R1-41"
+   ],
+   "classification": "New Guide",
+   "question": "Is an old debt too old to enforce?",
+   "audience": "People with old debts",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-12",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690357/statute-barred",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-09",
+     "url": "https://forums.moneysavingexpert.com/discussion/6686177/self-managed-dmp-ongoing-cca-requests-received",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "NEW (specialist review)",
+   "official": "Citizens Advice, National Debtline",
+   "specialist": "debt/limitation law",
+   "money": true,
+   "round1_score": 71,
+   "priority": "Hold (Money restrictions)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-037",
+   "sources": [
+    "R1-42"
+   ],
+   "classification": "Deferred or insufficient evidence",
+   "question": "PIP when losing a job",
+   "audience": "Disabled people",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-02",
+     "url": "https://forums.moneysavingexpert.com/discussion/6688938/pip-and-losing-job",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Low",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "Single verified thread; Round 1 action was 'NEW (specialist review)'",
+   "official": "GOV.UK",
+   "specialist": "welfare benefits",
+   "money": false,
+   "round1_score": 71,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-038",
+   "sources": [
+    "R1-43"
+   ],
+   "classification": "Policy watch or time-sensitive update",
+   "question": "Warm Home Discount letter and eligibility",
+   "audience": "Low-income households",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-10-21",
+     "url": "https://forums.moneysavingexpert.com/discussion/6687572/recieved-warm-home-discount-scheme-letter-but-do-not-have-electricity-account",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Low",
+   "impact": "Medium",
+   "time": "Seasonal: Warm Home Discount scheme year",
+   "status": "NEW (seasonal)",
+   "official": "GOV.UK, suppliers",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 71,
+   "priority": "P4",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-039",
+   "sources": [
+    "R1-44"
+   ],
+   "classification": "Deferred or insufficient evidence",
+   "question": "Lost driving licence and identity loop",
+   "audience": "Drivers",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-17",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690982/lost-driving-license-frustrating",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Low",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "Single verified thread; Round 1 action was 'NEW (small)'",
+   "official": "DVLA",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 71,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-040",
+   "sources": [
+    "R1-45"
+   ],
+   "classification": "Deferred or insufficient evidence",
+   "question": "Heat network tariff nearly doubles",
+   "audience": "Flat residents",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-26",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692182/southern-housing-watkins-energy-heat-network-tariff-has-nearly-doubled",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Low",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "Single verified thread; Round 1 action was 'NEW (later)'",
+   "official": "Ofgem, Energy Ombudsman",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 70,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-041",
+   "sources": [
+    "R1-46"
+   ],
+   "classification": "Existing Guide improvement",
+   "question": "Wrong entry, default or missed payment on a credit file",
+   "audience": "Borrowers, renters",
+   "coverage": "uk-credit-history covers disputes",
+   "gap": "Existing content is partial: uk-credit-history covers disputes. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-25",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692107/account-showing-as-in-default-even-though-i-made-an-arrangement",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-04",
+     "url": "https://forums.moneysavingexpert.com/discussion/6689328/vodafone-still-showing-on-my-credit-file",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-03",
+     "url": "https://forums.moneysavingexpert.com/discussion/6689117/compensation-for-distress-and-costs-caused-by-credit-file-mistake",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-20",
+     "url": "https://forums.moneysavingexpert.com/discussion/6687487/o2-have-damaged-my-credit-file-and-are-not-repairing-it-pls-help",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "UPDATE (small)",
+   "official": "ICO, credit reference agencies",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": true,
+   "round1_score": 69,
+   "priority": "Hold (Money restrictions)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-042",
+   "sources": [
+    "R1-47"
+   ],
+   "classification": "New Guide",
+   "question": "Broadband down or far slower than sold",
+   "audience": "Households",
+   "coverage": "uk-broadband-contracts, renting-broadband",
+   "gap": "Existing content is partial: uk-broadband-contracts, renting-broadband. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-24",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691831/bt-internet-down-after-four-days-of-installation",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-23",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691780/rise-full-fibre-broadband-problems",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-28",
+     "url": "https://forums.moneysavingexpert.com/discussion/6688444/3-5g-home-broadband-extremely-slow-any-tips-on-what-the-issue-might-be",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "NEW (planned slug exists)",
+   "official": "Ofcom",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 69,
+   "priority": "P3",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-043",
+   "sources": [
+    "R1-48"
+   ],
+   "classification": "New Guide",
+   "question": "CGT on a home, inherited or rented property",
+   "audience": "Owners",
+   "coverage": "Planned in tax programme",
+   "gap": "Existing content is partial: Planned in tax programme. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-21",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691591/capital-gains-buying-house-before-selling",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-10",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690132/inherited-property-cgt",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "NEW (planned)",
+   "official": "HMRC",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": true,
+   "round1_score": 69,
+   "priority": "Hold (Money restrictions)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-044",
+   "sources": [
+    "R1-50"
+   ],
+   "classification": "Deferred or insufficient evidence",
+   "question": "Does UC cover rent and service charge?",
+   "audience": "Renters on UC",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-13",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690556/private-renting-does-uc-housing-allowance-cover-rent-and-service-charges",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Low",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "Single verified thread; Round 1 action was 'NEW (specialist review)'",
+   "official": "GOV.UK",
+   "specialist": "welfare benefits",
+   "money": false,
+   "round1_score": 69,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-045",
+   "sources": [
+    "R1-51"
+   ],
+   "classification": "Existing Guide improvement",
+   "question": "Late Self Assessment penalty appeal",
+   "audience": "Self-employed",
+   "coverage": "uk-self-assessment",
+   "gap": "Existing content is partial: uk-self-assessment. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-12",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690471/late-submission-how-to-appeal-penalties-1000-help",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-10",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690096/self-assessment-mystery",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "UPDATE",
+   "official": "HMRC",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": true,
+   "round1_score": 67,
+   "priority": "Hold (Money restrictions)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-046",
+   "sources": [
+    "R1-53"
+   ],
+   "classification": "New Guide",
+   "question": "Hire car damage claim",
+   "audience": "Travellers",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-10-24",
+     "url": "https://forums.moneysavingexpert.com/discussion/6687975/car-hire-excess-claim-problem",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-09-08",
+     "url": "https://forums.moneysavingexpert.com/discussion/6682624/hertz-europe-mallorca-damage-fine",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "NEW (later)",
+   "official": "Citizens Advice, BVRLA",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 65,
+   "priority": "P4",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-047",
+   "sources": [
+    "R1-54"
+   ],
+   "classification": "Existing Guide improvement",
+   "question": "Car insurance cancelled or stopped for no insurance",
+   "audience": "Drivers",
+   "coverage": "uk-car-insurance (brief)",
+   "gap": "Existing content is partial: uk-car-insurance (brief). The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-11",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690219/stopped-by-police-for-alleged-no-insurance-private-registration-changed-but-insurance-still-on-ori",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-26",
+     "url": "https://forums.moneysavingexpert.com/discussion/6688178/car-insurance-u-drive-watch-out-for-the-45-pre-start-cancellation-fee",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "UPDATE",
+   "official": "GOV.UK, FOS",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 65,
+   "priority": "P3",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-048",
+   "sources": [
+    "R1-55"
+   ],
+   "classification": "Deferred or insufficient evidence",
+   "question": "First-time buyer mortgage route",
+   "audience": "Buyers",
+   "coverage": "None",
+   "gap": "No published Guide addresses this problem. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-10-31",
+     "url": "https://forums.moneysavingexpert.com/discussion/6688800/first-time-buyer-paye-direct-application-to-lender-or-mortgage-broker",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Low",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "Single verified thread; Round 1 action was 'NEW (later; regulated topic)'",
+   "official": "MoneyHelper, FCA",
+   "specialist": "regulated mortgage advice",
+   "money": true,
+   "round1_score": 65,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-049",
+   "sources": [
+    "R1-56"
+   ],
+   "classification": "Existing Guide improvement",
+   "question": "Prepayment meter: can I fix or switch, why a deposit?",
+   "audience": "Prepayment customers",
+   "coverage": "renting-energy (section)",
+   "gap": "Existing content is partial: renting-energy (section). The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-12-01",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692801/can-i-fix-if-im-currently-on-prepayment-meter",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-08-11",
+     "url": "https://forums.moneysavingexpert.com/discussion/6679459/fuse-energy-prepayment-400-required-to-switch",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "UPDATE",
+   "official": "Ofgem",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 64,
+   "priority": "P3",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-050",
+   "sources": [
+    "R1-57"
+   ],
+   "classification": "Existing Guide improvement",
+   "question": "Smart meter not recording or forced replacement",
+   "audience": "Householders",
+   "coverage": "renting-energy (section)",
+   "gap": "Existing content is partial: renting-energy (section). The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-20",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691396/eon-next-forcing-smart-meter",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-14",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690685/smart-meter-fault-no-off-peak-readings",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "UPDATE",
+   "official": "Ofgem, Citizens Advice",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 64,
+   "priority": "P4",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-051",
+   "sources": [
+    "R1-58"
+   ],
+   "classification": "Existing Guide improvement",
+   "question": "Council Tax on an empty or inherited home",
+   "audience": "Owners, executors",
+   "coverage": "renting-council-tax (partial)",
+   "gap": "Existing content is partial: renting-council-tax (partial). The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-24",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691899/council-tax-class-f-six-week-occupation-rule-england",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-12",
+     "url": "https://forums.moneysavingexpert.com/discussion/6686509/unoccupied-home-council-tax-bill",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "UPDATE",
+   "official": "GOV.UK, councils",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 64,
+   "priority": "P4",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-052",
+   "sources": [
+    "R1-59"
+   ],
+   "classification": "Duplicate or merged candidate",
+   "question": "Deposit deductions after moving out",
+   "audience": "Tenants",
+   "coverage": "renting-moving-out-deposit",
+   "gap": "Existing content is partial: renting-moving-out-deposit. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-10-29",
+     "url": "https://forums.moneysavingexpert.com/discussion/6688575/problems-with-return-of-rental-deposit",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Low",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "Covered: renting-moving-out-deposit (NO ACTION)",
+   "official": "Shelter, schemes",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 64,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-053",
+   "sources": [
+    "R1-60"
+   ],
+   "classification": "Duplicate or merged candidate",
+   "question": "Opening and final readings, switching when moving",
+   "audience": "Movers",
+   "coverage": "renting-energy, moving-home checklist",
+   "gap": "Existing content is partial: renting-energy, moving-home checklist. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-30",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692637/octopus-opening-readings",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-26",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692268/fix-for-12-months-when-possibly-moving",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-26",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692124/octopus-energy-fixed-rate-tariffs-with-exit-fees-and-moving-house",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "Covered: renting-energy, moving-home checklist (NO ACTION)",
+   "official": "Ofgem",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 63,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-054",
+   "sources": [
+    "R1-61"
+   ],
+   "classification": "Duplicate or merged candidate",
+   "question": "Wrong tax code",
+   "audience": "Employees",
+   "coverage": "uk-paye-tax-codes",
+   "gap": "Existing content is partial: uk-paye-tax-codes. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-10-30",
+     "url": "https://forums.moneysavingexpert.com/discussion/6688684/tax-code-change-due-to-untaxed-savings-interest-but-no-way-has-the-threshold-been-exceeded",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Low",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "Covered: uk-paye-tax-codes (NO ACTION)",
+   "official": "HMRC",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": true,
+   "round1_score": 63,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-055",
+   "sources": [
+    "R1-62"
+   ],
+   "classification": "New Guide",
+   "question": "Home insurance or subsidence claim problems",
+   "audience": "Owners",
+   "coverage": "uk-home-insurance",
+   "gap": "Existing content is partial: uk-home-insurance. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-25",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691935/subsidence-and-failure-to-investigate-correctly",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-31",
+     "url": "https://forums.moneysavingexpert.com/discussion/6688779/building-insurance-refused-as-their-structural-engineers-visit-how-common-is-this",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "NEW (planned slug exists)",
+   "official": "FOS",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 63,
+   "priority": "P4",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-056",
+   "sources": [
+    "R1-63"
+   ],
+   "classification": "Existing Guide improvement",
+   "question": "Leave broadband early or after a price rise",
+   "audience": "Households",
+   "coverage": "uk-broadband-contracts",
+   "gap": "Existing content is partial: uk-broadband-contracts. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-28",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692493/can-i-leave-sky-bb-if-when-they-raise-their-price",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-25",
+     "url": "https://forums.moneysavingexpert.com/discussion/6692009/when-can-i-leave-sky-without-a-penalty",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-21",
+     "url": "https://forums.moneysavingexpert.com/discussion/6687633/leaving-cuckoo-early-question",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "UPDATE",
+   "official": "Ofcom",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 61,
+   "priority": "P4",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-057",
+   "sources": [
+    "R1-64"
+   ],
+   "classification": "Existing Guide improvement",
+   "question": "Broadband switch or cancellation goes wrong",
+   "audience": "Households",
+   "coverage": "uk-broadband-contracts",
+   "gap": "Existing content is partial: uk-broadband-contracts. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-24",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691885/enforced-switch-from-plusnet-to-ee-due-not-getting-worse-broadband-speeds",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-13",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690537/three-refusing-to-cancel-one-touch-switch-during-cooling-off-period",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-04",
+     "url": "https://forums.moneysavingexpert.com/discussion/6689364/moving-house-and-switching-provider-in-contract",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "UPDATE",
+   "official": "Ofcom",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 61,
+   "priority": "P4",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-058",
+   "sources": [
+    "R1-65"
+   ],
+   "classification": "Existing Guide improvement",
+   "question": "Bank asks for more identity or address details",
+   "audience": "Account holders",
+   "coverage": "open-uk-bank-account",
+   "gap": "Existing content is partial: open-uk-bank-account. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-21",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691549/santander-bank-needing-more-details-captured-via-their-app-cdd",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-11",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690196/bank-refusing-to-update-address-of-care-home-resident",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Low",
+   "time": "Medium: after F5 bank-account Guide publication",
+   "status": "UPDATE after F5",
+   "official": "FCA, FOS",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": true,
+   "round1_score": 60,
+   "priority": "Hold (Money restrictions)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-059",
+   "sources": [
+    "R1-66"
+   ],
+   "classification": "Existing Guide improvement",
+   "question": "Disputed mobile contract or price rise",
+   "audience": "Phone users",
+   "coverage": "uk-mobile-plans",
+   "gap": "Existing content is partial: uk-mobile-plans. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-11",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690275/o2-virgin-media-mis-sold-contract-cancellation-nightmare",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-10-11",
+     "url": "https://forums.moneysavingexpert.com/discussion/6686405/massive-ee-price-increase-can-i-do-anything",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "UPDATE",
+   "official": "Ofcom, Citizens Advice",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 60,
+   "priority": "P4",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-060",
+   "sources": [
+    "R1-68"
+   ],
+   "classification": "Existing Guide improvement",
+   "question": "Inspections and unclear renting situations",
+   "audience": "Tenants, landlords",
+   "coverage": "renting-repairs, renting-tenancy-agreement",
+   "gap": "Existing content is partial: renting-repairs, renting-tenancy-agreement. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-24",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691819/any-obvious-issues-with-this-renting-situation",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-05",
+     "url": "https://forums.moneysavingexpert.com/discussion/6689417/how-often-is-too-often-for-an-inspection-when-renting",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "UPDATE",
+   "official": "GOV.UK, Shelter",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 57,
+   "priority": "P4",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-061",
+   "sources": [
+    "R1-69"
+   ],
+   "classification": "Duplicate or merged candidate",
+   "question": "Keeping a mobile number fails",
+   "audience": "Phone users",
+   "coverage": "uk-mobile-plans",
+   "gap": "Existing content is partial: uk-mobile-plans. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-10-20",
+     "url": "https://forums.moneysavingexpert.com/discussion/6687391/using-a-new-sim-while-waiting-to-request-a-pac-after-switching-networks",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-09-22",
+     "url": "https://forums.moneysavingexpert.com/discussion/6684139/porting-issues-2-sims-with-same-number-on-different-networks",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-07-25",
+     "url": "https://forums.moneysavingexpert.com/discussion/6677617/sms-issues-after-port-to-spusu",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "Covered: uk-mobile-plans (NO ACTION)",
+   "official": "Ofcom",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 55,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-062",
+   "sources": [
+    "R1-70"
+   ],
+   "classification": "Duplicate or merged candidate",
+   "question": "Student exemption and second homes",
+   "audience": "Students, owners",
+   "coverage": "renting-council-tax",
+   "gap": "Existing content is partial: renting-council-tax. The problem itself is not answered. (Derived from the Round 1 coverage note; recheck at drafting.)",
+   "direct": [
+    {
+     "date": "2026-11-24",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691841/student-council-tax-exemption",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Low",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "Covered: renting-council-tax (NO ACTION)",
+   "official": "GOV.UK",
+   "specialist": "None identified beyond standard editorial checks",
+   "money": false,
+   "round1_score": 53,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-063",
+   "sources": [
+    "R1-13",
+    "R3-4"
+   ],
+   "classification": "New Guide",
+   "question": "Bank account restricted or frozen without explanation (merged: A large transfer from family abroad was held or my account frozen for source-of-funds checks.)",
+   "audience": "Newcomers, transfer recipients; people receiving money from family abroad",
+   "coverage": "open-uk-bank-account (opening only; F5 staged); sending-money-abroad-safely covers outbound only",
+   "gap": "No Guide explains account restrictions, source-of-funds checks on inbound family transfers, timescales or complaints routes.",
+   "direct": [
+    {
+     "date": "2026-11-15",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690839/hsbc-has-frozen-all-my-accounts-without-explanation-has-anyone-experienced-this",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2026-11-04",
+     "url": "https://forums.moneysavingexpert.com/discussion/6689337/zopa-have-restricted-my-account",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2022-03-25",
+     "url": "https://forums.moneysavingexpert.com/discussion/6345265/money-transferred-from-pakistan-to-uk-for-house-deposit-query",
+     "verified": "Round 3 (opening post read)",
+     "note": "Funds from Pakistan held for source checks; purchase fell through"
+    },
+    {
+     "date": "2023-03-22",
+     "url": "https://forums.moneysavingexpert.com/discussion/6434419/large-transfer-from-family-overseas",
+     "verified": "Round 3 (opening post read)",
+     "note": "£250k gift from a parent-in-law abroad"
+    },
+    {
+     "date": "2022-08-12",
+     "url": "https://forums.moneysavingexpert.com/discussion/6379051/santander-froze-my-account-after-transferring-money-its-been-15-days",
+     "verified": "Round 3 (opening post read)",
+     "note": "Account frozen after a large transfer in"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "High",
+   "time": "Evergreen; coordinate with the F5 bank-account Guide",
+   "status": "NEW (batch 2; coordinate with staged bank-account revision); Round 3 adds the inbound-transfer angle (2022-2023 threads)",
+   "official": "FOS, FCA, Citizens Advice; FCA; Financial Ombudsman Service; UK Finance on gifted deposits",
+   "specialist": "Financial services complaints accuracy check",
+   "money": true,
+   "round1_score": 83,
+   "priority": "Hold (Money restrictions)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-064",
+   "sources": [
+    "R2-4",
+    "R3-5",
+    "R1-52"
+   ],
+   "classification": "New Guide",
+   "question": "Do I need to declare interest on savings I keep abroad, and should I claim the FIG regime as a new arrival? Includes HMRC letters about Indian NRE interest and tax after closing a foreign pension.",
+   "audience": "New UK residents with foreign income, savings or pensions",
+   "coverage": "uk-self-assessment-register-file-pay mentions foreign income twice; FIG regime not mentioned",
+   "gap": "No Guide covers declaring foreign savings interest, the FIG claim and its cost, nudge letters, or foreign pension withdrawals.",
+   "direct": [
+    {
+     "date": "2022-10-11",
+     "url": "https://forums.moneysavingexpert.com/discussion/6393845/hmrc-foreign-income-letter",
+     "verified": "Round 3 (opening post read)",
+     "note": "HMRC nudge letter about an NRE account funded by parental gifts"
+    },
+    {
+     "date": "2026-11-25",
+     "url": "https://forums.moneysavingexpert.com/discussion/6691983/tax-after-closing-foreign-pension",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [
+    "ACCA worked example showing a FIG claim can cost the personal allowance",
+    "LITRG guidance"
+   ],
+   "unverified": [],
+   "confidence": "Low",
+   "impact": "High",
+   "time": "Medium: FIG regime from April 2025; four-year window per resident",
+   "status": "Planned in the tax programme (Round 1 #52); Round 2 and Round 3 add scope",
+   "official": "HMRC HS266; HMRC RFIG manual; GOV.UK tax on foreign income; double taxation conventions (UK-China, UK-India); HMRC",
+   "specialist": "Tax adviser review required",
+   "money": true,
+   "round1_score": 66,
+   "urls": [
+    "https://www.gov.uk/government/publications/foreign-income-and-gains-fig-regime-self-assessment-helpsheet-hs266/hs266-foreign-income-and-gains-fig-regime-2026",
+    "https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig45100"
+   ],
+   "priority": "Hold (Money restrictions)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": ""
+  },
+  {
+   "id": "QR-065",
+   "sources": [
+    "R1-67",
+    "R3-6"
+   ],
+   "classification": "Duplicate or merged candidate",
+   "question": "Thin UK credit file / I am new to the UK and keep being refused credit cards.",
+   "audience": "New arrivals",
+   "coverage": "uk-credit-history; staged first-card Guide; uk-credit-history-and-credit-score (one credit-card paragraph)",
+   "gap": "Covered in principle by uk-credit-history-and-credit-score and the staged first-credit-card Guide (Money, on hold). Reassess the credit-card refusal angle when Money resumes.",
+   "direct": [
+    {
+     "date": "2026-11-13",
+     "url": "https://forums.moneysavingexpert.com/discussion/6690551/new-thin-credit-file-but-not-bad-credit-help",
+     "verified": "Round 1 (opening post read)"
+    },
+    {
+     "date": "2025-05-01",
+     "url": "https://forums.moneysavingexpert.com/discussion/6604599/new-to-the-uk-getting-a-credit-card",
+     "verified": "Round 3 (opening post read)",
+     "note": "Moved to the UK August 2024, refused repeatedly"
+    },
+    {
+     "date": "2024-09-18",
+     "url": "https://forums.moneysavingexpert.com/discussion/6555000/recommend-a-credit-card-for-a-non-uk-citizen",
+     "verified": "Round 3 (opening post read)",
+     "note": "Work-visa holder about one year in the UK"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "Round 1: NO ACTION (staged first-card Guide); Round 3 adds 2024-2025 evidence",
+   "official": "FCA; credit reference agencies' statutory reports",
+   "specialist": "None identified",
+   "money": true,
+   "round1_score": 57,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-066",
+   "sources": [
+    "R2-7",
+    "R1-71"
+   ],
+   "classification": "Deferred or insufficient evidence",
+   "question": "I hold a Chinese passport and a UK visa: can I travel to Ireland or Europe? / Do I need a visa or ETA to travel to France?",
+   "audience": "UK residents travelling to Ireland or Europe on a non-UK passport",
+   "coverage": "No production Guide covers outbound travel",
+   "gap": "Outbound travel rules (Ireland, EU ETIAS/EES, France) are outside current sections.",
+   "direct": [
+    {
+     "date": "2026-11-28",
+     "url": "https://bbs.fcgvisa.com/t/bivs-2026/71751",
+     "verified": "Round 2 (opening post read)",
+     "note": "飞出国论坛: Chinese passport holders with a UK visa flying to Ireland; waiver without BIVS said to end at the end of 2026 (opening post read, no replies)"
+    },
+    {
+     "date": "2026-09-13",
+     "url": "https://forums.moneysavingexpert.com/discussion/6683128/can-someone-please-confirm-if-i-need-a-visa-eta",
+     "verified": "Round 1 (opening post read)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Low",
+   "impact": "Low",
+   "time": "High if pursued: Irish waiver arrangement said to end at the end of 2026 (unverified)",
+   "status": "Round 1: NO ACTION (outside scope); Round 2: low-medium",
+   "official": "Irish Immigration Service (Short Stay Visa Waiver, BIVS); to be identified",
+   "specialist": "None identified",
+   "money": false,
+   "round1_score": 51,
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": "",
+   "urls": []
+  },
+  {
+   "id": "QR-067",
+   "sources": [
+    "R2-1"
+   ],
+   "classification": "New Guide",
+   "question": "My eVisa, share code or UKVI account does not work, or an airline will not accept my eVisa: how do I fix it?",
+   "audience": "All non-British visa and status holders",
+   "coverage": "eVisa mentioned in settlement-after-ilr, partner-visa-application-process, graduate-visa-uk, nhs-ihs-costs-england; no troubleshooting Guide",
+   "gap": "No task-based troubleshooting: share-code types, updating passport details, reporting an eVisa error, carrier refusals.",
+   "direct": [],
+   "indirect": [
+    "the3million eVisa problem reports 2026 Q1 (8 May 2026) and Q2 (3 Sep 2026)",
+    "Home Office eVisa error-correction data (about 7,400 corrections a month, Sep 2025 to Apr 2026, as reported by Morgan Smith)",
+    "ILPA and Computer Weekly reporting"
+   ],
+   "unverified": [
+    "https://www.immigrationboards.com/changes-to-requirements-for-british-dual-nationals-entering-the-uk-from-25th-february-2026-t358932.html",
+    "https://www.immigrationboards.com/viewtopic.php?f=3&t=352410&start=0",
+    "https://www.immigrationboards.com/evisa-status-update-after-naturalisation-t351713.html"
+   ],
+   "confidence": "Medium (indirect: NGO reports and official error data; no verified user thread)",
+   "impact": "High",
+   "time": "Evergreen",
+   "status": "Split from R2-1 (evergreen part)",
+   "official": "GOV.UK get a share code; GOV.UK eVisa; GOV.UK BRPs; report an error with your eVisa; UKCISA eVisas",
+   "specialist": "Immigration adviser (OISC/IAA) review",
+   "money": false,
+   "urls": [
+    "https://the3million.org.uk/sites/default/files/documents/t3m-report-evisa-problems-2026-Q2-03Sep2026..pdf",
+    "https://the3million.org.uk/sites/default/files/documents/t3m-report-evisa-problems-2026-Q1-08May2026.pdf",
+    "https://www.gov.uk/view-prove-immigration-status/get-share-code",
+    "https://www.gov.uk/biometric-residence-permits"
+   ],
+   "priority": "P1",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": ""
+  },
+  {
+   "id": "QR-068",
+   "sources": [
+    "R2-1"
+   ],
+   "classification": "Policy watch or time-sensitive update",
+   "question": "My BRP has expired: can I still use it to reach my eVisa?",
+   "audience": "Only people who still rely on an expired BRP to sign in to their UKVI account, create one, or apply to extend",
+   "coverage": "settlement-after-ilr states the 24-month / 31 December 2026 limit but not the three permitted uses; partner-visa-application-process lists an expired BRP (with the same limit) as an alternative proof of status, which GOV.UK does not support (eVisa for any other purpose). graduate-visa-uk's 31 December 2026 is the Graduate-route cutoff, not the BRP date.",
+   "related": "settlement-after-ilr; partner-visa-application-process; QR eVisa troubleshooting item",
+   "gap": "Verified scope (GOV.UK, 5 Dec 2026): an expired BRP can be used for 24 months after its printed expiry or until 31 December 2026, whichever is first, only to sign in and get a share code, create a UKVI account, or apply to extend. Not for travel. Does not apply to UK residence cards/BRCs (EUSS), which follow 'until it expires' and 'expired less than 5 years ago' rules. Editorial check needed before 31 December 2026: partner-visa-application-process wording (possible inaccuracy) and adding the permitted uses to settlement-after-ilr.",
+   "direct": [],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Rule: High (GOV.UK wording fetched 5 Dec 2026). Demand: not measured",
+   "impact": "Medium (limited group)",
+   "time": "Deadline: 31 December 2026",
+   "status": "Split from R2-1 (time-limited part); scope corrected in Round 3",
+   "official": "GOV.UK biometric residence permits; GOV.UK UK residence cards; GOV.UK eVisa",
+   "specialist": "Immigration adviser check of wording",
+   "money": false,
+   "urls": [
+    "https://www.gov.uk/biometric-residence-permits",
+    "https://www.gov.uk/uk-residence-card/if-you-have-presettled-or-settled-status"
+   ],
+   "priority": "P1 (time-limited, before 31 Dec 2026)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed"
+  },
+  {
+   "id": "QR-069",
+   "sources": [
+    "R2-2"
+   ],
+   "classification": "New Guide",
+   "question": "Can I claim Child Benefit or other help on a visa with no recourse to public funds, and what if I claimed by mistake?",
+   "audience": "Visa holders with NRPF and mixed-status households",
+   "coverage": "'public funds' named in 7 Guides but never explained; Child Benefit and childcare 0 mentions",
+   "gap": "No Guide explains what counts as a public fund, mixed-status households, or correcting a mistaken claim.",
+   "direct": [],
+   "indirect": [],
+   "unverified": [
+    "https://www.immigrationboards.com/mistakenly-applied-received-the-child-benefit-how-redo-t334754.html",
+    "http://www.immigrationboards.com/claiming-benefits/child-benefit-on-skilled-worker-visa-t322134.html",
+    "https://www.immigrationboards.com/one-parent-ilr-and-the-other-tier-dependent-nrpf-child-benefit-hrs-childcare-t309614.html"
+   ],
+   "confidence": "Low (forum leads, dates unverified)",
+   "impact": "High",
+   "time": "Evergreen",
+   "status": "Round 2 (preliminary)",
+   "official": "Home Office public funds guidance; GOV.UK Child Benefit if you move to the UK; Immigration Rules (public funds definition)",
+   "specialist": "Immigration adviser (OISC/IAA) and welfare benefits review required",
+   "money": false,
+   "urls": [
+    "https://assets.publishing.service.gov.uk/media/67e29cb074e40de685195b28/Public+funds.pdf",
+    "https://www.gov.uk/child-benefit-move-to-uk"
+   ],
+   "priority": "P3 (verify evidence first)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": ""
+  },
+  {
+   "id": "QR-070",
+   "sources": [
+    "R2-3"
+   ],
+   "classification": "New Guide",
+   "question": "Can I keep driving on my Chinese, Hong Kong or other foreign licence, and can I exchange it?",
+   "audience": "Newcomers who drive, especially zh-CN and zh-TW readers",
+   "coverage": "0 mentions of driving licences in production Guides",
+   "gap": "No Guide covers the 12-month rule, exchange eligibility or provisional licence and tests.",
+   "direct": [],
+   "indirect": [
+    "Chinese-language 2026 driving-licence guide articles (chinesehub.uk, circle-vision.org)"
+   ],
+   "unverified": [
+    "https://www.immigrationboards.com/newly-arrived-in-uk-general-how-to-queries-no-immigration-queries/uk-driving-liscence-t261899.html"
+   ],
+   "confidence": "Low (no verified user thread; Chinese-language guide articles)",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "Round 2 (preliminary)",
+   "official": "GOV.UK exchange a non-GB driving licence; GOV.UK driving in GB on a non-GB licence; DVSA tests",
+   "specialist": "None beyond official-rule verification; do not widen beyond mainland China and Hong Kong until the GOV.UK designated list is verified",
+   "money": false,
+   "urls": [
+    "https://www.gov.uk/exchange-foreign-driving-licence/y/no",
+    "https://www.gov.uk/exchange-foreign-driving-licence/y/yes/car-or-motorcycle/a-designated-country-or-territory-countries-or-territories-with-exchange-agreements-with-great-britain/hong-kong"
+   ],
+   "priority": "P4",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": ""
+  },
+  {
+   "id": "QR-071",
+   "sources": [
+    "R2-5"
+   ],
+   "classification": "Deferred or insufficient evidence",
+   "question": "Can I get free childcare hours or Tax-Free Childcare on my visa?",
+   "audience": "Working parents on visas",
+   "coverage": "0 mentions of childcare in production Guides",
+   "gap": "No Guide covers childcare eligibility for visa holders.",
+   "direct": [],
+   "indirect": [],
+   "unverified": [
+    "https://www.immigrationboards.com/claiming-benefits/is-tax-free-childcare-public-funds-t266954.html",
+    "https://forums.moneysavingexpert.com/discussion/6513186/2-year-childcare-eligibility-for-people-on-work-visa"
+   ],
+   "confidence": "Low (forum leads conflict; dates unverified)",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "Round 2 (preliminary)",
+   "official": "GOV.UK Childcare Choices; 30 hours free childcare; Tax-Free Childcare (not opened in Round 2)",
+   "specialist": "Childcare and immigration eligibility review",
+   "money": false,
+   "urls": [],
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": ""
+  },
+  {
+   "id": "QR-072",
+   "sources": [
+    "R2-6"
+   ],
+   "classification": "Deferred or insufficient evidence",
+   "question": "How do I apply for, extend or switch into the BN(O) visa, and what about my dependants?",
+   "audience": "Hong Kong BN(O) households (zh-TW readers)",
+   "coverage": "BN(O) settlement covered in settlement-other-routes section 4 and the Earned Settlement tracker (checked 15 Nov 2026); the visa stage is not covered",
+   "gap": "BN(O) visa application, extension and dependants not covered (settlement stage is covered).",
+   "direct": [],
+   "indirect": [
+    "HKFP 4 Nov 2026 and SCMP reporting on the settlement exemption"
+   ],
+   "unverified": [
+    "https://www.immigrationboards.com/viewtopic.php?p=2210578"
+   ],
+   "confidence": "Low (one unverified forum lead; news)",
+   "impact": "Medium",
+   "time": "Medium: settlement reform",
+   "status": "Round 2 (preliminary)",
+   "official": "GOV.UK British National (Overseas) visa",
+   "specialist": "Immigration adviser review",
+   "money": false,
+   "urls": [
+    "https://www.gov.uk/british-national-overseas-bno-visa/settle-in-the-uk"
+   ],
+   "priority": "Not scheduled",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "related": ""
+  },
+  {
+   "id": "QR-073",
+   "sources": [
+    "R3-1"
+   ],
+   "classification": "Existing Guide improvement",
+   "question": "A relative visiting the UK received an NHS bill after A&E: what can we do?",
+   "audience": "Families hosting visiting relatives",
+   "coverage": "visiting-parents-healthcare-england covers 150% charge, unpaid debt and the £500 rule (SUI 16.1); not how to handle a bill",
+   "gap": "No 'if you receive a bill' guidance: exempt A&E care versus chargeable admission, itemised bills, challenging a charge, payment plans, insurance claim deadlines.",
+   "direct": [
+    {
+     "date": "2025-07-08",
+     "url": "https://forums.moneysavingexpert.com/discussion/6617040/overseas-visitor-charge-for-using-a-e",
+     "verified": "Round 3 (opening post read)",
+     "note": "Visiting relative billed over £1,000 after A&E; family cannot afford it (10 pages)"
+    },
+    {
+     "date": "2024-08-13",
+     "url": "https://forums.moneysavingexpert.com/discussion/6547527/nhs-debt-unsure",
+     "verified": "Round 3 (opening post read)",
+     "note": "£4,000 bill for a visiting relative after A&E and two nights; insurance claim window passed"
+    },
+    {
+     "date": "2023-11-17",
+     "url": "https://www.mumsnet.com/talk/cost_of_living/4944956-nhs-bill-for-ps1000",
+     "verified": "Round 3 (opening post read)",
+     "note": "Visiting 80-year-old father billed £1,000 after A&E (254 replies per metadata)"
+    },
+    {
+     "date": "2016-10-19",
+     "url": "https://www.mumsnet.com/talk/holidays/2759756-in-laws-visiting-us-in-uk-how-can-i-cover-medical-needs-insurance",
+     "verified": "Round 3 (opening post read)",
+     "note": "Insurance for in-laws visiting from India (older)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "High",
+   "impact": "High",
+   "time": "Evergreen",
+   "status": "Round 3",
+   "official": "NHS (Charges to Overseas Visitors) Regulations 2015 as amended; DHSC overseas visitor charging guidance; Immigration Rules SUI 16.1",
+   "specialist": "NHS overseas-visitor charging specialist",
+   "money": false,
+   "related": "visiting-parents-healthcare-england; visiting-family-uk-visitor-visa-eta",
+   "priority": "P1",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "urls": []
+  },
+  {
+   "id": "QR-074",
+   "sources": [
+    "R3-2"
+   ],
+   "classification": "New Guide",
+   "question": "I am a care worker on a sponsored visa: unpaid travel time and short hours. What can I do without risking my visa?",
+   "audience": "Care workers on Skilled Worker or Health and Care visas",
+   "coverage": "adult-social-care-worker-sponsorship (checking a sponsor) and skilled-worker-job-loss-sponsorship-ends (losing sponsorship); pay and rights at work not covered",
+   "gap": "No Guide covers minimum wage including travel time, hours below the sponsored level, or raising problems safely.",
+   "direct": [
+    {
+     "date": "2024-07-10",
+     "url": "https://forums.moneysavingexpert.com/discussion/6540269/helping-somebody-whose-employer-is-awful",
+     "verified": "Round 3 (opening post read)",
+     "note": "Work-visa care worker; what can be done without endangering the visa"
+    },
+    {
+     "date": "2026-11-03",
+     "url": "https://www.mumsnet.com/talk/am_i_being_unreasonable/5595854-staff-being-taken-advantage-of-fed-up",
+     "verified": "Round 3 (opening post read)",
+     "note": "Domiciliary care worker: back-to-back calls, no travel or break time; visa status not stated (42 replies)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium (two verified threads; one recent, visa status not stated)",
+   "impact": "High",
+   "time": "Evergreen",
+   "status": "Round 3",
+   "official": "GOV.UK National Minimum Wage and working time; HMRC NMW travel-time guidance; Home Office sponsor guidance; Acas",
+   "specialist": "Employment law and immigration (OISC/IAA) review",
+   "money": false,
+   "related": "adult-social-care-worker-sponsorship; skilled-worker-job-loss-sponsorship-ends; QR items from R1-9, R1-21",
+   "priority": "P3",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "urls": []
+  },
+  {
+   "id": "QR-075",
+   "sources": [
+    "R3-3"
+   ],
+   "classification": "New Guide",
+   "question": "What happens to my workplace pension and State Pension if I leave the UK?",
+   "audience": "Workers who may leave the UK",
+   "coverage": "Pensions mentioned only in passing; no pension Guide",
+   "gap": "No Guide on auto-enrolment, pensions when leaving the UK, State Pension abroad, frozen versus uprated pensions.",
+   "direct": [
+    {
+     "date": "2025-01-15",
+     "url": "https://forums.moneysavingexpert.com/discussion/6580703/workplace-pensions-after-leaving-a-job-and-the-country",
+     "verified": "Round 3 (opening post read)",
+     "note": "Leaving a UK job and the country: what to do with the workplace pension"
+    },
+    {
+     "date": "2025-02-17",
+     "url": "https://forums.moneysavingexpert.com/discussion/6588784/help-deciding-how-best-to-use-pension-options-international-citizen",
+     "verified": "Round 3 (opening post read)",
+     "note": "Non-UK citizen with NI gaps planning a possible move abroad"
+    },
+    {
+     "date": "2025-07-03",
+     "url": "https://forums.moneysavingexpert.com/discussion/6616020/state-pension-in-2-countries",
+     "verified": "Round 3 (opening post read)",
+     "note": "State Pensions from two countries"
+    },
+    {
+     "date": "2025-10-12",
+     "url": "https://forums.moneysavingexpert.com/discussion/6633912/deferring-pension-when-moving-abroad",
+     "verified": "Round 3 (opening post read)",
+     "note": "Deferring the State Pension when moving outside the EU, CH, NZ or CA"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Medium (four verified 2025 threads; not newcomer-specific)",
+   "impact": "Medium",
+   "time": "Evergreen",
+   "status": "Round 3",
+   "official": "GOV.UK workplace pensions; State Pension if you retire abroad; voluntary National Insurance; International Pension Centre; MoneyHelper; The Pensions Regulator",
+   "specialist": "Regulated pensions and tax review",
+   "money": true,
+   "related": "national-insurance-number-newcomers; uk-paye-tax-codes-national-insurance; R1-37",
+   "priority": "Hold (Money restrictions)",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "urls": []
+  },
+  {
+   "id": "QR-076",
+   "sources": [
+    "R3-7"
+   ],
+   "classification": "Cross-linking opportunity",
+   "question": "My permission is time-limited: what does Right to Rent mean when it ends?",
+   "audience": "Tenants with time-limited permission; landlords",
+   "coverage": "renting-referencing-checks explains the initial check only",
+   "gap": "Follow-up checks before permission ends, from the tenant side; link to eVisa share-code help.",
+   "direct": [
+    {
+     "date": "year not shown",
+     "url": "https://forums.moneysavingexpert.com/discussion/6652111/right-to-rent",
+     "verified": "Round 3 (opening post read)",
+     "note": "Landlord asks about letting to someone whose permission ends on a set date ('25 January', year not shown)"
+    }
+   ],
+   "indirect": [],
+   "unverified": [],
+   "confidence": "Low (one landlord-side thread, year not shown)",
+   "impact": "Low",
+   "time": "Evergreen",
+   "status": "Round 3 (lower-priority improvement plus cross-link)",
+   "official": "GOV.UK Right to Rent landlord guidance; GOV.UK prove your right to rent",
+   "specialist": "None identified",
+   "money": false,
+   "related": "renting-referencing-checks; eVisa troubleshooting item",
+   "priority": "P4",
+   "human_language_review": "Fluent review of all five locales recommended before publication; not done; must not be claimed",
+   "urls": []
+  }
+ ]
+}
