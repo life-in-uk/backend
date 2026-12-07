@@ -1,0 +1,41 @@
+{
+  "slug": "renting-guarantors",
+  "category": "renting",
+  "status": "DRAFT",
+  "sourceLocale": "zh-CN",
+  "sourcesVerifiedOn": "2026-12-07",
+  "editorialStatus": "PRIVATE PROPOSAL. Only the advance-rent claim was rechecked. AI-assisted evidence prepared; owner review outstanding.",
+  "canonicalization": "guide-content-v1",
+  "variants": [
+    {
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "cc0d9ffabf21589249008891e05d19dd69d2ba02cbbe8c869fe22822d5bdd0df",
+      "contentSha256": "050fdfe891b7b7f3f82b9b7b018f922b18051400ec2b9e458c89f371527c75b4"
+    },
+    {
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "794c7366ddef06b4708c997ad4699be8ec94163737e1e4816860b609327f1921",
+      "contentSha256": "17e1e7338c19ecf8ae71992d71ce2a6dae0daa02abace11f587e1d460eecf451"
+    },
+    {
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "e04857d43367960d7e3a565f2e5a17bf8def366bcb7509dd2614927e9c3fa9fe",
+      "contentSha256": "cabac7c39eb44526cddd7a02b9f1067cae04e9976e36949e638390774cf117d4"
+    },
+    {
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "97a24fc49266baf46a1628d34788c6e7dd2877668c91cf4074153cfd1a04fde5",
+      "contentSha256": "f0a1d2c7d66c037a8c96d04f5ce6ce1f016fb2223de88f2d096c1eb86b4bd484"
+    },
+    {
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "c1b305915ac7acbad81b6da9e5149284930627636b5d654f75d9b702b3424e3d",
+      "contentSha256": "09084031dd5ddd88fa804072bde3786193d6cef0bac0061637fc1433f9cf745a"
+    }
+  ]
+}

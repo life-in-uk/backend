@@ -1,0 +1,67 @@
+{
+  "schema": "guide-release-v2",
+  "verifiedOn": "2026-12-07",
+  "validFrom": "2026-12-07T03:56:37Z",
+  "articles": {
+    "renting-deposits-fees": {
+      "manifestPath": "docs/editorial/rent-in-advance-2026-12-07/renting-deposits-fees/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "31fb765091f39b15782c9cfec767fde48e69609e9e7166de0123981816fcd161",
+      "predecessor": {
+        "sourceRevisionId": "ec673ba6-6db9-41da-9d58-879841855160",
+        "contentHashes": {
+          "zh-CN": "fecd3011fef0c9d4e18462ff80b17f5036b55fc850a5757d087b843003d74ec0",
+          "zh-TW": "251b6dc728421d0c39ec60f86a91fb5205eb1dac58b757f612d7f3009c98ea43",
+          "en": "444f6c015cf840c3e67b1fc5d0d1362004d9684e1ea3af2890db7dce65f404af",
+          "ur": "573fbeeebc0638dc2ef1ae34753ae887e40302c450ed8643e1bed0caf46bda28",
+          "hi": "2c55bdb82bccef8303beb979f1b39ce09fb935b9a5722a4a5898b1eee6418698"
+        }
+      },
+      "adoptDigest": null
+    },
+    "renting-guarantors": {
+      "manifestPath": "docs/editorial/rent-in-advance-2026-12-07/renting-guarantors/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "7386fd609545e9339e278d935604f625d8287f27d99724fe2365badbe39a8309",
+      "predecessor": {
+        "sourceRevisionId": "3a5b9472-73ec-4197-8efc-20a38f20d4b2",
+        "contentHashes": {
+          "zh-CN": "089247784c2f6617e749dad164776206940fa59cb28bddd0a994c6fa0c6dfb6a",
+          "zh-TW": "6f4cec00224c9fe09ddad36d1832dc32c5555b93cff85cbd63347dcb491db65e",
+          "en": "ab5c7f6afbff438e22fd0805c4e77bad200d2e3870c2b4a7e95ae32eef959578",
+          "ur": "ce43a145ce53c7fd02e7361ba4255d28c0b6e4f3c403e16d43ad74f0dc6b468c",
+          "hi": "b61f394c5ee38cf7ecb2454b4bfbc0813aec685d575561176b29bd0a91ad6d9a"
+        }
+      },
+      "adoptDigest": null
+    },
+    "renting-letting-agent-overview": {
+      "manifestPath": "docs/editorial/rent-in-advance-2026-12-07/renting-letting-agent-overview/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "312bfb6e7d64bb4310f01e803256de52f47d51f8f0a69afde7e22841a296632a",
+      "predecessor": {
+        "sourceRevisionId": "7e305e05-edcc-4fd3-8620-e67cedf014ec",
+        "contentHashes": {
+          "zh-CN": "624acda325c7293d297b1ce1bc3b39abd9986ce29cf68b5e3d2f17200b1fe3f2",
+          "zh-TW": "694672f07dca77f17f0f570774b148175a72e10bec3f90fe75690018d0a4110f",
+          "en": "8bb7717f2c3b345666fd32a96a537ad680af211e5145b673be644d600f684254",
+          "ur": "33f81204d3de53821badd044f6203271bc39cdb4813302c8629651083fb9aba4",
+          "hi": "583d7e0d628cf3acf982fd41e1d55b0befcc1b920bd2e53a0583a4cfa26cdfcd"
+        }
+      },
+      "adoptDigest": null
+    },
+    "renting-referencing-checks": {
+      "manifestPath": "docs/editorial/rent-in-advance-2026-12-07/renting-referencing-checks/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "bca6c3bcf10ca1aca1eb772b9d990264f486f88794d9804edee7e6dd2e288f4c",
+      "predecessor": {
+        "sourceRevisionId": "8f96523f-1f8c-4b82-a5f5-ce4609160f5d",
+        "contentHashes": {
+          "zh-CN": "5532cfd7e503e55ad86715c6ee9ac6ce2401bdd70635032d1679d92f1d9465a8",
+          "zh-TW": "e9937da0b4ae1f8c740c3a40ad387794ffb3cc284de01b5535979e743fa9d756",
+          "en": "05213d0446978c64d001749ce4b4f6f34eac35f1be66e42968145f6e93a92766",
+          "ur": "c44fbe321ab0aa15828a4f9489268564963dd0c36edd2e0abbaf476a65defc90",
+          "hi": "6a9b0d992427ba4fa264d54beac5e55e82569ee371181a315e9b3703775bd849"
+        }
+      },
+      "adoptDigest": null
+    }
+  }
+}
