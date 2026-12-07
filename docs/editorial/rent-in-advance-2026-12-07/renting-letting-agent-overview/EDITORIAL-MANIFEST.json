@@ -1,0 +1,41 @@
+{
+  "slug": "renting-letting-agent-overview",
+  "category": "renting",
+  "status": "DRAFT",
+  "sourceLocale": "zh-CN",
+  "sourcesVerifiedOn": "2026-12-07",
+  "editorialStatus": "PRIVATE PROPOSAL. Only the advance-rent claim was rechecked. AI-assisted evidence prepared; owner review outstanding.",
+  "canonicalization": "guide-content-v1",
+  "variants": [
+    {
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "b25f00b46e50183b70b741b5f622e783a2d8a463b7f7e437fe4d9415d418d62b",
+      "contentSha256": "bf0ffbfe511a72b8e5be45e9e14a1536d681664bf488adb32a85a1b37de0fef2"
+    },
+    {
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "55d847164c60cfdb63124c22cad1ff508791fbdc333de12387b956b8919c4a18",
+      "contentSha256": "2ed6238d1ee4de14616c33c615b69f64309dae9f6d84d7e8b0cca482a2f6f36f"
+    },
+    {
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "53edffc28868fa9462f7f9b278b3213bbcb9123f6000b5c6c2639fd0dc57dee6",
+      "contentSha256": "22048b23bc05adac231db89344c098ba919368b60ac1bb4c91d309f69a62f3c0"
+    },
+    {
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "5b2f91990c6ea42a54e8e1891cd56564db3b256ba1e1b6b9db77c9d206cecfca",
+      "contentSha256": "9d4a46eb2532da741701c0a9fb860da8220da918a3624bfa1425ca9cb2530f50"
+    },
+    {
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "c22673b599b0dba41446a78e30bd43e25771f4fa25b4d97945e2a6934d00cc86",
+      "contentSha256": "72f34bcde9ae6f5fc4d4990792ebb83bc83f497531ed127d97b849e1968870d5"
+    }
+  ]
+}

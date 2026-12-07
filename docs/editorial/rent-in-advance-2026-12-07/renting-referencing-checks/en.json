@@ -1,0 +1,330 @@
+{
+  "slug": "renting-referencing-checks",
+  "category": "renting",
+  "title": "Tenant referencing: identity, income, credit and rental history",
+  "summary": "Checks when renting through an agent in England come in two kinds: the legally required Right to Rent check, and the agent's own income, credit and reference checks. What each looks at, what to do without a UK credit history, and what happens to a holding deposit if checks fail. Checked on 15 November 2026.",
+  "content": "# Tenant referencing: identity, income, credit and rental history\n\n> **Checked on: 15 November 2026.** For renting through a **letting agent** in **England**. For the whole process, see \"Renting through a letting agent in England: the full process from search to signing\".\n\n## 1. Two kinds of check: do not mix them up\n\n- **The Right to Rent check**: required by law; it looks at whether your immigration status allows you to rent in England.\n- **Referencing**: the agent's and landlord's own practice; it looks at whether you are reliable and can afford the rent.\n\nYou **cannot be charged** for either. [See the official source](#guide-evidence-checks-no-fee)\n\n## 2. The Right to Rent check\n\n- Before you rent in England, you must prove your right to rent to the landlord. This is not required in Wales, Scotland or Northern Ireland. [See the official source](#guide-evidence-right-to-rent)\n- British or Irish citizens can show a passport or similar document; if you are not a British or Irish citizen, you can use an online **share code** or your original immigration documents. [See the official source](#guide-evidence-share-code-or-documents)\n- The choice is yours: the landlord **cannot reject you because you gave an eligible immigration document instead of a share code**. [See the official source](#guide-evidence-share-code-or-documents)\n- Landlords and agents must check **all adults** who will live in the property. [See the official source](#guide-evidence-all-adults)\n- For full details, see the GOV.UK page Prove your right to rent in England.\n\n## 3. What agents' referencing usually looks at\n\nThese are the agent's and landlord's **own practices**, not a single legal standard: [See the official source](#guide-evidence-no-minimum-credit)\n\n- **References**: a current or previous landlord, or your employer. If you cannot get a landlord reference, you can ask an employer, university or someone who knows you. [See the official source](#guide-evidence-references)\n- **Income and affordability**: they might look at an employment contract or employer letter, recent payslips or bank statements, or proof of benefits. [See the official source](#guide-evidence-affordability)\n- **Credit check**: only with your permission, and Shelter explains it does not affect your credit score. If you are not registered to vote at your current address, you might not show up. [See the official source](#guide-evidence-credit-permission)[See the official source](#guide-evidence-electoral-roll)\n\n## 4. No UK credit history, or newly arrived\n\n- Credit scores from one country do not usually count in another, so first-time renters in the UK may find credit checks harder. [See the official source](#guide-evidence-no-uk-history)\n- If it will be hard to show you can afford the rent (for example, you do not yet have a UK bank account), ask the agent what proof they need. [See the official source](#guide-evidence-ask-what-proof)\n- If a requirement means **nobody who has recently moved to the UK can rent**, Shelter says this could be discrimination. [See the official source](#guide-evidence-newcomer-discrimination)\n- If you fail the checks, you could offer a guarantor (see \"Guarantors: students, newcomers and people without a UK credit history\"). For a covered tenancy in England, how much rent can be requested after signing and before the tenancy starts depends on the rent period and any applicable exceptions. [See the official source](#guide-evidence-offer-guarantor)[See the official source](#guide-evidence-rent-in-advance-cap)\n\n## 5. If checks fail: your holding deposit\n\nYou should normally get your holding deposit back. It can only be kept in cases such as giving false or misleading information, changing your mind, not replying to reasonable requests, or **failing a Right to Rent check**. [See the official source](#guide-evidence-holding-deposit-rules) As long as you were honest about your finances, failing a credit or reference check should not normally cost you the holding deposit. [See the official source](#guide-evidence-honest-finances) For the holding deposit rules, see \"Holding deposits, tenancy deposits and permitted fees: what you can be asked to pay when renting in England\".\n\n## 6. Practical tips\n\n- Check your own credit record early, and be honest with the agent about any likely problems.\n- Have references and proof of income ready, but only provide them when the application needs them, and do not hand passports or similar documents to anyone you cannot verify.\n\n## Official and authoritative sources\n\n- Shelter England — Renting and credit checks by landlords and agents — https://england.shelter.org.uk/housing_advice/private_renting/how_landlords_and_letting_agents_check_tenants\n- GOV.UK — Prove your right to rent in England — https://www.gov.uk/prove-right-to-rent\n- Shelter England — How to rent: letter template for landlord references — https://england.shelter.org.uk/housing_advice/private_renting/how_to_rent_from_a_private_landlord_or_letting_agent/prepare_references\n- Shelter England — How to rent: check your income and credit score — https://england.shelter.org.uk/housing_advice/private_renting/how_to_rent_from_a_private_landlord_or_letting_agent/credit_checks\n- GOV.UK — Renters’ Rights Act overview for tenants — https://www.gov.uk/guidance/renters-rights-act-overview-for-tenants\n- GOV.UK — Tenant Fees Act 2019: guidance for tenants — https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants\n\nThe sources above were accessed on 15 November 2026.\n\nLast updated: 15 November 2026. This is general information, not legal advice, and it has not been reviewed by a lawyer; if the rules change, GOV.UK and the relevant law take precedence.\n",
+  "publishedAt": null,
+  "updatedAt": "2026-12-07T03:56:37Z",
+  "sources": [
+    {
+      "key": "shelter-checks",
+      "organisation": "Shelter England",
+      "title": "Renting and credit checks by landlords and agents",
+      "url": "https://england.shelter.org.uk/housing_advice/private_renting/how_landlords_and_letting_agents_check_tenants",
+      "accessedAt": "2026-11-15T21:29:03Z"
+    },
+    {
+      "key": "gov-right-to-rent",
+      "organisation": "GOV.UK",
+      "title": "Prove your right to rent in England",
+      "url": "https://www.gov.uk/prove-right-to-rent",
+      "accessedAt": "2026-11-15T21:29:03Z"
+    },
+    {
+      "key": "shelter-references",
+      "organisation": "Shelter England",
+      "title": "How to rent: letter template for landlord references",
+      "url": "https://england.shelter.org.uk/housing_advice/private_renting/how_to_rent_from_a_private_landlord_or_letting_agent/prepare_references",
+      "accessedAt": "2026-11-15T21:29:03Z"
+    },
+    {
+      "key": "shelter-credit",
+      "organisation": "Shelter England",
+      "title": "How to rent: check your income and credit score",
+      "url": "https://england.shelter.org.uk/housing_advice/private_renting/how_to_rent_from_a_private_landlord_or_letting_agent/credit_checks",
+      "accessedAt": "2026-11-15T21:29:03Z"
+    },
+    {
+      "key": "gov-rra-tenants",
+      "organisation": "GOV.UK",
+      "title": "Renters’ Rights Act overview for tenants",
+      "url": "https://www.gov.uk/guidance/renters-rights-act-overview-for-tenants",
+      "accessedAt": "2026-11-15T21:29:03Z"
+    },
+    {
+      "key": "gov-tfa-tenants",
+      "organisation": "GOV.UK",
+      "title": "Tenant Fees Act 2019: guidance for tenants",
+      "url": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
+      "accessedAt": "2026-11-15T21:29:03Z"
+    },
+    {
+      "key": "gov-rent-in-advance-tenants",
+      "organisation": "GOV.UK",
+      "title": "Assured periodic tenancies: Rent in advance and deposits",
+      "url": "https://www.gov.uk/assured-periodic-tenancies-tenants/rent-in-advance-and-deposits",
+      "accessedAt": "2026-12-07T03:56:37Z"
+    },
+    {
+      "key": "gov-rent-in-advance-enforce",
+      "organisation": "Ministry of Housing, Communities & Local Government",
+      "title": "Asking for rent in advance: guidance for local authorities",
+      "url": "https://www.gov.uk/government/publications/asking-for-rent-in-advance-guidance-for-local-authorities/asking-for-rent-in-advance-guidance-for-local-authorities",
+      "accessedAt": "2026-12-07T03:56:37Z"
+    },
+    {
+      "key": "housing-act-initial-rent",
+      "organisation": "legislation.gov.uk",
+      "title": "Housing Act 1988, section 4B",
+      "url": "https://www.legislation.gov.uk/ukpga/1988/50/section/4B",
+      "accessedAt": "2026-12-07T03:56:37Z"
+    },
+    {
+      "key": "rra-pre-tenancy",
+      "organisation": "legislation.gov.uk",
+      "title": "Renters’ Rights Act 2025, section 9",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/9",
+      "accessedAt": "2026-12-07T03:56:37Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "checks-no-fee",
+      "statement": "Shelter explains that landlords and agents cannot charge fees for these checks.",
+      "supports": [
+        {
+          "sourceKey": "shelter-checks",
+          "locator": "Renting and credit checks by landlords and agents",
+          "excerpt": "Landlords and agents cannot charge fees for these checks.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "right-to-rent",
+      "statement": "You must prove your right to rent to the landlord before renting in England; this is not needed in Wales, Scotland or Northern Ireland.",
+      "supports": [
+        {
+          "sourceKey": "gov-right-to-rent",
+          "locator": "Overview",
+          "excerpt": "Before you can rent in England, you need to prove your right to rent to your landlord.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        },
+        {
+          "sourceKey": "gov-right-to-rent",
+          "locator": "Overview",
+          "excerpt": "You do not need to prove your right to rent in Wales, Scotland or Northern Ireland.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "share-code-or-documents",
+      "statement": "People who are not British or Irish citizens can prove their right to rent with a share code or original immigration documents, and can choose which; a landlord cannot reject an application because an eligible immigration document was given instead of a share code.",
+      "supports": [
+        {
+          "sourceKey": "gov-right-to-rent",
+          "locator": "Overview: If you're not a British or Irish citizen",
+          "excerpt": "If you’re not a British or Irish citizen, you can prove your right to rent in England with:",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        },
+        {
+          "sourceKey": "gov-right-to-rent",
+          "locator": "Overview: If you're not a British or Irish citizen",
+          "excerpt": "You can choose which option you use. Your landlord cannot reject your application because you gave them an eligible immigration document instead of a share code, for example.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "all-adults",
+      "statement": "Shelter explains that private landlords and agents must check the immigration status of all adults who live in a property they rent.",
+      "supports": [
+        {
+          "sourceKey": "shelter-references",
+          "locator": "Get all your other documents ready",
+          "excerpt": "Private landlords and agents must check the immigration status of all adults who live in a property they rent.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "no-minimum-credit",
+      "statement": "Shelter explains that landlords and agents do not have to check credit scores and there is no minimum credit score for private renting, but they might set their own.",
+      "supports": [
+        {
+          "sourceKey": "shelter-credit",
+          "locator": "Do you need a credit check?",
+          "excerpt": "Landlords and agents do not have to check your credit score.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        },
+        {
+          "sourceKey": "shelter-credit",
+          "locator": "Do you need a credit check?",
+          "excerpt": "There's no minimum credit score for private renting. But landlords and agents might set their own.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "references",
+      "statement": "Landlords or agents might ask for references from a current or previous landlord or employer; if you cannot get a landlord reference, you can ask someone else.",
+      "supports": [
+        {
+          "sourceKey": "shelter-checks",
+          "locator": "Reference checks",
+          "excerpt": "Landlords or agents might ask for references from:",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        },
+        {
+          "sourceKey": "shelter-references",
+          "locator": "If you cannot get a landlord reference letter",
+          "excerpt": "You can ask someone else for a reference.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "affordability",
+      "statement": "Landlords and agents usually check you can pay the rent and might ask for an employment contract or employer letter, recent payslips or bank statements, or proof of benefits.",
+      "supports": [
+        {
+          "sourceKey": "shelter-checks",
+          "locator": "Income or affordability checks",
+          "excerpt": "Landlords and agents usually check that you can pay the rent.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "credit-permission",
+      "statement": "Shelter explains that landlords and agents can only run a credit check with your permission, and a credit check does not affect your credit score.",
+      "supports": [
+        {
+          "sourceKey": "shelter-checks",
+          "locator": "Credit checks",
+          "excerpt": "Landlords and agents can only run a credit check with your permission.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        },
+        {
+          "sourceKey": "shelter-checks",
+          "locator": "Credit checks",
+          "excerpt": "A credit check does not affect your credit score.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "electoral-roll",
+      "statement": "You might not show up on a soft credit search if you are not registered to vote where you live.",
+      "supports": [
+        {
+          "sourceKey": "shelter-checks",
+          "locator": "Credit checks",
+          "excerpt": "You might not show up on a soft credit search if you're not registered to vote where you live.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "no-uk-history",
+      "statement": "Credit scores from one country do not usually count in another, which can make things difficult for first-time renters and people who have not rented in the UK before.",
+      "supports": [
+        {
+          "sourceKey": "shelter-credit",
+          "locator": "Prepare for credit checks",
+          "excerpt": "Credit scores from one country do not usually count in another. This can make things difficult for first time renters and people who have not rented in the UK before.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "ask-what-proof",
+      "statement": "If it will be hard to show you can afford the rent, for example because you do not have a UK bank account, ask the landlord or agent what proof they need.",
+      "supports": [
+        {
+          "sourceKey": "shelter-credit",
+          "locator": "Show what you can afford",
+          "excerpt": "Ask them what proof they need if you think it will be hard to show you can afford the rent. For example, because you do not have a bank account in the UK.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "newcomer-discrimination",
+      "statement": "Shelter says that a requirement such as a UK bank account or passing credit checks could be discrimination if it means nobody who has recently moved to the UK can rent.",
+      "supports": [
+        {
+          "sourceKey": "shelter-references",
+          "locator": "Discrimination when looking for a home",
+          "excerpt": "This could be discrimination if it means nobody who has recently moved to the UK can rent.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "offer-guarantor",
+      "statement": "If you fail an income, credit or reference check, you could offer to provide a guarantor.",
+      "supports": [
+        {
+          "sourceKey": "shelter-checks",
+          "locator": "If you do not pass checks",
+          "excerpt": "If you fail an income, credit or reference check, you could offer to provide a guarantor.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "rent-in-advance-cap",
+      "statement": "For a covered assured periodic tenancy in England, a landlord or letting agent must not ask for, encourage or accept rent before all parties have signed. After all parties sign and before the tenancy starts, they can usually ask for up to the first month’s rent if you pay monthly, or up to the first 28 days’ rent if you pay more often than monthly, such as weekly. Check the official exceptions for social or supported housing and tenancies arranged by a council to meet a homelessness duty. The new rules started on 1 May 2026. They do not apply to agreements signed or advance rent paid before that date.",
+      "supports": [
+        {
+          "sourceKey": "gov-rent-in-advance-tenants",
+          "locator": "Rent in advance and deposits; Before the tenancy starts; When you can be asked to pay more rent",
+          "excerpt": null,
+          "note": "Check the pre-signing rules and usual limits between signing and the start."
+        },
+        {
+          "sourceKey": "gov-rent-in-advance-enforce",
+          "locator": "Scope and 1 May 2026 exclusions; Before a landlord and tenant sign; Pre-tenancy period",
+          "excerpt": null,
+          "note": "Check applicability, exceptions and the exclusions before 1 May 2026."
+        },
+        {
+          "sourceKey": "housing-act-initial-rent",
+          "locator": "Sections 4B(1)–(2) and (12), including initial rent, permitted pre-tenancy period and excepted tenancy",
+          "excerpt": null,
+          "note": "Check the rent periods that count as initial rent and the statutory exceptions."
+        },
+        {
+          "sourceKey": "rra-pre-tenancy",
+          "locator": "Section 9(2), (4) and commencement annotation; Tenant Fees Act 2019 section 5A",
+          "excerpt": null,
+          "note": "Check the prohibition on requesting, encouraging or accepting rent before the tenancy is entered into."
+        }
+      ]
+    },
+    {
+      "key": "holding-deposit-rules",
+      "statement": "A holding deposit should be returned unless the tenant gives false or misleading information, changes their mind, does not reply to requests for information, documents or action, or fails a Right to Rent check.",
+      "supports": [
+        {
+          "sourceKey": "gov-tfa-tenants",
+          "locator": "Refundable holding deposit",
+          "excerpt": "You should always get your holding deposit money back unless:",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        },
+        {
+          "sourceKey": "gov-tfa-tenants",
+          "locator": "Refundable holding deposit",
+          "excerpt": "you fail a Right to Rent check",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "honest-finances",
+      "statement": "Shelter explains that your holding deposit should be returned as long as you were honest about your finances.",
+      "supports": [
+        {
+          "sourceKey": "shelter-checks",
+          "locator": "If you paid a holding deposit",
+          "excerpt": "Your holding deposit should be returned as long as you were honest about your finances.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    }
+  ],
+  "status": "DRAFT"
+}

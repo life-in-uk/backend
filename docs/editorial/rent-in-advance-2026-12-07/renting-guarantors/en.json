@@ -1,0 +1,293 @@
+{
+  "slug": "renting-guarantors",
+  "category": "renting",
+  "title": "Guarantors: students, newcomers and people without a UK credit history",
+  "summary": "When renting through an agent in England, a guarantor is a condition the landlord or agent can set, not a legal requirement for every tenant. What a guarantor takes on, how far a guarantee goes in shared homes, guarantor companies and other options, and guarantee agreements made before May 2026. Checked on 15 November 2026.",
+  "content": "# Guarantors: students, newcomers and people without a UK credit history\n\n> **Checked on: 15 November 2026.** For renting through a **letting agent** in **England**. A guarantor is only needed if the agent or landlord asks for one; for the checks themselves, see \"Tenant referencing: identity, income, credit and rental history\".\n\n## 1. Do you have to have a guarantor?\n\n**It is not a legal requirement for everyone.** A landlord can make \"a suitable rent guarantor\" a condition of the tenancy, and a landlord or agent may ask you to provide one. [See the official source](#guide-evidence-guarantor-is-condition) Whether to ask, and what kind of guarantor, is the landlord's and agent's commercial decision; not every student has to have a guarantor.\n\n## 2. What a guarantor takes on\n\n- A guarantor is usually a parent or close relative who agrees to pay your rent if you do not. If you do not pay, the landlord can ask the guarantor; if the guarantor does not pay, the landlord can take them to court. [See the official source](#guide-evidence-guarantor-liability)\n- A guarantee agreement must be **in writing** and sets out the guarantor's legal obligations. [See the official source](#guide-evidence-in-writing)\n- Many guarantee agreements cover more than rent, such as damage to the property; the guarantor should also read the tenancy agreement itself. [See the official source](#guide-evidence-beyond-rent)\n- The landlord may check the guarantor in the same way as you, for example with a credit check or information about their finances. [See the official source](#guide-evidence-guarantor-checks)\n\n## 3. Take extra care in shared homes\n\nWhen several people sign one agreement (a joint tenancy), the guarantee often covers **all of the rent**, not just your share. Read the guarantee carefully before signing and ask about anything unclear; you can also try negotiating with the landlord to limit it to your own rent and any damage you cause. [See the official source](#guide-evidence-joint-tenancy)\n\n## 4. When the guarantee ends\n\nMany guarantee agreements have no end date and refer to liability \"under this tenancy\", which can mean the guarantee lasts as long as the tenancy. You can try to negotiate a time limit, or a way for the guarantor to end it early. [See the official source](#guide-evidence-when-it-ends)\n\n## 5. No guarantor in the UK\n\n- Landlords usually want a guarantor who lives in the UK, which can be a problem for people coming from abroad, such as international students. [See the official source](#guide-evidence-uk-based)\n- Some companies charge to act as your guarantor. [See the official source](#guide-evidence-guarantor-companies) You can choose to use one, but the landlord or agent **cannot make you pay for** such a service. [See the official source](#guide-evidence-no-forced-service)\n- Your council's housing department might have a scheme to help if you do not have a guarantor. [See the official source](#guide-evidence-council-schemes)\n- For a covered tenancy in England, how much rent can be requested after signing and before the tenancy starts depends on the rent period and any applicable exceptions. [See the official source](#guide-evidence-rent-in-advance-cap)\n\n## 6. Guarantee agreements made before May 2026\n\nThe terms of a guarantee agreement made before 1 May 2026 may be affected by the tenancy reforms in the Renters' Rights Act. If you are unsure whether yours is affected, you or your guarantor may wish to get independent legal advice. [See the official source](#guide-evidence-pre-may-2026)\n\n## Official and authoritative sources\n\n- GOV.UK — Fees you can charge as part of a tenancy — https://www.gov.uk/guidance/fees-you-can-charge-as-part-of-a-tenancy\n- GOV.UK — Tenant Fees Act 2019: guidance for tenants — https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants\n- Citizens Advice — If you need a guarantor to start renting — https://www.citizensadvice.org.uk/housing/starting-to-rent-from-a-private-landlord/using-a-guarantor/\n- Shelter England — How to rent with a poor credit history — https://england.shelter.org.uk/housing_advice/private_renting/how_to_rent_with_a_poor_credit_history\n- GOV.UK — Renters’ Rights Act overview for tenants — https://www.gov.uk/guidance/renters-rights-act-overview-for-tenants\n\nThe sources above were accessed on 15 November 2026.\n\nLast updated: 15 November 2026. This is general information, not legal advice, and it has not been reviewed by a lawyer; if the rules change, GOV.UK and the relevant law take precedence.\n",
+  "publishedAt": null,
+  "updatedAt": "2026-12-07T03:56:37Z",
+  "sources": [
+    {
+      "key": "gov-fees-landlords",
+      "organisation": "GOV.UK",
+      "title": "Fees you can charge as part of a tenancy",
+      "url": "https://www.gov.uk/guidance/fees-you-can-charge-as-part-of-a-tenancy",
+      "accessedAt": "2026-11-15T21:29:03Z"
+    },
+    {
+      "key": "gov-tfa-tenants",
+      "organisation": "GOV.UK",
+      "title": "Tenant Fees Act 2019: guidance for tenants",
+      "url": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
+      "accessedAt": "2026-11-15T21:29:03Z"
+    },
+    {
+      "key": "ca-guarantor",
+      "organisation": "Citizens Advice",
+      "title": "If you need a guarantor to start renting",
+      "url": "https://www.citizensadvice.org.uk/housing/starting-to-rent-from-a-private-landlord/using-a-guarantor/",
+      "accessedAt": "2026-11-15T21:29:03Z"
+    },
+    {
+      "key": "shelter-poor-credit",
+      "organisation": "Shelter England",
+      "title": "How to rent with a poor credit history",
+      "url": "https://england.shelter.org.uk/housing_advice/private_renting/how_to_rent_with_a_poor_credit_history",
+      "accessedAt": "2026-11-15T21:29:03Z"
+    },
+    {
+      "key": "gov-rra-tenants",
+      "organisation": "GOV.UK",
+      "title": "Renters’ Rights Act overview for tenants",
+      "url": "https://www.gov.uk/guidance/renters-rights-act-overview-for-tenants",
+      "accessedAt": "2026-11-15T21:29:03Z"
+    },
+    {
+      "key": "gov-rent-in-advance-tenants",
+      "organisation": "GOV.UK",
+      "title": "Assured periodic tenancies: Rent in advance and deposits",
+      "url": "https://www.gov.uk/assured-periodic-tenancies-tenants/rent-in-advance-and-deposits",
+      "accessedAt": "2026-12-07T03:56:37Z"
+    },
+    {
+      "key": "gov-rent-in-advance-enforce",
+      "organisation": "Ministry of Housing, Communities & Local Government",
+      "title": "Asking for rent in advance: guidance for local authorities",
+      "url": "https://www.gov.uk/government/publications/asking-for-rent-in-advance-guidance-for-local-authorities/asking-for-rent-in-advance-guidance-for-local-authorities",
+      "accessedAt": "2026-12-07T03:56:37Z"
+    },
+    {
+      "key": "housing-act-initial-rent",
+      "organisation": "legislation.gov.uk",
+      "title": "Housing Act 1988, section 4B",
+      "url": "https://www.legislation.gov.uk/ukpga/1988/50/section/4B",
+      "accessedAt": "2026-12-07T03:56:37Z"
+    },
+    {
+      "key": "rra-pre-tenancy",
+      "organisation": "legislation.gov.uk",
+      "title": "Renters’ Rights Act 2025, section 9",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/26/section/9",
+      "accessedAt": "2026-12-07T03:56:37Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "guarantor-is-condition",
+      "statement": "A landlord can ask for a suitable rent guarantor as a condition of granting the tenancy; a landlord may also ask the tenant to provide a guarantor.",
+      "supports": [
+        {
+          "sourceKey": "gov-fees-landlords",
+          "locator": "Prohibited payments: guarantors",
+          "excerpt": "You can ask a tenant to provide a suitable rent guarantor as a condition of granting the tenancy",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        },
+        {
+          "sourceKey": "gov-tfa-tenants",
+          "locator": "Prohibited payments",
+          "excerpt": "Your landlord may also ask for you to provide a guarantor.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "guarantor-liability",
+      "statement": "A guarantor agrees to pay the rent if the tenant does not; if the guarantor does not pay, the landlord can take them to court.",
+      "supports": [
+        {
+          "sourceKey": "ca-guarantor",
+          "locator": "If you need a guarantor to start renting",
+          "excerpt": "A guarantor is someone who agrees to pay your rent if you don't pay it, for example a parent or close relative.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        },
+        {
+          "sourceKey": "ca-guarantor",
+          "locator": "If you need a guarantor to start renting",
+          "excerpt": "If your guarantor doesn't pay, your landlord can take them to court.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "in-writing",
+      "statement": "A guarantee agreement is legally required to be in writing and sets out the guarantor's legal obligations.",
+      "supports": [
+        {
+          "sourceKey": "ca-guarantor",
+          "locator": "If you need a guarantor to start renting",
+          "excerpt": "There is a legal requirement for a guarantee agreement to be in writing. The agreement sets out the guarantor's legal obligations.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "beyond-rent",
+      "statement": "Many guarantee agreements also cover other tenancy conditions such as damage to the property, so the guarantor should check the tenancy agreement.",
+      "supports": [
+        {
+          "sourceKey": "ca-guarantor",
+          "locator": "Is a guarantor only liable for unpaid rent?",
+          "excerpt": "In many cases, a guarantee agreement also extends to other conditions under the tenancy - for example, any damage caused to the property.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "guarantor-checks",
+      "statement": "The landlord might check the guarantor can pay in the same way they checked the tenant, for example with a credit check.",
+      "supports": [
+        {
+          "sourceKey": "ca-guarantor",
+          "locator": "If you need a guarantor to start renting",
+          "excerpt": "Your landlord might want to check your guarantor is able to pay the rent in the same way they've checked your ability to pay.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        },
+        {
+          "sourceKey": "shelter-poor-credit",
+          "locator": "Guarantors",
+          "excerpt": "Your guarantor might have to:",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "joint-tenancy",
+      "statement": "In a joint tenancy the guarantee commonly covers all of the rent, not just your share; it may be possible to negotiate a narrower guarantee.",
+      "supports": [
+        {
+          "sourceKey": "ca-guarantor",
+          "locator": "Guarantors of tenants who live in shared accommodation",
+          "excerpt": "it's common for the guarantee to apply to all of the rent, and not just your share.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        },
+        {
+          "sourceKey": "ca-guarantor",
+          "locator": "Guarantors of tenants who live in shared accommodation",
+          "excerpt": "It might be possible to negotiate with the landlord for a change to a guarantee agreement.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "when-it-ends",
+      "statement": "Many guarantee agreements are open-ended and may last as long as the tenancy; you may be able to negotiate a time limit or a way to end it early.",
+      "supports": [
+        {
+          "sourceKey": "ca-guarantor",
+          "locator": "When the guarantor's liability ends",
+          "excerpt": "Many guarantee agreements are open-ended and will refer to liability ‘under this tenancy/agreement’.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        },
+        {
+          "sourceKey": "ca-guarantor",
+          "locator": "Checking the guarantee agreement",
+          "excerpt": "It might be possible to negotiate a time limit to the guarantee, or a way for the guarantor to end it early.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "uk-based",
+      "statement": "Landlords usually want a guarantor who lives in the UK, which can be a problem for people coming from abroad such as international students.",
+      "supports": [
+        {
+          "sourceKey": "ca-guarantor",
+          "locator": "Does the guarantor have to live in the UK?",
+          "excerpt": "Landlords will usually want a guarantor who lives in the UK",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        },
+        {
+          "sourceKey": "ca-guarantor",
+          "locator": "Does the guarantor have to live in the UK?",
+          "excerpt": "if you're an international student.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "guarantor-companies",
+      "statement": "Shelter explains that there are guarantor companies that charge to be your guarantor.",
+      "supports": [
+        {
+          "sourceKey": "shelter-poor-credit",
+          "locator": "Guarantors",
+          "excerpt": "There are guarantor companies that charge to be your guarantor.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "no-forced-service",
+      "statement": "Tenants can choose a professional guarantor service, but a landlord is not allowed to make a tenant pay for a loan, insurance or a service contract as part of the tenancy.",
+      "supports": [
+        {
+          "sourceKey": "gov-tfa-tenants",
+          "locator": "Prohibited payments",
+          "excerpt": "You can choose to use any of these things, but your landlord is not allowed to make you pay for a loan, pay for insurance or start a contract for a service as part of your tenancy.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "council-schemes",
+      "statement": "Your council's housing department might have a scheme to help if you do not have a guarantor.",
+      "supports": [
+        {
+          "sourceKey": "shelter-poor-credit",
+          "locator": "Guarantors",
+          "excerpt": "Your council's housing department might have a scheme to help if you do not have a guarantor.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    },
+    {
+      "key": "rent-in-advance-cap",
+      "statement": "For a covered assured periodic tenancy in England, a landlord or letting agent must not ask for, encourage or accept rent before all parties have signed. After all parties sign and before the tenancy starts, they can usually ask for up to the first month’s rent if you pay monthly, or up to the first 28 days’ rent if you pay more often than monthly, such as weekly. Check the official exceptions for social or supported housing and tenancies arranged by a council to meet a homelessness duty. The new rules started on 1 May 2026. They do not apply to agreements signed or advance rent paid before that date.",
+      "supports": [
+        {
+          "sourceKey": "gov-rent-in-advance-tenants",
+          "locator": "Rent in advance and deposits; Before the tenancy starts; When you can be asked to pay more rent",
+          "excerpt": null,
+          "note": "Check the pre-signing rules and usual limits between signing and the start."
+        },
+        {
+          "sourceKey": "gov-rent-in-advance-enforce",
+          "locator": "Scope and 1 May 2026 exclusions; Before a landlord and tenant sign; Pre-tenancy period",
+          "excerpt": null,
+          "note": "Check applicability, exceptions and the exclusions before 1 May 2026."
+        },
+        {
+          "sourceKey": "housing-act-initial-rent",
+          "locator": "Sections 4B(1)–(2) and (12), including initial rent, permitted pre-tenancy period and excepted tenancy",
+          "excerpt": null,
+          "note": "Check the rent periods that count as initial rent and the statutory exceptions."
+        },
+        {
+          "sourceKey": "rra-pre-tenancy",
+          "locator": "Section 9(2), (4) and commencement annotation; Tenant Fees Act 2019 section 5A",
+          "excerpt": null,
+          "note": "Check the prohibition on requesting, encouraging or accepting rent before the tenancy is entered into."
+        }
+      ]
+    },
+    {
+      "key": "pre-may-2026",
+      "statement": "The terms of a guarantee agreement made before 1 May 2026 may be affected by the Renters' Rights Act tenancy reforms; tenants or guarantors may wish to get independent legal advice if unclear.",
+      "supports": [
+        {
+          "sourceKey": "gov-tfa-tenants",
+          "locator": "Prohibited payments",
+          "excerpt": "If a guarantor agreement was entered into before 1 May 2026, then the terms of that agreement may be affected by the tenancy reforms included in the Renters Rights Act.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        },
+        {
+          "sourceKey": "gov-tfa-tenants",
+          "locator": "Prohibited payments",
+          "excerpt": "You or your guarantor may wish to seek independent legal advice if you are unclear whether a guarantor agreement is affected.",
+          "note": "Checked on 15 November 2026: the provision or explanation at the cited location matches this statement."
+        }
+      ]
+    }
+  ],
+  "status": "DRAFT"
+}

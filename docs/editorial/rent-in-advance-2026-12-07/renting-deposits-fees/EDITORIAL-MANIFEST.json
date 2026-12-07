@@ -1,0 +1,41 @@
+{
+  "slug": "renting-deposits-fees",
+  "category": "renting",
+  "status": "DRAFT",
+  "sourceLocale": "zh-CN",
+  "sourcesVerifiedOn": "2026-12-07",
+  "editorialStatus": "PRIVATE PROPOSAL. Only the advance-rent claim was rechecked. AI-assisted evidence prepared; owner review outstanding.",
+  "canonicalization": "guide-content-v1",
+  "variants": [
+    {
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "2de0da560cf6e1bdab093adc1a35e380dddc26712683db097a866b7c93782990",
+      "contentSha256": "4051b4c829c52e5297d166cdba09149b08143916238588094692298b4c43e139"
+    },
+    {
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "ba5e6de00561260c8bce100f9758d283a58c364d1dfd560bcc4a2cb2397e94af",
+      "contentSha256": "fc06a33048e24e390e132d979de457459991515a65c614592d0bd94ec5fafd53"
+    },
+    {
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "a779ff2df6065ae88963bc9c350ad64cdcd1db87b6e748672a3b446cef762603",
+      "contentSha256": "239d09054935a74f0c9c9fabe422d735c97d4fcf0dd3baf883570ded71ba4629"
+    },
+    {
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "130fed97d498a9a5ee6150bf71bcebca8f9c474f93d0b0d568fec51c667de486",
+      "contentSha256": "c952913a47057ebbf076b424ac1830218ec25cb9df2cb25b9fd432dbbd6283de"
+    },
+    {
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "c235672157cc6cbe4d3e7c375bad60156f32ca8a6ec4d821362009efc263e0c5",
+      "contentSha256": "94db25cb3cbcc53c927fd326e1bf6f0a6c8d600b60912aef41f872f2024aad3e"
+    }
+  ]
+}
