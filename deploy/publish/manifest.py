@@ -23,7 +23,7 @@ DOMAINS = {
     "health-nhs": "health", "family-visa": "family-visa", "work-visa": "work-visa",
     "settlement": "settlement", "money": "money", "renting": "renting",
     "university-applications-student-visas": "university-applications-student-visas",
-    "education": "education", "household-services": "household-services",
+    "education": "education", "household-services": "household-services", "travel-guides": "travel-guides",
 }
 IMMIGRATION = {"family-visa", "work-visa", "settlement", "university-applications-student-visas"}
 

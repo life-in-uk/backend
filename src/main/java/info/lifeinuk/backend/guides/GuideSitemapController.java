@@ -142,6 +142,7 @@ class GuideSitemapController {
             case "university-applications-student-visas" -> "university-applications-student-visas";
             case "education" -> "education";
             case "household-services" -> "household-services";
+            case "travel-guides" -> "travel-guides";
             default -> null;
         };
     }
