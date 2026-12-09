@@ -830,9 +830,28 @@ class GuideContentBatchTest {
         jdbc.update("UPDATE guide_locale_current SET valid_until = ? WHERE slug = ? AND locale = 'hi'",
                 java.sql.Timestamp.from(Instant.now().minusSeconds(1)), batch.slug());
         var partial = get("/sitemap.xml").body();
-        assertThat(partial).contains("http://127.0.0.1:5173/en/" + category + "/" + batch.slug())
-                .doesNotContain("http://127.0.0.1:5173/hi/" + category);
+        var categoryEntries = partial.lines().filter(line -> line.contains("/" + category)).toList();
+        assertThat(categoryEntries).hasSize(8).allSatisfy(entry ->
+                assertThat(entry).contains("hreflang=\"en-GB\"", "hreflang=\"x-default\"")
+                        .doesNotContain("hreflang=\"hi\"", "/hi/" + category));
         assertThat(get("/api/guides/" + batch.slug() + "/locales/hi").statusCode()).isEqualTo(404);
+
+        // Expiring the source locale leaves the other live locale pointers usable.
+        jdbc.update("UPDATE guide_locale_current SET valid_until = ? WHERE slug = ? AND locale = 'zh-CN'",
+                java.sql.Timestamp.from(Instant.now().minusSeconds(1)), batch.slug());
+        var translatedOnly = get("/sitemap.xml").body().lines()
+                .filter(line -> line.contains("/" + category)).toList();
+        assertThat(translatedOnly).hasSize(6).allSatisfy(entry ->
+                assertThat(entry).contains("hreflang=\"zh-TW\"", "hreflang=\"en-GB\"", "hreflang=\"ur\"")
+                        .doesNotContain("hreflang=\"hi\"", "hreflang=\"zh-CN\"", "hreflang=\"x-default\"",
+                                "/hi/" + category, "/zh-CN/" + category));
+        assertThat(get("/api/guides").body()).doesNotContain(batch.slug());
+        assertThat(get("/api/guides/" + batch.slug()).statusCode()).isEqualTo(404);
+        assertThat(get("/api/guides/" + batch.slug() + "/locales/zh-CN").statusCode()).isEqualTo(404);
+        for (String locale : List.of("zh-TW", "en", "ur")) {
+            assertThat(get("/api/guides/locales/" + locale).body()).contains(batch.slug());
+            assertThat(get("/api/guides/" + batch.slug() + "/locales/" + locale).statusCode()).isEqualTo(200);
+        }
 
         publications.withdraw(batch.slug(), publication, "synthetic rollback", "synthetic-owner");
         assertThat(get("/sitemap.xml").body()).isEqualTo(baseline);
