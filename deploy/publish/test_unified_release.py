@@ -4,6 +4,7 @@ from contextlib import nullcontext
 from copy import deepcopy
 import json
 from pathlib import Path
+import re
 import shutil
 from tempfile import TemporaryDirectory
 import unittest
@@ -72,6 +73,17 @@ class UnifiedReleaseTest(unittest.TestCase):
         self.assertEqual(approved["articles"][slug]["category"], category)
         self.assertIsNone(approved["articles"][slug]["predecessor"])
         self.assertEqual(set(payloads[slug]), set(ci.LOCALES))
+
+    def test_publisher_categories_match_backend_sitemap_routes(self):
+        source = (REPO / "src/main/java/info/lifeinuk/backend/guides/GuideSitemapController.java").read_text()
+        pairs = re.findall(r'case "([a-z0-9-]+)" -> "([a-z0-9-]+)";', source)
+        self.assertCountEqual(pairs, manifest.DOMAINS.items())
+
+    def test_unified_manifest_rejects_an_unknown_category(self):
+        approved, _, _ = release_manifest.load(self.archive, self.manifest)
+        approved["articles"][SLUG]["category"] = "unknown-guide-category"
+        with self.assertRaisesRegex(ci.Refused, "unsupported release entry"):
+            release_manifest.approved_articles(approved)
 
     def test_prepare_from_reviewed_paths_is_deterministic_and_fails_on_drift(self):
         again = self.root / "second.zip"
