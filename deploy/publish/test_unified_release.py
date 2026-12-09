@@ -43,6 +43,36 @@ class UnifiedReleaseTest(unittest.TestCase):
         self.manifest = release_manifest.build(self.root, self.spec.relative_to(self.root), self.archive)
         self.archive_sha = ci.digest(self.archive.read_bytes())
 
+    def test_travel_guide_uses_the_existing_five_locale_release_archive(self):
+        category = "travel-guides"
+        slug = "synthetic-travel-guide"
+        drafts = self.editorial / slug
+        drafts.mkdir()
+        fixture = REPO / "src/test/resources/guides/synthetic-evidence-import.json"
+        guide = manifest.read_json(fixture.read_bytes())
+        guide.update(slug=slug, category=category)
+        variants = []
+        for locale in ci.LOCALES:
+            file = drafts / f"{locale}.json"
+            item = {**guide, "title": f"Synthetic travel fixture ({locale})"}
+            raw = ci.encoded(item)
+            file.write_bytes(raw)
+            variants.append({"locale": locale, "path": file.name, "sha256": ci.digest(raw),
+                             "contentSha256": ci.digest(manifest.canonical_form(item).encode())})
+        reviewed = drafts / manifest.MANIFEST
+        reviewed.write_bytes(ci.encoded({"slug": slug, "category": category, "variants": variants}))
+        spec = {**self.spec_data, "articles": {
+            slug: {"manifestPath": str(reviewed.relative_to(self.root)),
+                   "manifestSha256": ci.digest(reviewed.read_bytes()), "predecessor": None, "adoptDigest": None},
+        }}
+        self.spec.write_bytes(ci.encoded(spec))
+        archive = self.root / "travel.zip"
+        digest = release_manifest.build(self.root, self.spec, archive)
+        approved, _, payloads = release_manifest.load(archive, digest)
+        self.assertEqual(approved["articles"][slug]["category"], category)
+        self.assertIsNone(approved["articles"][slug]["predecessor"])
+        self.assertEqual(set(payloads[slug]), set(ci.LOCALES))
+
     def test_prepare_from_reviewed_paths_is_deterministic_and_fails_on_drift(self):
         again = self.root / "second.zip"
         self.assertEqual(release_manifest.build(self.root, self.spec, again), self.manifest)

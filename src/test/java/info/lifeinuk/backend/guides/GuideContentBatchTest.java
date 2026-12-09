@@ -794,7 +794,8 @@ class GuideContentBatchTest {
     @CsvSource({
         "university-applications-student-visas, family-visa-v1",
         "education, standard-v1",
-        "household-services, standard-v1"
+        "household-services, standard-v1",
+        "travel-guides, standard-v1"
     })
     void categorySitemapAndPublicLocalesFollowPublicationAndWithdrawal(String category, String checklistId) throws Exception {
         var source = source("Category lifecycle fixture");
@@ -825,6 +826,14 @@ class GuideContentBatchTest {
         assertThatThrownBy(() -> publications.withdraw(batch.slug(), UUID.randomUUID(), "stale rollback", "synthetic-owner"))
                 .isInstanceOf(GuidePublicationService.Refused.class);
         assertThat(get("/sitemap.xml").body()).isEqualTo(xml);
+        // Simulate a locale whose current revision has expired while the others remain public.
+        jdbc.update("UPDATE guide_locale_current SET valid_until = ? WHERE slug = ? AND locale = 'hi'",
+                java.sql.Timestamp.from(Instant.now().minusSeconds(1)), batch.slug());
+        var partial = get("/sitemap.xml").body();
+        assertThat(partial).contains("http://127.0.0.1:5173/en/" + category + "/" + batch.slug())
+                .doesNotContain("http://127.0.0.1:5173/hi/" + category);
+        assertThat(get("/api/guides/" + batch.slug() + "/locales/hi").statusCode()).isEqualTo(404);
+
         publications.withdraw(batch.slug(), publication, "synthetic rollback", "synthetic-owner");
         assertThat(get("/sitemap.xml").body()).isEqualTo(baseline);
         for (String locale : GuideContentBatchService.LOCALES) {
