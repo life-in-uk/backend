@@ -3,7 +3,7 @@
     "student-finance-england-undergraduate": {
       "adoptDigest": null,
       "manifestPath": "docs/editorial/university-applications-student-visas/student-finance-england-undergraduate/EDITORIAL-MANIFEST.json",
-      "manifestSha256": "e9fcb91e9a29f8cbe404e52769ea60833f7f20c10922533ce13f857511359e13",
+      "manifestSha256": "74a89d7d6be22a3e4595a9de3af03c6a9ee25eb8d490fb10b306ed85ab9050cf",
       "predecessor": null
     },
     "student-visa-after-approval-arrival-enrolment": {
@@ -15,7 +15,7 @@
     "student-visa-cas-financial-english-evidence": {
       "adoptDigest": null,
       "manifestPath": "docs/editorial/university-applications-student-visas/student-visa-cas-financial-english-evidence/EDITORIAL-MANIFEST.json",
-      "manifestSha256": "e12f359fd5978a5bebc84c519650fefa0ed6f78939a61ab3f6b79ac11240ca89",
+      "manifestSha256": "0efd766f164fc52e02de785540bb230df4d3fd5982f6ec14a8eeb8c837f7ae94",
       "predecessor": null
     },
     "ucas-offers-results-day-clearing": {
