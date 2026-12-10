@@ -1,0 +1,41 @@
+{
+  "slug": "uk-private-parking-charge-notice",
+  "category": "household-services",
+  "status": "DRAFT",
+  "sourceLocale": "zh-CN",
+  "sourcesVerifiedOn": "2026-12-01",
+  "editorialStatus": "DRAFT · AI-assisted. No independent professional or fluent human-language review. No Production approval.",
+  "canonicalization": "guide-content-v1",
+  "variants": [
+    {
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "931bb3dc7c02f995e857dc1c29be47279dee356bb905bfab6f3e8667c41486cd",
+      "contentSha256": "4efa99a4b7e6bc35dcbc7c97de164ba4eb04838c7a799e7fecbc5e4edc6030e7"
+    },
+    {
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "525c6ac6bb37fb30430a76828ddfb4bf813a27f6cac1579dfddd71d44fcebebd",
+      "contentSha256": "be0e2e56279829ac820a1847e8fc3549932506ded6335193a8eff2b0a0e91f0c"
+    },
+    {
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "f9bcd693b888a819ffe8f246bd4a04b01e3f40e5751ba73e8ebb278315391a0f",
+      "contentSha256": "b0e5bf33c10471b29d5e1b49873165ccd3ad25c8cb17b4000b9c570316edf3bc"
+    },
+    {
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "e4cef38a4f6e5ecea2dfb76c8a43b57796eaa1f88526ac5807dd47d8c7a4c1fb",
+      "contentSha256": "7c3d8e98f27cc4193a39e916c49c85cde1eaddd36e6c52fc7fac626a4ccce223"
+    },
+    {
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "1fcf404818acb441ca9ba6059af329802cf5e58e8531a9382e63a656bd47c72d",
+      "contentSha256": "a1e0f3b7637de0af4169a8a385c9deed125a977a44b79e92c0eb2463ead773c5"
+    }
+  ]
+}

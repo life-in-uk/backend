@@ -1,0 +1,211 @@
+{
+  "slug": "uk-energy-bill-errors-complaints",
+  "category": "household-services",
+  "title": "Wrong energy bill, back bill or Direct Debit rise: check, challenge and complain",
+  "summary": "Energy bill too high or Direct Debit jumped? Check the readings, use the 12-month back-billing rule and take a complaint to the Energy Ombudsman.",
+  "content": "# Wrong energy bill, back bill or Direct Debit rise: check, challenge and complain\n\nLast updated: 2026-12-01\n\n## First work out what changed\n\nThis Guide covers homes in England, Scotland and Wales. A smell of gas or a supply emergency is different: use the emergency contacts in [energy tariffs and switching](/en/household-services/uk-energy-tariffs-switching).\n\nTake a photo of each meter now, showing the reading and serial number. Then check:\n1. **Estimated or actual?** An estimate may be wrong. Send a reading and ask for a corrected bill. [See evidence](#guide-evidence-high)\n2. **Is it your meter?** Compare the electricity **MPAN** and gas **MPRN** on the bill with the numbers registered to your address. [See evidence](#guide-evidence-high)\n3. **Did the price rise?** Compare the unit rate and standing charge with the last bill, separately from your usage. [See evidence](#guide-evidence-high)\n4. **Is it old usage?** Look at the dates. It may be a back bill. [See evidence](#guide-evidence-backbill)\n5. **Is it only the Direct Debit?** A monthly payment is not the same as the cost of the energy you used. [See evidence](#guide-evidence-debit)\n\n## If the Direct Debit jumped\n\nAsk how the new figure was worked out and which readings were used. The supplier must explain clearly. A fixed payment spreads a year's estimated use and may also collect a debt. If it does not reflect your use, ask for it to be lowered. You can also ask about paying each month only for what you use. [See evidence](#guide-evidence-debit) The amount must be based on the best and most current information the supplier has or should have. [See evidence](#guide-evidence-ddrule)\n\n**Example.** You use £90 a month on average, and owe £300. The supplier asks for £120. £90 covers current use and £30 goes to the debt, which would take 10 months. Ask for a longer plan if that is unaffordable. [See evidence](#guide-evidence-debit)\n\nYou must be told before the payment changes. [See evidence](#guide-evidence-debit)\n\n## If you are billed for old energy\n\nA supplier may only charge a household for energy, and standing charges, from the **12 months before** it bills you or otherwise tries to collect. This also applies if your Direct Debit was set too low. There are exceptions: it already charged you for that energy within the time limit and you did not pay, or it could not charge correctly because you were obstructive or manifestly unreasonable. Ofgem gives blocking meter access and ignoring payment requests as examples. You still pay for the last 12 months. [See evidence](#guide-evidence-backbill) [See evidence](#guide-evidence-licence)\n\n**Example.** Your first accurate bill arrives on 1 December 2026 and covers 1 April 2025 to 30 November 2026. Ask the supplier to remove energy and standing charges from before 1 December 2025, and to show the reading used for that date. [See evidence](#guide-evidence-backbill)\n\n## Suspected faulty or mixed-up meter\n\nThere could be a problem with the meter if bills suddenly rise while your use has not changed. [See evidence](#guide-evidence-high) Send photos of readings from several days and ask the supplier in writing to investigate. Do not open or alter the meter.\n\nIf you have just moved, see [setting up energy in a rental](/en/renting/renting-energy). If the bill includes dates before you became responsible for the home, dispute that part. Send the move-in reading and proof of your dates.\n\n## Complain in writing\n\n1. Contact the supplier and say \"This is a complaint\". State the problem, dates, readings and the result you want. [See evidence](#guide-evidence-complain)\n2. Attach meter photos, bills, statements and your tenancy or completion date.\n3. Keep the complaint reference and notes of calls.\n4. Keep paying what you accept is due if you can, and say which part is disputed.\n5. Go to the **Energy Ombudsman** if it is not resolved within **8 weeks**, or earlier with a **deadlock letter**. It will normally decide within 6 weeks. [See evidence](#guide-evidence-complain) It is free. After a deadlock letter you have 12 months. If you accept the decision, the supplier must carry it out. If you do not, you keep your other options. [See evidence](#guide-evidence-ombudsman)\n\nOfgem showed these periods on 1 December 2026. In June 2026 the government said it would shorten 8 weeks to 6, and recommended a 4-week target for decisions. Ofgem has also consulted on a 6-month back-billing limit for smart meters. We found no start dates, so check before you rely on them. [See evidence](#guide-evidence-proposals) Ofgem itself does not decide individual disputes. [See evidence](#guide-evidence-complain)\n\n## If you cannot afford it\n\nTell the supplier early, even while you dispute the bill. It should work with you on an affordable plan. Citizens Advice can help, and may refer urgent or vulnerable cases to the Extra Help Unit. [See evidence](#guide-evidence-complain) [See evidence](#guide-evidence-high)\n\n## Common mistakes\n\n- Comparing only the total, not the unit rate, days and readings.\n- Assuming an estimate must be paid without question.\n- Thinking back-billing removes the whole bill.\n- Switching before taking final readings.\n\n**Northern Ireland** has a separate market and regulator. [See evidence](#guide-evidence-ni) Heat networks have their own arrangements, but the Energy Ombudsman can consider complaints about them. [See evidence](#guide-evidence-complain) This is general information, not financial or legal advice.\n",
+  "status": "DRAFT",
+  "publishedAt": null,
+  "updatedAt": "2026-12-01T00:00:00Z",
+  "sources": [
+    {
+      "key": "high",
+      "organisation": "Citizens Advice",
+      "title": "If your energy bill seems too high",
+      "url": "https://www.citizensadvice.org.uk/consumer/energy/energy-supply/problems-with-your-energy-bill/energy-bill-too-high/",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "backbill",
+      "organisation": "Ofgem",
+      "title": "What to do if you get a back bill",
+      "url": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/what-do-if-you-get-back-bill",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "backbill-2",
+      "organisation": "Citizens Advice",
+      "title": "If you have not received an accurate energy bill in a while",
+      "url": "https://www.citizensadvice.org.uk/consumer/energy/energy-supply/problems-with-your-energy-bill/you-havent-received-a-gas-or-electricity-bill-in-a-while/",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "debit",
+      "organisation": "Citizens Advice",
+      "title": "If your energy supplier has increased your direct debit",
+      "url": "https://www.citizensadvice.org.uk/consumer/energy/energy-supply/problems-with-your-energy-bill/energy-supplier-has-increased-your-direct-debit/",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "complain",
+      "organisation": "Ofgem",
+      "title": "Complain about your energy supplier or network operator",
+      "url": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/complain-about-your-energy-supplier-or-network-operator",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "complain-2",
+      "organisation": "GOV.UK",
+      "title": "Fairer, faster redress in the energy market: consultation response",
+      "url": "https://www.gov.uk/government/consultations/fairer-faster-redress-in-the-energy-market/outcome/fairer-faster-redress-in-the-energy-market-consultation-response-accessible-webpage",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "licence",
+      "organisation": "Ofgem",
+      "title": "Licence modification: standard condition 21BA (back-billing)",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/docs/2018/03/backbilling_modification_notice_electricityfinal5march2018_-_website.pdf",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "ddrule",
+      "organisation": "Ofgem",
+      "title": "Licence modification: standard condition 27.15 (Direct Debit)",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2022-08/Decision%20Standard%20Licence%20ELECTRICITY.pdf",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "ombudsman",
+      "organisation": "Energy Ombudsman",
+      "title": "Frequently asked questions",
+      "url": "https://www.energyombudsman.org/faqs",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "proposals-2",
+      "organisation": "Ofgem",
+      "title": "Energy consumer outcomes: proposed implementation",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-06/Energy-Consumer-Outcomes-proposed-implementation.pdf",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "ni",
+      "organisation": "Utility Regulator",
+      "title": "Utility Regulator (Northern Ireland)",
+      "url": "https://www.uregni.gov.uk/",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "high",
+      "statement": "Citizens Advice lists reasons for a high bill, meter checks and help with bills.",
+      "supports": [
+        {
+          "sourceKey": "high",
+          "locator": "Estimated bills, wrong meter and faulty meter",
+          "excerpt": null,
+          "note": "Citizens Advice lists reasons for a high bill, meter checks and help with bills."
+        }
+      ]
+    },
+    {
+      "key": "backbill",
+      "statement": "Ofgem explains the 12-month back-billing rule, who is covered and unreasonable behaviour.",
+      "supports": [
+        {
+          "sourceKey": "backbill",
+          "locator": "Back billing rules and acting unreasonably",
+          "excerpt": null,
+          "note": "Ofgem explains the 12-month back-billing rule, who is covered and unreasonable behaviour."
+        },
+        {
+          "sourceKey": "backbill-2",
+          "locator": "Back billing rules",
+          "excerpt": null,
+          "note": "Ofgem explains the 12-month back-billing rule, who is covered and unreasonable behaviour."
+        }
+      ]
+    },
+    {
+      "key": "debit",
+      "statement": "Citizens Advice explains Direct Debit increases, notice, explanations, arrears and variable payments.",
+      "supports": [
+        {
+          "sourceKey": "debit",
+          "locator": "Notice, explanation and example",
+          "excerpt": null,
+          "note": "Citizens Advice explains Direct Debit increases, notice, explanations, arrears and variable payments."
+        }
+      ]
+    },
+    {
+      "key": "complain",
+      "statement": "Ofgem explains complaints, the 8-week period, deadlock letters, the Ombudsman's 6 weeks, heat networks and help.",
+      "supports": [
+        {
+          "sourceKey": "complain",
+          "locator": "Complaint and Energy Ombudsman",
+          "excerpt": null,
+          "note": "Ofgem explains complaints, the 8-week period, deadlock letters, the Ombudsman's 6 weeks, heat networks and help."
+        }
+      ]
+    },
+    {
+      "key": "licence",
+      "statement": "Licence condition 21BA sets the 12-month limit, including standing charges, and its exceptions.",
+      "supports": [
+        {
+          "sourceKey": "licence",
+          "locator": "Paragraphs 21BA.1 and 21BA.2",
+          "excerpt": null,
+          "note": "Licence condition 21BA sets the 12-month limit, including standing charges, and its exceptions."
+        }
+      ]
+    },
+    {
+      "key": "ddrule",
+      "statement": "Licence condition 27.15 requires a fixed Direct Debit to rest on the best and most current information.",
+      "supports": [
+        {
+          "sourceKey": "ddrule",
+          "locator": "Paragraph 27.15",
+          "excerpt": null,
+          "note": "Licence condition 27.15 requires a fixed Direct Debit to rest on the best and most current information."
+        }
+      ]
+    },
+    {
+      "key": "ombudsman",
+      "statement": "The Energy Ombudsman explains its free service, the 12 months after a deadlock letter, and accepting or rejecting a decision.",
+      "supports": [
+        {
+          "sourceKey": "ombudsman",
+          "locator": "Cost, deadlock letter and decisions",
+          "excerpt": null,
+          "note": "The Energy Ombudsman explains its free service, the 12 months after a deadlock letter, and accepting or rejecting a decision."
+        }
+      ]
+    },
+    {
+      "key": "proposals",
+      "statement": "The government response of June 2026 and the Ofgem consultation set out planned and proposed changes.",
+      "supports": [
+        {
+          "sourceKey": "complain-2",
+          "locator": "Escalation window and decision target",
+          "excerpt": null,
+          "note": "The government response of June 2026 and the Ofgem consultation set out planned and proposed changes."
+        },
+        {
+          "sourceKey": "proposals-2",
+          "locator": "Back-billing for smart meters",
+          "excerpt": null,
+          "note": "The government response of June 2026 and the Ofgem consultation set out planned and proposed changes."
+        }
+      ]
+    },
+    {
+      "key": "ni",
+      "statement": "The Utility Regulator regulates electricity and gas in Northern Ireland.",
+      "supports": [
+        {
+          "sourceKey": "ni",
+          "locator": "Introduction",
+          "excerpt": null,
+          "note": "The Utility Regulator regulates electricity and gas in Northern Ireland."
+        }
+      ]
+    }
+  ]
+}

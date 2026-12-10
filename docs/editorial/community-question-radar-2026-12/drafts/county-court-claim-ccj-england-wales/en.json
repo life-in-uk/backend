@@ -1,0 +1,269 @@
+{
+  "slug": "county-court-claim-ccj-england-wales",
+  "category": "money",
+  "title": "County court claim or CCJ in England and Wales: respond in time, pay or ask to set it aside",
+  "summary": "Received court claim papers, or just discovered a CCJ? What to do first, the reply deadlines, how to pay, and how to ask for a judgment to be set aside.",
+  "content": "# County court claim or CCJ in England and Wales: respond in time, pay or ask to set it aside\n\nLast updated: 2026-12-01\n\n## Which paper do you have?\n\nA **debt collector** has no special legal powers to enforce a debt, so check whether you have a letter or court papers. [See evidence](#guide-evidence-collector) A **claim form** means someone has started a case, and you must reply by the date on it. A **county court judgment (CCJ)** means the court has formally decided that you owe money. This Guide covers money claims in England and Wales. [See evidence](#guide-evidence-respond)\n\nCheck a surprise paper using contact details from GOV.UK, not a link in a message. Confirm the claim number, claimant, amount, dates and your address. [See evidence](#guide-evidence-respond)\n\n## If you have a claim form: do this today\n\n1. Find the reply date and use the response route named on your papers. Online Civil Money Claims and Money Claim Online both use 8-character claim numbers. In Online Civil Money Claims the letters in the middle can be, for example, **MC** or **JE**, so the number alone may not tell you the route. [See evidence](#guide-evidence-respond) [See evidence](#guide-evidence-number)\n2. Decide whether you owe all of it, part of it or none. You can pay in full, offer a different amount, or defend. You may also counterclaim. [See evidence](#guide-evidence-respond)\n3. Reply online or by post, using the forms named in your papers. For a fixed amount, the standard postal forms are N9A to admit all or part and N9B to dispute it. If an Online Civil Money Claims case tells you to reply on paper, use the N9A or N9B form sent with it. Keep a copy and proof of sending. [See evidence](#guide-evidence-respond) [See evidence](#guide-evidence-periods)\n4. Need more time? In Online Civil Money Claims, respond by 4pm on the **28th day after the claim was issued**. A longer period there needs the other side's agreement, recorded online before that deadline. [See evidence](#guide-evidence-periods)\n\n**The general court rule** gives 14 days after the particulars of claim are served to file a defence. If you file an acknowledgment of service in time, it becomes 28 days in total from service. Other rules can apply, for example to the online service or papers served abroad, so follow the date given to you. [See evidence](#guide-evidence-periods)\n\n**Example.** Particulars are served on 3 March. Under the general rule, 14 days end on 17 March. With an acknowledgment filed in time, 28 days end on 31 March. [See evidence](#guide-evidence-periods)\n\nIf you disagree with a claim of £10,000 or less, the court may require you to attend a free telephone mediation appointment. Follow the notice: missing a required appointment without good reason can be penalised. [See evidence](#guide-evidence-respond)\n\n## If you already have a CCJ\n\n**If you owe it:** pay the claimant or their solicitor, not the court, and keep proof. If you cannot afford the terms, use N245 to ask to change them. The listed fee is **£16**. [See evidence](#guide-evidence-ccj) [See evidence](#guide-evidence-fees)\n\n**Paid in full within one month:** ask for removal from the register. **Paid later:** it stays for six years but can be marked \"satisfied\". A certificate costs £19, using form N443. [See evidence](#guide-evidence-ccj) For reports and corrections, see [UK credit history](/en/money/uk-credit-history-and-credit-score).\n\n**If you do not owe it, or never received or answered the claim:** you can apply to have it **set aside**. [See evidence](#guide-evidence-ccj)\n\n## Asking to set a CCJ aside\n\n1. Ask the court named on the judgment for the claim number, the address used and the dates.\n2. Act quickly. The judge must consider whether you applied **promptly**. [See evidence](#guide-evidence-setaside)\n3. Know the two routes. The court **must** set aside a default judgment wrongly entered in the situations in rule 13.2. Otherwise it **may** do so if you have a real prospect of defending, or there is another good reason. Not receiving the papers does not guarantee success. [See evidence](#guide-evidence-setaside)\n4. Complete **N244** with evidence: proof of where you lived, moving dates, letters, payments and your defence. [See evidence](#guide-evidence-setaside)\n5. The fee may be **£321**. Check if you qualify for help with court fees, which you can also request within 3 months of paying. [See evidence](#guide-evidence-ccj) [See evidence](#guide-evidence-fees)\n6. Go to the hearing. If you miss it, the court can decide without you and may refuse the application. If you cannot attend, contact the court promptly. [See evidence](#guide-evidence-ccj) [See evidence](#guide-evidence-absence)\n\n## If bailiffs or other enforcement are threatened\n\nBailiffs (enforcement agents) must usually give at least **14 clear days'** notice before taking control of goods. A debt advice provider can ask for this to become at least **28 clear days**, except for some business debts. [See evidence](#guide-evidence-bailiff) N245 may stop a warrant if an instalment offer is accepted. The court can also order deductions from wages or freeze money in an account. Ask a debt adviser quickly, including about Breathing Space. [See evidence](#guide-evidence-ccj)\n\n## Common mistakes\n\n- Ignoring a claim because the debt looks wrong.\n- Phoning the claimant but sending nothing to the court.\n- Paying a judgment before getting advice, when you meant to dispute it.\n- Moving home without updating lenders, utilities and the DVLA.\n\n**Scotland and Northern Ireland** have separate procedures. Scotland's Simple Procedure is for claims worth **£5,000** or less. Northern Ireland has its own small claims process and Enforcement of Judgments Office. [See evidence](#guide-evidence-nations) A [private parking charge](/en/household-services/uk-private-parking-charge-notice) that stays in dispute can lead to a court claim. This is general information, not legal advice. Citizens Advice, Advicenow or a solicitor can look at your case.\n",
+  "status": "DRAFT",
+  "publishedAt": null,
+  "updatedAt": "2026-12-01T00:00:00Z",
+  "sources": [
+    {
+      "key": "respond",
+      "organisation": "GOV.UK",
+      "title": "Respond to a court claim for money",
+      "url": "https://www.gov.uk/respond-to-court-claim-for-money",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "collector",
+      "organisation": "StepChange",
+      "title": "What is the difference between bailiffs and debt collectors?",
+      "url": "https://www.stepchange.org/debt-info/debt-collection/bailiffs-and-debt-collectors-differences.aspx",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "periods",
+      "organisation": "Ministry of Justice",
+      "title": "Civil Procedure Rules Part 10",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part10",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "periods-2",
+      "organisation": "Ministry of Justice",
+      "title": "Civil Procedure Rules Part 15",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part15",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "periods-3",
+      "organisation": "Ministry of Justice",
+      "title": "Practice Direction 51R: Online Civil Money Claims",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/practice-direction-51r-online-court-pilot",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "ccj",
+      "organisation": "GOV.UK",
+      "title": "County court judgments for debt",
+      "url": "https://www.gov.uk/county-court-judgments-ccj-for-debt",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "setaside",
+      "organisation": "Ministry of Justice",
+      "title": "Civil Procedure Rules Part 13",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part13",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "fees",
+      "organisation": "GOV.UK",
+      "title": "Get help paying court and tribunal fees",
+      "url": "https://www.gov.uk/get-help-with-court-fees",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "fees-2",
+      "organisation": "Legislation.gov.uk",
+      "title": "Civil Proceedings Fees Order 2008, Schedule 1",
+      "url": "https://www.legislation.gov.uk/uksi/2008/1053/schedule/1",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "bailiff",
+      "organisation": "Legislation.gov.uk",
+      "title": "Taking Control of Goods Regulations 2013, regulation 6",
+      "url": "https://www.legislation.gov.uk/uksi/2013/1894/regulation/6",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "bailiff-2",
+      "organisation": "GOV.UK",
+      "title": "Bailiff powers when they visit your home",
+      "url": "https://www.gov.uk/your-rights-bailiffs",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "nations",
+      "organisation": "Scottish Courts and Tribunals Service",
+      "title": "Guide to Simple Procedure",
+      "url": "https://www.scotcourts.gov.uk/taking-action/simple-procedure/guide-to-simple-procedure/",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "nations-2",
+      "organisation": "nidirect",
+      "title": "Small claims process",
+      "url": "https://www.nidirect.gov.uk/articles/small-claims-process",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "number",
+      "organisation": "HM Courts & Tribunals Service",
+      "title": "Enter your claim number",
+      "url": "https://www.moneyclaims.service.gov.uk/first-contact/claim-reference",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "key": "absence",
+      "organisation": "Ministry of Justice",
+      "title": "Civil Procedure Rules Part 23",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part23",
+      "accessedAt": "2026-12-01T00:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "respond",
+      "statement": "GOV.UK explains claim numbers, ways to reply, forms and mediation for money claims.",
+      "supports": [
+        {
+          "sourceKey": "respond",
+          "locator": "Overview, online, post and mediation",
+          "excerpt": null,
+          "note": "GOV.UK explains claim numbers, ways to reply, forms and mediation for money claims."
+        }
+      ]
+    },
+    {
+      "key": "collector",
+      "statement": "StepChange explains that a debt collector has no special legal powers to enforce a debt, unlike a bailiff.",
+      "supports": [
+        {
+          "sourceKey": "collector",
+          "locator": "What is a debt collector?",
+          "excerpt": null,
+          "note": "StepChange explains that a debt collector has no special legal powers to enforce a debt, unlike a bailiff."
+        }
+      ]
+    },
+    {
+      "key": "periods",
+      "statement": "Civil Procedure Rules 10.3 and 15.4 set the general 14-day and 28-day periods. Practice Direction 51R sets the 28th day after issue for Online Civil Money Claims and requires agreement to extend.",
+      "supports": [
+        {
+          "sourceKey": "periods",
+          "locator": "Rule 10.3",
+          "excerpt": null,
+          "note": "Civil Procedure Rules 10.3 and 15.4 set the general 14-day and 28-day periods. Practice Direction 51R sets the 28th day after issue for Online Civil Money Claims and requires agreement to extend."
+        },
+        {
+          "sourceKey": "periods-2",
+          "locator": "Rule 15.4",
+          "excerpt": null,
+          "note": "Civil Procedure Rules 10.3 and 15.4 set the general 14-day and 28-day periods. Practice Direction 51R sets the 28th day after issue for Online Civil Money Claims and requires agreement to extend."
+        },
+        {
+          "sourceKey": "periods-3",
+          "locator": "Paragraph 5.1",
+          "excerpt": null,
+          "note": "Civil Procedure Rules 10.3 and 15.4 set the general 14-day and 28-day periods. Practice Direction 51R sets the 28th day after issue for Online Civil Money Claims and requires agreement to extend."
+        }
+      ]
+    },
+    {
+      "key": "ccj",
+      "statement": "GOV.UK explains paying, varying and setting aside a judgment, the six-year register and court orders. Its bailiff notice period is out of date and is not used.",
+      "supports": [
+        {
+          "sourceKey": "ccj",
+          "locator": "All sections",
+          "excerpt": null,
+          "note": "GOV.UK explains paying, varying and setting aside a judgment, the six-year register and court orders. Its bailiff notice period is out of date and is not used."
+        }
+      ]
+    },
+    {
+      "key": "setaside",
+      "statement": "Civil Procedure Rules Part 13 sets the mandatory and discretionary grounds, the promptness test and the evidence requirement.",
+      "supports": [
+        {
+          "sourceKey": "setaside",
+          "locator": "Rules 13.2 to 13.4",
+          "excerpt": null,
+          "note": "Civil Procedure Rules Part 13 sets the mandatory and discretionary grounds, the promptness test and the evidence requirement."
+        }
+      ]
+    },
+    {
+      "key": "fees",
+      "statement": "The Civil Proceedings Fees Order lists £321, £16 and £19. Help with fees can be requested before paying or within 3 months after, if eligible.",
+      "supports": [
+        {
+          "sourceKey": "fees",
+          "locator": "When to apply",
+          "excerpt": null,
+          "note": "The Civil Proceedings Fees Order lists £321, £16 and £19. Help with fees can be requested before paying or within 3 months after, if eligible."
+        },
+        {
+          "sourceKey": "fees-2",
+          "locator": "Fees 2.4(a), 2.7 and 2.8",
+          "excerpt": null,
+          "note": "The Civil Proceedings Fees Order lists £321, £16 and £19. Help with fees can be requested before paying or within 3 months after, if eligible."
+        }
+      ]
+    },
+    {
+      "key": "bailiff",
+      "statement": "Regulation 6, as amended from 1 May 2026, requires 14 clear days of notice, extendable to 28 on a debt adviser request. GOV.UK states 14 days.",
+      "supports": [
+        {
+          "sourceKey": "bailiff",
+          "locator": "Paragraphs (1) to (1B), as amended from 1 May 2026",
+          "excerpt": null,
+          "note": "Regulation 6, as amended from 1 May 2026, requires 14 clear days of notice, extendable to 28 on a debt adviser request. GOV.UK states 14 days."
+        },
+        {
+          "sourceKey": "bailiff-2",
+          "locator": "Notice of first visit",
+          "excerpt": null,
+          "note": "Regulation 6, as amended from 1 May 2026, requires 14 clear days of notice, extendable to 28 on a debt adviser request. GOV.UK states 14 days."
+        }
+      ]
+    },
+    {
+      "key": "nations",
+      "statement": "Simple Procedure in Scotland covers money claims of £5,000 or less. Northern Ireland has its own small claims process and Enforcement of Judgments Office.",
+      "supports": [
+        {
+          "sourceKey": "nations",
+          "locator": "Claims of £5000 or less",
+          "excerpt": null,
+          "note": "Simple Procedure in Scotland covers money claims of £5,000 or less. Northern Ireland has its own small claims process and Enforcement of Judgments Office."
+        },
+        {
+          "sourceKey": "nations-2",
+          "locator": "Small claims and enforcement",
+          "excerpt": null,
+          "note": "Simple Procedure in Scotland covers money claims of £5,000 or less. Northern Ireland has its own small claims process and Enforcement of Judgments Office."
+        }
+      ]
+    },
+    {
+      "key": "number",
+      "statement": "The claim service says the number has 8 characters and the letters MC, JE, JF, JG or JH.",
+      "supports": [
+        {
+          "sourceKey": "number",
+          "locator": "Claim number format",
+          "excerpt": null,
+          "note": "The claim service says the number has 8 characters and the letters MC, JE, JF, JG or JH."
+        }
+      ]
+    },
+    {
+      "key": "absence",
+      "statement": "Rule 23.11 lets the court proceed if a party misses the hearing.",
+      "supports": [
+        {
+          "sourceKey": "absence",
+          "locator": "Rule 23.11(1)",
+          "excerpt": null,
+          "note": "Rule 23.11 lets the court proceed if a party misses the hearing."
+        }
+      ]
+    }
+  ]
+}
