@@ -1,0 +1,13 @@
+{
+  "articles": {
+    "flight-delays-cancellations-compensation": {
+      "adoptDigest": null,
+      "manifestPath": "docs/editorial/travel-guides/flight-delays-cancellations-compensation/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "f732989bbc09ba90a0abb2e754918f7524c7e614f3a26c4d1a3962011d640602",
+      "predecessor": null
+    }
+  },
+  "schema": "guide-release-v2",
+  "validFrom": "2026-12-11T01:48:11Z",
+  "verifiedOn": "2026-12-11"
+}
