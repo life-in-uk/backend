@@ -1,0 +1,1278 @@
+{
+  "category": "travel-guides",
+  "content": "# 航班取消、延误或被拒登机：先做什么？能退款、改签，还是拿赔偿？\n\n> 本文讲的是**英国现行的航班乘客权利规定（UK261）**，并说明它与**欧盟现行规定（EU261）**和欧盟**将于 2027 年 10 月 23 日适用的新规定**有什么不同。内容于 2026 年 12 月 9 日按官方资料核对，只是一般信息，不能替代航空公司、调解机构或法院对你个案的判断。行李丢失、损坏和延误另有规则，本文不展开。\n\n**先别急着同意任何方案。** 视情况不同，你可能有下面几种权利。退款和改签通常只能二选一；照顾和法定定额赔偿可以和它们同时存在。\n\n| 权利 | 是什么 | 什么时候有 | “非常情况”下还有吗 |\n| --- | --- | --- | --- |\n| **退款**（refund） | 拿回没用上的机票钱；已飞的航段如果对原来的行程已经没有意义，也可能一并退 | 航班取消、被拒登机，或延误至少 5 小时而你决定不走 | 有 |\n| **改签**（rerouting） | 航空公司免费安排你换一班（或条件相当的其他交通方式）到目的地 | 航班取消或被拒登机，你还想去。**只是延误时，法规没有给这项选择** | 有 |\n| **照顾**（care） | 餐饮、两次电话或电邮，需要过夜时的酒店和接送 | 延误达到规定时长，或航班取消、被拒登机 | 有 |\n| **法定定额赔偿**（compensation） | 按距离定额赔付，跟票价无关；不同于费用报销 | 只在符合条件时才有 | **没有** |\n\n“非常情况”（extraordinary circumstances）只会免掉**法定定额赔偿**，不会免掉这次情况本来就有的退款、改签或照顾。[查看官方依据](#guide-evidence-four-rights-overview)\n\n## 现在就做这几件事\n\n1. **确认是哪家航空公司在实际运营这班飞机。** 看登机牌或订单上的“operated by”。直飞航班适用英国还是欧盟规定、找谁索赔，要看起点、终点和**实际运营航班的航空公司（实际承运人）**，而不是机票上的航班号属于哪家，也不是你在哪个平台买的票。联程要按整个行程看，见下文“判断表”。[查看官方依据](#guide-evidence-operating-carrier-responsible)\n2. **在机场就找航空公司工作人员，要书面的权利说明。** 航班取消、被拒登机或延误至少 2 小时，航空公司应当给你书面通知，写明赔偿和协助的规定。[查看官方依据](#guide-evidence-written-notice-of-rights)\n3. **先领照顾，别自己扛。** 问清楚餐饮券、酒店和接送怎么安排。已经符合获得照顾的条件、航空公司却没有安排时，你可以自己安排合理的花费，事后凭**逐项收据**报销；酒精、豪华酒店和豪华餐一般不会报。[查看官方依据](#guide-evidence-care-self-arranged)\n4. **还想去目的地，就选改签；不想去了，才选退款。** 选了退款，航空公司就不再负责把你送到目的地。只是延误的话，法规没有给你另选改签的权利；延误至少 5 小时，才可以放弃行程并退款。[查看官方依据](#guide-evidence-refund-or-reroute-choice)\n5. **不要先自己高价买新机票，以为一定能报销。** 先书面要求航空公司改签，再看下文“要不要自己买新机票”。[查看官方依据](#guide-evidence-self-booking-uncertain)\n6. **不要随手接受代金券（voucher）当赔偿。** 这里说的是代替法定定额赔偿的代金券，不是机场发的餐饮券。法定赔偿应以现金、银行转账或支票支付；只有你**签字同意**，才可以换成代金券或其他服务。在网上表格里勾选同意也可能被当作同意，勾选前看清楚。[查看官方依据](#guide-evidence-compensation-cash-not-voucher)\n7. **把证据留齐：** 登机牌、订单确认、航空公司发来的短信和邮件、实际可以下飞机的时间（截图或拍照）、所有收据、和你说过话的工作人员名字。[查看官方依据](#guide-evidence-what-to-keep)\n8. **回家后先向航空公司本身索赔。** 用航空公司官网的索赔表或客服渠道，用你自己的名字提交。文末有可以直接复制的英文索赔信。[查看官方依据](#guide-evidence-claim-airline-first)\n\n## 你的航班适用英国还是欧盟规定？\n\n### 英国规定（UK261）\n\n满足以下任一条件就适用：\n\n- 从**英国机场起飞**，任何航空公司；\n- 从英国以外**飞抵英国**，由**英国或欧盟航空公司**运营；\n- 从英国以外**飞抵欧盟**，由**英国航空公司**运营。\n\n后两种情况下，如果你已经在出发地所在国家就这次航班拿到了相关的权益或赔偿，并获得了协助，英国规定就不再适用。[查看官方依据](#guide-evidence-uk261-scope)\n\n作为一个整体预订（booked as a single unit）的多段航班（例如伦敦经迪拜转机去墨尔本），按英国规定会作为一个整体看待，并以第一段的出发地为起点。出现在同一个订票平台订单里，不一定就等于作为一个整体预订。[查看官方依据](#guide-evidence-single-booking-whole-journey)\n\n英国规定通常要求你有确认的订座，并按规定时间办理值机（航班取消除外）。如果航空公司或旅行组织者把你从已订航班转到另一航班，也符合这一项适用条件。不向公众开放的免费或折扣票不适用；常旅客里程票仍然适用。[查看官方依据](#guide-evidence-uk261-scope)\n\n### 欧盟规定（EU261）\n\n- 在**欧盟境内**的航班，任何航空公司；\n- 从**欧盟起飞**去欧盟以外，任何航空公司；\n- 从欧盟以外**飞抵欧盟**，由**欧盟航空公司**运营。\n\n进出冰岛、挪威和瑞士的航班，也按上面同样的条件适用欧盟规定。[查看官方依据](#guide-evidence-eu261-scope)\n\n### 判断表：常见的英中、英欧航线\n\n“英国航空公司”指持英国民航局（CAA）运营许可的航空公司，例如英国航空（British Airways）、维珍航空（Virgin Atlantic）；“欧盟航空公司”指持欧盟国家运营许可的航空公司；以中国内地或香港为基地的航空公司一般两者都不是。同一个品牌可能有不同国家的运营主体，以订单上的“operated by”为准。\n\n下表除最后两行的联程外都按**直飞**，全部按**现行规定**，并假设你符合上面的基本条件。\n\n| 航线（举例） | 实际运营方 | 英国规定 | 欧盟规定 |\n| --- | --- | --- | --- |\n| 伦敦 → 上海 | 任何航空公司，包括中国的航空公司 | **适用**（从英国起飞） | 不适用 |\n| 上海 → 伦敦 | 中国的航空公司 | 一般**不适用** | 不适用 |\n| 上海 → 伦敦 | 英国航空公司 | **适用**（英国航空公司飞抵英国） | 不适用 |\n| 北京 → 伦敦，机票上是英国航空公司的航班号，实际由中国的航空公司运营（代码共享） | 中国的航空公司 | 一般**不适用**（看实际运营方） | 不适用 |\n| 伦敦 → 巴黎 | 欧盟航空公司 | **适用**（从英国起飞） | **也可能适用**（欧盟航空公司飞抵欧盟） |\n| 巴黎 → 伦敦 | 任何航空公司 | 由英国或欧盟航空公司运营时**适用** | **适用**（从欧盟起飞） |\n| 联程，例如北京 → 阿姆斯特丹 → 伦敦，作为一个整体预订 | 两段可能由不同航空公司运营 | 要按完整行程和各段实际承运人核对，本文**无法判断** | 一般**不适用**：起点和终点都在欧盟以外，只在欧盟中转不够 |\n| 同一路线，但两段分开购买 | 各段各自的实际承运人 | 各段分别判断 | 阿姆斯特丹 → 伦敦这一段**适用**（从欧盟起飞）；北京 → 阿姆斯特丹看是否由欧盟航空公司运营 |\n\n[查看官方依据](#guide-evidence-uk261-scope) [查看官方依据](#guide-evidence-eu261-scope) [查看官方依据](#guide-evidence-operating-carrier-responsible)\n\n- **在哪个平台买票，不改变适用哪套规定。** 通过订票平台、旅行社或航空公司官网买票，判断方法都一样。直飞航班的法定照顾、改签、退款和赔偿，通常向实际运营航班的航空公司要求。不同航空公司接力的联程，由谁负责整段行程，不能只看其中一段的“operated by”。[查看官方依据](#guide-evidence-operating-carrier-responsible)\n- **两套规定都适用时：** 对飞入英国或欧盟的航班，两套规定都写明：如果你已经在出发地所在国家拿到了相关的权益或赔偿，并获得了协助，这一套就不再适用。**不要指望同一件事拿两份赔偿。** 该按哪一套索赔，本文不作建议。[查看官方依据](#guide-evidence-uk261-scope)\n- **两套都不适用时：** 你的权利取决于航空公司的运输条款和相关国家的规定，本文无法替你判断。可以先向航空公司书面询问它依据什么规则处理。\n\n### 现行规定和将来的变化\n\n| | 英国规定 UK261（现行） | 欧盟规定 EU261（现行，到 2027 年 10 月 22 日） | 欧盟新规定（2027 年 10 月 23 日起适用） |\n| --- | --- | --- | --- |\n| 延误赔偿门槛 | 到达最终目的地晚 **3 小时或以上**（英国法规条文） | 晚 **3 小时或以上**（来自欧盟法院判例，Your Europe 的写法） | 晚**超过 3 小时**（写进法规条文） |\n| 赔偿金额（基础金额，符合条件时可能减半） | £220 / £350 / £520 | €250 / €400 / €600 | 金额不变 |\n| 超过 1,500 公里的欧盟境内航班 | 不适用这一分类 | 按 €400 档 | 按 €400 档 |\n| 赔偿怎么付 | 现金、银行转账或支票；签字同意才可用代金券 | 同左；欧盟法院认为，乘客在充分知情后在航空公司网上表格里同意，也可以算“签字同意” | 银行转账；乘客在可保存的载体上明确同意，才可用其他方式 |\n| 向航空公司申请赔偿的期限 | 法规没有单独规定，见下文起诉期限 | 欧盟法规没有统一规定 | 从机票上注明的出发日期起 **9 个月内**提出；航空公司一般应在 30 天内付款或说明拒付理由。投诉和起诉另有期限 |\n| 航空公司没有安排改签时，自己改订 | 没有普遍承诺可以报销 | 在航空公司有义务尽早改签却没有安排时，必要、合理的替代交通费用**可能**可以追讨；现行规则没有统一的 3 小时规定 | 如果你有权要求尽早改签，先告知实际承运人你选择尽早继续行程。在 3 小时内未获条件相当的改签方案，你可以自行改订，并告知实际承运人。航班取消时，从机票注明的出发时间起算。费用须必要、合理、适当，报销上限为原机票总价与适用的中介费之和的 4 倍 |\n| 谁来监管 | 英国民航局（CAA） | 事件发生地所在欧盟国家的主管机构 | 同左 |\n\n[查看官方依据](#guide-evidence-delay-compensation-3h) [查看官方依据](#guide-evidence-eu261-amounts) [查看官方依据](#guide-evidence-eu-reform-2027)\n\n- 欧盟新规定（Regulation (EU) 2026/2202）**不改变英国的 UK261**。截至核对日，英国官方法规网站（legislation.gov.uk）显示 UK261 没有尚未生效的修改。\n- 新规定在公布后第 20 天生效，但写明“2027 年 10 月 23 日起适用”。本文核对的条文里**没有找到**针对此前已订机票或已发生事件的过渡安排。航班时间在这个日期前后的，请以届时欧盟官方说明为准。\n- 本文前面的适用范围、判断表和投诉途径都按**现行**规定写；新规定对飞入欧盟航班的例外条件也有改动，届时请重新核对。\n- 英国的度假套餐法规将从 2027 年 4 月 6 日起修改；在此之前订立的套餐合同不受这次修改影响。见下文度假套餐部分。\n\n## 航班延误\n\n### 什么时候可以要照顾\n\n英国规定下，航空公司预计航班比**原定起飞时间**晚以下时长时：\n\n| 航程距离 | 延误至少 |\n| --- | --- |\n| 不超过 1,500 公里（例如格拉斯哥—阿姆斯特丹） | 2 小时 |\n| 超过 1,500 公里、不超过 3,500 公里（例如东米德兰兹—马拉喀什） | 3 小时 |\n| 超过 3,500 公里（例如伦敦—纽约） | 4 小时 |\n\n照顾包括：与等待时间相称的餐饮、两次电话或电邮；预计第二天才能起飞、需要过夜时，还包括酒店和机场往返酒店的交通。不论延误原因是什么，照顾都应提供。欧盟规定下，超过 1,500 公里的欧盟境内航班也按 3 小时这一档。[查看官方依据](#guide-evidence-delay-care-thresholds)\n\n### 什么时候可能有赔偿\n\n**到达最终目的地晚了 3 小时或以上**，且延误不是“非常情况”造成的，才可能有赔偿。正常到达时，英国规定里的“到达时间”是**允许乘客下飞机的时间**，不是飞机落地的时间。备降到别的机场的情况见下文。[查看官方依据](#guide-evidence-delay-compensation-3h)\n\n| 航程距离 | 英国规定每人赔偿 |\n| --- | --- |\n| 不超过 1,500 公里 | £220 |\n| 超过 1,500 公里、不超过 3,500 公里 | £350 |\n| 超过 3,500 公里，晚到满 3 小时但不足 4 小时 | 通常 £260 |\n| 超过 3,500 公里，晚到超过 4 小时 | 通常 £520 |\n\n晚到正好 4 小时的，请航空公司书面说明它按什么规则计算。距离按大圆航线（great circle）计算，以你最终会晚到的目的地为准。赔偿是定额的，与票价无关，也不会自动发放，要自己申请。[查看官方依据](#guide-evidence-compensation-amounts-uk)\n\n**晚到时间正好在 3 小时左右时要特别留意。** 英国法规写的是“3 小时或以上”，CAA 网页写的是“超过 3 小时”。差几分钟时容易有争议，请保留能证明下机时间的截图或照片。\n\n### 延误 5 小时以上\n\n延误至少 5 小时，你可以选择**不走**，并就没用上的航段拿退款；已飞的航段如果对原来的行程已经没有意义，也可能一并退。如果在转机途中，还可以要求尽早送回最初出发的机场。**还想去目的地，就不要选这个。**[查看官方依据](#guide-evidence-delay-5h-refund)\n\n### 航班备降到别的机场\n\n航空公司应安排你到原定机场的后续交通（可以是其他交通方式），并按延误时长提供照顾。可能的赔偿按延误规则判断。欧盟法院按你最终到达原定机场（或与航空公司约定的附近地点）的时间计算晚到多久；英国规定没有专门写明，请记下这个到达时间。[查看官方依据](#guide-evidence-diverted-flights)\n\n## 航班取消\n\n### 你可以选退款，或者改签\n\n- **退款：** 没用上的航段全部退款，已飞的航段如果对原来的行程已经没有意义也可能一并退，航空公司应在 **7 天内**退还。往返票去程被取消，可以退整张往返票。在转机途中不想继续，还可以要求送回最初出发的机场。[查看官方依据](#guide-evidence-cancellation-refund-7-days)\n- **改签：** 尽快飞，或者改到你方便的以后日期（视座位情况）。如果其他航空公司明显更早到达，或有其他合适的交通方式，你**可能**有权要求改订这些方案，可以向航空公司提出。[查看官方依据](#guide-evidence-cancellation-reroute-options)\n\n不论取消原因，等待期间航空公司都应提供餐饮和通讯；改签航班在第二天或以后起飞时，还应安排酒店和接送。[查看官方依据](#guide-evidence-cancellation-care)\n\n### 什么时候可能有赔偿\n\n主要看**提前多久通知你**，以及**替代航班的时间**：[查看官方依据](#guide-evidence-cancellation-notice-rules)\n\n- **提前至少 14 天通知：** 没有赔偿（退款或改签的权利仍在）。\n- **提前至少 7 天、但不足 14 天通知：** 替代航班比原定时间早出发不超过 2 小时，**并且**晚到不到 4 小时，没有赔偿；否则可能有。\n- **提前不足 7 天通知：** 替代航班比原定时间早出发不超过 1 小时，**并且**晚到不到 2 小时，没有赔偿；否则可能有。\n\n什么时候通知了你，由航空公司负责证明。取消是“非常情况”造成的，也没有赔偿，但退款、改签和照顾仍在。金额按上文距离档计算；如果改签后的航班让你晚到不超过 2 小时（不超过 1,500 公里）、3 小时（超过 1,500、不超过 3,500 公里）或 4 小时（超过 3,500 公里），航空公司可以减半。CAA 网页上的表格措辞与法规有出入时，以法规为准。[查看官方依据](#guide-evidence-cancellation-notice-rules)\n\n## 被拒登机（超售）\n\n- **自愿让出座位：** 补偿由你和航空公司商量（现金或代金券都可能）。另外你仍有权选择退款或改签。\n- **非自愿被拒登机：** 如果你符合上文的订座和值机等适用条件（包括符合规定的转班情况），航空公司应**立即**按距离给你赔偿，并让你选择退款或改签；等待期间还应按规定提供照顾，需要过夜时包括酒店。\n\n[查看官方依据](#guide-evidence-denied-boarding)\n\n如果是因为健康、安全、保安原因，或你的**旅行证件不齐全**（例如护照无效，或没有目的地要求的签证或入境文件），航空公司拒绝你登机可以是合理的，这种情况不属于上面说的超售赔偿。出发前请查[英国外交部目的地旅行建议](https://www.gov.uk/foreign-travel-advice)。[查看官方依据](#guide-evidence-denied-boarding-reasonable-grounds)\n\n## 什么是“非常情况”（extraordinary circumstances）？\n\n航空公司如果能证明延误或取消是由“即使采取一切合理措施也无法避免的非常情况”造成，可以不付**法定定额赔偿**。这班航班本来就有的照顾、退款或改签仍在：航班取消时，你仍可以在退款和改签之间选择；只是延误时，满 5 小时可以选择放弃行程并退款，但法规没有给你另选改签的权利。[查看官方依据](#guide-evidence-extraordinary-circumstances-burden)\n\nCAA 列出的**可能**属于非常情况的例子：[查看官方依据](#guide-evidence-extraordinary-examples)\n\n- 不适合安全飞行的天气；\n- 与航空公司无关的罢工，例如机场员工、地勤、空管或边检；\n- 恐怖袭击或蓄意破坏；安全风险；政治或社会动荡；\n- 隐藏的制造缺陷（例如制造商召回导致整批飞机停飞）。\n\n一般**不算**非常情况的：普通的技术故障（零件故障、正常磨损），这一点有英国上诉法院的判例。航空公司自己的关键员工为劳动条件依法举行的罢工，欧盟法院认为不算非常情况；航空公司不能只说“罢工”就拒绝赔偿。[查看官方依据](#guide-evidence-technical-faults-not-extraordinary)\n\n航空公司拒绝赔偿时应当说明理由。你不确定时，可以先提出索赔，让航空公司解释。**本文无法告诉你某一次具体延误是否属于非常情况。**[查看官方依据](#guide-evidence-extraordinary-examples)\n\n## 转机、自助转机和错过航班\n\n- **作为一个整体预订的联程：** 照顾和赔偿按第一段出发地到最终目的地的距离计算；只看**最终目的地**晚到多少，中转站晚到不算。第一段延误导致你错过下一班，延误达到规定条件时航空公司仍要提供照顾，需要过夜时包括酒店。各段由不同航空公司运营时，向谁索赔要按完整行程核对。[查看官方依据](#guide-evidence-connecting-flights)\n- **分开购买的机票（self-transfer）：** 前一段延误导致你错过后一段，英国规定**没有**针对整个行程的照顾、赔偿或后续运送；每一段航班各自的权利仍然存在。合同、损害赔偿或保险方面的其他权利要另看。[查看官方依据](#guide-evidence-self-transfer)\n- **因机场安检排队错过航班：** 即使按时到了机场，航空公司也不太可能赔偿或免费改签。可以联系航空公司或订票代理，可能需要补差价；有旅行保险的话联系保险公司。[查看官方依据](#guide-evidence-missed-flight-security)\n\n## 怎样安排接下来的行程\n\n1. **航班取消或被拒登机时，先把选择用书面方式告诉航空公司。** 在 App、聊天或邮件里写明：“我选择改签到最终目的地，尽快出发”，并截图保存。航班取消时，航空公司应向你解释可能的替代交通方式。[查看官方依据](#guide-evidence-reroute-explanation)\n2. **自己查替代方案，再向航空公司提出。** 查同一航空公司更早的航班、其他航空公司的航班、火车或长途汽车，把具体班次发给航空公司，请它改订。[查看官方依据](#guide-evidence-cancellation-reroute-options)\n3. **被安排到同一城市或地区的另一个机场？** 航空公司应承担从替代机场到原定机场（或你同意的附近地点）的交通费用。[查看官方依据](#guide-evidence-alternative-airport-transfer)\n4. **要不要自己买新机票？** 英国现行规定和 CAA 说明**没有**普遍承诺你可以自行购买新机票再全额报销。欧盟现行规则下，如果航空公司有义务尽早改签却没有安排，必要、合理的替代交通费用**可能**可以追讨，但要看具体情况。2027 年 10 月 23 日起适用的欧盟新规定，只在你本来就有权要求尽早改签时，才允许按上文表格中的 3 小时规则自行改订，而且只适用于欧盟规定范围内的航班。先告知实际承运人你的选择，并留意报销上限。[查看官方依据](#guide-evidence-self-booking-uncertain)\n   - **能等就先等航空公司安排**，同时继续领照顾；\n   - 确实必须出发、只能自己买时，先保留“已经书面要求改签、对方没有安排”的记录；\n   - 选**价格合理**的票，不要买高价的灵活票或头等舱，保留所有收据；\n   - 事后书面索赔，**能否拿回、拿回多少都不保证**。买前先问自己：如果这笔钱拿不回来，你能不能承受？\n5. **后面还有别的订单？** 例如分开买的转机航班、酒店、火车票或租车：尽快联系这些商家说明情况，问能否改期，同时查看旅行保险条款。这些费用不一定能向航空公司追讨。[查看官方依据](#guide-evidence-self-transfer)\n6. **到了英国以后转火车或地铁，**可以用本站的[出行工具](/zh-CN/travel)查看实时到站和线路状态。\n\n## 订票网站、旅行社、度假套餐、ATOL 和信用卡，分别保护什么？\n\n这几种保护针对的是不同的问题，可能同时存在，但不能互相代替。按每一项损失找对应的渠道：\n\n| 保护 | 保护什么 | 不管什么 |\n| --- | --- | --- |\n| **航空公司的法定义务**（UK261/EU261） | 航班延误、取消、被拒登机时的照顾、改签、退款和赔偿 | 不提供航空公司倒闭时的财务保障；两套规定都不适用的航班 |\n| **度假套餐法规** | 套餐被取消或变更时，由**组织者**负责退款等 | 只买机票的订单 |\n| **ATOL** | 部分含机票套餐和部分单买机票的财务保障：ATOL 证书上列明的**保障方倒闭**时，可能帮你继续行程、回国或退款 | 正常经营中的航班取消或延误；单买机票、付款时就拿到有效电子机票的 |\n| **信用卡第 75 条 / chargeback** | 供应商违约或作出失实陈述（例如倒闭后没有提供已付款的服务）时，向发卡机构要回钱 | 不是航班法定赔偿的替代渠道；有金额和订约关系等条件 |\n\n- **只买机票（通过订票网站）：** 直飞航班的法定照顾、退款和赔偿义务，通常在**实际运营航班的航空公司**。可以先问订票网站退款进度，同时向航空公司书面确认。[查看官方依据](#guide-evidence-operating-carrier-responsible)\n- **度假套餐（机票+酒店等）：** 套餐由组织者（organiser）负责。组织者终止套餐合同的，应全额退还你已付款项，不得无故拖延，最迟在合同终止后 **14 天内**退款。如果这笔机票退款权已经由套餐法规提供，就不能再按 UK261 向航空公司索取同一笔退款。仅仅因为机票属于套餐，并不自动排除 UK261 的退款权。英国的套餐法规将从 2027 年 4 月 6 日起修改；在此之前订立的合同不受影响。[查看官方依据](#guide-evidence-package-refund-14-days)\n- **ATOL：** 这是部分含机票套餐和部分单买机票的**财务保障**，不是旅行保险。保障方是 ATOL 证书上列明的 ATOL 持有人。它可能与售票商或实际承运航空公司不同，以证书为准。只有保障方倒闭时才能向 ATOL 申请；正常经营中的航班取消或延误，仍按航班或套餐规则处理。单买机票时，如果付款时就拿到了有效的电子机票，这张票不在 ATOL 保障范围内。买了受 ATOL 保障的行程，首次付款时就应收到 ATOL 证书，没有的话要问清原因。[查看官方依据](#guide-evidence-atol-certificate)\n- **航空公司或订票商倒闭：** 如果供应商违约（例如没有提供已付款的服务）或作出失实陈述，而且该项服务的现金价超过 £100、不超过 £30,000，即使只用信用卡付了一部分，也可以请发卡机构评估《1974 年消费者信贷法》第 75 条是否适用。通过订票平台或旅行社购买，不会自动排除这项保障；关键是你和哪一方订立合同、收款的一方以什么身份收款，以及是否存在法律要求的“借款人—放贷人—供应商”关系。发卡机构可能拒绝，被拒后可以向金融申诉专员（Financial Ombudsman Service）投诉。银行卡拒付（chargeback）是另一条途径，借记卡、签账卡和信用卡都可能适用，请尽快向发卡机构询问；能否成功取决于卡组织规则和证据。保留订单、发票和账单。买了包含航空公司倒闭保障（SAFI）的保险，联系保险公司。[查看官方依据](#guide-evidence-card-protection-failure) [查看官方依据](#guide-evidence-card-section-75)\n\n## 怎样索赔：一步一步来\n\n1. **向航空公司本身提出书面索赔。** 用官网的索赔表；没有的话用电邮，保留副本。赔偿和费用报销有时要分开提交。部分航空公司条款要求乘客先直接联系航空公司；用索赔公司（claims agency）可能被收取相当大比例的费用。[查看官方依据](#guide-evidence-claim-airline-first)\n2. **收到不满意的最终答复，或书面投诉满 8 周仍没回复，就可以升级。** 不必等满 8 周；也不要假定投诉期间起诉期限会暂停或延长。[查看官方依据](#guide-evidence-escalate-8-weeks)\n3. **航空公司参加了调解（ADR）的，交给调解机构。** CAA 认可的是 **AviationADR** 和 **CEDR**，免费使用，通常 3 个月内给出决定。你接受决定，航空公司就要执行；不接受，仍可以去法院。通常要在收到航空公司最终答复后 **12 个月内**提交；一直没有收到答复的，从你最后一次书面联系算 12 个月。事件须发生在 6 年内（苏格兰居民为 5 年），并符合调解机构的其他条件。CAA 网页列出了参加各机构的航空公司和机场。[查看官方依据](#guide-evidence-adr-process)\n4. **航空公司没有参加 ADR 的，看 CAA 的乘客投诉团队（PACT）是否受理。** PACT 只处理它负责范围内的投诉，北爱尔兰居民另有途径（见下一条）。PACT 会给意见并向航空公司交涉，但**不能强制**航空公司执行。距离起诉期限不到 1 年的投诉，PACT 不受理。[查看官方依据](#guide-evidence-caa-pact)\n5. **北爱尔兰居民**就进出北爱尔兰的航班，可以联系北爱尔兰消费者委员会（Consumer Council for Northern Ireland）。[查看官方依据](#guide-evidence-northern-ireland)\n6. **调解或投诉没有结果，可以考虑法院；接近起诉期限时，不要等投诉或调解走完。** 英格兰和威尔士可以在线或邮寄提出[金钱索赔](https://www.gov.uk/make-court-claim-for-money)，苏格兰和北爱尔兰有各自的程序。起诉期限：英格兰和威尔士通常为 6 年，从诉因产生之日起算（CAA 写的是“事发之日起”）；苏格兰按 CAA 的说明通常为 5 年。北爱尔兰的期限本文未能核实，请尽早向北爱尔兰消费者委员会或法律顾问确认。去法院前可以先咨询 Citizens Advice。[查看官方依据](#guide-evidence-court-time-limits)\n\n**欧盟规定下的航班（现行规则）：** 也是先向航空公司投诉；2 个月没有答复或不满意，可以向事件发生地所在欧盟国家的主管机构投诉，对方给出的是不具约束力的意见。Your Europe 说明欧盟的调解（ADR）只面向欧盟居民。[查看官方依据](#guide-evidence-eu-complaint-route) [查看官方依据](#guide-evidence-eu261-amounts)\n\n## 几个假设情景\n\n以下是**虚构的例子**，帮助你判断该问什么，不代表你的结果。\n\n**情景 1：一家四口，短程航班晚到 6 小时。** 从英国某机场飞 1,500 公里以内的欧洲城市，航空公司说是飞机技术故障，最终晚到 6 小时。照顾：航空公司预计起飞晚至少 2 小时起，应提供餐饮。赔偿：如果原因确实是普通技术故障，而不是隐藏的制造缺陷或蓄意破坏等非常情况，每人可能 £220，四人合计可能 £880。下一步：用航空公司索赔表为四人提交，附上登机牌和餐饮收据。\n\n**情景 2：起飞前 5 天通知取消，伦敦飞纽约。** 替代航班晚到 5 小时。这属于提前不到 7 天通知；替代航班晚到超过 2 小时，不符合免赔条件。航程超过 3,500 公里、晚到超过 4 小时，不能减半：如果不是非常情况，每人可能 £520。如果替代航班早出发不超过 1 小时、晚到不到 2 小时，就没有赔偿。航空公司称是恶劣天气的，请它书面说明具体原因。\n\n**情景 3：上海飞伦敦，最终晚到 7 小时，同一航线三种情况（都是直飞）。**\n\n- 由中国的航空公司运营：一般不适用英国或欧盟规定。在机场就问航空公司提供什么协助，并书面问它依据的规则。\n- 由英国航空公司运营：适用英国规定（但如果你在出发地就这次航班既获得了相关权益或赔偿，又得到了协助，英国规定就不适用）。航程超过 3,500 公里，晚到超过 4 小时，如果不是非常情况，每人可能 £520。\n- 在订票平台买的，机票上是英国航空公司的航班号，但“operated by”是中国的航空公司：按实际运营方判断，一般不适用。\n\n**情景 4：伦敦飞阿姆斯特丹，超售被拒登机。** 你按时值机，没有自愿让座，被改签到 3 小时后起飞、晚到 3 小时的航班。航空公司应立即赔偿：不超过 1,500 公里，改签后晚到 3 小时，超过可以减半的 2 小时，£220；等待期间还应提供餐饮。如果对方只给代金券，你可以要求现金或银行转账。\n\n**情景 5：分开买的两张机票。** 你从伦敦飞迪拜，再用另一张单独的机票从迪拜飞上海。第一段晚到，错过第二段。第一段从英国起飞，它自己的权利仍按英国规定判断：伦敦到迪拜超过 3,500 公里，如果到迪拜晚满 3 小时但不足 4 小时，每人通常可能 £260；晚超过 4 小时，通常可能 £520（都要排除非常情况）。英国规定没有要求第一段的航空公司报销第二段的新机票；合同、损害赔偿或保险方面的其他权利要另看。下一步：马上联系第二段的航空公司问能否改期，并查看旅行保险。\n\n**情景 6：度假套餐被组织者取消。** 你买的是机票+酒店的套餐，组织者出发前通知取消。组织者应全额退还已付款项，最迟在合同终止后 14 天内。只有两种情况，组织者明确不需要另外赔偿：一是报名人数低于合同写明的最低人数，而且组织者在合同规定的期限内、并不晚于法定期限通知你（行程超过 6 天的，出发前 20 天；2 至 6 天的，出发前 7 天；不足 2 天的，出发前 48 小时）；二是不可避免的非常情况导致无法履约，而且组织者在出发前及时通知你。其他原因下是否另有赔偿，要看具体情况，本文不作判断。这和 ATOL 无关：组织者正常经营时取消，不能向 ATOL 申请；只有 ATOL 证书上的保障方倒闭时，ATOL 才起作用。\n\n## 可以直接用的英文索赔信\n\n这封信只用于适用英国规定的航班。把方括号里的内容换成你的信息，删掉不适用的行。只写你确实知道的事实，不要夸大。\n\n- 第 3 项只填你有权选择、并且已选定的退款或改签。只是延误、你仍打算继续行程时，删掉第 3 项。只是延误但达到 5 小时、你已选择放弃行程时，可以保留退款项。\n- 延误索赔可以写第 6(3) 条和第 7 条；取消写第 5 条和第 7 条；被拒登机写第 4 条和第 7 条。\n\n> Subject: Claim under UK261 – flight [flight number] on [date] – booking ref [reference]\n>\n> Dear Customer Relations,\n>\n> I am writing to claim under Regulation (EC) No 261/2004 as it applies in UK law (UK261) for flight [flight number], operated by [operating airline], from [departure airport] to [final destination airport] on [scheduled date], booking reference [reference].\n>\n> What happened:\n> - Scheduled departure: [time]. Scheduled arrival: [time].\n> - [The flight was cancelled / delayed / I was denied boarding against my will.]\n> - [I was informed of the cancellation on [date].]\n> - Time we were permitted to leave the aircraft at my final destination: [date and time], which is [X] hours [Y] minutes after the scheduled arrival.\n> - Reason given at the airport (if any): [reason].\n>\n> Passengers on this booking: [full names].\n>\n> I am claiming:\n> 1. Compensation of [£220 / £350 / £260 / £520] per passenger under [Article 6(3) / Article 5 / Article 4] and Article 7, a total of £[amount], paid by bank transfer (not vouchers).\n> 2. Reimbursement of reasonable care costs of £[amount] (itemised receipts attached).\n> 3. [If I am entitled to a refund and have chosen it: please refund £[amount] under Article 8 for the unused part of my ticket and, where applicable, any part already flown that no longer serves my original travel plan.] [Or, if I am entitled to rerouting and have chosen it: please reroute me to [final destination] at the earliest opportunity under Article 8.]\n>\n> If you consider that extraordinary circumstances apply, please explain the specific cause and why it could not have been avoided even if all reasonable measures had been taken, with supporting evidence.\n>\n> Please reply within 8 weeks. If I do not receive a satisfactory response, I may refer this claim to [your ADR scheme / the CAA's Passenger Advice and Complaints Team], where eligible.\n>\n> Attached: booking confirmation, boarding passes, messages from you about the disruption, receipts.\n>\n> Yours faithfully,\n>\n> [Name]\n>\n> [Address, email, phone]\n\n[查看官方依据](#guide-evidence-what-to-keep)\n\n## 在机场可以这样说\n\n- “Which airline is operating this flight?” 这班飞机实际由哪家航空公司运营？\n- “Could you give me the written notice of my rights under UK261, please?” 请给我一份 UK261 规定下我的权利的书面通知。\n- “I'd like to be rerouted to my final destination at the earliest opportunity. Is there an earlier flight with another airline or another way to get there?” 我想尽快改签到最终目的地。有没有其他航空公司更早的航班，或其他交通方式？\n- “Can you provide meal vouchers and a hotel for tonight?” 能提供餐饮券和今晚的酒店吗？\n- “Please tell me in writing what rerouting you can offer and when.” 请书面告诉我你们能提供什么改签方案、什么时候出发。\n- “I'm not accepting vouchers instead of compensation.” 我不接受用代金券代替赔偿。\n\n## 官方资料\n\n以下资料于 2026 年 12 月 9 日核对。\n\n- Civil Aviation Authority（CAA）— *Delays* — https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/\n- CAA — *Cancellations* — https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations/\n- CAA — *Denied boarding* — https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/denied-boarding/\n- CAA — *Missed flights* — https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/missed-flights/\n- CAA — *Am I entitled to compensation?* — https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/making-a-claim/am-i-entitled-to-compensation/\n- CAA — *Claiming for costs and compensation* — https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/making-a-claim/claiming-for-costs-and-compensation/\n- CAA — *Tips on complaining* — https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/tips-on-complaining/\n- CAA — *Alternative Dispute Resolution* — https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/\n- CAA — *How the CAA can help* — https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-the-caa-can-help/\n- CAA — *Taking your airline to court* — https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/making-a-claim/taking-your-airline-to-court/\n- CAA — *Failure of scheduled airlines* — https://www.caa.co.uk/air-passengers/travel-problems-and-rights/airline-and-travel-company-problems/failure-of-scheduled-airlines/\n- ATOL（CAA 运营）— *What is ATOL protection?* — https://www.atol.org/about-atol/what-does-atol-protection-mean/\n- Citizens Advice — *Getting your money back if you paid by card or PayPal* — https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/getting-your-money-back-if-you-paid-by-card-or-paypal/\n- legislation.gov.uk — *Regulation (EC) No 261/2004*（英国现行版本）— https://www.legislation.gov.uk/eur/2004/261/contents\n- legislation.gov.uk — *The Package Travel and Linked Travel Arrangements Regulations 2018*, regulation 13 — https://www.legislation.gov.uk/uksi/2018/634/regulation/13\n- legislation.gov.uk — *The Package Travel and Linked Travel Arrangements Regulations 2018*, regulation 14 — https://www.legislation.gov.uk/uksi/2018/634/regulation/14\n- legislation.gov.uk — *Consumer Credit Act 1974*, section 75 — https://www.legislation.gov.uk/ukpga/1974/39/section/75\n- GOV.UK — *Make a court claim for money* — https://www.gov.uk/make-court-claim-for-money\n- Your Europe（欧盟）— *Air passenger rights* — https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm\n- EUR-Lex — *Regulation (EU) 2026/2202* — https://eur-lex.europa.eu/eli/reg/2026/2202/oj/eng\n",
+  "evidence": [
+    {
+      "key": "four-rights-overview",
+      "statement": "退款、改签、照顾和法定定额赔偿是不同的权利；“非常情况”只免除法定定额赔偿，不免除这次情况本来就有的退款、改签或照顾。",
+      "supports": [
+        {
+          "excerpt": "the choice between",
+          "locator": "Article 8(1)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "shall not be obliged to pay compensation in accordance with Article 7",
+          "locator": "Article 5(3)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": null,
+          "locator": "Cancellations; Care",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-cancellations"
+        }
+      ]
+    },
+    {
+      "key": "operating-carrier-responsible",
+      "statement": "直飞航班是否适用规定，看起飞地、到达地，以及（需要时）实际承运人的运营许可。应向实际承运人索赔；机票上的营销航班号和订票平台不起决定作用。多家航空公司接力的联程，要核对完整行程和各承运人的角色。",
+      "supports": [
+        {
+          "excerpt": "to passengers departing from an airport located in",
+          "locator": "Article 3(1)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "to passengers departing from an airport located in the territory of a Member State to which the Treaty applies",
+          "locator": "Article 3(1)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "eu261"
+        },
+        {
+          "excerpt": "means an air carrier that performs or intends to perform a flight under a contract with a passenger",
+          "locator": "Article 2(b)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "only the airline which operates the flight can be held responsible",
+          "locator": "Claim your rights; Warning",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "your-europe-air"
+        },
+        {
+          "excerpt": "the applicability of Regulation No 261/2004 is to be assessed with regard to the place of a flight's initial departure",
+          "locator": "Paragraphs 25-30",
+          "note": "背景：支持按完整行程判断欧盟规定是否适用；不决定由哪家承运人承担责任。",
+          "sourceKey": "cjeu-c451-20"
+        }
+      ]
+    },
+    {
+      "key": "written-notice-of-rights",
+      "statement": "航班取消、被拒登机或延误至少 2 小时时，航空公司应书面告知赔偿和协助的规定。",
+      "supports": [
+        {
+          "excerpt": "shall provide each passenger affected with a written notice setting out the rules for compensation and assistance",
+          "locator": "Article 14(2)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        }
+      ]
+    },
+    {
+      "key": "care-self-arranged",
+      "statement": "符合获得照顾的条件而航空公司没有安排时，可自行安排合理花费，事后凭逐项收据索赔；酒精和豪华消费一般不报销。",
+      "supports": [
+        {
+          "excerpt": "you may make your own arrangements and claim the costs for this back from your airline later",
+          "locator": "Making your own arrangements",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-delays"
+        },
+        {
+          "excerpt": "Airlines are unlikely to consider alcoholic drinks, luxury hotels or luxury meals to be reasonable",
+          "locator": "Making your own arrangements",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-delays"
+        },
+        {
+          "excerpt": "in our view you have the right to organise reasonable care and assistance yourself, then claim the cost back later",
+          "locator": "Care",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-cancellations"
+        }
+      ]
+    },
+    {
+      "key": "refund-or-reroute-choice",
+      "statement": "退款和改签通常二选一；选了退款，航空公司不再负责送你到目的地。只是延误时没有改签选择，满 5 小时才可放弃行程并退款。",
+      "supports": [
+        {
+          "excerpt": "when the delay is at least five hours, the assistance specified in Article 8(1)(a)",
+          "locator": "Article 6(1)(c)(iii)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "You should not choose this option if you still wish to travel",
+          "locator": "Delays of five hours or more",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-delays"
+        },
+        {
+          "excerpt": "the right to re-routing as laid down in Article 8(1), point (b), is not covered under Article 6(1)",
+          "locator": "Section 3.3.1 (Delay at departure)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "ec-guidelines-2024"
+        }
+      ]
+    },
+    {
+      "key": "self-booking-uncertain",
+      "statement": "英国现行规定没有普遍保证全额报销。欧盟现行规则下，航空公司未履行尽早改签的既有义务时，必要、合理的替代交通费用可能可以追讨。自 2027 年 10 月 23 日起，有权要求尽早改签的乘客须先告知实际承运人其选择；3 小时内没有获得条件相当的交通方案，才可自行安排，并须告知承运人。航班取消时从机票上的出发时间起算。报销有上限。",
+      "supports": [
+        {
+          "excerpt": "you may have the right to be booked onto that alternative transport instead",
+          "locator": "Your options; Rerouting",
+          "note": "背景：支持要求被改订到其他交通方式；不承诺报销自购的机票。",
+          "sourceKey": "caa-cancellations"
+        },
+        {
+          "excerpt": "If the air carrier does not comply with its obligation to offer re-routing or return under comparable transport conditions at the earliest opportunity, it must reimburse the costs for an alternative flight to the passenger's final destination",
+          "locator": "Section 4.2",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "ec-guidelines-2024"
+        },
+        {
+          "excerpt": "limited to what, in the light of the specific circumstances of each case, proves necessary, appropriate and reasonable",
+          "locator": "Paragraph 49",
+          "note": "个案背景：涉及领事撤侨航班中的第 8 条违约；该判决拒绝由承运人直接报销撤侨费用。",
+          "sourceKey": "cjeu-c49-22"
+        },
+        {
+          "excerpt": "Where a passenger informed the operating air carrier of his or her choice to continue his or her journey in accordance with paragraph 1, point (b)",
+          "locator": "Amended Article 8(3), first subparagraph",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "eu-2026-2202"
+        },
+        {
+          "excerpt": "if the operating air carrier has not offered, within three hours, rerouting under comparable transport conditions",
+          "locator": "Amended Article 8(3), first subparagraph",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "eu-2026-2202"
+        },
+        {
+          "excerpt": "If the passenger chooses to arrange his or her own rerouting, the passenger shall inform the operating air carrier accordingly",
+          "locator": "Amended Article 8(3), first subparagraph",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "eu-2026-2202"
+        },
+        {
+          "excerpt": "In the case of a cancellation, the first subparagraph shall apply from the time of departure indicated on the passenger's ticket.",
+          "locator": "Amended Article 8(3), second subparagraph",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "eu-2026-2202"
+        },
+        {
+          "excerpt": "not exceeding 400 % of the full price of the ticket or tickets and intermediation fees",
+          "locator": "Amended Article 8(3), third subparagraph",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "eu-2026-2202"
+        }
+      ]
+    },
+    {
+      "key": "compensation-cash-not-voucher",
+      "statement": "按英国和欧盟现行规定，法定赔偿以金钱支付，除非乘客签字同意改用代金券。在一宗欧盟机票退款案件中，欧盟法院认为，乘客在自由、知情地同意时填写网上表格，可以算作签字同意。",
+      "supports": [
+        {
+          "excerpt": "with the signed agreement of the passenger, in travel vouchers",
+          "locator": "Article 7(3)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "with the signed agreement of the passenger, in travel vouchers",
+          "locator": "Article 7(3)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "eu261"
+        },
+        {
+          "excerpt": "give free and informed consent to the reimbursement of the cost of their ticket by a travel voucher rather than by a sum of money",
+          "locator": "Section 4.2 (reimbursement of the ticket price in travel vouchers)",
+          "note": "机票退款背景：该判决涉及以代金券退还票款，不是法定定额赔偿。",
+          "sourceKey": "ec-guidelines-2024"
+        }
+      ]
+    },
+    {
+      "key": "what-to-keep",
+      "statement": "保留订单、登机牌、航空公司的消息、允许乘客下飞机时间的记录、收据和工作人员姓名，有助于索赔。编辑说明：英文索赔信是本站的范本，不是官方模板。",
+      "supports": [
+        {
+          "excerpt": "names of any staff you spoke to",
+          "locator": "Tips on complaining",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-tips"
+        },
+        {
+          "excerpt": "the time passengers are permitted to exit the aircraft",
+          "locator": "Article 2(n)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        }
+      ]
+    },
+    {
+      "key": "claim-airline-first",
+      "statement": "先以自己的名义直接向航空公司索赔；赔偿和费用有时要分开提交，索赔公司可能收取相当比例的费用。",
+      "supports": [
+        {
+          "excerpt": "consumers must first contact the airline directly",
+          "locator": "Claims management companies",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-how-to-complain"
+        },
+        {
+          "excerpt": "you may have to submit one claim for compensation and a separate claim for expenses",
+          "locator": "Claiming",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-delays"
+        },
+        {
+          "excerpt": "Compensation is not automatic, and you will need to contact your airline to make a claim.",
+          "locator": "Contact your airline directly",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-claiming"
+        }
+      ]
+    },
+    {
+      "key": "uk261-scope",
+      "statement": "UK261 适用于从英国起飞的航班；以及从英国以外出发、由英国或欧盟航空公司运营飞抵英国，或由英国航空公司运营飞抵欧盟的航班。这两种飞入情形下，如果已在出发地所在国家获得相关权益或赔偿，并且得到了协助，则不适用。通常要有确认的订座并按时办理值机（航班取消时不要求值机），或已被航空公司或旅行组织者转到另一航班。不向公众开放的免费或折扣票不适用，符合条件的常旅客里程票仍适用。",
+      "supports": [
+        {
+          "excerpt": "unless the passengers received benefits or compensation and were given assistance in that other country",
+          "locator": "Article 3(1)(b)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "except in the case of cancellation referred to in Article 5",
+          "locator": "Article 3(2)(a)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "have been transferred by an air carrier or tour operator from the flight for which they held a reservation to another flight, irrespective of the reason",
+          "locator": "Article 3(2)(b)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "This Regulation shall not apply to passengers travelling free of charge or at a reduced fare not available directly or indirectly to the public",
+          "locator": "Article 3(3)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "it shall apply to passengers having tickets issued under a frequent flyer programme or other commercial programme by an air carrier or tour operator",
+          "locator": "Article 3(3)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        }
+      ]
+    },
+    {
+      "key": "single-booking-whole-journey",
+      "statement": "按英国规定，作为一个整体预订的多段航班视为一个整体，并以第一段的出发地为起点。",
+      "supports": [
+        {
+          "excerpt": "as a whole, if it was booked as a single unit",
+          "locator": "Article 3(1A)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": null,
+          "locator": "If you're on a non-UK flight which connects to a UK flight",
+          "note": "示例：说明一个联程例子；法定标准是第 3(1A) 条。",
+          "sourceKey": "ca-flights"
+        }
+      ]
+    },
+    {
+      "key": "eu261-scope",
+      "statement": "按欧盟现行规定，EU261 适用于欧盟境内航班、从欧盟起飞的航班，以及由欧盟航空公司运营飞抵欧盟的航班；最后一种情形下，如已在出发的第三国获得相关权益或赔偿并得到协助，则不适用。进出冰岛、挪威和瑞士的航班按相同条件适用。作为一个整体预订、起点和终点都在 EU261 覆盖范围以外的联程，只在欧盟中转不够。",
+      "supports": [
+        {
+          "excerpt": "EU rules also apply to flights to and from Iceland, Norway and Switzerland",
+          "locator": "When do EU rules apply",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "your-europe-air"
+        },
+        {
+          "excerpt": null,
+          "locator": "Article 3(1)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "eu261"
+        },
+        {
+          "excerpt": "unless they received benefits or compensation and were given assistance in that third country",
+          "locator": "Article 3(1)(b)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "eu261"
+        },
+        {
+          "excerpt": "only the airport where the stopover takes place is in the territory of a Member State",
+          "locator": "Operative ruling (single booking, both endpoints in third countries)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "cjeu-c451-20"
+        }
+      ]
+    },
+    {
+      "key": "delay-compensation-3h",
+      "statement": "英国规定下，到达最终目的地晚 3 小时或以上才可能有赔偿；正常到达时，以允许乘客下飞机的时间为准。欧盟现行判例同样以到达最终目的地晚 3 小时或以上为准。欧盟新规定自 2027 年 10 月 23 日起适用，改为超过 3 小时。",
+      "supports": [
+        {
+          "excerpt": "In case of a delay of three hours or more in reaching the final destination",
+          "locator": "Article 6(3)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "the time passengers are permitted to exit the aircraft",
+          "locator": "Article 2(n)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "If you reach your final destination with a delay of 3 hours or more you are entitled to compensation",
+          "locator": "Delays; Compensation",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "your-europe-air"
+        },
+        {
+          "excerpt": "passengers reaching their final destination with a delay of 3 hours or more are entitled to the same compensation",
+          "locator": "Section 4.4.7 ('Long delays' at arrival)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "ec-guidelines-2024"
+        },
+        {
+          "excerpt": "when they reach their final destination with a delay at arrival exceeding three hours",
+          "locator": "Amended Article 6(4)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "eu-2026-2202"
+        }
+      ]
+    },
+    {
+      "key": "eu261-amounts",
+      "statement": "欧盟基础赔偿为 €250、€400、€600，超过 1,500 公里的欧盟境内航班按 €400 档；符合第 7(2) 条的改签情形下，航空公司可减半。Your Europe 说明欧盟调解只面向欧盟居民。",
+      "supports": [
+        {
+          "excerpt": "EUR 400 for all intra-Community flights of more than 1500 kilometres",
+          "locator": "Article 7(1)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "eu261"
+        },
+        {
+          "excerpt": "the operating air carrier may reduce the compensation provided for in paragraph 1 by 50 %",
+          "locator": "Article 7(2)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "eu261"
+        },
+        {
+          "excerpt": "Access to alternative dispute resolution procedures is only available to EU residents",
+          "locator": "Claim your rights",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "your-europe-air"
+        }
+      ]
+    },
+    {
+      "key": "eu-reform-2027",
+      "statement": "Regulation (EU) 2026/2202 自 2027 年 10 月 23 日起适用，不改变英国 UK261。基础金额不变；赔偿申请须在机票出发日期起 9 个月内向承运人提出，承运人一般应在收到申请后 30 天内付款或说明理由。这些向承运人申请的期限不决定投诉或起诉期限。在本文核对的条文中未找到过渡安排。",
+      "supports": [
+        {
+          "excerpt": "It shall apply from 23 October 2027.",
+          "locator": "Article 3",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "eu-2026-2202"
+        },
+        {
+          "excerpt": "EUR 250 for journeys of 1 500 kilometres or less",
+          "locator": "Amended Article 7(1)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "eu-2026-2202"
+        },
+        {
+          "excerpt": "within nine months of the actual date of departure indicated on the passenger's ticket",
+          "locator": "Amended Article 7(9)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "eu-2026-2202"
+        },
+        {
+          "excerpt": "Within 30 calendar days of the receipt of the request",
+          "locator": "Amended Article 7(9) (from receipt of the request)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "eu-2026-2202"
+        },
+        {
+          "excerpt": "There are currently no known outstanding effects by UK legislation",
+          "locator": "Changes to legislation",
+          "note": "仅佐证英国 UK261 没有待生效的英国修改；与欧盟过渡安排无关。",
+          "sourceKey": "uk261"
+        }
+      ]
+    },
+    {
+      "key": "delay-care-thresholds",
+      "statement": "航空公司预计 UK261 覆盖的航班起飞将延误达到相应的 2、3 或 4 小时时，应提供餐饮和通讯；预计第二天才起飞、需要过夜时，还应提供住宿和接送。不论延误原因。",
+      "supports": [
+        {
+          "excerpt": "When an operating air carrier reasonably expects a flight to be delayed beyond its scheduled time of departure",
+          "locator": "Article 6(1)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "for two hours or more in the case of flights of 1500 kilometres or less",
+          "locator": "Article 6(1)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "regardless of the reason for the delay",
+          "locator": "What care should I receive?",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-delays"
+        }
+      ]
+    },
+    {
+      "key": "compensation-amounts-uk",
+      "statement": "英国赔偿按大圆距离定额：£220、£350、£520；超过 3,500 公里、晚到满 3 小时不足 4 小时通常 £260。赔偿与票价无关，不会自动发放。",
+      "supports": [
+        {
+          "excerpt": "£220 for all flights of 1500 kilometres or less",
+          "locator": "Article 7(1), (4)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "Compensation is not paid automatically",
+          "locator": "Compensation; How much compensation can I claim?",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-delays"
+        }
+      ]
+    },
+    {
+      "key": "delay-5h-refund",
+      "statement": "延误至少 5 小时可放弃行程，退还未用航段及对原行程已无意义的已飞航段；在转机途中的，还可要求尽早返回最初出发的机场。",
+      "supports": [
+        {
+          "excerpt": "no longer serving any purpose in relation to the passenger's original travel plan",
+          "locator": "Article 8(1)(a)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "If your flight is delayed by at least five hours, you can choose not to travel",
+          "locator": "Delays of five hours or more",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-delays"
+        }
+      ]
+    },
+    {
+      "key": "diverted-flights",
+      "statement": "对 UK261 覆盖的备降情形，CAA 说明航空公司应安排前往原定机场的后续交通，并提供应有的照顾。在欧盟法院一宗备降到服务同一城镇、城市或地区的其他机场的案件中，晚到时长按到达原定机场或约定附近地点的时间计算。本文对英国的备降计时不作判断。",
+      "supports": [
+        {
+          "excerpt": "and your journey is covered by UK passenger rights legislation, your airline should provide onward transportation to your intended airport",
+          "locator": "Diverted flights",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-delays"
+        },
+        {
+          "excerpt": "it is necessary to take as a reference the time at which the passenger actually reaches, at the end of the transfer",
+          "locator": "Operative ruling, point 3",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "cjeu-c826-19"
+        }
+      ]
+    },
+    {
+      "key": "cancellation-refund-7-days",
+      "statement": "航班取消可在 7 天内获得未用航段（及对原行程已无意义的已飞航段）的全额退款；往返票去程取消可退整张往返票。",
+      "supports": [
+        {
+          "excerpt": "reimbursement within seven days",
+          "locator": "Article 8(1)(a)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "you can get the full cost of the return ticket back",
+          "locator": "Refund",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-cancellations"
+        }
+      ]
+    },
+    {
+      "key": "cancellation-reroute-options",
+      "statement": "取消时可选择尽早改签，或视座位情况改到方便的以后日期；其他航空公司明显更早或有其他合适交通方式时，可能有权被改订。",
+      "supports": [
+        {
+          "excerpt": "re-routing, under comparable transport conditions, to their final destination at the earliest opportunity",
+          "locator": "Article 8(1)(b)-(c)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "subject to availability of seats",
+          "locator": "Article 8(1)(c)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "you may have the right to be booked onto that alternative transport instead",
+          "locator": "Your options",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-cancellations"
+        }
+      ]
+    },
+    {
+      "key": "cancellation-care",
+      "statement": "不论取消原因，等待期间应提供餐饮和通讯；改签航班在第二天或以后起飞时，还应提供酒店和接送。",
+      "supports": [
+        {
+          "excerpt": "when the reasonably expected time of departure of the new flight is at least the day after",
+          "locator": "Article 5(1)(b)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "no matter how long the delay lasts or what has caused it",
+          "locator": "Care",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-cancellations"
+        }
+      ]
+    },
+    {
+      "key": "cancellation-notice-rules",
+      "statement": "取消赔偿取决于通知时间（至少 14 天；至少 7 天但不足 14 天；不足 7 天）和替代航班时间。通知时间由航空公司证明。对符合条件的改签，若晚到不超过 2、3 或 4 小时（按航程距离档），航空公司可减半。航空公司须证明取消是由即使采取一切合理措施也无法避免的非常情况造成。",
+      "supports": [
+        {
+          "excerpt": "they are informed of the cancellation at least two weeks before the scheduled time of departure",
+          "locator": "Article 5(1)(c)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "The burden of proof concerning the questions as to whether and when the passenger has been informed of the cancellation of the flight shall rest with the operating air carrier",
+          "locator": "Article 5(4)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "the operating air carrier may reduce the compensation provided for in paragraph 1 by 50 %",
+          "locator": "Article 7(2)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "shall not be obliged to pay compensation in accordance with Article 7, if it can prove that the cancellation is caused by extraordinary circumstances",
+          "locator": "Article 5(3)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        }
+      ]
+    },
+    {
+      "key": "denied-boarding",
+      "statement": "自愿让座的补偿由双方商定，仍可选退款或改签；符合适用条件而被非自愿拒绝登机时，应立即按距离赔偿，并提供退款或改签和照顾。",
+      "supports": [
+        {
+          "excerpt": "shall immediately compensate them",
+          "locator": "Article 4(1), (3)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "as long as you checked-in for your flight on time",
+          "locator": "Denied boarding",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-denied-boarding"
+        }
+      ]
+    },
+    {
+      "key": "denied-boarding-reasonable-grounds",
+      "statement": "因健康、安全、保安原因或旅行证件不全而拒绝登机可以是合理的，不属于超售赔偿。",
+      "supports": [
+        {
+          "excerpt": "health, safety or security, or inadequate travel documentation",
+          "locator": "When denied boarding is reasonable",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-denied-boarding"
+        },
+        {
+          "excerpt": null,
+          "locator": "Foreign travel advice",
+          "note": "实用参考：用于出发前核对证件要求；不决定拒绝登机是否合理或能否获得赔偿。",
+          "sourceKey": "govuk-foreign-travel-advice"
+        }
+      ]
+    },
+    {
+      "key": "extraordinary-circumstances-burden",
+      "statement": "航空公司如能证明延误或取消是由即使采取一切合理措施也无法避免的非常情况造成，可免付法定定额赔偿。航班取消时，符合条件的乘客仍可选择退款或改签；起飞延误至少 5 小时时，放弃行程可获退款，但仅延误时没有一般的改签选择。",
+      "supports": [
+        {
+          "excerpt": "if it can prove that the delay is caused by extraordinary circumstances which could not have been avoided even if all reasonable measures had been taken",
+          "locator": "Article 6(4)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "when the delay is at least five hours, the assistance specified in Article 8(1)(a)",
+          "locator": "Article 6(1)(c)(iii)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "be offered assistance by the operating air carrier in accordance with Article 8",
+          "locator": "Article 5(1)(a), (3)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "the choice between",
+          "locator": "Article 8(1)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        }
+      ]
+    },
+    {
+      "key": "extraordinary-examples",
+      "statement": "CAA 列出可能属于非常情况的例子（不安全天气、与航空公司无关的罢工、恐怖袭击或破坏、安全风险、政治动荡、隐藏的制造缺陷）；航空公司应说明原因，个案无法由本文判断。",
+      "supports": [
+        {
+          "excerpt": "Hidden manufacturing defects",
+          "locator": "Examples of extraordinary circumstances",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-entitled"
+        },
+        {
+          "excerpt": "If they consider it was due to extraordinary circumstances they will need to clearly set out why",
+          "locator": "Examples of extraordinary circumstances (final paragraph)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-entitled"
+        }
+      ]
+    },
+    {
+      "key": "technical-faults-not-extraordinary",
+      "statement": "普通技术故障一般不算非常情况（英国上诉法院 Jet2 v Huzar）；航空公司关键员工为劳动条件依法罢工，欧盟法院认为也不算。",
+      "supports": [
+        {
+          "excerpt": "technical problems were not an extraordinary circumstance",
+          "locator": "Extraordinary circumstances",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-entitled"
+        },
+        {
+          "excerpt": "does not fall within the concept of an 'extraordinary circumstance'",
+          "locator": "Operative ruling",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "cjeu-c28-20"
+        }
+      ]
+    },
+    {
+      "key": "connecting-flights",
+      "statement": "作为一个整体预订的联程，按第一段出发地到最终目的地的距离计算，只看最终目的地晚到多少；错过下一班时，符合条件仍应提供照顾。",
+      "supports": [
+        {
+          "excerpt": "Late arrivals at your connection destination are not taken into account",
+          "locator": "Connecting flight bookings",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-delays"
+        }
+      ]
+    },
+    {
+      "key": "self-transfer",
+      "statement": "分开购买的机票没有针对整个行程的英国法定照顾、赔偿或后续运送，每段各自的权利仍在；其他合同、损害赔偿或保险权利另看。",
+      "supports": [
+        {
+          "excerpt": "each flight is treated as a separate journey",
+          "locator": "Separate bookings",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-planning"
+        },
+        {
+          "excerpt": null,
+          "locator": "Article 12",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        }
+      ]
+    },
+    {
+      "key": "missed-flight-security",
+      "statement": "因安检排队错过航班，航空公司不太可能赔偿或免费改签。",
+      "supports": [
+        {
+          "excerpt": "it is unlikely that an airline would pay compensation or consider itself obliged to offer you a free alternative flight",
+          "locator": "Missed flights",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-missed-flights"
+        }
+      ]
+    },
+    {
+      "key": "reroute-explanation",
+      "statement": "航班取消时，航空公司应向乘客解释可能的替代交通方式。",
+      "supports": [
+        {
+          "excerpt": "an explanation shall be given concerning possible alternative transport",
+          "locator": "Article 5(2)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        }
+      ]
+    },
+    {
+      "key": "alternative-airport-transfer",
+      "statement": "改签到同一城市或地区的其他机场时，航空公司承担前往原定机场或约定附近地点的交通费用。",
+      "supports": [
+        {
+          "excerpt": "the operating air carrier shall bear the cost of transferring the passenger from that alternative airport",
+          "locator": "Article 8(3)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        }
+      ]
+    },
+    {
+      "key": "package-refund-14-days",
+      "statement": "组织者终止套餐合同的，须全额退款，不得无故拖延，最迟在合同终止后 14 天内。如果同一机票退款权已由套餐法规产生，第 8(2) 条排除按 UK261 再获该退款；仅是套餐预订本身不决定资格。该修改自 2027 年 4 月 6 日起生效，不适用于此前订立的套餐合同。",
+      "supports": [
+        {
+          "excerpt": "not later than 14 days after the package travel contract is terminated",
+          "locator": "Regulation 14(3)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "ptr-reg14"
+        },
+        {
+          "excerpt": "may terminate the package travel contract and provide the traveller with a full refund of any payments made for the package",
+          "locator": "Regulation 13(3)(a)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "ptr-reg13"
+        },
+        {
+          "excerpt": "except for the right to reimbursement where such right arises under",
+          "locator": "Article 8(2)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        },
+        {
+          "excerpt": "come into force on 6th April 2027",
+          "locator": "Regulation 1(1)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "si-2026-455"
+        },
+        {
+          "excerpt": "entered into before the commencement date",
+          "locator": "Regulation 1(4)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "si-2026-455"
+        }
+      ]
+    },
+    {
+      "key": "atol-certificate",
+      "statement": "ATOL 是部分含机票套餐和部分单买机票的财务保障，不是保险。它在证书上列明的 ATOL 持有人倒闭时适用；该持有人可能不同于售票方或航空公司。持有人正常经营期间的取消或延误，按航班或套餐规则处理。付款时拿到有效电子机票的单买机票不受保障，首次付款时应收到证书。",
+      "supports": [
+        {
+          "excerpt": "It is not travel insurance.",
+          "locator": "What is ATOL protection?",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "atol-protection"
+        },
+        {
+          "excerpt": "you receive a valid e-ticket in exchange for payment, the ATOL scheme does not cover this flight",
+          "locator": "Flights",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "atol-protection"
+        },
+        {
+          "excerpt": "If your travel company becomes a failed ATOL holder when you are abroad",
+          "locator": "What is ATOL protection?",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "atol-protection"
+        },
+        {
+          "excerpt": "If the travel provider you booked through has not failed as an ATOL holder you will not be able to make a claim from ATOL",
+          "locator": "FAQ: I am having issues abroad can I claim from ATOL?",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "atol-protection"
+        },
+        {
+          "excerpt": "An ATOL Certificate must be issued immediately to a consumer when they make the first payment",
+          "locator": "Issue of ATOL Certificates",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-atol-certificates"
+        }
+      ]
+    },
+    {
+      "key": "card-protection-failure",
+      "statement": "供应商倒闭而未提供已付款的服务时，可询问发卡机构第 75 条是否适用于符合条件的信用卡付款。chargeback 是另一种可能的途径，借记卡、签账卡或信用卡都可能适用。保单含航空公司倒闭保障时，询问保险公司。",
+      "supports": [
+        {
+          "excerpt": "any claim against the supplier in respect of a misrepresentation or breach of contract",
+          "locator": "Section 75(1)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "cca-s75"
+        },
+        {
+          "excerpt": "making a 'chargeback' - this is where your payment provider forces the trader to return the money to you",
+          "locator": "Section 75 and chargeback",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "ca-card-refunds"
+        },
+        {
+          "excerpt": "you may be protected under Section 75 of the Consumer Credit Act 1974",
+          "locator": "Example notice: Booked flight with credit or debit card",
+          "note": "示例：一则航空公司倒闭通知中直接订票的情形；一般规则见第 75 条和 Citizens Advice。",
+          "sourceKey": "caa-airline-failure"
+        },
+        {
+          "excerpt": "known as SAFI",
+          "locator": "Travel insurance",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-airline-failure"
+        }
+      ]
+    },
+    {
+      "key": "card-section-75",
+      "statement": "第 75 条适用于供应商违约或失实陈述、单项现金价超过 £100 且不超过 £30,000 的情形，部分信用卡付款也可；经平台或代理购买不会自动排除，关键是借款人—放贷人—供应商关系。被拒可向金融申诉专员投诉；chargeback 是另一途径。",
+      "supports": [
+        {
+          "excerpt": "any claim against the supplier in respect of a misrepresentation or breach of contract",
+          "locator": "Section 75(1)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "cca-s75"
+        },
+        {
+          "excerpt": "any single item to which the supplier has attached a cash price",
+          "locator": "Section 75(3)(b)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "cca-s75"
+        },
+        {
+          "excerpt": "Such intermediaries don't always mean that a Section 75 claim isn't valid",
+          "locator": "What to watch out for before deciding Section 75 doesn't apply",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "fos-credit"
+        },
+        {
+          "excerpt": "look carefully at the cash price the supplier has attached to particular goods or services",
+          "locator": "What to watch out for before deciding Section 75 doesn't apply",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "fos-credit"
+        },
+        {
+          "excerpt": "If you paid any part of the cost by credit card, you can use Section 75 - as long as the total cost of the item is more than £100 and no more than £30,000.",
+          "locator": "If you paid any part of the cost by credit card",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "ca-card-refunds"
+        },
+        {
+          "excerpt": "you can ask the Financial Ombudsman Service to look at your case",
+          "locator": "If you don't get your money back",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "ca-card-refunds"
+        }
+      ]
+    },
+    {
+      "key": "escalate-8-weeks",
+      "statement": "收到不满意的最终答复，或书面投诉 8 周仍未回复，即可升级；不要假定投诉期间起诉期限会暂停或延长。",
+      "supports": [
+        {
+          "excerpt": "takes more than eight weeks to respond, you can escalate your claim",
+          "locator": "If your claim is rejected",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-delays"
+        },
+        {
+          "excerpt": "from the date on which the cause of action accrued",
+          "locator": "Section 9(1)",
+          "note": "英格兰和威尔士背景：期限从诉因产生之日起算；不决定投诉是否暂停期限，也不适用于其他司法辖区。",
+          "sourceKey": "limitation-act-s9"
+        }
+      ]
+    },
+    {
+      "key": "adr-process",
+      "statement": "CAA 认可的调解机构是 AviationADR 和 CEDR，免费，通常 3 个月内决定。航空公司加入了认可的机构、你也符合其条件时，通常要在航空公司最终答复后 12 个月内申请；一直没有收到任何答复的，从你最后一次书面联系起算。事件一般须在 6 年内发生，苏格兰居民为 5 年。",
+      "supports": [
+        {
+          "excerpt": "There are two approved ADR providers",
+          "locator": "What is Alternative Dispute Resolution (ADR)?",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-adr"
+        },
+        {
+          "excerpt": "within 12 months of receiving a final response from the airline or airport",
+          "locator": "Submitting your complaint",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-adr"
+        },
+        {
+          "excerpt": "If you did not receive a response, you must submit your complaint to the relevant ADR provider within 12 months of your last written communication to them",
+          "locator": "Submitting your complaint",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-adr"
+        },
+        {
+          "excerpt": "within the last six years (or five years if you live in Scotland)",
+          "locator": "Submitting your complaint",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-adr"
+        }
+      ]
+    },
+    {
+      "key": "caa-pact",
+      "statement": "航空公司未加入 ADR 时，可看 CAA 乘客投诉团队（PACT）是否受理；PACT 不能强制执行，距起诉期限不足 1 年的投诉不受理。",
+      "supports": [
+        {
+          "excerpt": "we do not have the legal powers to impose a solution",
+          "locator": "How the CAA can help",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-help"
+        },
+        {
+          "excerpt": "we will not handle complaints where there is less than a year to take legal action",
+          "locator": "How the CAA can help",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-help"
+        }
+      ]
+    },
+    {
+      "key": "northern-ireland",
+      "statement": "北爱尔兰居民就进出北爱尔兰的航班，可联系北爱尔兰消费者委员会。",
+      "supports": [
+        {
+          "excerpt": "Consumer Council for Northern Ireland",
+          "locator": "Northern Ireland",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-help"
+        },
+        {
+          "excerpt": "Complaints relating to this should be addressed to the Consumer Council for Northern Ireland.",
+          "locator": "Northern Ireland",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-court"
+        }
+      ]
+    },
+    {
+      "key": "court-time-limits",
+      "statement": "英格兰和威尔士可在线或邮寄提出金钱索赔，起诉期限通常为诉因产生起 6 年；苏格兰按 CAA 通常为 5 年；北爱尔兰期限本文未核实。接近期限时不要等投诉走完。",
+      "supports": [
+        {
+          "excerpt": "You can apply online or by post",
+          "locator": "Overview",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "govuk-money-claim"
+        },
+        {
+          "excerpt": "6 years from the date of the incident in England and Wales and 5 years in Scotland",
+          "locator": "Specific circumstances / Disruption caused by technical faults",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "caa-help"
+        },
+        {
+          "excerpt": "shall not be brought after the expiration of six years from the date on which the cause of action accrued",
+          "locator": "Section 9(1)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "limitation-act-s9"
+        },
+        {
+          "excerpt": "section 9 of the Limitation Act 1980",
+          "locator": "Article 3(9)",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "uk261"
+        }
+      ]
+    },
+    {
+      "key": "eu-complaint-route",
+      "statement": "欧盟现行规则下，先向航空公司投诉；2 个月未答复或不满意，可向事件发生地所在欧盟国家的主管机构投诉，对方给出不具约束力的意见。",
+      "supports": [
+        {
+          "excerpt": "If you don't receive a reply from the airline within 2 months",
+          "locator": "Complain to national authorities",
+          "note": "2026 年 12 月 9 日核对：所注位置的规定或说明支持本条陈述。",
+          "sourceKey": "your-europe-air"
+        }
+      ]
+    }
+  ],
+  "publishedAt": null,
+  "slug": "flight-delays-cancellations-compensation",
+  "sources": [
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "uk261",
+      "organisation": "legislation.gov.uk",
+      "title": "Regulation (EC) No 261/2004 (UK version)",
+      "url": "https://www.legislation.gov.uk/eur/2004/261/contents"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "eu261",
+      "organisation": "EUR-Lex",
+      "title": "Regulation (EC) No 261/2004",
+      "url": "https://eur-lex.europa.eu/eli/reg/2004/261/oj/eng"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "eu-2026-2202",
+      "organisation": "EUR-Lex",
+      "title": "Regulation (EU) 2026/2202",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/2202/oj/eng"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "your-europe-air",
+      "organisation": "Your Europe (European Union)",
+      "title": "Air passenger rights",
+      "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "ec-guidelines-2024",
+      "organisation": "European Commission (EUR-Lex)",
+      "title": "Interpretative Guidelines on Regulation (EC) No 261/2004 (2024)",
+      "url": "https://eur-lex.europa.eu/eli/C/2024/5687/oj/eng"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "caa-delays",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Delays",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "caa-cancellations",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Cancellations",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations/"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "caa-denied-boarding",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Denied boarding",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/denied-boarding/"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "caa-missed-flights",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Missed flights",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/missed-flights/"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "caa-entitled",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Am I entitled to compensation?",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/making-a-claim/am-i-entitled-to-compensation/"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "caa-claiming",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Claiming for costs and compensation",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/making-a-claim/claiming-for-costs-and-compensation/"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "caa-how-to-complain",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "How to make a complaint",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-to-make-a-complaint/"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "caa-tips",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Tips on complaining",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/tips-on-complaining/"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "caa-adr",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Alternative Dispute Resolution",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "caa-help",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "How the CAA can help",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-the-caa-can-help/"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "caa-court",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Taking your airline to court",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/making-a-claim/taking-your-airline-to-court/"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "caa-airline-failure",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Failure of scheduled airlines",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/airline-and-travel-company-problems/failure-of-scheduled-airlines/"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "caa-planning",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Planning your trip",
+      "url": "https://www.caa.co.uk/air-passengers/about-your-trip/planning-your-trip/"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "caa-atol-certificates",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "ATOL Certificates",
+      "url": "https://www.caa.co.uk/atol-protection/atol-compliance/complying-with-the-atol-standard-terms/atol-certificates/"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "atol-protection",
+      "organisation": "ATOL (UK Civil Aviation Authority)",
+      "title": "What is ATOL protection?",
+      "url": "https://www.atol.org/about-atol/what-does-atol-protection-mean/"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "ca-card-refunds",
+      "organisation": "Citizens Advice",
+      "title": "Getting your money back if you paid by card or PayPal",
+      "url": "https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/getting-your-money-back-if-you-paid-by-card-or-paypal/"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "ca-flights",
+      "organisation": "Citizens Advice",
+      "title": "If your flight's delayed or cancelled",
+      "url": "https://www.citizensadvice.org.uk/consumer/holiday-cancellations-and-compensation/if-your-flights-delayed-or-cancelled/"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "cca-s75",
+      "organisation": "legislation.gov.uk",
+      "title": "Consumer Credit Act 1974, section 75",
+      "url": "https://www.legislation.gov.uk/ukpga/1974/39/section/75"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "fos-credit",
+      "organisation": "Financial Ombudsman Service",
+      "title": "Problems with goods and services bought using a debit card or credit",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/complaints-deal/consumer-credit/goods-services-bought-credit"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "ptr-reg13",
+      "organisation": "legislation.gov.uk",
+      "title": "The Package Travel and Linked Travel Arrangements Regulations 2018, regulation 13",
+      "url": "https://www.legislation.gov.uk/uksi/2018/634/regulation/13"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "ptr-reg14",
+      "organisation": "legislation.gov.uk",
+      "title": "The Package Travel and Linked Travel Arrangements Regulations 2018, regulation 14",
+      "url": "https://www.legislation.gov.uk/uksi/2018/634/regulation/14"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "si-2026-455",
+      "organisation": "legislation.gov.uk",
+      "title": "The Package Travel and Linked Travel Arrangements (Amendment) Regulations 2026, regulation 1",
+      "url": "https://www.legislation.gov.uk/uksi/2026/455/regulation/1/made"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "limitation-act-s9",
+      "organisation": "legislation.gov.uk",
+      "title": "Limitation Act 1980, section 9",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/9"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "govuk-money-claim",
+      "organisation": "GOV.UK",
+      "title": "Make a court claim for money",
+      "url": "https://www.gov.uk/make-court-claim-for-money"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "govuk-foreign-travel-advice",
+      "organisation": "GOV.UK (FCDO)",
+      "title": "Foreign travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "cjeu-c451-20",
+      "organisation": "Court of Justice of the European Union (EUR-Lex)",
+      "title": "Airhelp v Austrian Airlines, C-451/20",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62020CJ0451"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "cjeu-c826-19",
+      "organisation": "Court of Justice of the European Union (EUR-Lex)",
+      "title": "WZ v Austrian Airlines, C-826/19",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0826"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "cjeu-c28-20",
+      "organisation": "Court of Justice of the European Union (EUR-Lex)",
+      "title": "Airhelp v SAS, C-28/20",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62020CJ0028"
+    },
+    {
+      "accessedAt": "2026-12-09T12:00:00Z",
+      "key": "cjeu-c49-22",
+      "organisation": "Court of Justice of the European Union (EUR-Lex)",
+      "title": "Austrian Airlines (repatriation flight), C-49/22",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0049"
+    }
+  ],
+  "status": "DRAFT",
+  "summary": "航班取消、延误或被拒登机时先做什么；在英国或欧盟规定下，退款、改签、照顾和法定定额赔偿各在什么条件下适用；怎样索赔、升级投诉。按 2026 年 12 月 9 日官方资料核对，区分英国现行规定、欧盟现行规定和 2027 年 10 月 23 日起适用的欧盟新规定。",
+  "title": "航班取消、延误或被拒登机：先做什么？能退款、改签，还是拿赔偿？",
+  "updatedAt": "2026-12-11T01:48:11Z"
+}

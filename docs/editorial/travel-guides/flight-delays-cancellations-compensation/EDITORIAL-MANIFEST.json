@@ -1,0 +1,36 @@
+{
+  "category": "travel-guides",
+  "slug": "flight-delays-cancellations-compensation",
+  "variants": [
+    {
+      "contentSha256": "8f84626cd950dcaf602f10278daf988214bd6f37c451bbe9315a4cd38bb30356",
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "d219a31c65a5f61b5d193f8cd0c164a55dbbe84ce5d02b66f30116ea89f96179"
+    },
+    {
+      "contentSha256": "c1a440bd646d8933c93f252ebd7fa41237f05e4333fa09e425c07496d5c65e6d",
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "3a1614df8fb8cbdda8e9649437209c584970a200b9b964c78abe9846dada6fff"
+    },
+    {
+      "contentSha256": "e14f9cc0af2a380dbc2f5a197ccd39e9dab7ed53aa3ea8bc370bf4300414b72d",
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "e4f1e8f0e41bcaf5dcf678ca7a2071f3e3f70cfb54fe3104d7620922a313a53c"
+    },
+    {
+      "contentSha256": "405e1f2a70a0064b7f5fb319dc5d5e591e3f23e074a64c4617c5f6ea125f7623",
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "498aff817357d3ec56a4bcaee9e288f23b823b88d63cdb80922677c5e92bcefb"
+    },
+    {
+      "contentSha256": "a03c97ab56a0e78a5590d8c03c0c6d8aa74286f454beb587acd30ee2deaecf82",
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "4de2dc499cd548fea633efe4827861c7754003bbfe1669121b4d8576332f51fd"
+    }
+  ]
+}
