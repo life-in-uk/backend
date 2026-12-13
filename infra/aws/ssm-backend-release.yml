@@ -3,11 +3,11 @@
 # installed publisher controller and release.sh with validated parameters, so the
 # role cannot run arbitrary shell commands on the server.
 schemaVersion: "2.2"
-description: "Life in UK backend release: status, deploy or rollback of the app image (deploy/scripts/release.sh)."
+description: "Life in UK backend release: status, deploy, rollback or restricted pair recovery."
 parameters:
   action:
     type: String
-    allowedValues: [status, deploy, rollback]
+    allowedValues: [status, deploy, rollback, recover]
   commit:
     type: String
     default: "none"
@@ -63,10 +63,14 @@ mainSteps:
           if [ "{{ action }}" = status ]; then exec /opt/lifeinuk/scripts/release.sh status; fi
           exec 8>/run/lock/lifeinuk-release.lock
           /usr/bin/flock -n 8
-          echo '13b3e1ea3117dac3c7f74e2c9a2fcb38720a17326505f22a3b7e09a9e9774638  /opt/lifeinuk/publisher.py' | sha256sum --check --strict
+          echo '9355575a37538e2c1757d34c2938d7f88d446ebbc401e103724e16d799650874  /opt/lifeinuk/publisher.py' | sha256sum --check --strict
           case "{{ action }}" in
             deploy) set -- "{{ ciRun }}" "{{ artifact }}" "{{ artifactSha }}" "{{ imageId }}" "{{ publisher }}" \
               "{{ commit }}" "{{ archiveSha256 }}" "{{ filesDigest }}" "{{ approvedMigrations }}" ;;
+            recover)
+              test "{{ commit }}:{{ archiveSha256 }}:{{ filesDigest }}:{{ approvedMigrations }}:{{ allowNewerSchema }}" = none:none:none:none:false
+              test "{{ ciRun }}:{{ artifact }}:{{ artifactSha }}:{{ imageId }}:{{ publisher }}" = none:none:none:none:none
+              set -- ;;
             rollback) set -- "{{ allowNewerSchema }}" ;;
           esac
           exec /usr/bin/python3 -IB /opt/lifeinuk/publisher.py "{{ action }}" "{{ request }}" "$@"

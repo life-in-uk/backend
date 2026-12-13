@@ -101,7 +101,7 @@ rollback rolls forward again.
   then `release.sh rollback true`). A restore loses everything written since
   the backup.
 
-A rollback changes only the application image; it never touches the
+A rollback restores the application image and matching publisher. After emergency manual rollback use [protected recovery](publisher-lifecycle.md#recovery-after-cutover). Application rollback never touches the
 database. Restoring the database is a separate, manual and destructive
 operation (RUNBOOK.md section 4).
 
@@ -150,7 +150,7 @@ aws s3api put-bucket-lifecycle-configuration --bucket lifeinuk-backups-919693204
 
 The deploy role can upload to `releases/backend/` only (it cannot read or
 delete backups), and can send only `LifeInUK-BackendRelease` to
-`i-0d0c006308c9ffba0`; the document accepts only `status`, `deploy` and
+`i-0d0c006308c9ffba0`; the document accepts only `status`, `deploy`, `recover` and
 `rollback` with pattern-checked parameters. `ssm:GetCommandInvocation` has no
 resource-level permissions, so the role can read the output of any Run
 Command in this account, including other projects' (do not print secrets in

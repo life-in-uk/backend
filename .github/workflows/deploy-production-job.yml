@@ -53,10 +53,14 @@ jobs:
           APPROVED: ${{ inputs.approve_migrations }}
         run: |
           [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || { echo "::error::use the manual deploy workflow"; exit 1; }
-          [[ "$ACTION" =~ ^(deploy|rollback|status)$ ]] || { echo "::error::invalid release action"; exit 1; }
+          [[ "$ACTION" =~ ^(deploy|rollback|recover|status)$ ]] || { echo "::error::invalid release action"; exit 1; }
           [ "$GITHUB_REF" = refs/heads/main ] || { echo "::error::run this workflow from main"; exit 1; }
           [ -z "$REF" ] || [[ "$REF" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::ref must be a full 40-character commit SHA"; exit 1; }
           [[ "$APPROVED" =~ ^(none|[0-9]{1,4}(,[0-9]{1,4}){0,19})$ ]] || { echo "::error::approve_migrations must be none or versions like 16,17"; exit 1; }
+          if [[ "$ACTION" == recover ]]; then
+            [[ -z "$REF" && "$APPROVED" == none ]] || exit 1
+            echo "Recover the last committed pair or reconcile a manual rollback to its recorded predecessor." >> "$GITHUB_STEP_SUMMARY"
+          fi
           echo "Action: $ACTION"
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -252,6 +256,10 @@ jobs:
         env:
           ALLOW: ${{ inputs.allow_newer_schema }}
         run: SSM_OUT=release.txt deploy/ci/ssm-release.sh rollback request="$GITHUB_RUN_ID" allowNewerSchema="$ALLOW"
+
+      - name: Cancel pending release or reconcile a known emergency rollback
+        if: inputs.action == 'recover'
+        run: SSM_OUT=release.txt deploy/ci/ssm-release.sh recover request="$GITHUB_RUN_ID"
 
       - name: Public smoke test
         if: inputs.action != 'status'

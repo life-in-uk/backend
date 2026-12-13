@@ -29,7 +29,10 @@ class Lifecycle(unittest.TestCase):
         self.addCleanup(os.umask, mask)
         self.enterContext(contextlib.redirect_stdout(io.StringIO()))
         self.image = p.identity(p.QR)
-        self.enterContext(patch.object(p, "running", side_effect=lambda: self.image))
+        self.enterContext(patch.object(p, "running", side_effect=lambda **kw: self.image))
+        self.enterContext(patch.object(p.Controller, "configured", side_effect=lambda *pairs: self.image))
+        self.enterContext(patch.object(p.Controller, "status", return_value={
+            "flyway_version": "19", "rollback_image": p.tag(p.LEGACY)}))
         self.enterContext(patch.object(p, "download", side_effect=self.copy))
         self.reset()
 
@@ -165,8 +168,10 @@ class Lifecycle(unittest.TestCase):
             self.image = p.identity(p.LEGACY)
             raise Interrupted
 
+        self.c.root.joinpath("releases.log").write_text(
+            f"t rollback start image={p.tag(p.LEGACY)} previous={p.tag(p.QR)} flyway=19\n")
         with patch.object(p, "inspect_image", return_value=p.identity(p.LEGACY)), \
-             patch.object(p.subprocess, "check_output", return_value="rollback_image=" + p.tag(p.LEGACY)), \
+             patch.object(self.c, "smoke"), \
              patch.object(self.c, "release", side_effect=switch) as release:
             with self.assertRaises(Interrupted):
                 self.c.change("rollback", None, ["false"], "2")
@@ -181,7 +186,6 @@ class Lifecycle(unittest.TestCase):
     def test_failed_image_switch_restores_previously_committed_publisher(self):
         self.deploy()
         with patch.object(p, "inspect_image", return_value=p.identity(p.LEGACY)), \
-             patch.object(p.subprocess, "check_output", return_value="rollback_image=" + p.tag(p.LEGACY)), \
              patch.object(self.c, "release", side_effect=RuntimeError("health failed")):
             with self.assertRaisesRegex(RuntimeError, "health failed"):
                 self.c.change("rollback", None, ["false"], "2")

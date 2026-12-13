@@ -261,7 +261,12 @@ out=$(ssm deploy request=1 commit="$commit_b" archiveSha256="$sha_b" filesDigest
 out=$(ssm deploy request=2 commit="$commit_c" archiveSha256="$sha_c" filesDigest="$digest" approvedMigrations=99 2>&1) \
   && fail "SSM deploy reported success for a refused release" || pass "a refused release fails the SSM command"
 expect "B still running after the refusal" "$tag_b" "$(current)"
+compose rm -sf app >/dev/null
+expect "application container absent before protected rollback" "" "$(compose ps -aq app)"
 out=$(ssm rollback request=3 allowNewerSchema=false 2>&1) && expect "SSM rollback" "$tag_c" "$(current)" || fail "SSM rollback: $(tail -3 <<<"$out")"
+
+out=$(ssm recover request=4 2>&1) && grep -q '^RESULT already reconciled' "$tmp/ssm.out" \
+  && pass "SSM recover leaves a consistent pair alone" || fail "SSM recover: $(tail -3 <<<"$out")"
 
 echo "▶ backend.env changes take effect only when the app container is recreated"
 export SET_ENV_BACKUPS="$tmp/envbak"

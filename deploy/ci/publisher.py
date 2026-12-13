@@ -11,6 +11,7 @@ import stat
 import subprocess
 import sys
 import tempfile
+import time
 
 ROOT = Path("/opt/lifeinuk")
 FILES = sorted(("ci_release.py", "manifest.py", "release_manifest.py", "unified_release.py",
@@ -92,18 +93,29 @@ def download(target, directory):
         (directory / name).write_bytes(data)
 
 
-def inspect_image(name, container=False):
+APP = "lifeinuk-app-1"
+
+
+def journal(path):
+    check_mode(path, stat.S_IFREG | 0o600)
+    return json.loads(path.read_text())
+
+
+def inspect_image(name, container=False, healthy=True):
     fields = '{{index .Config.Labels "org.opencontainers.image.revision"}} '
-    fields += '{{.Image}} {{.State.Health.Status}}' if container else '{{.Id}} healthy'
+    if container:
+        fields += '{{.Image}} {{if .State.Health}}{{.State.Health.Status}}{{else}}missing{{end}}'
+    else:
+        fields += '{{.Id}} healthy'
     revision, image, health = subprocess.check_output(
         ["docker", "inspect", "--type", "container" if container else "image", "-f", fields, name],
         text=True).split()
-    require(health == "healthy" and image.startswith("sha256:"), "unhealthy image")
+    require((not healthy or health == "healthy") and image.startswith("sha256:"), "unhealthy image")
     return revision, image[7:]
 
 
-def running():
-    return inspect_image("lifeinuk-app-1", True)
+def running(healthy=True):
+    return inspect_image(APP, True, healthy)
 
 
 def identity(pair):
@@ -155,9 +167,10 @@ class Controller:
 
     def guard(self, expected):
         require(not self.pending.exists() and self.state.exists(), "publisher transition incomplete")
-        current = json.loads(self.state.read_text())["current"]
+        check_mode(self.store, stat.S_IFDIR | 0o700)
+        current = journal(self.state)["current"]
         require(current["digest"] == expected == digest(self.live, True), "publisher drift: run Deploy production")
-        require(running() == identity(current), "backend/publisher mismatch")
+        require(self.configured(current) == running() == identity(current), "backend/publisher mismatch")
         print("publisher_verified=" + expected, flush=True)
 
     def snapshot(self, pair, source=None):
@@ -214,22 +227,174 @@ class Controller:
         subprocess.run([self.root / "scripts/release.sh", *args], check=True, pass_fds=(8,),
                        env=dict(os.environ, RELEASE_LOCK=str(self.store / "inner.lock")))
 
+    def configured(self, *known):
+        """Authenticate the configured image even when the application is down."""
+        names = [line[10:] for line in (self.root / ".env").read_text().splitlines()
+                 if line.startswith("APP_IMAGE=")]
+        matches = [pair for pair in known if pair and names == [tag(pair)]]
+        require(matches and inspect_image(names[0]) == identity(matches[0]), "unknown configured image")
+        return identity(matches[0])
+
+    def container(self):
+        try:
+            return running(healthy=False)
+        except subprocess.CalledProcessError:
+            # Inspection failure alone is not evidence of absence (e.g. daemon outage).
+            ids = subprocess.check_output(["docker", "ps", "-aq", "--filter", f"name=^/{APP}$"], text=True)
+            require(not ids.strip(), "cannot inspect existing app")
+            return None
+
+    def observed(self, *known):
+        configured = self.configured(*known)
+        require(self.container() in (None, configured), "container/configuration mismatch")
+        return configured
+
+    def smoke(self):
+        # Same loopback acceptance as release.sh smoke(). Never infer it from Docker health.
+        for path in ("/api/guides", "/sitemap.xml", "/robots.txt"):
+            body = subprocess.check_output(["curl", "-fsS", "--max-time", "10",
+                                            "http://127.0.0.1:8080" + path])
+            if path == "/api/guides":
+                require(isinstance(json.loads(body), list), "invalid Guide response")
+
+    def history(self):
+        return [line.split()[1:] for line in (self.root / "releases.log").read_text().splitlines()
+                if re.match(r"^\S+ (deploy|rollback) (start|ok|failed) ", line)]
+
+    def complete_switch(self, action, target, old, request, manual=False):
+        """Finish a known switch after a crash, or reconcile the previous image only."""
+        require(running() == identity(target), "recovery target unhealthy")
+        history = self.history()
+        require(history, "missing release history")
+        event = history[-1]
+        fields = [f"image={tag(target)}", f"previous={tag(old)}"]
+        if manual:
+            last = next((row for row in reversed(history) if row[1] == "ok"), None)
+            require(last and last[2:4] in (fields, [f"image={tag(old)}", f"previous={tag(target)}"]),
+                    "unknown manual rollback history")
+        else:
+            require(event[:2] in ([action, "start"], [action, "ok"]) and event[2:4] == fields,
+                    "missing switch receipt")
+        self.smoke()
+        require(running() == identity(target) and self.configured(target) == identity(target),
+                "image changed during smoke")
+        self.record(f"{action} ok {' '.join(fields)} image_id=sha256:{target['image']} "
+                    f"recovered_by={request} smoke=passed")
+
+    def record(self, message):
+        with (self.root / "releases.log").open("a") as out:
+            print(time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), message, file=out)
+            out.flush()
+            os.fsync(out.fileno())
+
+    def status(self):
+        result = subprocess.check_output([self.root / "scripts/release.sh", "status"],
+            env=dict(os.environ, RELEASE_LOCK=str(self.store / "inner.lock")), text=True)
+        return dict(line.split("=", 1) for line in result.splitlines() if "=" in line)
+
+    def recover(self, request):
+        """No caller-selected code. Abort pending work or adopt a known manual rollback."""
+        check_mode(self.store, stat.S_IFDIR | 0o700)
+        if self.pending.exists():
+            tx = journal(self.pending)
+            before, target = tx["before"], tx["target"]
+            old = before["current"]
+            live = digest(self.live, True)
+            require(live in (old["digest"], target["digest"]), "publisher drift")
+            require(inspect_image(tag(old)) == identity(old), "retained image mismatch")
+            configured = self.configured(old, target)
+            actual = self.container()
+            if self.state.exists():
+                committed = journal(self.state)
+                require(committed == before or (committed["current"] == target and
+                        committed["action"] == tx["action"] and committed.get("started_by") == tx["request"]),
+                        "pending release does not match committed state")
+            else:
+                require(target == QR and before == {"current": dict(QR, digest=LEGACY["digest"]),
+                                                    "previous": LEGACY}, "missing committed state")
+            backup = self.store / old["digest"]
+            if backup.exists() or configured != identity(old) or live != old["digest"]:
+                require(digest(backup, True) == old["digest"], "corrupt prior snapshot")
+            require(actual in (None, identity(old), identity(target)), "unknown recovery container")
+            if configured != identity(old) or actual not in (None, identity(old)) or tx.get("restoring"):
+                # Restore only the pre-switch image, and only without a schema change.
+                status = self.status()
+                require(tx["flyway"].isdigit() and status["flyway_version"] == tx["flyway"],
+                        "schema changed: stop for reviewed database recovery")
+                save(self.pending, dict(tx, restoring=True))
+                self.restore_image(old)
+                previous = before["previous"]
+                self.record(f"rollback ok image={tag(old)} previous={tag(previous)} "
+                            f"recovered_by={request} smoke=passed")
+            self.observed(old)
+            self.install(old["digest"], target["digest"])
+            self.record(f"publisher aborted request={tx['request']} recovered_by={request} image={tag(old)}")
+            self.discard(before)
+            print("RESULT pending release cancelled, prior pair retained", tag(old), old["digest"])
+            return
+
+        before = journal(self.state)
+        old, previous = before["current"], before["previous"]
+        actual = self.observed(old, previous)
+        if actual == identity(old):
+            self.guard(old["digest"])
+            print("RESULT already reconciled")
+            return
+        require(previous and actual == identity(previous), "not the previous release")
+        require(inspect_image(tag(old)) == identity(old), "missing rollback counterpart")
+        require(digest(self.live, True) in (old["digest"], previous["digest"]), "publisher drift")
+        for pair in (old, previous):
+            require(digest(self.store / pair["digest"], True) == pair["digest"], "invalid retained evidence")
+        self.complete_switch("rollback", previous, old, request, manual=True)
+        self.install(previous["digest"], old["digest"])
+        save(self.state, dict(current=previous, previous=old, request=request, action="recover"))
+        self.guard(previous["digest"])
+        print("RESULT reconciled previous release", tag(previous), previous["digest"])
+
+    def restore_image(self, old):
+        env = self.root / ".env"
+        with tempfile.NamedTemporaryFile(dir=self.root, mode="w", delete=False) as out:
+            tmp = Path(out.name)
+            for line in env.read_text().splitlines():
+                print("APP_IMAGE=" + tag(old) if line.startswith("APP_IMAGE=") else line, file=out)
+            out.flush()
+            os.fsync(out.fileno())
+        tmp.chmod(stat.S_IMODE(env.stat().st_mode))
+        tmp.replace(env)
+        sync_dir(self.root)
+        subprocess.run(["docker", "compose", "up", "-d", "--no-deps", "--wait",
+                        "--wait-timeout", "300", "--pull", "never", "app"], cwd=self.root,
+                       check=True, pass_fds=(8,))
+        require(running() == identity(old), "restored image not healthy")
+        self.smoke()
+
+    def discard(self, before):
+        if "request" in before:
+            save(self.state, before)
+        else:
+            self.state.unlink(missing_ok=True)
+        self.pending.unlink()
+        sync_dir(self.store)
+
     def change(self, action, target, args, request):
         self.store.mkdir(mode=0o700, exist_ok=True)
         check_mode(self.store, stat.S_IFDIR | 0o700)
         if self.pending.exists():
-            tx = json.loads(self.pending.read_text())
+            tx = journal(self.pending)
+            require(not tx.get("restoring"), "finish recovery first")
             require(tx["action"] == action and (action == "rollback" or tx["target"] == target),
-                    "retry interrupted transaction first")
+                    "retry identical inputs or approve recover to cancel pending work")
             before, target = tx["before"], tx["target"]
             require(tx["args"] == args, "retry with the original release inputs")
         else:
             if self.state.exists():
-                before = json.loads(self.state.read_text())
-                self.guard(before["current"]["digest"])
-                if before["request"] == request:
+                before = journal(self.state)
+                self.observed(before["current"])
+                require(digest(self.live, True) == before["current"]["digest"], "publisher drift")
+                if request in (before["request"], before.get("started_by")):
                     require(action == before["action"] and (action == "rollback" or target == before["current"]),
                             "request reused")
+                    self.guard(before["current"]["digest"])
                     print("RESULT publisher request already committed")
                     return
             else:
@@ -245,15 +410,19 @@ class Controller:
             authenticate(target)
         else:
             require(inspect_image(tag(target)) == identity(target), "rollback image mismatch")
-        current = running()
+        current = self.observed(old, target)
         require(current in (identity(old), identity(target)), "unexpected image")
         if not self.pending.exists():
             require(digest(self.live, True) == old["digest"], "unexpected prior publisher")
             if old == target:
+                self.guard(old["digest"])
                 print("RESULT publisher and image unchanged")
                 return
             require(identity(old) != identity(target) or old["digest"] != target["digest"],
                     "different artifact for already installed image")
+            if identity(old) != identity(target):
+                tx["flyway"] = self.status()["flyway_version"]
+                require(tx["flyway"].isdigit(), "unknown pre-switch schema")
             save(self.pending, tx)
             checkpoint("pending")
         try:
@@ -268,26 +437,23 @@ class Controller:
             checkpoint("verified")
             if current != identity(target):
                 if action == "rollback":
-                    status = subprocess.check_output([self.root / "scripts/release.sh", "status"],
-                        env=dict(os.environ, RELEASE_LOCK=str(self.store / "inner.lock")), text=True)
-                    require("rollback_image=" + tag(target) in status.splitlines(), "rollback history mismatch")
+                    require(self.status()["rollback_image"] == tag(target), "rollback history mismatch")
                 self.release(action, *args)
+            elif identity(old) != identity(target):
+                self.complete_switch(action, target, old, request)
             checkpoint("image")
-            require(running() == identity(target) and digest(self.live, True) == target["digest"],
+            require(self.configured(target) == running() == identity(target)
+                    and digest(self.live, True) == target["digest"],
                     "final verification failed")
             previous = before["previous"] if identity(old) == identity(target) else old
-            save(self.state, dict(current=target, previous=previous, action=action, request=request))
+            save(self.state, dict(current=target, previous=previous, action=action, request=request,
+                                  started_by=tx["request"]))
             checkpoint("recorded")
         except Exception:
             self.install(old["digest"], target["digest"])
             checkpoint("restored")
-            if running() == identity(old):
-                if "request" in before:
-                    save(self.state, before)
-                else:
-                    self.state.unlink(missing_ok=True)
-                self.pending.unlink()
-                sync_dir(self.store)
+            if self.observed(old, target) == identity(old):
+                self.discard(before)
             raise
         self.pending.unlink()
         sync_dir(self.store)
@@ -306,9 +472,13 @@ def main():
     if action == "guard":
         controller.guard(*args)
         return
-    require(action in ("deploy", "rollback"), "invalid action")
+    require(action in ("deploy", "rollback", "recover"), "invalid action")
     request = args.pop(0)
     require(re.fullmatch("[1-9][0-9]{0,18}", request), "invalid run id")
+    if action == "recover":
+        require(not args, "recover takes no release inputs")
+        controller.recover(request)
+        return
     target = None
     if action == "deploy":
         run, artifact, zip_sha, image, runtime, *args = args

@@ -123,7 +123,7 @@ After the DNS change, `verify:site --base https://lifeinuk.info --production`.
 Normally from GitHub Actions (**Deploy production**, see `docs/ci-cd.md`): it
 ships the image CI tested and runs `scripts/release.sh deploy` here through
 SSM (pre-release backup, switch, health check, automatic return to the
-previous image). `scripts/release.sh status|rollback` work the same by hand.
+previous image). Use protected rollback even during an app outage. Direct image changes leave the publisher journal behind.
 The audit trail is `/opt/lifeinuk/releases.log`.
 
 **Deployment files.** When `deploy/compose.yml`, `nginx/`, `db/`, `scripts/` or
@@ -142,21 +142,22 @@ docker compose up -d --force-recreate --no-deps proxy   # only if nginx/ changed
 cp /opt/lifeinuk/systemd/*.service /opt/lifeinuk/systemd/*.timer /etc/systemd/system/ && systemctl daemon-reload   # only if systemd changed
 ```
 
-Manual release (fallback when GitHub or SSM is unavailable):
-
-```bash
-deploy/scripts/build-image.sh                       # workstation; then copy and load the archive as above
-scripts/backup.sh pre-release                       # server
-sed -i 's/^APP_IMAGE=.*/APP_IMAGE=lifeinuk-backend:<new commit>/' .env
-docker compose up -d app && docker compose ps       # wait for (healthy); static pages stay up meanwhile
-```
+**Emergency recovery after publisher cutover.** If the app is unhealthy, restarting or missing,
+use protected rollback or a green corrective deployment. If automation is unavailable,
+only a separately authorized administrator may use the existing emergency rollback
+to the recorded previous image after checking schema compatibility and fencing writers.
+Record the command, image identities and release log. A prior direct rollback or
+manual APP_IMAGE fallback requires **Deploy production → recover** with defaults.
+Check the recovered pair and smoke results before resuming publication.
+Never install a workstation build or reset the journal. See
+[recovery and stop conditions](../docs/publisher-lifecycle.md#recovery-after-cutover).
 
 **Application rollback and database restore are different operations.**
 
 | | Application rollback | Database restore |
 |---|---|---|
-| Changes | the app image only (`APP_IMAGE`) | the whole `life_in_uk` database |
-| How | **Deploy production** `action` = rollback, or `scripts/release.sh rollback`; by hand: previous tag in `.env`, `docker compose up -d app` | `scripts/restore.sh replace <dump> --confirm-replace-production` (section 4), by hand only |
+| Changes | app image and its paired publisher | the whole `life_in_uk` database |
+| How | **Deploy production** → rollback. After an authorized manual rollback use **recover** | `scripts/restore.sh replace <dump> --confirm-replace-production` (section 4), by hand only |
 | Data | nothing lost | everything written after the dump is lost |
 | When | the new code misbehaves; no migration, or an additive one (`allow_newer_schema`) | data is damaged, or the old code cannot run on the migrated schema and fixing forward is not possible |
 
