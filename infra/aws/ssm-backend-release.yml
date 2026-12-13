@@ -63,7 +63,7 @@ mainSteps:
           if [ "{{ action }}" = status ]; then exec /opt/lifeinuk/scripts/release.sh status; fi
           exec 8>/run/lock/lifeinuk-release.lock
           /usr/bin/flock -n 8
-          echo '65523987b5701d014d98d1da34fbfcb6ecd72cb2e54f995b32351f46b1013c86  /opt/lifeinuk/publisher.py' | sha256sum --check --strict
+          echo '13b3e1ea3117dac3c7f74e2c9a2fcb38720a17326505f22a3b7e09a9e9774638  /opt/lifeinuk/publisher.py' | sha256sum --check --strict
           case "{{ action }}" in
             deploy) set -- "{{ ciRun }}" "{{ artifact }}" "{{ artifactSha }}" "{{ imageId }}" "{{ publisher }}" \
               "{{ commit }}" "{{ archiveSha256 }}" "{{ filesDigest }}" "{{ approvedMigrations }}" ;;

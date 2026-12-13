@@ -4,12 +4,19 @@ import json
 import os
 from pathlib import Path
 import tempfile
+import subprocess
+from functools import cache
 import unittest
 from unittest.mock import patch
 
 import publisher as p
 
 RUNTIME = Path(__file__).resolve().parents[1] / "publish"
+
+
+@cache
+def source(commit, name):
+    return subprocess.check_output(["git", "show", f"{commit}:deploy/publish/{name}"], cwd=RUNTIME)
 
 
 class Interrupted(BaseException):
@@ -34,10 +41,7 @@ class Lifecycle(unittest.TestCase):
 
     def copy(self, pair, directory):
         for name in p.FILES:
-            data = (RUNTIME / name).read_bytes()
-            if pair == p.LEGACY and name == "manifest.py":
-                data = data.replace(b', "travel-guides": "travel-guides"', b'')
-            (directory / name).write_bytes(data)
+            (directory / name).write_bytes(source(pair["commit"], name))
 
     def deploy(self, request="1"):
         self.c.change("deploy", p.QR, [], request)
@@ -87,10 +91,19 @@ class Lifecycle(unittest.TestCase):
 
                 def interrupt(stage):
                     if stage == point:
-                        raise Interrupted
+                        os._exit(42)
 
-                with patch.object(p, "checkpoint", side_effect=interrupt), self.assertRaises(Interrupted):
-                    self.deploy()
+                child = os.fork()
+                if child == 0:
+                    # No cleanup or exception handlers, matching an unexpected process exit.
+                    try:
+                        with patch.object(p, "checkpoint", side_effect=interrupt):
+                            self.deploy()
+                    except BaseException:
+                        os._exit(1)
+                    os._exit(0)
+                self.assertEqual(os.waitstatus_to_exitcode(os.waitpid(child, 0)[1]), 42)
+                self.c = p.Controller(self.c.root)
                 if point != "committed":
                     with self.assertRaises(RuntimeError):
                         self.c.guard(p.QR["digest"])
@@ -165,6 +178,30 @@ class Lifecycle(unittest.TestCase):
         self.c.guard(p.LEGACY["digest"])
         self.assertEqual(json.loads(self.c.state.read_text())["previous"], p.QR)
 
+    def test_failed_image_switch_restores_previously_committed_publisher(self):
+        self.deploy()
+        with patch.object(p, "inspect_image", return_value=p.identity(p.LEGACY)), \
+             patch.object(p.subprocess, "check_output", return_value="rollback_image=" + p.tag(p.LEGACY)), \
+             patch.object(self.c, "release", side_effect=RuntimeError("health failed")):
+            with self.assertRaisesRegex(RuntimeError, "health failed"):
+                self.c.change("rollback", None, ["false"], "2")
+        self.c.guard(p.QR["digest"])
+        self.assertFalse(self.c.pending.exists())
+
+    def test_new_image_and_unchanged_runtime_need_no_directory_swap(self):
+        self.deploy()
+        target = dict(p.QR, commit="a"*40, image="b"*64)
+
+        def switch(*args):
+            self.image = p.identity(target)
+
+        with patch.object(p, "authenticate"), patch.object(self.c, "release", side_effect=switch), \
+             patch.object(p, "exchange") as exchange:
+            self.c.change("deploy", target, [], "2")
+            exchange.assert_not_called()
+        self.c.guard(target["digest"])
+        self.assertEqual(json.loads(self.c.state.read_text())["previous"], p.QR)
+
     def test_source_cannot_be_authorized_by_upload_checksum(self):
         target = dict(p.QR, run="123")
         run = dict(id=123, event="push", path=".github/workflows/ci.yml", head_branch="main",
@@ -192,7 +229,6 @@ class Lifecycle(unittest.TestCase):
 class CommandBoundary(unittest.TestCase):
     def test_every_editorial_entry_point_locks_then_authenticates_before_execution(self):
         import fcntl
-        import subprocess
         import yaml
         import hashlib
         repo = RUNTIME.parents[1]

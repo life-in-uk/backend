@@ -193,6 +193,10 @@ class Controller:
             shutil.rmtree(stage)
         shutil.copytree(self.store / want, stage)
         require(digest(stage, True) == want, "staging failed")
+        for name in FILES:
+            with (stage / name).open("rb") as file:
+                os.fsync(file.fileno())
+        sync_dir(stage)
         checkpoint("staged")
         exchange(self.live, stage)
         try:
@@ -218,6 +222,7 @@ class Controller:
             require(tx["action"] == action and (action == "rollback" or tx["target"] == target),
                     "retry interrupted transaction first")
             before, target = tx["before"], tx["target"]
+            require(tx["args"] == args, "retry with the original release inputs")
         else:
             if self.state.exists():
                 before = json.loads(self.state.read_text())
@@ -233,7 +238,7 @@ class Controller:
             if action == "rollback":
                 target = before["previous"]
                 require(target, "no previous pair")
-            tx = dict(action=action, target=target, before=before, request=request)
+            tx = dict(action=action, target=target, before=before, request=request, args=args)
         old = before["current"]
         print("publisher_transition", json.dumps(tx, sort_keys=True), flush=True)
         if action == "deploy":
@@ -271,7 +276,7 @@ class Controller:
             require(running() == identity(target) and digest(self.live, True) == target["digest"],
                     "final verification failed")
             previous = before["previous"] if identity(old) == identity(target) else old
-            save(self.state, dict(current=target, previous=previous, action=action, request=tx["request"]))
+            save(self.state, dict(current=target, previous=previous, action=action, request=request))
             checkpoint("recorded")
         except Exception:
             self.install(old["digest"], target["digest"])

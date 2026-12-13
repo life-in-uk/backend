@@ -96,6 +96,7 @@ jobs:
         id: image
         run: |
           tag=$(JAR_VERIFIED=1 OUT_DIR="$RUNNER_TEMP/image" deploy/scripts/build-image.sh)
+          python3 -B deploy/ci/release-identity.py "$GITHUB_SHA" check-local-image "$RUNNER_TEMP/image"
           echo "tag=$tag" >> "$GITHUB_OUTPUT"
           echo "Image \`$tag\`, id \`$(docker image inspect -f '{{.Id}}' "$tag")\`" >> "$GITHUB_STEP_SUMMARY"
 

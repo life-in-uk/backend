@@ -26,6 +26,12 @@ with tarfile.open(path) as tar:
             "inconsistent OCI image")
     require(json.loads(config)["config"]["Labels"]["org.opencontainers.image.revision"] == sha,
             "wrong revision label")
+if run == "check-local-image":
+    local = subprocess.check_output(["docker", "image", "inspect", "-f", "{{.Id}}", entry["RepoTags"][0]],
+                                    text=True).strip()
+    require(local == "sha256:" + image, "CI image and archived manifest differ")
+    print(f"Verified image {local} in archive {archive}")
+    sys.exit(0)
 items = json.loads(subprocess.check_output(
     ["gh", "api", f"repos/life-in-uk/backend/actions/runs/{run}/artifacts"]))["artifacts"]
 artifact, = [a for a in items if a["name"] == "backend-image" and not a["expired"]]
