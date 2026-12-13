@@ -19,7 +19,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "deploy, rollback, recover (cancel pending or reconcile previous) or status"
+        description: "deploy, rollback, recover (reconcile recorded release) or status"
         type: choice
         options: [deploy, rollback, recover, status]
         default: deploy

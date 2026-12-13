@@ -168,7 +168,9 @@ class Controller:
     def guard(self, expected):
         require(not self.pending.exists() and self.state.exists(), "publisher transition incomplete")
         check_mode(self.store, stat.S_IFDIR | 0o700)
-        current = journal(self.state)["current"]
+        state = journal(self.state)
+        require(state["action"] != "outage", "outage requires recovery")
+        current = state["current"]
         require(current["digest"] == expected == digest(self.live, True), "publisher drift: run Deploy production")
         require(self.configured(current) == running() == identity(current), "backend/publisher mismatch")
         print("publisher_verified=" + expected, flush=True)
@@ -261,9 +263,7 @@ class Controller:
         return [line.split()[1:] for line in (self.root / "releases.log").read_text().splitlines()
                 if re.match(r"^\S+ (deploy|rollback) (start|ok|failed) ", line)]
 
-    def complete_switch(self, action, target, old, request, manual=False):
-        """Finish a known switch after a crash, or reconcile the previous image only."""
-        require(running() == identity(target), "recovery target unhealthy")
+    def switch_receipt(self, action, target, old, manual=False):
         history = self.history()
         require(history, "missing release history")
         event = history[-1]
@@ -275,6 +275,13 @@ class Controller:
         else:
             require(event[:2] in ([action, "start"], [action, "ok"]) and event[2:4] == fields,
                     "missing switch receipt")
+        return event[1]
+
+    def complete_switch(self, action, target, old, request, manual=False):
+        """Finish a known switch after a crash, or reconcile the previous image only."""
+        require(running() == identity(target), "recovery target unhealthy")
+        self.switch_receipt(action, target, old, manual)
+        fields = [f"image={tag(target)}", f"previous={tag(old)}"]
         self.smoke()
         require(running() == identity(target) and self.configured(target) == identity(target),
                 "image changed during smoke")
@@ -293,10 +300,11 @@ class Controller:
         return dict(line.split("=", 1) for line in result.splitlines() if "=" in line)
 
     def recover(self, request):
-        """No caller-selected code. Abort pending work or adopt a known manual rollback."""
+        """Reconcile only recorded identities under the release lock."""
         check_mode(self.store, stat.S_IFDIR | 0o700)
-        if self.pending.exists():
-            tx = journal(self.pending)
+        committed = journal(self.state) if self.state.exists() else None
+        if self.pending.exists() or (committed and committed["action"] == "outage"):
+            tx = journal(self.pending) if self.pending.exists() else committed["transaction"]
             before, target = tx["before"], tx["target"]
             old = before["current"]
             live = digest(self.live, True)
@@ -304,9 +312,9 @@ class Controller:
             require(inspect_image(tag(old)) == identity(old), "retained image mismatch")
             configured = self.configured(old, target)
             actual = self.container()
-            if self.state.exists():
-                committed = journal(self.state)
-                require(committed == before or (committed["current"] == target and
+            if committed:
+                require(committed == before or committed.get("transaction") == tx or (
+                        committed["current"] == target and
                         committed["action"] == tx["action"] and committed.get("started_by") == tx["request"]),
                         "pending release does not match committed state")
             else:
@@ -317,15 +325,25 @@ class Controller:
                 require(digest(backup, True) == old["digest"], "corrupt prior snapshot")
             require(actual in (None, identity(old), identity(target)), "unknown recovery container")
             if configured != identity(old) or actual not in (None, identity(old)) or tx.get("restoring"):
-                # Restore only the pre-switch image, and only without a schema change.
                 status = self.status()
                 require(tx["flyway"].isdigit() and status["flyway_version"] == tx["flyway"],
                         "schema changed: stop for reviewed database recovery")
-                save(self.pending, dict(tx, restoring=True))
-                self.restore_image(old)
-                previous = before["previous"]
-                self.record(f"rollback ok image={tag(old)} previous={tag(previous)} "
-                            f"recovered_by={request} smoke=passed")
+                if actual == identity(old) and configured != actual:
+                    # Interrupted after writing APP_IMAGE but before replacing the container.
+                    self.configure(old)
+                elif configured == identity(target) or actual == identity(target):
+                    require(configured == identity(target) or tx.get("restoring"),
+                            "unexpected recovery configuration")
+                    receipt = self.switch_receipt(tx["action"], target, old)
+                    if tx["action"] == "rollback" or not tx.get("prior_healthy") or receipt == "ok":
+                        self.finish_recovery(tx, request, receipt)
+                        return
+                    # Cancel an unconfirmed ordinary deploy only with a healthy pre-switch sample.
+                    save(self.pending, dict(tx, restoring=True))
+                    self.restore_image(old)
+                    previous = before["previous"]
+                    self.record(f"rollback ok image={tag(old)} previous={tag(previous)} "
+                                f"recovered_by={request} smoke=passed")
             self.observed(old)
             self.install(old["digest"], target["digest"])
             self.record(f"publisher aborted request={tx['request']} recovered_by={request} image={tag(old)}")
@@ -351,7 +369,38 @@ class Controller:
         self.guard(previous["digest"])
         print("RESULT reconciled previous release", tag(previous), previous["digest"])
 
-    def restore_image(self, old):
+    def finish_recovery(self, tx, request, receipt):
+        # This root-only intent was saved after authentication. It can reconcile
+        # the recorded switch, never download or start a candidate.
+        before, target, action = tx["before"], tx["target"], tx["action"]
+        old = before["current"]
+        require((action == "rollback" and target == before["previous"]) or
+                (action == "deploy" and tx["args"][:2] == [target["commit"], target["archive"]]),
+                "inconsistent switch intent")
+        require(digest(self.store / target["digest"], True) == target["digest"],
+                "corrupt target snapshot")
+        if self.configured(old, target) != identity(target):
+            require(tx.get("restoring") and self.container() == inspect_image(tag(target)) == identity(target),
+                    "unknown restoration target")
+            self.configure(target)
+        self.install(target["digest"], old["digest"])
+        try:
+            self.complete_switch(action, target, old, request)
+        except (RuntimeError, subprocess.CalledProcessError, ValueError):
+            # A failed location is useful for the next protected change, but
+            # cannot authorize publication. Retain the intent for another probe.
+            self.observed(target)
+            previous = old if receipt == "ok" else before["previous"]
+            self.record(f"publisher outage request={request} image={tag(target)}")
+            self.discard(dict(current=target, previous=previous, action="outage",
+                              request=request, transaction=tx))
+            raise
+        self.discard(dict(current=target, previous=old, action=action,
+                          request=request, started_by=tx["request"]))
+        self.guard(target["digest"])
+        print("RESULT reconciled interrupted switch", tag(target), target["digest"])
+
+    def configure(self, old):
         env = self.root / ".env"
         with tempfile.NamedTemporaryFile(dir=self.root, mode="w", delete=False) as out:
             tmp = Path(out.name)
@@ -362,6 +411,9 @@ class Controller:
         tmp.chmod(stat.S_IMODE(env.stat().st_mode))
         tmp.replace(env)
         sync_dir(self.root)
+
+    def restore_image(self, old):
+        self.configure(old)
         subprocess.run(["docker", "compose", "up", "-d", "--no-deps", "--wait",
                         "--wait-timeout", "300", "--pull", "never", "app"], cwd=self.root,
                        check=True, pass_fds=(8,))
@@ -373,7 +425,7 @@ class Controller:
             save(self.state, before)
         else:
             self.state.unlink(missing_ok=True)
-        self.pending.unlink()
+        self.pending.unlink(missing_ok=True)
         sync_dir(self.store)
 
     def change(self, action, target, args, request):
@@ -421,7 +473,9 @@ class Controller:
             require(identity(old) != identity(target) or old["digest"] != target["digest"],
                     "different artifact for already installed image")
             if identity(old) != identity(target):
-                tx["flyway"] = self.status()["flyway_version"]
+                status = self.status()
+                tx["flyway"] = status["flyway_version"]
+                tx["prior_healthy"] = before.get("action") != "outage" and status.get("app_health") == "healthy"
                 require(tx["flyway"].isdigit(), "unknown pre-switch schema")
             save(self.pending, tx)
             checkpoint("pending")

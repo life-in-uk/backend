@@ -59,7 +59,7 @@ jobs:
           [[ "$APPROVED" =~ ^(none|[0-9]{1,4}(,[0-9]{1,4}){0,19})$ ]] || { echo "::error::approve_migrations must be none or versions like 16,17"; exit 1; }
           if [[ "$ACTION" == recover ]]; then
             [[ -z "$REF" && "$APPROVED" == none ]] || exit 1
-            echo "Recover the last committed pair or reconcile a manual rollback to its recorded predecessor." >> "$GITHUB_STEP_SUMMARY"
+            echo "Reconcile the recorded switch, cancel an unconfirmed ordinary deployment or pair a known manual rollback." >> "$GITHUB_STEP_SUMMARY"
           fi
           echo "Action: $ACTION"
 
@@ -257,7 +257,7 @@ jobs:
           ALLOW: ${{ inputs.allow_newer_schema }}
         run: SSM_OUT=release.txt deploy/ci/ssm-release.sh rollback request="$GITHUB_RUN_ID" allowNewerSchema="$ALLOW"
 
-      - name: Cancel pending release or reconcile a known emergency rollback
+      - name: Reconcile recorded release or emergency rollback
         if: inputs.action == 'recover'
         run: SSM_OUT=release.txt deploy/ci/ssm-release.sh recover request="$GITHUB_RUN_ID"
 

@@ -170,7 +170,7 @@ sleep() { :; }
             self.c.recover("5")
         self.assertEqual(json.loads(self.c.state.read_text())["current"], NEW)
 
-    def crash(self):
+    def crash(self, rollback=False):
         flag = self.root / "crash"
         flag.touch()
         pid = os.fork()
@@ -183,13 +183,13 @@ sleep() { :; }
                     os._exit(77 if error.returncode == -9 else 1)
             self.c.release = switch
             try:
-                self.deploy()
+                self.rollback() if rollback else self.deploy()
             finally:
                 os._exit(1)
         self.assertEqual(os.waitstatus_to_exitcode(os.waitpid(pid, 0)[1]), 77)
         flag.unlink()
         self.assertTrue(self.c.pending.exists())
-        self.assertIn("deploy start", (self.root / "releases.log").read_text().splitlines()[-1])
+        self.assertIn("rollback start" if rollback else "deploy start", (self.root / "releases.log").read_text().splitlines()[-1])
 
     def test_switch_retry_requires_smoke_and_preserves_rollback(self):
         self.crash()
@@ -253,3 +253,131 @@ sleep() { :; }
         with self.assertRaisesRegex(RuntimeError, "expired"):
             self.deploy()
         self.assert_pair(p.QR)
+
+    def outage_switch(self, bad=False):
+        health = {p.tag(p.QR): "unhealthy"}
+        if bad:
+            health[p.tag(NEW)] = "unhealthy"
+        self.update(health=health)
+        self.crash()
+        self.assertEqual(p.journal(self.c.pending)["target"], NEW)
+
+    def test_interrupted_rollback_keeps_healthy_target_and_request_identity(self):
+        self.deploy()
+        self.update(health={p.tag(NEW): "unhealthy"})
+        self.crash(rollback=True)
+        (self.root / "smoke").unlink()
+        with patch.object(self.c, "restore_image", side_effect=AssertionError):
+            self.c.recover("4")
+            self.assert_pair(p.QR)
+            self.assertEqual(len((self.root / "smoke").read_text().splitlines()), 3)
+            self.c.recover("5")
+            self.rollback()  # retry the same dispatch
+            self.assert_pair(p.QR)
+        self.update(health={})
+        self.deploy(request="6")
+        self.assert_pair(NEW)
+
+    def test_manual_rollback_during_failed_restoration(self):
+        self.deploy()
+        self.update(health={p.tag(NEW): "unhealthy"})
+        self.crash(rollback=True)
+        p.save(self.c.pending, dict(p.journal(self.c.pending), restoring=True))
+        with self.assertRaises(RuntimeError):
+            self.c.restore_image(NEW)  # reproduce the prior controller's failed restoration
+        subprocess.run([self.script, "rollback", "false"], check=True)
+        self.c.recover("4")
+        self.assert_pair(p.QR)
+
+    def test_corrective_switch_requires_smoke_even_if_docker_healthy(self):
+        self.outage_switch()
+        deny = self.root / "deny-smoke"
+        deny.touch()
+        with self.assertRaises(subprocess.CalledProcessError):
+            self.c.recover("4")
+        with self.assertRaises(RuntimeError):
+            self.c.guard(NEW["digest"])
+        deny.unlink()
+        self.c.recover("5")
+        self.assert_pair(NEW)
+        self.c.recover("6")
+        self.assert_pair(NEW)
+
+    def test_expired_outage_proof_only_recovers_running_target(self):
+        self.outage_switch()
+        self.auth.side_effect = RuntimeError("expired")
+        with self.assertRaisesRegex(RuntimeError, "expired"):
+            self.deploy()
+        self.c.recover("4")
+        self.assert_pair(NEW)
+        with self.assertRaisesRegex(RuntimeError, "expired"):
+            self.deploy(p.QR, "5")
+        self.assert_pair(NEW)
+
+    def test_bad_fix_after_outage_allows_compatible_rollback(self):
+        self.outage_switch(bad=True)
+        with self.assertRaises(RuntimeError):
+            self.deploy()
+        for request in ("4", "5"):
+            with self.assertRaises(RuntimeError):
+                self.c.recover(request)
+            self.assertEqual(self.c.container(), p.identity(NEW))
+            with self.assertRaises(RuntimeError):
+                self.c.guard(NEW["digest"])
+        self.rollback()
+        self.assert_pair(p.LEGACY)
+
+    def test_neither_healthy_allows_only_authenticated_corrective_change(self):
+        self.deploy()
+        self.update(health={p.tag(t): "unhealthy" for t in (p.QR, NEW)})
+        self.crash(rollback=True)
+        with self.assertRaises(RuntimeError):
+            self.c.recover("4")
+        with patch.object(p, "authenticate", side_effect=RuntimeError("expired")), self.assertRaisesRegex(
+                RuntimeError, "expired"):
+            self.deploy(request="5")
+        self.update(health={p.tag(p.QR): "unhealthy"})
+        self.deploy(request="6")
+        self.auth.assert_called_with(NEW)
+        self.assert_pair(NEW)
+
+    def test_outage_rejects_wrong_container_receipt_and_snapshot(self):
+        self.outage_switch()
+        self.update(running=p.tag(p.LEGACY))
+        with self.assertRaisesRegex(RuntimeError, "unknown recovery container"):
+            self.c.recover("4")
+        self.update(running=p.tag(NEW))
+        history = self.root / "releases.log"
+        saved = history.read_text()
+        history.write_text(saved.replace(p.tag(NEW), p.tag(p.LEGACY)))
+        with self.assertRaisesRegex(RuntimeError, "receipt"):
+            self.c.recover("5")
+        history.write_text(saved)
+        (self.c.store / NEW["digest"] / "manifest.py").write_text("drift")
+        with self.assertRaisesRegex(RuntimeError, "corrupt target"):
+            self.c.recover("6")
+        self.assertTrue(self.c.pending.exists())
+
+    def test_success_receipt_survives_crash_before_controller_commit(self):
+        def interrupt(stage):
+            if stage == "image":
+                raise KeyboardInterrupt
+        with patch.object(p, "checkpoint", side_effect=interrupt), self.assertRaises(KeyboardInterrupt):
+            self.deploy()
+        self.auth.side_effect = RuntimeError("expired")
+        self.c.recover("4")
+        self.assert_pair(NEW)
+        self.rollback()
+        self.assert_pair(p.QR)
+
+    def test_failed_ordinary_restoration_can_exit_to_rollback(self):
+        self.crash()
+        self.update(health={p.tag(t): "unhealthy" for t in (p.QR, NEW)})
+        with self.assertRaises(RuntimeError):
+            self.c.recover("4")
+        self.assertTrue(p.journal(self.c.pending)["restoring"])
+        self.c.recover("5")
+        with self.assertRaises(RuntimeError):
+            self.c.guard(p.QR["digest"])
+        self.rollback()
+        self.assert_pair(p.LEGACY)

@@ -142,7 +142,10 @@ docker compose up -d --force-recreate --no-deps proxy   # only if nginx/ changed
 cp /opt/lifeinuk/systemd/*.service /opt/lifeinuk/systemd/*.timer /etc/systemd/system/ && systemctl daemon-reload   # only if systemd changed
 ```
 
-**Emergency recovery after publisher cutover.** If the app is unhealthy, restarting or missing,
+**Until first QR-009 adoption commits**, automated rollback and recover remain unavailable.
+Use the [cutover emergency procedure](../docs/publisher-lifecycle.md#cutover-window-and-partial-failure).
+
+**Emergency recovery after first publisher adoption.** If the app is unhealthy, restarting or missing,
 use protected rollback or a green corrective deployment. If automation is unavailable,
 only a separately authorized administrator may use the existing emergency rollback
 to the recorded previous image after checking schema compatibility and fencing writers.

@@ -45,7 +45,7 @@ mainSteps:
           umask 077
           exec 8>/run/lock/lifeinuk-release.lock
           /usr/bin/flock -n 8
-          echo '9355575a37538e2c1757d34c2938d7f88d446ebbc401e103724e16d799650874  /opt/lifeinuk/publisher.py' | sha256sum --check --strict
+          echo 'f6714d3f7002476826742c1c20ad08d7b850bb33475c0ba3b67f37a50ed5c3dd  /opt/lifeinuk/publisher.py' | sha256sum --check --strict
           /usr/bin/python3 -IB /opt/lifeinuk/publisher.py guard "$SSM_publisher"
           export AWS_DEFAULT_REGION=eu-west-2
           if [ "$SSM_action" = verify ]; then
