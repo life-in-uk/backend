@@ -2,6 +2,14 @@
 
 ## Routine publication
 
+After the [one-time publisher transition](../docs/publisher-lifecycle.md), keep the same
+review → green CI → merge → **Publish reviewed guides** → production approval flow.
+Content-only work needs no installation. For changed publisher code, use **Deploy
+production** with the green main commit first. Check the expected image and publisher
+digest in its summary. A mismatch stops before Python reads any publication credential.
+Retry an interrupted deployment with the same inputs. Never edit the seven live files.
+
+
 1. Review the exact Guide files, per-Guide `EDITORIAL-MANIFEST.json` files, and
    release specification under `docs/editorial/releases/` in a pull request.
    CI checks the archive and runs the Java reader and quality gate on the
@@ -83,6 +91,8 @@ command output free of credentials and sensitive payloads.
 
 These are steps for a separately authorized rollout.
 
+For initial provisioning only, complete the [controller setup](../docs/publisher-lifecycle.md) before enabling dispatch.
+
 1. Disable `EDITORIAL_CI_ENABLED` and cancel pending old publication runs.
    Archive the current role trust and policies, bucket policy and installed
    files. Retain checksum-verified local copies with root-only access.
@@ -146,7 +156,7 @@ These are steps for a separately authorized rollout.
   publish through the same protected workflow. Verify all five locales and
   prior history. A broader database restore is a separately authorized
   recovery measure using the checksum-verified off-instance backup.
-- To roll back the installation, disable dispatch, cancel queued runs, and
+- For complete decommissioning only, disable dispatch, cancel queued runs, and
   remove the unified SSM grant and revoke outstanding workflow sessions.
   Acquire the shared release lock. Verify the saved file checksums, restore
   each previous file with its recorded permissions using a same-directory

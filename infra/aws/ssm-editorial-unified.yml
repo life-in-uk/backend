@@ -1,6 +1,10 @@
 schemaVersion: "2.2"
 description: "Life in UK editorial publication and read-only runner verification."
 parameters:
+  publisher:
+    type: String
+    interpolationType: ENV_VAR
+    allowedPattern: "^[0-9a-f]{64}$"
   action:
     type: String
     interpolationType: ENV_VAR
@@ -39,6 +43,10 @@ mainSteps:
         - |
           set -eu
           umask 077
+          exec 8>/run/lock/lifeinuk-release.lock
+          /usr/bin/flock -n 8
+          echo '65523987b5701d014d98d1da34fbfcb6ecd72cb2e54f995b32351f46b1013c86  /opt/lifeinuk/publisher.py' | sha256sum --check --strict
+          /usr/bin/python3 -IB /opt/lifeinuk/publisher.py guard "$SSM_publisher"
           export AWS_DEFAULT_REGION=eu-west-2
           if [ "$SSM_action" = verify ]; then
             test -z "$SSM_packageSha256$SSM_packageVersion$SSM_manifestSha256$SSM_runId$SSM_attempt"
@@ -49,5 +57,5 @@ mainSteps:
             test -n "$SSM_runId"; test -n "$SSM_attempt"
             set -- "$SSM_packageSha256" "$SSM_packageVersion" "$SSM_manifestSha256" "$SSM_runId" "$SSM_attempt"
           fi
-          exec /usr/bin/flock -n /run/lock/lifeinuk-release.lock /usr/bin/python3 -E -s -B \
+          exec /usr/bin/python3 -E -s -B \
             /opt/lifeinuk/editorial-ci/unified_release.py "$@"

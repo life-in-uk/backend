@@ -1,5 +1,7 @@
 # CI/CD (backend)
 
+[Publisher pairing, one-time transition and recovery](publisher-lifecycle.md) applies before enabling these workflows. Routine image rollback restores its publisher under the same lock.
+
 Built on the existing deployment (`deploy/RUNBOOK.md`): the same image
 (`build-image.sh`), the same Compose project on the instance, the same
 backups. GitHub only adds testing, delivery and an approval step. The

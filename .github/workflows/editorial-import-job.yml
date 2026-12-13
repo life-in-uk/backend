@@ -58,11 +58,14 @@ jobs:
           role-duration-seconds: 1800
       - env:
           INSTANCE_ID: ${{ vars.BACKEND_INSTANCE_ID }}
+          SSM_DOCUMENT_VERSION: ${{ vars.IMPORT_SSM_DOCUMENT_VERSION }}
+          SSM_DOCUMENT_SHA256: ${{ vars.IMPORT_SSM_DOCUMENT_SHA256 }}
           SSM_DOCUMENT: LifeInUK-ImportEducationDrafts
           RELEASE: ${{ inputs.release }}
           PACKAGE_SHA256: ${{ inputs.package_sha256 }}
           PACKAGE_VERSION: ${{ inputs.package_version }}
         run: |
+          : "${SSM_DOCUMENT_VERSION:?}" "${SSM_DOCUMENT_SHA256:?}"
           case "$RELEASE" in
             education) args=() ;;
             household) args=(release=household) ;;

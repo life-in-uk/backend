@@ -1,6 +1,10 @@
 schemaVersion: "2.2"
 description: "Life in UK editorial draft import. Fixed host command."
 parameters:
+  publisher:
+    type: String
+    interpolationType: ENV_VAR
+    allowedPattern: "^[0-9a-f]{64}$"
   action:
     type: String
     allowedValues: [import]
@@ -26,11 +30,15 @@ mainSteps:
         - |
           set -eu
           umask 077
+          exec 8>/run/lock/lifeinuk-release.lock
+          /usr/bin/flock -n 8
+          echo '65523987b5701d014d98d1da34fbfcb6ecd72cb2e54f995b32351f46b1013c86  /opt/lifeinuk/publisher.py' | sha256sum --check --strict
+          /usr/bin/python3 -IB /opt/lifeinuk/publisher.py guard "$SSM_publisher"
           export AWS_DEFAULT_REGION=eu-west-2
           if [ "$SSM_release" = household ]; then
-            exec /usr/bin/flock -n /run/lock/lifeinuk-release.lock /usr/bin/python3 -E -s -B \
+            exec /usr/bin/python3 -E -s -B \
               /opt/lifeinuk/editorial-ci/ci_release.py import-household "$SSM_packageSha256" "$SSM_packageVersion"
           fi
           test "$SSM_release" = education
-          exec /usr/bin/flock -n /run/lock/lifeinuk-release.lock /usr/bin/python3 -E -s -B \
+          exec /usr/bin/python3 -E -s -B \
             /opt/lifeinuk/editorial-ci/ci_release.py import "$SSM_packageSha256" "$SSM_packageVersion"

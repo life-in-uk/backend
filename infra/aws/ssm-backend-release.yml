@@ -1,6 +1,6 @@
 # SSM Command document "LifeInUK-BackendRelease" (docs/ci-cd.md).
 # The only command the GitHub deploy role may send to the instance: it runs the
-# installed /opt/lifeinuk/scripts/release.sh with validated parameters, so the
+# installed publisher controller and release.sh with validated parameters, so the
 # role cannot run arbitrary shell commands on the server.
 schemaVersion: "2.2"
 description: "Life in UK backend release: status, deploy or rollback of the app image (deploy/scripts/release.sh)."
@@ -28,6 +28,30 @@ parameters:
     type: String
     default: "false"
     allowedValues: ["true", "false"]
+  request:
+    type: String
+    default: "none"
+    allowedPattern: "^([1-9][0-9]{0,18}|none)$"
+  ciRun:
+    type: String
+    default: "none"
+    allowedPattern: "^([1-9][0-9]{0,18}|none)$"
+  artifact:
+    type: String
+    default: "none"
+    allowedPattern: "^([1-9][0-9]{0,18}|none)$"
+  artifactSha:
+    type: String
+    default: "none"
+    allowedPattern: "^([0-9a-f]{64}|none)$"
+  imageId:
+    type: String
+    default: "none"
+    allowedPattern: "^([0-9a-f]{64}|none)$"
+  publisher:
+    type: String
+    default: "none"
+    allowedPattern: "^([0-9a-f]{64}|none)$"
 mainSteps:
   - action: aws:runShellScript
     name: release
@@ -36,8 +60,13 @@ mainSteps:
       runCommand:
         - |
           set -eu
+          if [ "{{ action }}" = status ]; then exec /opt/lifeinuk/scripts/release.sh status; fi
+          exec 8>/run/lock/lifeinuk-release.lock
+          /usr/bin/flock -n 8
+          echo '65523987b5701d014d98d1da34fbfcb6ecd72cb2e54f995b32351f46b1013c86  /opt/lifeinuk/publisher.py' | sha256sum --check --strict
           case "{{ action }}" in
-            status)   exec /opt/lifeinuk/scripts/release.sh status ;;
-            deploy)   exec /opt/lifeinuk/scripts/release.sh deploy "{{ commit }}" "{{ archiveSha256 }}" "{{ filesDigest }}" "{{ approvedMigrations }}" ;;
-            rollback) exec /opt/lifeinuk/scripts/release.sh rollback "{{ allowNewerSchema }}" ;;
+            deploy) set -- "{{ ciRun }}" "{{ artifact }}" "{{ artifactSha }}" "{{ imageId }}" "{{ publisher }}" \
+              "{{ commit }}" "{{ archiveSha256 }}" "{{ filesDigest }}" "{{ approvedMigrations }}" ;;
+            rollback) set -- "{{ allowNewerSchema }}" ;;
           esac
+          exec /usr/bin/python3 -IB /opt/lifeinuk/publisher.py "{{ action }}" "{{ request }}" "$@"

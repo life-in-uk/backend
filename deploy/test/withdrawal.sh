@@ -9,9 +9,11 @@ commit=${2:?image commit}
 [[ $commit =~ ^[a-f0-9]{40}$ && $APP_IMAGE == "lifeinuk-backend:${commit:0:12}" ]]
 [[ $(docker image inspect -f '{{index .Config.Labels "org.opencontainers.image.revision"}}' "$APP_IMAGE") == "$commit" ]]
 slug=flight-delays-cancellations-compensation
-guide="docs/editorial/travel-guides/$slug/zh-CN.json"
-echo "d219a31c65a5f61b5d193f8cd0c164a55dbbe84ce5d02b66f30116ea89f96179  $guide" | sha256sum -c -
 work=$(mktemp -d)
+guide="$work/zh-CN.json"
+git show "1254e91a66a21a00ececa42fb8b737c6404eb621:docs/editorial/travel-guides/$slug/zh-CN.json" > "$guide"
+chmod 644 "$guide"
+echo "d219a31c65a5f61b5d193f8cd0c164a55dbbe84ce5d02b66f30116ea89f96179  $guide" | sha256sum -c -
 project="g3-$(openssl rand -hex 10)"
 git archive "$commit" deploy/compose.yml deploy/db | tar -x -C "$work"
 mkdir "$work/etc" "$work/backups"
@@ -36,7 +38,7 @@ op() {
   local expected=$1 cid
   shift
   cid=$("${dc[@]}" run --no-deps -d -e LIFE_IN_UK_OPERATOR=g3-rehearsal \
-    -v "$PWD/$guide:/guide.json:ro" app "$@")
+    -v "${guide}:/guide.json:ro" app "$@")
   for _ in {1..120}; do
     docker logs "$cid" > "$work/log" 2>&1
     if grep -Eq "$expected" "$work/log"; then
