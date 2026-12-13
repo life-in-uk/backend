@@ -29,7 +29,12 @@ with tarfile.open(path) as tar:
 if run == "check-local-image":
     local = subprocess.check_output(["docker", "image", "inspect", "-f", "{{.Id}}", entry["RepoTags"][0]],
                                     text=True).strip()
-    require(local == "sha256:" + image, "CI image and archived manifest differ")
+    # The hosted runner can use the classic Docker store, which identifies the same
+    # image by its config. Keep the production containerd identity in the proof.
+    require(local in (descriptor["digest"], "sha256:" + hashlib.sha256(config).hexdigest()),
+            "local image is neither archived config nor manifest")
+    with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+        print("manifest=" + image, file=out)
     print(f"Verified image {local} in archive {archive}")
     sys.exit(0)
 items = json.loads(subprocess.check_output(

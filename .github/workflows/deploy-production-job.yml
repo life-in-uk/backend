@@ -114,11 +114,10 @@ jobs:
         if: steps.identity.outputs.bootstrap == '1'
         env:
           SHA: ${{ steps.select.outputs.sha }}
-          IMAGE: ${{ steps.identity.outputs.image }}
         run: |
           docker load -i "$RUNNER_TEMP/image/lifeinuk-backend-${SHA:0:12}.tar.gz"
           tag="lifeinuk-backend:${SHA:0:12}"
-          test "$(docker image inspect -f '{{.Id}}' "$tag")" = "sha256:$IMAGE"
+          python3 -B "$RUNNER_TEMP/release-identity.py" "$SHA" check-local-image "$RUNNER_TEMP/image"
           bash "$RUNNER_TEMP/withdrawal.sh" "$tag" "$SHA"
 
       - name: Deployment files digest of the release commit

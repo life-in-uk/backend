@@ -128,13 +128,13 @@ jobs:
         id: proof
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         env:
-          TAG: ${{ steps.image.outputs.tag }}
+          MANIFEST: ${{ steps.image.outputs.manifest }}
           ARTIFACT: ${{ steps.backend.outputs.artifact-id }}
         run: |
           archive=$(sha256sum "$RUNNER_TEMP"/image/*.tar.gz | cut -d' ' -f1)
-          image=$(docker image inspect -f '{{.Id}}' "$TAG")
+          : "${MANIFEST:?}"
           runtime=$(python3 -IB deploy/ci/publisher.py digest deploy/publish)
-          echo "name=verified-$ARTIFACT-$archive-${image#sha256:}-$runtime" >> "$GITHUB_OUTPUT"
+          echo "name=verified-$ARTIFACT-$archive-$MANIFEST-$runtime" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         with:
