@@ -251,16 +251,22 @@ flock -u 8; exec 8>&-
 echo "▶ SSM document and deploy/ci/ssm-release.sh (fake AWS CLI running the document's command)"
 ssm() { PATH="$tmp/bin:$PATH" FAKE_AWS_STATE="$tmp/ssm" INSTANCE_ID=i-test SSM_DOCUMENT=LifeInUK-BackendRelease SSM_POLL_SECONDS=0 SSM_OUT="$tmp/ssm.out" \
   "$repo/deploy/ci/ssm-release.sh" "$@"; }
+cp "$repo/deploy/ci/publisher.py" "$LIFEINUK_DIR/"
 ssm status >/dev/null 2>&1 && expect "SSM status reports the running image" "$tag_c" "$(field current_image "$(cat "$tmp/ssm.out")")" || fail "SSM status failed"
 refused "SSM refuses a parameter outside the document's pattern" "does not match" ssm deploy 'commit=$(touch /tmp/pwned)' archiveSha256="$sha_b" filesDigest="$digest"
 refused "SSM refuses an unknown action" "not an allowed value" ssm reboot
 refused "SSM refuses parameters the document does not have" "unknown parameters" ssm status script=id
-out=$(ssm deploy commit="$commit_b" archiveSha256="$sha_b" filesDigest="$digest" approvedMigrations=none 2>&1) \
+out=$(ssm deploy request=1 commit="$commit_b" archiveSha256="$sha_b" filesDigest="$digest" approvedMigrations=none 2>&1) \
   && grep -q '^RESULT deployed image='"$tag_b" "$tmp/ssm.out" && pass "SSM deploy runs release.sh deploy" || fail "SSM deploy: $(tail -3 <<<"$out")"
-out=$(ssm deploy commit="$commit_c" archiveSha256="$sha_c" filesDigest="$digest" approvedMigrations=99 2>&1) \
+out=$(ssm deploy request=2 commit="$commit_c" archiveSha256="$sha_c" filesDigest="$digest" approvedMigrations=99 2>&1) \
   && fail "SSM deploy reported success for a refused release" || pass "a refused release fails the SSM command"
 expect "B still running after the refusal" "$tag_b" "$(current)"
-out=$(ssm rollback allowNewerSchema=false 2>&1) && expect "SSM rollback" "$tag_c" "$(current)" || fail "SSM rollback: $(tail -3 <<<"$out")"
+compose rm -sf app >/dev/null
+expect "application container absent before protected rollback" "" "$(compose ps -aq app)"
+out=$(ssm rollback request=3 allowNewerSchema=false 2>&1) && expect "SSM rollback" "$tag_c" "$(current)" || fail "SSM rollback: $(tail -3 <<<"$out")"
+
+out=$(ssm recover request=4 2>&1) && grep -q '^RESULT already reconciled' "$tmp/ssm.out" \
+  && pass "SSM recover leaves a consistent pair alone" || fail "SSM recover: $(tail -3 <<<"$out")"
 
 echo "▶ backend.env changes take effect only when the app container is recreated"
 export SET_ENV_BACKUPS="$tmp/envbak"

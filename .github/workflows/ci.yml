@@ -64,6 +64,11 @@ jobs:
           fi
           /usr/lib/postgresql/16/bin/postgres --version
 
+      - name: Publisher lifecycle tests
+        run: |
+          python3 -c 'import yaml' 2>/dev/null || sudo apt-get install -y -q python3-yaml   # fake SSM reads the document
+          python3 -B -m unittest discover -v -s deploy/ci
+
       - name: Editorial promotion client tests
         run: python3 -B -m unittest discover -s deploy/publish
 
@@ -91,17 +96,24 @@ jobs:
         id: image
         run: |
           tag=$(JAR_VERIFIED=1 OUT_DIR="$RUNNER_TEMP/image" deploy/scripts/build-image.sh)
+          python3 -B deploy/ci/release-identity.py "$GITHUB_SHA" check-local-image "$RUNNER_TEMP/image"
           echo "tag=$tag" >> "$GITHUB_OUTPUT"
           echo "Image \`$tag\`, id \`$(docker image inspect -f '{{.Id}}' "$tag")\`" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Isolated withdrawal rehearsal
+        env:
+          TAG: ${{ steps.image.outputs.tag }}
+        shell: bash
+        run: deploy/test/withdrawal.sh "$TAG" "$GITHUB_SHA" | tee "$RUNNER_TEMP/g3.log"
 
       - name: Stack test (startup, origin protections, deploy and rollback)
         env:
           TAG: ${{ steps.image.outputs.tag }}
         run: |
-          python3 -c 'import yaml' 2>/dev/null || sudo apt-get install -y -q python3-yaml   # fake SSM reads the document
           deploy/test/ci-stack-test.sh "$TAG"
 
       - name: Keep the tested image for production deploys
+        id: backend
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
@@ -110,3 +122,23 @@ jobs:
           if-no-files-found: error
           retention-days: 30
           compression-level: 0
+
+      # The host can read the successful push run's artifact names independently of S3.
+      - name: Bind the tested tar, Docker ID and publisher to the uploaded artifact
+        id: proof
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          MANIFEST: ${{ steps.image.outputs.manifest }}
+          ARTIFACT: ${{ steps.backend.outputs.artifact-id }}
+        run: |
+          archive=$(sha256sum "$RUNNER_TEMP"/image/*.tar.gz | cut -d' ' -f1)
+          : "${MANIFEST:?}"
+          runtime=$(python3 -IB deploy/ci/publisher.py digest deploy/publish)
+          echo "name=verified-$ARTIFACT-$archive-$MANIFEST-$runtime" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        with:
+          name: ${{ steps.proof.outputs.name }}
+          path: ${{ runner.temp }}/g3.log
+          if-no-files-found: error
+          retention-days: 30

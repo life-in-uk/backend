@@ -92,6 +92,8 @@ elif args[:2] == ["ssm", "send-command"]:
         fail(f"unknown parameters {sorted(given)}")
     script = "\n".join(DOCUMENT["mainSteps"][0]["inputs"]["runCommand"])
     script = re.sub(r"\{\{\s*(\w+)\s*\}\}", lambda m: values[m.group(1)], script)
+    script = script.replace("-IB /opt/lifeinuk/publisher.py", "-IB " + str(ROOT / "deploy/test/stack-publisher.py"))
+    script = script.replace("/run/lock/lifeinuk-release.lock", os.environ["RELEASE_LOCK"])
     script = script.replace("/opt/lifeinuk", os.environ["LIFEINUK_DIR"])
     run = subprocess.run(["bash", "-c", script], capture_output=True, text=True)
     command_id = str(uuid.uuid4())

@@ -7,6 +7,12 @@
 set -euo pipefail
 : "${INSTANCE_ID:?}" "${SSM_DOCUMENT:?}"
 out=${SSM_OUT:-/dev/null}
+case "$SSM_DOCUMENT" in
+  LifeInUK-PublishUnifiedGuides|LifeInUK-ImportEducationDrafts)
+    runtime=$(python3 -IB deploy/ci/publisher.py digest deploy/publish)
+    set -- "$@" "publisher=$runtime"
+    ;;
+esac
 params=$(python3 -c 'import json,sys; p={"action":[sys.argv[1]]}; p.update({k:[v] for k,v in (a.split("=",1) for a in sys.argv[2:])}); print(json.dumps(p))' "$@")
 document_pin=()
 if [[ -n "${SSM_DOCUMENT_VERSION:-}${SSM_DOCUMENT_SHA256:-}" ]]; then

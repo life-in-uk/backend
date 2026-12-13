@@ -19,9 +19,9 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "deploy, rollback or status"
+        description: "deploy, rollback, recover (reconcile recorded release) or status"
         type: choice
-        options: [deploy, rollback, status]
+        options: [deploy, rollback, recover, status]
         default: deploy
       ref:
         description: "deploy: commit SHA on main (blank = current main)"
