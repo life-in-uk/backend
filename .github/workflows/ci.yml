@@ -94,6 +94,12 @@ jobs:
           echo "tag=$tag" >> "$GITHUB_OUTPUT"
           echo "Image \`$tag\`, id \`$(docker image inspect -f '{{.Id}}' "$tag")\`" >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Isolated withdrawal rehearsal
+        env:
+          TAG: ${{ steps.image.outputs.tag }}
+        shell: bash
+        run: deploy/test/withdrawal.sh "$TAG" "$GITHUB_SHA" | tee "$RUNNER_TEMP/g3.log"
+
       - name: Stack test (startup, origin protections, deploy and rollback)
         env:
           TAG: ${{ steps.image.outputs.tag }}
