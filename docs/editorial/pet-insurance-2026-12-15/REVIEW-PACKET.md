@@ -100,7 +100,7 @@ Write the page number in the policy wording, or the insurer's written reply, in 
 | What to check | Policy A | Policy B |
 | --- | --- | --- |
 | Premium, renewal conditions and start date |  |  |
-| Annual, per-condition or lifetime limits, how often they reset, how much is used |  |  |
+| Annual, per-condition or cumulative limits, how often they reset, and how much has already been used |  |  |
 | Fixed excess amount, and whether it applies per condition, per claim or per year |  |  |
 | Co-payment percentage, when it starts, and the order with the excess and limits |  |  |
 | Pre-existing conditions, waiting periods, dental or other exclusions |  |  |
@@ -190,3 +190,18 @@ Ask whether the same cause, problems on both sides or a recurrence are treated a
 ## Companion
 
 `PET-COMPARISON-WORKSHEET.md` is the owner-accepted worksheet, byte-identical (`f54d8818…`). It is kept as a reference and is not part of the publisher archive. It has not been translated, because the owner asked only for the Guide variants.
+
+## Translation review and EN-1 correction (15 Dec 2026)
+
+- **Astra's targeted translation review of `cd0533a`:**
+  - zh-TW, ur and hi: GO, preserved.
+  - en: NO-GO on EN-1 only. The comparison-table row "Annual, per-condition or lifetime limits, how often they reset, how much is used" brought in a duration the Chinese 累计 does not impose, and could be confused with Lifetime cover.
+- **EN-1: CORRECTED, pending Astra's targeted verification.**
+  - The row now reads "Annual, per-condition or cumulative limits, how often they reset, and how much has already been used" (the owner-specified wording).
+  - Changed files: the English file, the en hashes in `EDITORIAL-MANIFEST.json`, and the spec's `manifestSha256`.
+  - Unchanged: every other English byte, all other locales, the zh-CN source and the worksheet.
+- **Source access.** Astra's review evidence (`~/.local/state/life-in-uk/pr116-translation-review-20261215/sources.json`) records the outcome of each source on 15 Dec 2026, and is preserved unchanged.
+  - Four HTML pages returned HTTP 403 challenges to direct browser requests, and the PDF browser snapshot was empty.
+  - An alternative web reader returned substantive content for every exact URL. The Petplan FAQ copy was three days old.
+  - **Direct-browser verification of the four HTML pages is still outstanding before dispatch. It has not passed.**
+- **Publication day.** Immediately before dispatch, re-read the live revision and all five live content hashes against the pinned predecessors. Stop on any mismatch.

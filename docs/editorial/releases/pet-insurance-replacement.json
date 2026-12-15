@@ -5,7 +5,7 @@
   "articles": {
     "uk-pet-insurance-vet-fees": {
       "manifestPath": "docs/editorial/pet-insurance-2026-12-15/uk-pet-insurance-vet-fees/EDITORIAL-MANIFEST.json",
-      "manifestSha256": "590f64f7ce97f4d602f207411e965317eeabfd9bf57b0089bafb5b30a77ad6d4",
+      "manifestSha256": "4dcdb8190ae6d982bc8120d6032005984f0e3a7ae34f72f8ffeeea12b140bb56",
       "predecessor": {
         "sourceRevisionId": "0dfb5350-9f5e-4d2d-9720-1c94d2d7eb7e",
         "contentHashes": {
