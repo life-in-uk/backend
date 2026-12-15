@@ -1,0 +1,23 @@
+{
+  "slug": "uk-unpaid-final-pay-holiday-pay",
+  "category": "money",
+  "status": "DRAFT",
+  "sourceLocale": "zh-CN",
+  "sourcesVerifiedOn": "2026-12-15",
+  "editorialStatus": "DRAFT · AI-assisted. Factual review by an employment-law specialist required before publication, plus an immigration adviser for the work-visa pointer; not obtained. zh-TW, ur and hi held until factual review. No Production approval.",
+  "canonicalization": "guide-content-v1",
+  "variants": [
+    {
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "e7750ce9a7127a050f118559acc823b53dfdf61acc456bf728b7688d0aa8d006",
+      "contentSha256": "1149eb940a16aa074e13790c74e59bb47b32e7903432e6d31ebcfd492d7b2ab3"
+    },
+    {
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "b5c317c2b21bebe6cb129d65591074ec5fb337b5f922d4be4660951c756002f2",
+      "contentSha256": "e5e230ace419c8d39f0fe6ceab6531fc9c3a2f1e88a506fc78d923551de32bf4"
+    }
+  ]
+}

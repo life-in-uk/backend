@@ -5,7 +5,7 @@
 | Guide | Section | Status | Required review before publication |
 |---|---|---|---|
 | W1-A `settlement-registering-child-british-citizen` | Settlement (owner decision 15 Dec) | zh-CN + en drafted 15 Dec 2026; pending-status wording sourced (Q7 open) | Nationality specialist (IAA-regulated adviser or solicitor): not obtained |
-| W1-B Unpaid final pay, holiday pay, agency and umbrella pay (QR-007) | Money (owner decision 15 Dec; not Work Visa) | In progress | Employment-law review, plus an immigration adviser for the sponsored-worker pointer |
+| W1-B `uk-unpaid-final-pay-holiday-pay` (QR-007) | Money (owner decision 15 Dec; not Work Visa) | zh-CN + en drafted 15 Dec 2026 | Employment-law review, plus an immigration adviser for the sponsored-worker pointer |
 | W1-C eVisa and UKVI account problems (QR-067) | Settlement (owner decision 15 Dec) | Not started; after W1-B | IAA-regulated immigration adviser |
 | W1-D Water bills (QR-012) | — | NO-GO (readiness report) | — |
 

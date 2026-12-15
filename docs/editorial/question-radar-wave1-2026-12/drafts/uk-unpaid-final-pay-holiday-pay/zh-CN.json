@@ -1,0 +1,748 @@
+{
+  "slug": "uk-unpaid-final-pay-holiday-pay",
+  "category": "money",
+  "title": "离职时最后一笔工资或假期工资没付清：怎么核对、催讨和申诉（含中介和 umbrella 公司）",
+  "summary": "英格兰、威尔士和苏格兰：离职工资应包括什么，未休年假怎么折现，哪些扣款合法，中介和 umbrella 公司怎么付钱，以及 Acas 和劳动法庭的期限。",
+  "content": "# 离职时最后一笔工资或假期工资没付清：怎么核对、催讨和申诉（含中介和 umbrella 公司）\n\n最后更新：2026-12-15\n\n> 本文是一般信息，**不是法律意见，也没有经过雇佣法律师或专业顾问审核**。适用于**英格兰、威尔士和苏格兰**，不适用于北爱尔兰。自雇、通过自己的有限公司接活、歧视、解雇和裁员不在本文范围。金额大、涉及解雇或者合同条款复杂的，请找 Acas、Citizens Advice、工会或雇佣法律师。\n\n## 这篇适用于谁\n\n- 离职或被解雇后，发现最后一笔工资、加班费或未休年假的钱没付或少付的人；\n- 通过**中介**（agency）或 **umbrella 公司**做临时工，钱和预期不一样的人。\n\n## 一、先看你的身份\n\n- **worker**：一般指亲自提供工作并获得报酬、不能随便找人代替的人。worker 有权领取最低工资、**不被非法扣薪**、享有法定带薪年假。[查看依据](#guide-evidence-status-worker)\n- **雇员（employee）**也是 worker。法定通知期、一般不公平解雇保护等额外权利有适用条件，包括连续受雇时间。[查看依据](#guide-evidence-status-employee)\n- **中介工**：从上班第一天起就有 worker 的权利。[查看依据](#guide-evidence-status-agency)\n- **Umbrella 公司雇员**。雇主是 umbrella 公司，由它发工资。雇员权利仍须符合相应条件。[查看依据](#guide-evidence-status-umbrella)\n\n身份看实际情况，不只看合同上的叫法。拿不准的，可以问 Acas。\n\n## 二、最后一笔工资应该包括什么\n\n- 核对截至最后工作日依法应付的全部工资。少付通常算扣薪，但因雇主计算应付税前工资出错而产生的差额不适用这项认定规则。欠款仍可追讨。[查看依据](#guide-evidence-final-earned)\n- 另查已累积、未休且未获支付的**法定年假**，包括依法结转的假期。[查看依据](#guide-evidence-hol-in-lieu)\n- 最后一笔工资一般在**平常的发薪日**支付；工资单应写清每一项付款和扣款。离职时雇主必须给你 **P45**。[查看依据](#guide-evidence-final-when)\n\n## 三、离职时的假期工资\n\n- 只有离职时才能把法定年假折现，即使因严重失职被解雇也应结清已累积的未休年假。已依法随工资另付过的那部分假期工资不能重复领取。[查看依据](#guide-evidence-hol-in-lieu)\n- 多数 worker 每年有 **5.6 周**法定带薪年假；合同给得更多的，多出来的部分按合同处理。[查看依据](#guide-evidence-hol-contract)\n- 你**多休了**假的，雇主只有在**事先书面约定**（例如合同或员工手册写明）的情况下，才能从最后一笔工资里扣回。[查看依据](#guide-evidence-hol-excess)\n- 全年正常固定工时、没有其他适用约定时，用全年法定年假乘以假期年度已过的比例，再减去已休天数。结转的假期另算。[查看依据](#guide-evidence-hol-formula)\n- 全年固定工时的，至少 4 周按正常报酬支付，包括佣金和经常性的加班费。适用平均工资算法时，用有薪的 52 周，最多回溯 104 周。不足时用实际符合条件的完整周。[查看依据](#guide-evidence-hol-week)\n- 假期年度从 2024 年 4 月 1 日或以后开始，符合法定**工时不固定或每年只工作部分时间**定义的人通常按小时累积年假。只工作部分时间的人在工作期间也可能工时固定。只有这两类人可随每次工资另领假期工资（rolled-up holiday pay）。法定假期通常按当期工作报酬另加 **12.07%**，应在工资单上单列，不能混入基本工资。这与累积的假期小时数是两回事。病假和法定休假期间另有规则。[查看依据](#guide-evidence-hol-rolled)\n- 从 2026 年 4 月 6 日起，雇主要把年假和假期工资记录保存**至少 6 年**。[查看依据](#guide-evidence-hol-records)\n\n**例子。** 全年每周固定工作五天，法定年假 28 天，没有结转或其他约定。离职时假期年度恰好过半，已休 10 天。28 × 0.5 − 10 = 4，应获 4 天假期工资，金额取决于周薪。\n\n## 四、雇主什么时候可以扣钱\n\n雇主只有在下列情况下才能扣工资：法律要求或允许（例如所得税、国民保险、学生贷款）；你事先**书面同意**；合同条款允许，而且扣款前已书面告知你；或者是追回以前多付的工资或开支等。[查看依据](#guide-evidence-deduct-grounds)\n\n- 扣款一般不能让你的工资**低于最低工资**，即使你同意也不行，但税款、借款或预支工资的还款等例外。零售业为弥补收银短款，每个发薪期最多扣税前工资的 **10%**；离职时，可以从最后一笔工资中扣完剩下的金额。最后一次发薪只免除比例上限，雇主仍须有合法扣款依据。[查看依据](#guide-evidence-deduct-nmw)\n- **培训费**：要在培训开始前书面同意才能扣回。只有同时满足这三项，扣培训费才可以让工资低于最低工资：你书面同意过、培训是自愿的、你是主动离职或因自身行为被解雇。[查看依据](#guide-evidence-deduct-training)\n\n## 五、中介工\n\n- 你所有工作时间都要拿到**最低工资**，即使工时没有记在工时表上。[查看依据](#guide-evidence-agency-pay)\n- 中介可以为核实工时而延迟付款，但只能是**合理的时间**；不能因为用人单位对你的工作不满意就拒绝付钱。[查看依据](#guide-evidence-agency-pay)\n- 在同一用工单位做同一岗位，连续满 **12 个日历周**后，通常可享有与直接招聘到该岗位相同的工资和带薪年假待遇。可以跨多次派遣。仅换工作地点不会重新计时。同一用工单位换岗，要主要职责有实质变化且中介书面告知新工作内容，才会因换岗重新计时。\n- 普通中断不超过 6 周时暂停累计，更久通常重新计算。但符合条件的病假可暂停最多 28 周，产假等部分家庭假在预计派遣期内可继续累计。请找 Acas 核对日期。[查看依据](#guide-evidence-agency-12)\n\n## 六、umbrella 公司\n\n- 中介按派遣费率（assignment rate）向 umbrella 公司付款。核对明细中的服务费、适用的雇主国民保险、雇主养老金、学徒税和预留的假期工资。招聘广告上的费率可能不同于你的税前工资。[查看依据](#guide-evidence-umb-gross)\n- 从税前工资中扣除的可能有所得税、雇员国民保险、雇员养老金和学生贷款还款，视情况而定。雇主应缴的份额不能从你的税前工资扣除。[查看依据](#guide-evidence-umb-payslip)\n- 问清预留的假期工资何时发给你。通常休假时领取，只有第三节所说的合资格人员才能随每次工资另领。核对工资单和离职结余。[查看依据](#guide-evidence-umb-holiday)\n- 有人说某笔钱“不用交税”（例如说是借款），或者实际到手比工资单上多，可能是避税安排；**税款仍由你负责**。[查看依据](#guide-evidence-umb-avoid)\n- 对于 2026 年 4 月 6 日起支付给劳动者的款项，HMRC 可向跟最终客户签约的中介追收少缴的 PAYE 税款，没有中介则向最终客户追收。支付欠薪的责任仍在雇主 umbrella 公司。[查看依据](#guide-evidence-umb-paye)\n\n## 七、怎么催讨：从书面提出到劳动法庭\n\n1. 先向雇主（中介工找中介，umbrella 员工找 umbrella 公司）**书面**列出少付的项目、金额和计算方法，一般先非正式解决。[查看依据](#guide-evidence-step-informal)\n2. 解决不了可提出**正式申诉**。不要等回复才处理法定期限。[查看依据](#guide-evidence-step-informal)\n3. 向劳动法庭申诉前通常须通知 Acas，只有有限的豁免。早期调解由双方自愿参加。Acas 保持中立，不提供法律意见。[查看依据](#guide-evidence-step-acas)\n4. **先找起算日**。以下申诉把当天算在内。起算日在 2026 年 10 月 1 日之前，通常是 **3 个月减 1 天**。从当天起，通常是 **6 个月减 1 天**。晚交申诉不会令旧申诉重新获得期限。\n- **违法扣薪**。看实际少发工资的发薪日，或雇主收到你被违规要求支付款项的日期。若构成同一系列，以最后一次扣款或付款计算，也据此判断适用哪个期限。多次少发不一定属于同一系列。\n- **直接按法定假期工资规定申诉**。以应付日为准，包括离职应付的假期工资。不要假定多次少发能延长期限。完全没付或迟付的，按最早可能的应付日尽快咨询。合同索赔的规则可能不同。[查看依据](#guide-evidence-time-limit)\n5. 内部申诉不暂停计时。及时通知 Acas 后，从通知次日到收到证明当天（如依法视为更早收到则用较早日期），首尾两天都不计入期限。另有规则可能让期限延至收到证明后一个月。请人核算调整后的日期。逾期申诉既要证明当时在合理情况下确实无法按时提交，也须在其后合理期限内提出。[查看依据](#guide-evidence-time-pause)\n6. **能追讨多久以前的款项？** 扣薪申诉的法定追溯期一般为截至提交申诉当天的两年，即使是同一系列也一样。一般工资和假期工资在内。例外包括法定病假工资和家庭假工资（含新生儿护理假）、法定保障金、某些带薪离岗款项、停职工资及保护性裁决款项。完整清单见第 27(1)(b)–(j) 条。追溯期与申诉期限分开，也不适用于直接依据工作时间法规提出的申诉。不要自行放弃较早的扣款，先咨询雇佣法专业人士。[查看依据](#guide-evidence-time-series)\n\n**例子。** 离职工资于 2026 年 11 月 27 日到期，当天实际少付。加 6 个月再减 1 天，未计调解调整的通常期限是 **2027 年 5 月 26 日 23:59**。尽早通知 Acas。\n\n## 八、其他投诉渠道\n\n最低工资、职业中介、工作时间（每周 48 小时）的问题，可以用 GOV.UK 的“Complain about pay and work rights”表格投诉，离职后也可以投诉。HMRC 代表 Fair Work Agency 执行最低工资；你已经就最低工资问题开始了劳动法庭程序的，这个投诉就不能继续。Acas 热线提供**免费翻译服务**。[查看依据](#guide-evidence-fwa)\n\n## 九、如果你持工作签证\n\n如果工作由雇主担保，离职可能影响签证。技术工人签证担保问题见 [丢了工作或担保被撤销：对签证有什么影响](/zh-CN/work-visa/skilled-worker-job-loss-sponsorship-ends)。个人情况请咨询在 IAA 注册的顾问。本文只讲工资问题。[查看依据](#guide-evidence-sponsored-job)\n\n## 常见错误\n\n- 以为只有正式雇员才能讨工资：worker、中介工和 umbrella 员工也受保护。\n- 等内部申诉结束才去通知 Acas，结果过了期限。\n- 没有保存工资单、工时表、合同和聊天记录。\n- 没核对 umbrella 公司的工资明细，雇主国民保险被当成雇员部分扣掉。\n- 接受“不用交税”的额外付款。\n\n## 相关指南\n\n- [英国 2026/27 工资单：PAYE、税码与国民保险](/zh-CN/money/uk-paye-tax-codes-national-insurance)\n- [刚到英国，National Insurance number（国民保险号）怎么查、什么时候需要、怎样申请](/zh-CN/money/national-insurance-number-newcomers)\n- [丢了工作或担保被撤销：对签证有什么影响](/zh-CN/work-visa/skilled-worker-job-loss-sponsorship-ends)\n",
+  "status": "DRAFT",
+  "publishedAt": null,
+  "updatedAt": "2026-12-15T00:00:00Z",
+  "sources": [
+    {
+      "key": "worker",
+      "organisation": "GOV.UK",
+      "title": "Employment status: Worker",
+      "url": "https://www.gov.uk/employment-status/worker",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "employee",
+      "organisation": "GOV.UK",
+      "title": "Employment status: Employee",
+      "url": "https://www.gov.uk/employment-status/employee",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "hol-leaving",
+      "organisation": "GOV.UK",
+      "title": "Holiday entitlement: Taking holiday before leaving a job",
+      "url": "https://www.gov.uk/holiday-entitlement-rights/taking-holiday-before-leaving-a-job",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "hol-pay",
+      "organisation": "GOV.UK",
+      "title": "Holiday entitlement: Holiday pay",
+      "url": "https://www.gov.uk/holiday-entitlement-rights/holiday-pay",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "deductions",
+      "organisation": "GOV.UK",
+      "title": "Understanding your pay: Deductions from your pay",
+      "url": "https://www.gov.uk/understanding-your-pay/deductions-from-your-pay",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "agency-pay",
+      "organisation": "GOV.UK",
+      "title": "Your rights as an agency worker: Pay",
+      "url": "https://www.gov.uk/agency-workers-your-rights/pay",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "agency-rights",
+      "organisation": "GOV.UK",
+      "title": "Your rights as an agency worker: Your rights as a temporary agency worker",
+      "url": "https://www.gov.uk/agency-workers-your-rights/your-rights-as-a-temporary-agency-worker",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "umbrella",
+      "organisation": "HM Revenue & Customs (GOV.UK)",
+      "title": "Working through an umbrella company (last updated 17 September 2025)",
+      "url": "https://www.gov.uk/guidance/working-through-an-umbrella-company",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "umbrella-paye",
+      "organisation": "HM Revenue & Customs (GOV.UK)",
+      "title": "PAYE rules for labour supply chains that include umbrella companies from 6 April 2026 (last updated 19 June 2026)",
+      "url": "https://www.gov.uk/guidance/paye-rules-for-labour-supply-chains-that-include-umbrella-companies-from-6-april-2026",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "fwa",
+      "organisation": "Fair Work Agency and HM Revenue & Customs (GOV.UK)",
+      "title": "Complain about pay and work rights (last updated 7 April 2026)",
+      "url": "https://www.gov.uk/government/publications/pay-and-work-rights-complaints",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "acas-final",
+      "organisation": "Acas",
+      "title": "Final pay when someone leaves a job: Why final pay is different (last updated 19 May 2026)",
+      "url": "https://www.acas.org.uk/final-pay-when-someone-leaves-a-job",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "acas-final-hol",
+      "organisation": "Acas",
+      "title": "Final pay when someone leaves a job: Holidays and final pay (last updated 19 May 2026)",
+      "url": "https://www.acas.org.uk/final-pay-when-someone-leaves-a-job/how-holidays-affect-final-pay",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "acas-training",
+      "organisation": "Acas",
+      "title": "Final pay when someone leaves a job: Deductions for training courses (last updated 19 May 2026)",
+      "url": "https://www.acas.org.uk/final-pay-when-someone-leaves-a-job/deductions-for-training-courses",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "acas-disagree",
+      "organisation": "Acas",
+      "title": "Final pay when someone leaves a job: If you do not agree with your pay (last updated 19 May 2026)",
+      "url": "https://www.acas.org.uk/final-pay-when-someone-leaves-a-job/if-you-do-not-agree-with-your-final-pay",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "acas-ec",
+      "organisation": "Acas",
+      "title": "Early conciliation: What early conciliation is (last updated 1 October 2026)",
+      "url": "https://www.acas.org.uk/early-conciliation",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "acas-limits",
+      "organisation": "Acas",
+      "title": "Employment tribunal time limits (last updated 16 November 2026)",
+      "url": "https://www.acas.org.uk/employment-tribunal-time-limits",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "era-s13",
+      "organisation": "legislation.gov.uk",
+      "title": "Employment Rights Act 1996, section 13",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/18/section/13",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "era-s23",
+      "organisation": "legislation.gov.uk",
+      "title": "Employment Rights Act 1996, section 23 (revised; up to date to 13 December 2026)",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/18/section/23",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "wtr-r14",
+      "organisation": "legislation.gov.uk",
+      "title": "Working Time Regulations 1998, regulation 14",
+      "url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/14",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "wtr-r30",
+      "organisation": "legislation.gov.uk",
+      "title": "Working Time Regulations 1998, regulation 30",
+      "url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/30",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "eta-s18a",
+      "organisation": "legislation.gov.uk",
+      "title": "Employment Tribunals Act 1996, section 18A",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/17/section/18A",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "si-954",
+      "organisation": "legislation.gov.uk",
+      "title": "2026/954 commencement and transitional provisions",
+      "url": "https://www.legislation.gov.uk/uksi/2026/954/made",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "era-sch12",
+      "organisation": "legislation.gov.uk",
+      "title": "Employment Rights Act 2025, Schedule 12",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/36/schedule/12",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "era-s27",
+      "organisation": "legislation.gov.uk",
+      "title": "Employment Rights Act 1996, section 27",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/18/section/27",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "era-s207b",
+      "organisation": "legislation.gov.uk",
+      "title": "Employment Rights Act 1996, section 207B",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/18/section/207B",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "ec-r3",
+      "organisation": "legislation.gov.uk",
+      "title": "Early Conciliation exemptions, regulation 3",
+      "url": "https://www.legislation.gov.uk/uksi/2014/254/regulation/3",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "awr-r7",
+      "organisation": "legislation.gov.uk",
+      "title": "Agency Workers Regulations 2010, regulation 7",
+      "url": "https://www.legislation.gov.uk/uksi/2010/93/regulation/7",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "wtr-r15e",
+      "organisation": "legislation.gov.uk",
+      "title": "Working Time Regulations 1998, regulation 15E",
+      "url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/15E",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "wtr-r16a",
+      "organisation": "legislation.gov.uk",
+      "title": "Working Time Regulations 1998, regulation 16A",
+      "url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/16A",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "wtr-r30b",
+      "organisation": "legislation.gov.uk",
+      "title": "Working Time Regulations 1998, regulation 30B",
+      "url": "https://www.legislation.gov.uk/uksi/1998/1833/regulation/30B",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "reforms",
+      "organisation": "GOV.UK",
+      "title": "Holiday entitlement and holiday pay reforms",
+      "url": "https://www.gov.uk/government/publications/simplifying-holiday-entitlement-and-holiday-pay-calculations/holiday-pay-and-entitlement-reforms-from-1-january-2024",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "sponsorship",
+      "organisation": "GOV.UK",
+      "title": "Skilled Worker visa and changing employer",
+      "url": "https://www.gov.uk/skilled-worker-visa/update-your-visa-if-you-change-job-or-employer",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "status-worker",
+      "statement": "worker 一般指以合同或安排亲自提供工作并获得报酬的人；worker 有权领取最低工资、不被非法扣薪、享有法定带薪年假等。",
+      "supports": [
+        {
+          "sourceKey": "worker",
+          "locator": "A person is generally classed as a worker if; Employment rights",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "status-employee",
+      "statement": "部分雇员权利取决于连续受雇时间。",
+      "supports": [
+        {
+          "sourceKey": "employee",
+          "locator": "Employment rights",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "status-agency",
+      "statement": "中介工从上班第一天起享有 worker 的雇佣权利。",
+      "supports": [
+        {
+          "sourceKey": "agency-rights",
+          "locator": "Equal treatment: from the day you start work",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "status-umbrella",
+      "statement": "由 umbrella 公司作为雇主发薪，雇员权利适用通常条件。",
+      "supports": [
+        {
+          "sourceKey": "umbrella",
+          "locator": "How an umbrella company works; Your employment rights",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        },
+        {
+          "sourceKey": "employee",
+          "locator": "Minimum length of continuous employment",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        }
+      ]
+    },
+    {
+      "key": "final-earned",
+      "statement": "少付应付工资一般视为扣薪，雇主计算应付税前工资出错有例外。",
+      "supports": [
+        {
+          "sourceKey": "deductions",
+          "locator": "If you leave your job",
+          "excerpt": null,
+          "note": "计算错误的例外见第 13(4) 条。"
+        },
+        {
+          "sourceKey": "era-s13",
+          "locator": "s13(3) and (4)",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        }
+      ]
+    },
+    {
+      "key": "final-when",
+      "statement": "最后一笔工资一般在平常发薪日支付，工资单应说明每项付款和扣款；离职时雇主必须提供 P45。",
+      "supports": [
+        {
+          "sourceKey": "acas-final",
+          "locator": "When to expect your final pay; Getting a P45 when you leave",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "hol-in-lieu",
+      "statement": "离职须结清未休法定年假，包括合资格结转假期，即使因严重失职被解雇也一样。已合法随工资另付的部分不重复支付。",
+      "supports": [
+        {
+          "sourceKey": "hol-leaving",
+          "locator": "Getting paid instead of taking holidays",
+          "excerpt": null,
+          "note": "离职一般规则。计算已经支付过的假期前请核对第 15E(5) 条。"
+        },
+        {
+          "sourceKey": "acas-final-hol",
+          "locator": "Holidays and final pay",
+          "excerpt": null,
+          "note": "离职一般规则。计算已经支付过的假期前请核对第 15E(5) 条。"
+        },
+        {
+          "sourceKey": "wtr-r14",
+          "locator": "Reg 14(1)–(3), (5)–(6)",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        },
+        {
+          "sourceKey": "wtr-r15e",
+          "locator": "Reg 15E(2)–(5)",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        }
+      ]
+    },
+    {
+      "key": "hol-excess",
+      "statement": "离职者多休了假的，只有在合同或事先书面约定的情况下，雇主才能从最后工资中扣回。",
+      "supports": [
+        {
+          "sourceKey": "hol-leaving",
+          "locator": "Taking more leave than the entitlement",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        },
+        {
+          "sourceKey": "acas-final-hol",
+          "locator": "If the person leaving took more holiday than they built up",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "hol-contract",
+      "statement": "多数 worker 每年有 5.6 周法定带薪年假；超出法定部分的合同假期按合同处理。",
+      "supports": [
+        {
+          "sourceKey": "hol-leaving",
+          "locator": "Getting paid instead of taking holidays: more than 5.6 weeks",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        },
+        {
+          "sourceKey": "acas-final-hol",
+          "locator": "Check if the contract includes more holiday",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "hol-formula",
+      "statement": "全年每周固定工作五天，无结转或其他约定，年度过半时按通常公式算得 28 × 0.5 − 10 = 4 天。",
+      "supports": [
+        {
+          "sourceKey": "wtr-r14",
+          "locator": "Reg 14(3) and (5)–(6), separate carried leave",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        }
+      ]
+    },
+    {
+      "key": "hol-week",
+      "statement": "适用平均工资算法时，在 104 周内取 52 个有薪周，不足则用符合条件的完整周。全年固定工时通常至少四周按正常报酬支付。",
+      "supports": [
+        {
+          "sourceKey": "hol-pay",
+          "locator": "How to work out a week's pay; 'Basic' and 'normal' rate of pay",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "hol-rolled",
+      "statement": "假期年度自 2024 年 4 月 1 日起开始的，仅限符合法定工时不固定或每年只工作部分时间定义的人。通常按工作报酬另加 12.07% 并单列，病假和法定休假另有规定。",
+      "supports": [
+        {
+          "sourceKey": "hol-pay",
+          "locator": "Rolled-up holiday pay",
+          "excerpt": null,
+          "note": "按法定定义判断。工时固定但每年只工作部分时间也可能符合条件。"
+        },
+        {
+          "sourceKey": "wtr-r16a",
+          "locator": "Reg 16A(1)–(6)",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        },
+        {
+          "sourceKey": "reforms",
+          "locator": "Definitions, accrual and rolled-up holiday pay on payslips",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        }
+      ]
+    },
+    {
+      "key": "hol-records",
+      "statement": "从 2026 年 4 月 6 日起，雇主须保存年假和假期工资记录至少 6 年。",
+      "supports": [
+        {
+          "sourceKey": "hol-pay",
+          "locator": "Keeping records",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "deduct-grounds",
+      "statement": "雇主只能在法律要求或允许、书面同意、事先书面告知的合同条款允许、或追回多付工资等情况下扣工资。",
+      "supports": [
+        {
+          "sourceKey": "deductions",
+          "locator": "Deductions from your pay",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        },
+        {
+          "sourceKey": "era-s13",
+          "locator": "s13(1)-(2)",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "deduct-nmw",
+      "statement": "最低工资规则有例外。零售短款的 10% 上限不适用于最后一次工资，仍须有合法扣款依据。",
+      "supports": [
+        {
+          "sourceKey": "deductions",
+          "locator": "A deduction cannot normally reduce your pay below the National Minimum Wage; If you work in retail",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        },
+        {
+          "sourceKey": "era-s13",
+          "locator": "s13(1)–(2), authority",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        }
+      ]
+    },
+    {
+      "key": "deduct-training",
+      "statement": "扣回培训费须在培训开始前书面同意；只有书面同意、自愿培训且主动离职或因行为被解雇时，才能使工资低于最低工资。",
+      "supports": [
+        {
+          "sourceKey": "acas-training",
+          "locator": "When a deduction can take wages below the National Minimum Wage",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "agency-pay",
+      "statement": "中介工所有工作时间都有权领取最低工资；中介只能为核实工时延迟合理时间，不能因用人单位不满意而拒绝付款。",
+      "supports": [
+        {
+          "sourceKey": "agency-pay",
+          "locator": "Pay; If your agency withholds your pay",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "agency-12",
+      "statement": "同一用工单位同一岗位连续 12 个日历周。核对书面通知、职责变化、受保护的暂停和可继续累计的家庭假。",
+      "supports": [
+        {
+          "sourceKey": "agency-rights",
+          "locator": "Rights after 12 weeks; How to count your 12 week period; Start from zero for a new job or role",
+          "excerpt": null,
+          "note": "工作地点或岗位变化、受保护的中断如何影响连续性，以第 7 条为准。"
+        },
+        {
+          "sourceKey": "awr-r7",
+          "locator": "Reg 7(2)–(8), assignments, new duties, pauses and deemed work",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        }
+      ]
+    },
+    {
+      "key": "umb-gross",
+      "statement": "核对派遣费率明细，包括适用的雇主成本和预留假期工资。",
+      "supports": [
+        {
+          "sourceKey": "umbrella",
+          "locator": "How an umbrella company works out your gross pay from the assignment rate",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "umb-payslip",
+      "statement": "税前工资只扣适用的雇员缴费，雇主份额分开计算。",
+      "supports": [
+        {
+          "sourceKey": "umbrella",
+          "locator": "Checking your payslip",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "umb-holiday",
+      "statement": "受雇于 umbrella 公司本身不代表可以随工资另领假期工资。核对休假时或合资格的每期付款和离职结余。",
+      "supports": [
+        {
+          "sourceKey": "umbrella",
+          "locator": "Holiday entitlement",
+          "excerpt": null,
+          "note": "此处说明支付方式。能否随工资另领假期工资须按工作时间法规判断。"
+        },
+        {
+          "sourceKey": "wtr-r16a",
+          "locator": "Reg 16A(1)–(3)",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        },
+        {
+          "sourceKey": "reforms",
+          "locator": "Eligibility for rolled-up holiday pay",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        }
+      ]
+    },
+    {
+      "key": "umb-avoid",
+      "statement": "收到被告知不用交税的单独付款（例如借款）或实际到手多于工资单，可能涉及避税；员工仍须负责缴纳正确的税款。",
+      "supports": [
+        {
+          "sourceKey": "umbrella",
+          "locator": "If your pay is not what you expected: What to look out for",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "umb-paye",
+      "statement": "对 2026 年 4 月 6 日起的付款，可向与最终客户签约的中介或无中介时向客户追收 PAYE，雇主仍是 umbrella 公司。",
+      "supports": [
+        {
+          "sourceKey": "umbrella-paye",
+          "locator": "Payments covered and who is responsible",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        }
+      ]
+    },
+    {
+      "key": "step-informal",
+      "statement": "提出问题并考虑正式申诉，不要因等回复错过期限。",
+      "supports": [
+        {
+          "sourceKey": "acas-disagree",
+          "locator": "If you do not agree with your pay",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        },
+        {
+          "sourceKey": "acas-ec",
+          "locator": "Before you notify Acas",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        },
+        {
+          "sourceKey": "acas-limits",
+          "locator": "Grievances and deadlines",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        }
+      ]
+    },
+    {
+      "key": "step-acas",
+      "statement": "通常须通知 Acas，调解自愿，Acas 保持中立。",
+      "supports": [
+        {
+          "sourceKey": "eta-s18a",
+          "locator": "s18A(1)",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        },
+        {
+          "sourceKey": "acas-ec",
+          "locator": "What early conciliation is; What Acas cannot do",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        },
+        {
+          "sourceKey": "ec-r3",
+          "locator": "Reg 3, prescribed exemptions",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        }
+      ]
+    },
+    {
+      "key": "time-limit",
+      "statement": "从 2026 年 10 月 1 日起，通常期限由三个月改为六个月。扣薪发薪日、违规收款日、同一系列最后一次或直接申诉假期工资的应付日计入期限。逾期须符合两项法定条件。",
+      "supports": [
+        {
+          "sourceKey": "acas-limits",
+          "locator": "If your problem happened before / on or after 1 October 2026; When your time limit starts",
+          "excerpt": null,
+          "note": "此处说明一般算法。各类申诉的起算事件见 SI 2026/954。"
+        },
+        {
+          "sourceKey": "era-s23",
+          "locator": "s23(2)–(4), series and late presentation",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        },
+        {
+          "sourceKey": "wtr-r30",
+          "locator": "Reg 30(1)(b), (2), amounts under 14(2), 15E, 16(1), 16A",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        },
+        {
+          "sourceKey": "si-954",
+          "locator": "Regs 3–4 and Schedule tables 1–2, ERA s23 and WTR reg 30",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        },
+        {
+          "sourceKey": "era-sch12",
+          "locator": "Schedule 12 paras 4(3) and 6",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        }
+      ]
+    },
+    {
+      "key": "time-pause",
+      "statement": "内部申诉不暂停计时。通知次日至实际或依法更早视为收到证明当天不计，另核对一个月规则。",
+      "supports": [
+        {
+          "sourceKey": "acas-limits",
+          "locator": "Grievance, disciplinary or appeal procedures; How early conciliation can pause your time limit",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        },
+        {
+          "sourceKey": "era-s207b",
+          "locator": "s207B(2)–(5)",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        },
+        {
+          "sourceKey": "wtr-r30b",
+          "locator": "Reg 30B(1)–(4)",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        }
+      ]
+    },
+    {
+      "key": "time-series",
+      "statement": "扣薪通常追溯至提交申诉当天为止的两年，同一系列也适用，第 27(1)(b)–(j) 条所列款项除外。与提交期限和工作时间法规直接申诉分开。",
+      "supports": [
+        {
+          "sourceKey": "era-s23",
+          "locator": "s23(3), (4A) and (4B)",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        },
+        {
+          "sourceKey": "era-s27",
+          "locator": "s27(1)(a) and exceptions (b)–(j)",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        }
+      ]
+    },
+    {
+      "key": "fwa",
+      "statement": "GOV.UK 表格可投诉职业中介、工作时间和最低工资问题，离职后也可以；HMRC 代表 Fair Work Agency 执行最低工资；已就最低工资开始劳动法庭程序的不能继续投诉；Acas 热线有免费翻译服务。",
+      "supports": [
+        {
+          "sourceKey": "fwa",
+          "locator": "Details",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "sponsored-job",
+      "statement": "受担保工作发生变动时可能须更新技术工人签证，请向受监管顾问咨询。",
+      "supports": [
+        {
+          "sourceKey": "sponsorship",
+          "locator": "When you need to update your visa",
+          "excerpt": null,
+          "note": "请结合本条所引依据及本文适用范围阅读。"
+        }
+      ]
+    }
+  ]
+}

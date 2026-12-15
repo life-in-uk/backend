@@ -75,3 +75,78 @@ Worked example (§2): child born 2019, mother's ILR 2025. The child is a minor a
 - BNA commencement orders;
 - Illegal Migration Act regulations;
 - changes to the MN1 or form T online service.
+
+## W1-B `uk-unpaid-final-pay-holiday-pay` (Money)
+
+**Round 1 · 15 December 2026.** CORRECTED rows await separate delta review against `dcb3cd1422b7152ffec18df3560ef2ce042efe18`. Source keys resolve to URLs and passage locators in each draft. The remaining assessments carry forward. All specialist questions remain open.
+
+Section: **Money** (owner decision, 15 Dec 2026; not Work Visa and no new Employment category). Jurisdiction: England, Wales and Scotland. Northern Ireland is excluded.
+
+**Publication gates (required, not obtained):**
+- factual review by an **employment-law specialist**;
+- an **IAA-regulated immigration adviser** for the §9 work-visa pointer.
+
+The draft must not be published, and no page may say it was reviewed, until those reviews have actually happened.
+
+Sources read verbatim on 15 December 2026:
+- Employment Rights Act 1996 ss13 and 23 (s23 up to date to 13 Dec 2026). s23(2) and (4) now say **six** months; s23(4A) is the 2-year backstop.
+- Working Time Regulations 1998 regs 14 and 30. Reg 30(2) now says **six** months; extent E+W+S.
+- Employment Tribunals Act 1996 s18A.
+- Acas: tribunal time limits (16 Nov 2026), early conciliation (1 Oct 2026), and four final-pay pages (19 May 2026).
+- GOV.UK pages: worker and employee status, holiday entitlement (holiday pay; leaving a job), deductions from pay, two agency-worker pages.
+- HMRC: working through an umbrella company (17 Sep 2025) and PAYE rules for umbrella supply chains from 6 April 2026 (19 Jun 2026).
+- Complain about pay and work rights (7 Apr 2026).
+
+| # | Claim (section) | Evidence key → source and locator | Confidence | Specialist question |
+|---|---|---|---|---|
+| B1 | Worker definition and rights: minimum wage, no unlawful deductions, statutory holiday (§1) | status-worker → GOV.UK worker | Official guidance | — |
+| B2 | Employee rights can depend on continuous service. | status-employee → employee | CORRECTED | — |
+| B3 | Agency workers have worker rights from day one (§1) | status-agency → GOV.UK agency rights | Official guidance | — |
+| B4 | The umbrella employer pays the worker. Normal eligibility conditions apply. | status-umbrella → umbrella, employee | CORRECTED | **Q1.** Check qualifying conditions for employee rights. |
+| B5 | A deficiency in properly payable wages is generally treated as a deduction, subject to the gross calculation error exception. | final-earned → deductions, era-s13 | CORRECTED | — |
+| B6 | Final pay on the normal payday; payslip; P45 (§2) | final-when → Acas final pay | Acas | — |
+| B7 | Pay for untaken statutory leave on leaving even after gross misconduct, including qualifying carried leave. No duplicate payment under valid rolled-up arrangements. | hol-in-lieu → hol-leaving, acas-final-hol, wtr-r14, wtr-r15e | CORRECTED | — |
+| B8 | 5.6 weeks; contractual extra follows the contract (§3) | hol-contract → GOV.UK; Acas | Official guidance | — |
+| B9 | Recovery of excess leave only if agreed in writing beforehand (§3) | hol-excess → GOV.UK; Acas | Official guidance | **Q2.** WTR reg 14(4) speaks of a "relevant agreement" and ERA s13 requires prior written notification or consent. Is the GOV.UK/Acas phrasing accurate enough? |
+| B10 | Ordinary default calculation with no carry-over for a regular five-day year-round worker halfway through the year gives 28 × 0.5 − 10 = 4 days. | hol-formula → wtr-r14 | CORRECTED | **Q3.** Confirm regular year-round example and boundaries. |
+| B11 | Use 52 paid weeks where averaging applies, within 104 weeks, fewer qualifying full weeks if necessary. Normally at least four weeks at normal pay for regular year-round workers. | hol-week → hol-pay | CORRECTED | — |
+| B12 | From leave years starting 1 April 2024, only defined irregular-hours or part-year workers qualify. Normally 12.07% on top of pay for work, separately shown. Sick and statutory leave have special rules. | hol-rolled → hol-pay, wtr-r16a, reforms | CORRECTED | Distinguish leave hours from the pay uplift. |
+| B13 | Holiday records kept 6 years from 6 April 2026 (§3) | hol-records → GOV.UK holiday pay | Official guidance | — |
+| B14 | Lawful deduction grounds (§4) | deduct-grounds → GOV.UK deductions; ERA s13(1)–(2) | Statute + guidance | Only the listed grounds are given. Exceptions under ERA s14 are not generalised. |
+| B15 | The minimum wage rule has exceptions. The retail shortage cap of 10% does not apply to final pay. The deduction still needs authority. | deduct-nmw → deductions, era-s13 | CORRECTED | **Q4.** Check the retail final-payment exception and authority. |
+| B16 | Training-cost deductions (§4) | deduct-training → Acas training | Acas | — |
+| B17 | Agency: minimum wage for all hours; reasonable delay only; cannot refuse because the hirer is unhappy (§5) | agency-pay → GOV.UK agency pay | Official guidance | — |
+| B18 | Same role and hirer over 12 continuous calendar weeks. Check written notification and changed duties, protected pauses and continuing family absences. | agency-12 → agency-rights, awr-r7 | CORRECTED | Who pays holiday pay in agency chains is not stated (readiness: omit). |
+| B19 | Check the assignment rate reconciliation including applicable employer costs and holiday provision. | umb-gross → umbrella | CORRECTED | — |
+| B20 | Only applicable employee contributions come out of gross wages. Employer contributions are separate. | umb-payslip → umbrella | CORRECTED | — |
+| B21 | Umbrella employment alone does not qualify a worker for rolled-up holiday pay. Check pay on leave or each eligible payslip and final balance. | umb-holiday → umbrella, wtr-r16a, reforms | CORRECTED | — |
+| B22 | Tax-avoidance warning signs; worker remains responsible for tax (§6) | umb-avoid → HMRC umbrella | Official guidance | This touches tax. It is kept to HMRC's own warning, with no tax-dispute advice, to stay inside the Money restrictions. |
+| B23 | For payments from 6 April 2026 PAYE recovery from the agency contracting with the end client, or the client absent an agency, leaves the umbrella as employer. | umb-paye → umbrella-paye | CORRECTED | — |
+| B24 | Raise the issue and consider a grievance without waiting past a deadline. | step-informal → acas-disagree, acas-ec, acas-limits | CORRECTED | — |
+| B25 | Acas notification is normally required. Conciliation is voluntary and Acas is impartial. | step-acas → eta-s18a, acas-ec, ec-r3 | CORRECTED | — |
+| B26 | From 1 October 2026 the normal three months become six. Count inclusively from payment with deduction, receipt of prohibited payment, last of an established series, or due date for direct holiday pay. Late presentation needs both statutory tests. | time-limit → acas-limits, era-s23, wtr-r30, si-954, era-sch12 | CORRECTED | **Q5.** Check triggers, transition, late presentation, series and current backstop case law. See discrepancy below. |
+| B27 | Grievances do not pause time. Exclude the day after notification through actual or earlier deemed certificate receipt. Check the additional one-month rule. | time-pause → acas-limits, era-s207b, wtr-r30b | CORRECTED | — |
+| B28 | ERA deductions generally have a two-year lookback ending on presentation even for a series, subject to s27(1)(b)–(j). This is separate from the filing deadline and direct WTR claims. | time-series → era-s23, era-s27 | CORRECTED | The "less than 3 months between deductions" test (case law) is deliberately not stated. |
+| B29 | Pay-and-work-rights complaint form; HMRC enforces the minimum wage for the FWA; no complaint after starting a minimum-wage tribunal claim; Acas helpline translation (§8) | fwa → GOV.UK form page (7 Apr 2026) | Official page | Whether the FWA enforces holiday pay is not stated (readiness: omit). |
+| B30 | Changing sponsored employment can require a Skilled Worker visa update. Seek individual regulated advice. | sponsored-job → sponsorship | CORRECTED | **Q6 (immigration adviser).** Is the pointer sufficient and neutral? The Guide makes no claim about how unpaid-pay disputes interact with immigration status. |
+
+**Round 1 timing evidence (B26–B28, Q5).** The [Acas deductions page](https://www.acas.org.uk/deductions-from-pay-and-wages) still warns of 3 months minus 1 day. The [time limits page](https://www.acas.org.uk/employment-tribunal-time-limits) describes the change. Apply SI 2026/954 regs 3–4 and Schedule tables 1 and 2 to the specific trigger. A single event on 30 September 2026 gives 29 December 2026, one on 1 October gives 31 March 2027, before adjustments. Retain specialist review of the statutory cap given [Afshar, paragraphs 258–268](https://assets.publishing.service.gov.uk/media/679a56be1b047a524f76ce10/Mr_H_Afshar___Others_v_Addison_Lee_Ltd_-__3306435-2020___Others_-_Judgment.pdf), a first-instance decision.
+
+Worked examples checked by the validator:
+- Holiday: 28 × 0.5 − 10 = 4 days.
+- Time limit: final pay due and paid short 27 Nov 2026 → 26 May 2027 at 23:59 before conciliation, using Acas's add-6-months-minus-1-day method.
+
+**Scope exclusions (deliberate):**
+- Northern Ireland;
+- self-employed people and personal service companies (IR35);
+- discrimination, unfair or constructive dismissal and redundancy (QR-015/QR-017);
+- notice pay;
+- tax disputes;
+- tribunal procedure beyond the first steps.
+
+**Maintenance triggers:**
+- Employment Rights Act 2025 commencement steps;
+- Acas time-limit pages;
+- changes to the FWA remit;
+- umbrella regulation (the HMRC page of Sep 2025 says umbrella companies are to be brought into the employment-business definition; not stated in the Guide);
+- minimum-wage rates each April.
