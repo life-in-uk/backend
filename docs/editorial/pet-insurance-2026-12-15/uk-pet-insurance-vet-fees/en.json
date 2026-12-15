@@ -1,0 +1,172 @@
+{
+  "slug": "uk-pet-insurance-vet-fees",
+  "category": "household-services",
+  "title": "UK pet insurance: policy types, vet bills and limits",
+  "summary": "Compare how long each policy covers a condition, how much you pay and what to check before buying or renewing.",
+  "content": "# UK pet insurance: policy types, vet bills and limits\n\n## Four main policy types\n- Lifetime cover generally refreshes the agreed vet-fee allowance each policy year if you keep renewing and meet the terms. Check if the allowance is shared or per condition and how ongoing illness is treated. Prices can change.\n- Maximum Benefit has a total pot for each eligible condition. Renewal usually does not reset that condition's pot.\n- Time-Limited cover sets a time and financial limit per eligible condition. Check when the clock starts and what happens when either limit is reached. In a dispute, the Financial Ombudsman Service (FOS) generally expects the clock to start when a vet recommends investigation or treatment.\n- Accident-Only pays for eligible accidental injuries. It does not cover ordinary illness. Always read the wording.\n\n[Check the sources](#guide-evidence-types)\n\n## Two hypothetical bills: how much would insurance pay?\n\nThe amounts, cover and calculation order are **illustrative assumptions**, not a quote or a real policy. Both examples first remove items that are not covered, then take off the fixed excess, then apply the percentage co-payment to the remaining claimable amount, and finally cap the payment at the **remaining benefit limit**. A real policy may use a different order and limit basis.\n\n| Bill → this payment | Dog injury visit | Cat's covered condition, repeat visit |\n| --- | --- | --- |\n| Total bill | £1,060 | £2,450 |\n| Remove items not covered | Remove £60 of uncovered care products, leaving £1,000 | Remove £200 of treatment for a separate, expressly excluded pre-existing condition, leaving £2,250 |\n| Take off the excess, then the co-payment | £1,000 − £100 − £180 (20% of £900) = £720 | £2,250 − £125 − £212.50 (10% of £2,125) = £1,912.50 |\n| Check the remaining benefit limit | £1,500 left, **pays £720** | Part of the limit was already used and only £1,200 is left, **pays £1,200** |\n| What you pay in the end | **£340** | **£1,250** |\n\nThese figures are what you pay **in the end**. Unless the approved payment is arranged to go straight to the vet, you may have to pay the whole bill first and then claim. [Check the sources](#guide-evidence-limits) [Check the sources](#guide-evidence-claims)\n\n## Compare two policies with this table\n\nWrite the page number in the policy wording, or the insurer's written reply, in the matching box. Until a term is confirmed, write \"Not yet confirmed\".\n\n| What to check | Policy A | Policy B |\n| --- | --- | --- |\n| Premium, renewal conditions and start date |  |  |\n| Annual, per-condition or cumulative limits, how often they reset, and how much has already been used |  |  |\n| Fixed excess amount, and whether it applies per condition, per claim or per year |  |  |\n| Co-payment percentage, when it starts, and the order with the excess and limits |  |  |\n| Pre-existing conditions, waiting periods, dental or other exclusions |  |  |\n| Whether pre-authorisation is needed and whether the insurer can pay the vet directly |  |  |\n\nAsk whether the same cause, problems on both sides or a recurrence are treated as one condition. As a pet gets older, premiums and excesses can rise, and new policies may have age limits. [Check the sources](#guide-evidence-limits)\n\n## Check exclusions and waiting periods\nAnswer questions about earlier symptoms, advice and treatment accurately, including symptoms without a formal diagnosis. Get the pre-existing condition terms in writing. Check the illness waiting period and when accident cover starts. Ask separately about dental injuries, dental disease, check-ups and cleaning. Check congenital, hereditary and breed-related limits, and how repeat prescriptions, follow-ups and chronic care are treated on renewal. A routine vet plan is a separate service. Get the new insurer's written position on the pet's history and start time before ending existing cover.\n\n[Check the sources](#guide-evidence-conditions)\n\n## Ask who pays the vet\nIf both the practice and insurer agree, the insurer can pay the approved amount straight to the practice. Otherwise you may have to pay and claim reimbursement using invoices and clinical records. Ask about pre-authorisation, deposits, your excess and co-payment, and who pays if the claim is refused. Complain to the insurer first. Eligible disputes can be referred to FOS.\n\n[Check the sources](#guide-evidence-claims)",
+  "publishedAt": null,
+  "updatedAt": "2026-12-15T13:00:00Z",
+  "sources": [
+    {
+      "key": "pet01",
+      "organisation": "MoneyHelper / MaPS",
+      "title": "Pet insurance: do you need it?",
+      "url": "https://www.moneyhelper.org.uk/en/everyday-money/insurance/do-you-need-pet-insurance.html",
+      "accessedAt": "2026-11-20T21:28:14Z"
+    },
+    {
+      "key": "pet02",
+      "organisation": "Financial Ombudsman Service",
+      "title": "Pet insurance",
+      "url": "https://www.financial-ombudsman.org.uk/consumers/complaints-can-help/insurance/pet-insurance",
+      "accessedAt": "2026-11-20T21:28:14Z"
+    },
+    {
+      "key": "pet-ongoing",
+      "organisation": "Petplan",
+      "title": "How long can I claim for each condition?",
+      "url": "https://www.petplan.co.uk/help/faqs/how-long-can-i-claim-for-each-condition-for.html",
+      "accessedAt": "2026-11-20T21:28:14Z"
+    },
+    {
+      "key": "pet-abi",
+      "organisation": "Association of British Insurers",
+      "title": "Pet insurance",
+      "url": "https://www.abi.org.uk/policy-and-guidance/insurance/personal-insurance/pet-insurance",
+      "accessedAt": "2026-11-20T21:28:14Z"
+    },
+    {
+      "key": "pet-dental",
+      "organisation": "Petplan",
+      "title": "Essential policy terms",
+      "url": "https://www.petplan.co.uk/content/dam/onemarketing/petplan/petplancouk/documents/EssentialTandCs2024.pdf",
+      "accessedAt": "2026-11-20T21:28:14Z"
+    },
+    {
+      "key": "pet03",
+      "organisation": "CMA / GOV.UK",
+      "title": "Veterinary services for household pets: Summary of the final decision",
+      "url": "https://www.gov.uk/government/publications/veterinary-services-for-household-pets-final-decision-report/summary-of-the-final-report-html",
+      "accessedAt": "2026-11-20T21:28:14Z"
+    },
+    {
+      "key": "core05",
+      "organisation": "UK legislation",
+      "title": "Consumer Insurance (Disclosure and Representations) Act 2012",
+      "url": "https://www.legislation.gov.uk/ukpga/2012/6",
+      "accessedAt": "2026-11-20T21:28:14Z"
+    },
+    {
+      "key": "pet-vet",
+      "organisation": "Petplan",
+      "title": "Vet bill payments",
+      "url": "https://www.petplan.co.uk/pet-insurance/vet-bills-payment.html",
+      "accessedAt": "2026-11-20T21:28:14Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "types",
+      "statement": "Four main policy types",
+      "supports": [
+        {
+          "sourceKey": "pet01",
+          "locator": "Cover types, vet bills, exclusions and cost factors; read pre-existing condition rules separately.",
+          "excerpt": null,
+          "note": "Check the wording and the conditions that apply to this section."
+        },
+        {
+          "sourceKey": "pet02",
+          "locator": "Pre-existing condition, co-pay, annual/lifetime limits and disputes.",
+          "excerpt": null,
+          "note": "Check the wording and the conditions that apply to this section."
+        },
+        {
+          "sourceKey": "pet-ongoing",
+          "locator": "Annual refresh and time-limited treatment start are examples of contract-specific terms",
+          "excerpt": null,
+          "note": "This example shows how terms can vary. Check your own policy."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "statement": "Check limits and what you pay",
+      "supports": [
+        {
+          "sourceKey": "pet01",
+          "locator": "Cover types, vet bills, exclusions and cost factors; read pre-existing condition rules separately.",
+          "excerpt": null,
+          "note": "Check the wording and the conditions that apply to this section."
+        },
+        {
+          "sourceKey": "pet02",
+          "locator": "Pre-existing condition, co-pay, annual/lifetime limits and disputes.",
+          "excerpt": null,
+          "note": "Check the wording and the conditions that apply to this section."
+        },
+        {
+          "sourceKey": "pet-abi",
+          "locator": "What is and is not typically included; cost factors and disclosures",
+          "excerpt": null,
+          "note": "Check the wording and the conditions that apply to this section."
+        }
+      ]
+    },
+    {
+      "key": "conditions",
+      "statement": "Check exclusions and waiting periods",
+      "supports": [
+        {
+          "sourceKey": "pet02",
+          "locator": "Pre-existing condition, co-pay, annual/lifetime limits and disputes.",
+          "excerpt": null,
+          "note": "Check the wording and the conditions that apply to this section."
+        },
+        {
+          "sourceKey": "pet-abi",
+          "locator": "What is and is not typically included; cost factors and disclosures",
+          "excerpt": null,
+          "note": "Check the wording and the conditions that apply to this section."
+        },
+        {
+          "sourceKey": "pet-dental",
+          "locator": "Vet bills conditions; dental treatment and pre-existing conditions",
+          "excerpt": null,
+          "note": "This example shows how terms can vary. Check your own policy."
+        },
+        {
+          "sourceKey": "pet03",
+          "locator": "Final report section on pet care plans as routine services sold by subscription.",
+          "excerpt": null,
+          "note": "Check the wording and the conditions that apply to this section."
+        },
+        {
+          "sourceKey": "core05",
+          "locator": "CIDRA 2012 ss.2–4 and Schedule 1; reasonable care, consumer representations and remedies.",
+          "excerpt": null,
+          "note": "Check the wording and the conditions that apply to this section."
+        }
+      ]
+    },
+    {
+      "key": "claims",
+      "statement": "Ask who pays the vet",
+      "supports": [
+        {
+          "sourceKey": "pet-vet",
+          "locator": "Paying the vet directly and reimbursement; practice participation",
+          "excerpt": null,
+          "note": "This example shows how terms can vary. Check your own policy."
+        },
+        {
+          "sourceKey": "pet02",
+          "locator": "Pre-existing condition, co-pay, annual/lifetime limits and disputes.",
+          "excerpt": null,
+          "note": "Check the wording and the conditions that apply to this section."
+        }
+      ]
+    }
+  ],
+  "status": "DRAFT"
+}

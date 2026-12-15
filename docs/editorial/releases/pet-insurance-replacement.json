@@ -1,0 +1,22 @@
+{
+  "schema": "guide-release-v2",
+  "verifiedOn": "2026-12-15",
+  "validFrom": "2026-12-15T13:00:00Z",
+  "articles": {
+    "uk-pet-insurance-vet-fees": {
+      "manifestPath": "docs/editorial/pet-insurance-2026-12-15/uk-pet-insurance-vet-fees/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "4dcdb8190ae6d982bc8120d6032005984f0e3a7ae34f72f8ffeeea12b140bb56",
+      "predecessor": {
+        "sourceRevisionId": "0dfb5350-9f5e-4d2d-9720-1c94d2d7eb7e",
+        "contentHashes": {
+          "zh-CN": "a1b33e5d8c698d9c724e0445e40b2bfb32e6494287d2f2b90a00f49b07c84e5e",
+          "zh-TW": "115eeeeea6a1c9dda3fb3598015fdcb4adc3f77e443aaedf9e0dfb787f24172f",
+          "en": "6a59b187e799842ed00ad7ad5d15c6d5481d5e70beaf2bbfbe56f37c29b5f2bb",
+          "ur": "37e3904f90af46767a40d920c607f7d6bf2466fadab8ff3b040f9062411d6c4f",
+          "hi": "4d6acb9305fda1f87948161412578bf9702b658f57753c66a6f9da0c1847e8d8"
+        }
+      },
+      "adoptDigest": null
+    }
+  }
+}

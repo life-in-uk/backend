@@ -1,0 +1,172 @@
+{
+  "slug": "uk-pet-insurance-vet-fees",
+  "category": "household-services",
+  "title": "英國寵物保險：四類保單、獸醫費與續保",
+  "summary": "比較賠付期限、限額與自負費用，確認既往病症、牙科、慢性病和獸醫付款方式。",
+  "content": "# 英國寵物保險：四類保單、獸醫費與續保\n\n## 四種保單怎麼分？\n- 終身型（Lifetime）：維持續保並符合條款時，約定獸醫費額度通常每個保單年度重設。查是共用總額或每病額度，以及持續疾病是否適用；保費會變動。\n- 每病累計上限型（Maximum Benefit）：為每項合資格病傷設定累計額度，續保通常不會補滿已用額度。\n- 限時型（Time-Limited）：每項合資格病傷同時有時間和金額上限；查金額或時間哪項先到上限，以及何時起算。發生爭議時，英國金融申訴專員服務機構（FOS）通常會看獸醫何時建議檢查或治療。\n- 僅意外型（Accident-Only）：保障合資格意外傷害，一般疾病不在內。以保單條款為準。\n\n[查看依據](#guide-evidence-types)\n\n## 兩張假設帳單：保險能賠多少？\n\n金額、保障和計算順序都是**示範假設**，不代表報價或真實保單。兩例先剔除不保項目，再扣固定自負額（excess），再按剩餘可賠金額算比例共付（co-payment），最後按**剩餘理賠限額**封頂。實際保單可能用不同順序和限額算法。\n\n| 帳單 → 本次理賠 | 狗受傷就診 | 貓的已受保病症再次就診 |\n| --- | --- | --- |\n| 總帳單 | £1,060 | £2,450 |\n| 剔除不保項目 | 剔除 £60 不保的護理用品，剩 £1,000 | 剔除 £200 另一項明確除外的既往病症治療費，剩 £2,250 |\n| 扣固定額，再扣比例 | £1,000 − £100 − £180（£900 的 20%）＝ £720 | £2,250 − £125 − £212.50（£2,125 的 10%）＝ £1,912.50 |\n| 核對剩餘理賠限額 | 剩 £1,500，**賠 £720** | 之前已用掉部分額度，只剩 £1,200，**賠 £1,200** |\n| 你最終自付 | **£340** | **£1,250** |\n\n這裡算的是**最終**自付。如果沒有安排核准的理賠款直接付給獸醫，你可能要先付帳單全額，再申請理賠。[查看依據](#guide-evidence-limits) [查看依據](#guide-evidence-claims)\n\n## 用這張表比較兩份保單\n\n把條款頁碼或客服書面回覆記在相應格子裡。沒確認的先寫「尚未確認」。\n\n| 要核對 | 保單 A | 保單 B |\n| --- | --- | --- |\n| 保費、續保條件與生效日 |  |  |\n| 年度、每病或累計限額，多久重設，已用多少 |  |  |\n| 固定自負額多少，按病、理賠還是年度收 |  |  |\n| 比例共付多少、何時開始、和固定額及限額的扣算順序 |  |  |\n| 既往病症、等待期、牙科或其他不保項目 |  |  |\n| 是否要預先授權，能否直接付給獸醫 |  |  |\n\n問清同一病因、兩側發病或復發是否合併計算。寵物年紀大了，保費和自負額可能上漲，新投保也可能有年齡限制。[查看依據](#guide-evidence-limits)\n\n## 買前查除外項目與等待期\n據實回答以前有過的症狀、諮詢和治療，未正式確診也要按問題說明。書面確認既往病症、疾病等待期與意外保障起始時間。牙科分開查事故、牙病、定期檢查與洗牙；另外查先天、遺傳及品種限制，與慢性病持續用藥、追蹤及續保額度。獸醫例行照護方案是另一種服務。換保先拿到新保險公司對病史和起保時間的書面確認。\n\n[查看依據](#guide-evidence-conditions)\n\n## 先問誰付獸醫費\n診所和保險公司都同意時，保險公司可把核准的理賠款直接付給診所；否則可能要先付，再憑帳單和病歷申請理賠。查預先授權、押金、自負額、共付，以及拒賠時由誰付款。爭議先向保險公司投訴，符合條件才向 FOS 轉介。\n\n[查看依據](#guide-evidence-claims)",
+  "publishedAt": null,
+  "updatedAt": "2026-12-15T13:00:00Z",
+  "sources": [
+    {
+      "key": "pet01",
+      "organisation": "MoneyHelper / MaPS",
+      "title": "Pet insurance: do you need it?",
+      "url": "https://www.moneyhelper.org.uk/en/everyday-money/insurance/do-you-need-pet-insurance.html",
+      "accessedAt": "2026-11-20T21:28:14Z"
+    },
+    {
+      "key": "pet02",
+      "organisation": "Financial Ombudsman Service",
+      "title": "Pet insurance",
+      "url": "https://www.financial-ombudsman.org.uk/consumers/complaints-can-help/insurance/pet-insurance",
+      "accessedAt": "2026-11-20T21:28:14Z"
+    },
+    {
+      "key": "pet-ongoing",
+      "organisation": "Petplan",
+      "title": "How long can I claim for each condition?",
+      "url": "https://www.petplan.co.uk/help/faqs/how-long-can-i-claim-for-each-condition-for.html",
+      "accessedAt": "2026-11-20T21:28:14Z"
+    },
+    {
+      "key": "pet-abi",
+      "organisation": "Association of British Insurers",
+      "title": "Pet insurance",
+      "url": "https://www.abi.org.uk/policy-and-guidance/insurance/personal-insurance/pet-insurance",
+      "accessedAt": "2026-11-20T21:28:14Z"
+    },
+    {
+      "key": "pet-dental",
+      "organisation": "Petplan",
+      "title": "Essential policy terms",
+      "url": "https://www.petplan.co.uk/content/dam/onemarketing/petplan/petplancouk/documents/EssentialTandCs2024.pdf",
+      "accessedAt": "2026-11-20T21:28:14Z"
+    },
+    {
+      "key": "pet03",
+      "organisation": "CMA / GOV.UK",
+      "title": "Veterinary services for household pets: Summary of the final decision",
+      "url": "https://www.gov.uk/government/publications/veterinary-services-for-household-pets-final-decision-report/summary-of-the-final-report-html",
+      "accessedAt": "2026-11-20T21:28:14Z"
+    },
+    {
+      "key": "core05",
+      "organisation": "UK legislation",
+      "title": "Consumer Insurance (Disclosure and Representations) Act 2012",
+      "url": "https://www.legislation.gov.uk/ukpga/2012/6",
+      "accessedAt": "2026-11-20T21:28:14Z"
+    },
+    {
+      "key": "pet-vet",
+      "organisation": "Petplan",
+      "title": "Vet bill payments",
+      "url": "https://www.petplan.co.uk/pet-insurance/vet-bills-payment.html",
+      "accessedAt": "2026-11-20T21:28:14Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "types",
+      "statement": "四種保單怎麼分？",
+      "supports": [
+        {
+          "sourceKey": "pet01",
+          "locator": "Cover types, vet bills, exclusions and cost factors; read pre-existing condition rules separately.",
+          "excerpt": null,
+          "note": "核對本節所述規則及適用條件。"
+        },
+        {
+          "sourceKey": "pet02",
+          "locator": "Pre-existing condition, co-pay, annual/lifetime limits and disputes.",
+          "excerpt": null,
+          "note": "核對本節所述規則及適用條件。"
+        },
+        {
+          "sourceKey": "pet-ongoing",
+          "locator": "Annual refresh and time-limited treatment start are examples of contract-specific terms",
+          "excerpt": null,
+          "note": "這是特定條款或個案，用來說明不同保障可能如何設計。"
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "statement": "釐清限額、自負額與年齡",
+      "supports": [
+        {
+          "sourceKey": "pet01",
+          "locator": "Cover types, vet bills, exclusions and cost factors; read pre-existing condition rules separately.",
+          "excerpt": null,
+          "note": "核對本節所述規則及適用條件。"
+        },
+        {
+          "sourceKey": "pet02",
+          "locator": "Pre-existing condition, co-pay, annual/lifetime limits and disputes.",
+          "excerpt": null,
+          "note": "核對本節所述規則及適用條件。"
+        },
+        {
+          "sourceKey": "pet-abi",
+          "locator": "What is and is not typically included; cost factors and disclosures",
+          "excerpt": null,
+          "note": "核對本節所述規則及適用條件。"
+        }
+      ]
+    },
+    {
+      "key": "conditions",
+      "statement": "買前查除外項目與等待期",
+      "supports": [
+        {
+          "sourceKey": "pet02",
+          "locator": "Pre-existing condition, co-pay, annual/lifetime limits and disputes.",
+          "excerpt": null,
+          "note": "核對本節所述規則及適用條件。"
+        },
+        {
+          "sourceKey": "pet-abi",
+          "locator": "What is and is not typically included; cost factors and disclosures",
+          "excerpt": null,
+          "note": "核對本節所述規則及適用條件。"
+        },
+        {
+          "sourceKey": "pet-dental",
+          "locator": "Vet bills conditions; dental treatment and pre-existing conditions",
+          "excerpt": null,
+          "note": "這是特定條款或個案，用來說明不同保障可能如何設計。"
+        },
+        {
+          "sourceKey": "pet03",
+          "locator": "Final report section on pet care plans as routine services sold by subscription.",
+          "excerpt": null,
+          "note": "核對本節所述規則及適用條件。"
+        },
+        {
+          "sourceKey": "core05",
+          "locator": "CIDRA 2012 ss.2–4 and Schedule 1; reasonable care, consumer representations and remedies.",
+          "excerpt": null,
+          "note": "核對本節所述規則及適用條件。"
+        }
+      ]
+    },
+    {
+      "key": "claims",
+      "statement": "先問誰付獸醫費",
+      "supports": [
+        {
+          "sourceKey": "pet-vet",
+          "locator": "Paying the vet directly and reimbursement; practice participation",
+          "excerpt": null,
+          "note": "這是特定條款或個案，用來說明不同保障可能如何設計。"
+        },
+        {
+          "sourceKey": "pet02",
+          "locator": "Pre-existing condition, co-pay, annual/lifetime limits and disputes.",
+          "excerpt": null,
+          "note": "核對本節所述規則及適用條件。"
+        }
+      ]
+    }
+  ],
+  "status": "DRAFT"
+}
