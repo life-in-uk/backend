@@ -161,13 +161,13 @@
           "sourceKey": "bna-s50",
           "locator": "s50(2)",
           "excerpt": null,
-          "note": "Checked on 15 December 2026: the provision or passage at the locator matches this statement."
+          "note": "Use for the settlement test. Also check the birth guidance for permanent residence with pre-settled status."
         },
         {
           "sourceKey": "autoacq",
           "locator": "Persons who are not regarded as settled; free from immigration time restrictions",
           "excerpt": null,
-          "note": "Checked on 15 December 2026: the provision or passage at the locator matches this statement."
+          "note": "Use for the settlement test. Also check the birth guidance for permanent residence with pre-settled status."
         },
         {
           "sourceKey": "birth-check",
@@ -449,13 +449,13 @@
           "sourceKey": "mn1-guide",
           "locator": "Who is included in this guide and who is not included",
           "excerpt": null,
-          "note": "Checked on 15 December 2026: the provision or passage at the locator matches this statement."
+          "note": "Use for the registration route. See the fee-waiver guidance for biometric appointments."
         },
         {
           "sourceKey": "born-uk",
           "locator": "If you're under 18: How to apply",
           "excerpt": null,
-          "note": "Checked on 15 December 2026: the provision or passage at the locator matches this statement."
+          "note": "Use for the registration route. See the fee-waiver guidance for biometric appointments."
         },
         {
           "sourceKey": "waiver-policy",
@@ -581,7 +581,7 @@
           "sourceKey": "an-guide",
           "locator": "1.1 Before applying, adult guidance only",
           "excerpt": null,
-          "note": "Read with the other cited provisions and the scope limits in this Guide."
+          "note": "Adult guidance only. A nationality specialist must assess the child’s position, including any ceremony."
         },
         {
           "sourceKey": "ia-s3c",
