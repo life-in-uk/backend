@@ -374,7 +374,7 @@
           "sourceKey": "evisa-view",
           "locator": "View your eVisa and get a share code",
           "excerpt": null,
-          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+          "note": "此处说明有效期和重复使用。适用的代码见雇主和房东指引。"
         },
         {
           "sourceKey": "employer-guide",
@@ -398,7 +398,7 @@
           "sourceKey": "rtw",
           "locator": "Overview: If you're not a British or Irish citizen; Get a share code online",
           "excerpt": null,
-          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+          "note": "一般证明方式清单并不表示持 eVisa 可任选方式。须对照雇主指引。"
         },
         {
           "sourceKey": "employer-guide",
@@ -428,7 +428,7 @@
           "sourceKey": "rtr",
           "locator": "Overview: England only; If you cannot prove your right to rent",
           "excerpt": null,
-          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+          "note": "这里列出一般方式。只有 eVisa 证明时须按房东指引在线核查。"
         },
         {
           "sourceKey": "landlord-guide",
@@ -476,7 +476,7 @@
           "sourceKey": "evisa-travel",
           "locator": "If your passport or personal details change when you're outside the UK",
           "excerpt": null,
-          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+          "note": "两种护照情况都须遵守等待签证决定期间的变更限制。"
         },
         {
           "sourceKey": "evisa-update",

@@ -10,14 +10,14 @@
     {
       "locale": "zh-CN",
       "path": "zh-CN.json",
-      "sha256": "63b79cd8a4c56ea17228f9d889a6f2c580eb98165b82c5a535f73a09e4574e6b",
-      "contentSha256": "ef746a8043e6e4477e0656cac5e5212311f9227dabc51f7bf6c922200f935811"
+      "sha256": "a306ec9d6b25e793923f723fa7ca33bbd2c971b95b3175788f2ef85c28490937",
+      "contentSha256": "3f72ae44885b34cc3098bab8c1d5368b01d445e965fcd7f1e06ab3b405e822b3"
     },
     {
       "locale": "en",
       "path": "en.json",
-      "sha256": "1fac12754d20138af65f24dfc66ae7cde2a61e5b928e6aee6bd53ec7e98350e4",
-      "contentSha256": "1f3fb533a7712d75a5fdec2135dcc01a128bffed2fa28316dbfbd806885b9466"
+      "sha256": "5aa94c2e92c6352e8463afe1ed61b480c060ad00eac9668c499bcc89635a7338",
+      "contentSha256": "ee9017e20c876a0a260453e27c8f6dc62e9f0181acf7dd37442972707089a87e"
     }
   ]
 }

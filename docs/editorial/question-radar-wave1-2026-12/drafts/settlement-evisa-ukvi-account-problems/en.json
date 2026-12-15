@@ -374,7 +374,7 @@
           "sourceKey": "evisa-view",
           "locator": "View your eVisa and get a share code",
           "excerpt": null,
-          "note": "Checked on 15 December 2026: the provision or passage at the locator matches this statement."
+          "note": "For validity and reuse. The employer and landlord instructions specify which codes they accept."
         },
         {
           "sourceKey": "employer-guide",
@@ -398,7 +398,7 @@
           "sourceKey": "rtw",
           "locator": "Overview: If you're not a British or Irish citizen; Get a share code online",
           "excerpt": null,
-          "note": "Checked on 15 December 2026: the provision or passage at the locator matches this statement."
+          "note": "The general list of methods does not give an eVisa holder a free choice. Follow the employer guide."
         },
         {
           "sourceKey": "employer-guide",
@@ -428,7 +428,7 @@
           "sourceKey": "rtr",
           "locator": "Overview: England only; If you cannot prove your right to rent",
           "excerpt": null,
-          "note": "Checked on 15 December 2026: the provision or passage at the locator matches this statement."
+          "note": "General options only. For eVisa-only proof apply the online rule in the landlord guide."
         },
         {
           "sourceKey": "landlord-guide",
@@ -476,7 +476,7 @@
           "sourceKey": "evisa-travel",
           "locator": "If your passport or personal details change when you're outside the UK",
           "excerpt": null,
-          "note": "Checked on 15 December 2026: the provision or passage at the locator matches this statement."
+          "note": "Both passport routes remain subject to pending-decision restrictions."
         },
         {
           "sourceKey": "evisa-update",
