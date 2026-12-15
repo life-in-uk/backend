@@ -1,0 +1,22 @@
+{
+  "schema": "guide-release-v2",
+  "verifiedOn": "2026-12-15",
+  "validFrom": "2026-12-15T23:49:00Z",
+  "articles": {
+    "registering-with-a-gp-england": {
+      "manifestPath": "docs/editorial/gp-registration-2026-12-15/registering-with-a-gp-england/EDITORIAL-MANIFEST.json",
+      "manifestSha256": "bed703fb25978bd296b2cffb9a32807b30dfdd51d9cb31cb8ef7297a88b0a2cb",
+      "predecessor": {
+        "sourceRevisionId": "218ba819-f626-40eb-a372-7134e552af4d",
+        "contentHashes": {
+          "zh-CN": "87a6fa683fcb403f4ebaf20a888a28cec86e78c4cbf4891e919063209774cb1b",
+          "zh-TW": "0f145a35c9d7c72c66a9dae6a5c7f7511dc72918f20d90a48e899ebf909cda75",
+          "en": "0c05220a2b480786395c93a152be5c8348f7422e37d38d9207915f3e40fc6352",
+          "ur": "61fda7ecc72f5ac941f7994f416af1bd62c93475f321107f672520fcaa265309",
+          "hi": "d8aaecb3acbdb8d6643aa6b0b5f0432dd9d27963d638d42fd35b11cc9ba31f14"
+        }
+      },
+      "adoptDigest": null
+    }
+  }
+}
