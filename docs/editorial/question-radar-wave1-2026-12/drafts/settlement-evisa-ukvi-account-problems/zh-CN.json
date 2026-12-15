@@ -1,0 +1,434 @@
+{
+  "slug": "settlement-evisa-ukvi-account-problems",
+  "category": "settlement",
+  "title": "eVisa 和 UKVI 账户出问题：登录不了、信息错误、拿不到 share code、出行受阻怎么办",
+  "summary": "先分清是哪种问题：账户登录或设置、eVisa 信息错误、需要更新资料、雇主或房东查不了、航空公司核实不了，还是根本没有居留许可。对应的官方处理途径和时限。",
+  "content": "# eVisa 和 UKVI 账户出问题：登录不了、信息错误、拿不到 share code、出行受阻怎么办\n\n最后更新：2026-12-15\n\n> 本文是一般信息，**不是法律意见，也没有经过在 IAA 注册的移民顾问审核**。它只讲 eVisa 和 UKVI 账户的使用问题，不讲怎么申请或续签签证。你的居留许可快到期、已经过期，或者你不确定自己有没有居留许可的，请先咨询在 Immigration Advice Authority（IAA）注册的顾问或律师。\n\n## 这篇适用于谁\n\n- 持有英国签证、永居（ILR）或 EUSS 身份，用 eVisa 证明身份的人；\n- 登录不了 UKVI 账户、eVisa 信息不对、拿不到 share code，或者出行、找工作、租房时身份核实不了的人。\n\n## 一、eVisa 是什么、不是什么\n\n- eVisa 是你的身份和移民身份的**电子记录**，包括签证类型或是否有永居，以及能不能工作、学习等条件。eVisa 已经取代了实体移民证件。[查看官方依据](#guide-evidence-what)\n- 要通过 **UKVI 账户**查看 eVisa。设立账户和查看 eVisa **都是免费的**。[查看官方依据](#guide-evidence-free-account)\n- eVisa 只是记录：**取得 eVisa 不会改变你的移民身份**。[查看官方依据](#guide-evidence-no-status-change)\n- eVisa 不是 ETA（电子旅行许可）。ETA 是给不需要签证的人短期来英国用的。[查看官方依据](#guide-evidence-not-eta)\n- 你同时有英国或爱尔兰国籍的，不需要 eVisa，出行要用英国或爱尔兰护照，或者附有居留权证明（certificate of entitlement）的护照。[查看官方依据](#guide-evidence-dual-british)\n\n## 二、先判断你遇到的是哪种问题\n\n1. **账户设置不了或登录不了**：见第三节。\n2. **能看到 eVisa，但信息错误，或者拿不到 share code**：见第四节，报告错误。\n3. **换了护照、姓名、电话、邮箱或地址**：见第五节，自己更新。\n4. **雇主或房东网上查不了**：见第六节。\n5. **航空公司核实不了身份**：见第七节。\n6. **没有居留许可**：没有居留许可的人**无法取得 eVisa**。这不是技术问题，请咨询在 IAA 注册的顾问。[查看官方依据](#guide-evidence-no-permission)\n\n## 三、设置账户或登录不了\n\n- 你以前用过“UK Immigration: ID Check”应用确认身份、申请签证时建过账户、用 eVisa 取代过实体证件，或者申请过 EUSS 的，**已经有 UKVI 账户**，不要再建一个。不确定的，先试着登录查看 eVisa。[查看官方依据](#guide-evidence-existing-account)\n- 建账户需要每次登录都能用的**电话号码和电子邮箱**、有效护照，以及签证申请号（GWF 或 UAN）。建好后还要**确认身份并把账户和 eVisa 关联**，否则看不到 eVisa；确认身份一般要用智能手机上的应用，没有有效护照或无法使用手机应用的，有其他方式。[查看官方依据](#guide-evidence-create)\n- 关联后一般马上能看到 eVisa，但**最长可能要 24 小时**。[查看官方依据](#guide-evidence-wait-24h)\n- 登录有问题的，使用官方的 **UKVI 账户找回**（account recovery）服务。[查看官方依据](#guide-evidence-recover)\n- 24 小时后仍然看不到 eVisa，或者登录时出现技术错误的，按第四节报告错误。[查看官方依据](#guide-evidence-error-when)\n\n## 四、eVisa 信息错误或拿不到 share code：报告错误\n\n适用于：eVisa 上的信息错误（例如出生日期或移民身份不对）；能看到 eVisa 但生成不了 share code；Home Office 替你建的账户你**从来没能登录**；24 小时后仍看不到 eVisa 或登录时出现技术错误。[查看官方依据](#guide-evidence-error-when)\n\n- 网上报告时要提供 UKVI 能联系你的电子邮箱或英国邮寄地址，你的姓名、出生日期和国籍（报告这三项有错的，按 eVisa 上显示的填写），以及护照号码、GWF 或 UAN、UKVI customer number 等其中一项。可以请律师、雇主、朋友，或者大学、慈善机构的工作人员代你报告。[查看官方依据](#guide-evidence-error-how)\n- 这个服务**不用于**更新账户资料（例如改名、地址、邮箱、护照或照片）和找回账户，这些有各自的途径。[查看官方依据](#guide-evidence-error-not)\n- UKVI 力求在 **5 个工作日**内解决大多数问题，复杂的最多 **15 个工作日**；可能更久或需要补充资料时，会发邮件通知你。[查看官方依据](#guide-evidence-error-time)\n\n## 五、更新账户资料\n\n- 换了护照或旅行证件、姓名、手机号、邮箱、住址或邮寄地址的，要在 UKVI 账户里**自己更新**；也可以更正出生日期、增加或更改国籍、增加护照、更换照片。[查看官方依据](#guide-evidence-update-what)\n- **正在等签证申请决定时，不能改姓名或护照**。[查看官方依据](#guide-evidence-update-pending)\n- 更新姓名、出生日期或国籍，需要能证明变更的身份证件。这个服务只能更新账户资料，**不能更改签证或入籍申请等移民信息**。[查看官方依据](#guide-evidence-update-id)\n- 替孩子或他人管理账户的，在对方能自己管理或年满 18 岁时，要把账户的邮箱和电话换成对方的。[查看官方依据](#guide-evidence-update-other)\n\n## 六、雇主或房东查不了你的身份\n\n- **share code** 有效期 **90 天**，到期前可以重复使用，也可以随时生成新的。对方还需要你的出生日期，你不需要给对方看 eVisa。[查看官方依据](#guide-evidence-share-code)\n- **工作**：不是英国或爱尔兰公民的，可以用 share code，也可以用**符合条件的移民证件**证明工作权利，由你选择；雇主不能因为你给的是证件而不是 share code 就拒绝你。[查看官方依据](#guide-evidence-rtw)\n- 你因技术问题拿不到 share code、或雇主的网上核查出现技术问题的，雇主可以用 **Employer Checking Service** 请 Home Office 核查。[查看官方依据](#guide-evidence-ecs)\n- **租房（只限英格兰）**：可以用 share code 或原始移民证件；证明不了的，房东可以请 Home Office 做租房权利核查（right to rent check）。威尔士、苏格兰和北爱尔兰不需要证明租房权利。[查看官方依据](#guide-evidence-rtr)\n\n## 七、出行时航空公司核实不了\n\n- 出行前要确认：UKVI 账户里的个人资料和**现用护照**正确，eVisa 显示的身份正确，资料和你给航空公司的乘客信息**完全一致**；出行时要带已加进账户的有效护照。资料不对的，航空公司可能不让你登机，入境时也可能延误。[查看官方依据](#guide-evidence-travel-check)\n- 航空公司无法核实的，你可以生成 share code，或者出示有效的实体移民证件，并连同有效护照一起出示。登录或更新资料有问题的，联系 UK Visas and Immigration。[查看官方依据](#guide-evidence-carrier)\n- 在海外换了护照或个人资料的：持生物识别护照的，可以自己更新护照号码和有效期、姓名、国籍，其他资料要请 UKVI 更新；没有生物识别护照的，只能自己更新护照号码和有效期。[查看官方依据](#guide-evidence-travel-abroad)\n\n## 八、怎么联系 UKVI\n\nUKVI 账户和 eVisa 问题可以用官方**网上聊天**（webchat）。电话：+44 (0)300 790 6268，选 3（打不了 0300 号码的，打 +44 (0)203 875 4669）；周一至周五上午 8 点至晚上 8 点，周六日上午 9:30 至下午 4:30，银行假日关闭。也可以替不会上网的人设立账户，或者在代表孩子等情况下替对方管理账户。[查看官方依据](#guide-evidence-help)\n\n## 常见错误\n\n- 已经有 UKVI 账户还另建一个。\n- 等签证决定期间想改护照或姓名。\n- 用“报告错误”去改地址或找回账户，结果白等。\n- 出行前没把新护照加进账户。\n- 以为 eVisa 出问题就等于没有身份：eVisa 只是记录，不改变移民身份；但身份本身有问题的，要咨询顾问。\n\n## 相关指南\n\n- [拿到永居以后：权利、eVisa 身份证明、出境和永居失效](/zh-CN/settlement/settlement-after-ilr)\n- [租客审查：身份、收入、信用和租房记录](/zh-CN/renting/renting-referencing-checks)\n",
+  "status": "DRAFT",
+  "publishedAt": null,
+  "updatedAt": "2026-12-15T00:00:00Z",
+  "sources": [
+    {
+      "key": "evisa-what",
+      "organisation": "UK Visas and Immigration (GOV.UK)",
+      "title": "eVisas: What an eVisa is",
+      "url": "https://www.gov.uk/evisa",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "evisa-setup",
+      "organisation": "UK Visas and Immigration (GOV.UK)",
+      "title": "eVisas: Set up a UKVI account to access your eVisa",
+      "url": "https://www.gov.uk/evisa/set-up-ukvi-account",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "evisa-ntl",
+      "organisation": "UK Visas and Immigration (GOV.UK)",
+      "title": "eVisas: Get an eVisa if you have settlement in the UK",
+      "url": "https://www.gov.uk/evisa/get-evisa-settlement-uk",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "evisa-view",
+      "organisation": "UK Visas and Immigration (GOV.UK)",
+      "title": "eVisas: View your eVisa and get a share code to prove your immigration status",
+      "url": "https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "evisa-travel",
+      "organisation": "UK Visas and Immigration (GOV.UK)",
+      "title": "eVisas: Travel with your eVisa",
+      "url": "https://www.gov.uk/evisa/travel-with-evisa",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "evisa-update",
+      "organisation": "UK Visas and Immigration (GOV.UK)",
+      "title": "eVisas: Update your details in your UKVI account",
+      "url": "https://www.gov.uk/evisa/update-ukvi-account",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "evisa-error",
+      "organisation": "UK Visas and Immigration (GOV.UK)",
+      "title": "eVisas: Report an error with your eVisa",
+      "url": "https://www.gov.uk/evisa/report-error-evisa",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "carrier",
+      "organisation": "Home Office (GOV.UK)",
+      "title": "Confirm your immigration status to your carrier before travelling to the UK (first published 23 July 2026)",
+      "url": "https://www.gov.uk/guidance/confirm-your-immigration-status-to-your-carrier-before-travelling-to-the-uk",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "contact",
+      "organisation": "UK Visas and Immigration (GOV.UK)",
+      "title": "Contact UK Visas and Immigration for help",
+      "url": "https://www.gov.uk/contact-ukvi-inside-outside-uk",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "rtw",
+      "organisation": "GOV.UK",
+      "title": "Prove your right to work to an employer",
+      "url": "https://www.gov.uk/prove-right-to-work",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "ecs",
+      "organisation": "Home Office (GOV.UK)",
+      "title": "Use the Employer Checking Service",
+      "url": "https://www.gov.uk/employee-immigration-employment-status",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    },
+    {
+      "key": "rtr",
+      "organisation": "GOV.UK",
+      "title": "Prove your right to rent in England",
+      "url": "https://www.gov.uk/prove-right-to-rent",
+      "accessedAt": "2026-12-15T00:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "what",
+      "statement": "eVisa 是身份、移民身份及其条件的电子记录，在成功申请签证或其他许可后取得，已取代实体移民证件。",
+      "supports": [
+        {
+          "sourceKey": "evisa-what",
+          "locator": "What an eVisa is",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "free-account",
+      "statement": "查看 eVisa 需要 UKVI 账户；设立账户和查看 eVisa 不收费。",
+      "supports": [
+        {
+          "sourceKey": "evisa-what",
+          "locator": "Access your eVisa",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "no-status-change",
+      "statement": "取得 eVisa 不会改变移民身份。",
+      "supports": [
+        {
+          "sourceKey": "evisa-ntl",
+          "locator": "Getting an eVisa will not change your immigration status",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "not-eta",
+      "statement": "eVisa 不同于 ETA；ETA 让不需要签证的人来英国最多 6 个月。",
+      "supports": [
+        {
+          "sourceKey": "evisa-travel",
+          "locator": "An eVisa is different from an electronic travel authorisation",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "dual-british",
+      "statement": "国籍之一是英国或爱尔兰的不需要 eVisa，须持英国或爱尔兰护照，或附有居留权证明的护照出行。",
+      "supports": [
+        {
+          "sourceKey": "evisa-travel",
+          "locator": "If you have more than one nationality",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "no-permission",
+      "statement": "没有居留许可的人无法取得 eVisa。",
+      "supports": [
+        {
+          "sourceKey": "contact",
+          "locator": "Outcome: Help with your online immigration status (eVisa): Check if you need an eVisa",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "existing-account",
+      "statement": "用过 UK Immigration: ID Check 应用、申请签证时建过账户、用 eVisa 取代过实体证件或申请过 EUSS 的已有 UKVI 账户，不应再建一个；不确定可先试登录。",
+      "supports": [
+        {
+          "sourceKey": "evisa-setup",
+          "locator": "Check if you already have a UKVI account",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "create",
+      "statement": "建账户需要每次登录可用的电话号码和邮箱、有效护照和 GWF 或 UAN；之后须确认身份并关联 eVisa；一般用智能手机应用，没有有效护照或无法用应用的有其他方式。",
+      "supports": [
+        {
+          "sourceKey": "evisa-setup",
+          "locator": "Create a UKVI account; Access your eVisa",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "wait-24h",
+      "statement": "关联后一般可以马上看到 eVisa，最长可能要 24 小时；24 小时后仍看不到的应报告错误。",
+      "supports": [
+        {
+          "sourceKey": "evisa-setup",
+          "locator": "Access your eVisa: up to 24 hours",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        },
+        {
+          "sourceKey": "evisa-error",
+          "locator": "If you cannot view your eVisa",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "recover",
+      "statement": "登录 UKVI 账户有问题的，可以使用账户找回服务。",
+      "supports": [
+        {
+          "sourceKey": "evisa-view",
+          "locator": "Get help: recover your UKVI account",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        },
+        {
+          "sourceKey": "contact",
+          "locator": "Outcome: Help with updating your UK Visas and Immigration account or signing in",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "error-when",
+      "statement": "以下情况应报告错误：eVisa 信息错误、能看到 eVisa 但生成不了 share code、Home Office 建的账户从未能登录、24 小时后仍看不到或登录出现技术错误。",
+      "supports": [
+        {
+          "sourceKey": "evisa-error",
+          "locator": "You should report an error if; If you cannot view your eVisa",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "error-how",
+      "statement": "报告时要提供联系邮箱或英国地址、姓名、出生日期、国籍和一项证件或申请号；可以请律师、雇主、朋友或大学、慈善机构工作人员代为报告。",
+      "supports": [
+        {
+          "sourceKey": "evisa-error",
+          "locator": "Report an error online; Ask someone else to report an error",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "error-not",
+      "statement": "报告错误服务不用于更新账户资料或找回账户。",
+      "supports": [
+        {
+          "sourceKey": "evisa-error",
+          "locator": "When you should not use this service",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "error-time",
+      "statement": "UKVI 力求 5 个工作日内解决大多数问题，复杂的最多 15 个工作日；可能更久或需补充资料时会发邮件。",
+      "supports": [
+        {
+          "sourceKey": "evisa-error",
+          "locator": "How long it takes to fix",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "update-what",
+      "statement": "护照、姓名、手机号、邮箱、住址或邮寄地址变化应更新 UKVI 账户；也可以更正出生日期、增改国籍、增加护照、更换照片。",
+      "supports": [
+        {
+          "sourceKey": "evisa-update",
+          "locator": "What you need to update",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "update-pending",
+      "statement": "等待签证申请决定期间不能更改姓名或护照。",
+      "supports": [
+        {
+          "sourceKey": "evisa-update",
+          "locator": "What you need to update: cannot change name or passport while waiting for a visa decision",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "update-id",
+      "statement": "更新姓名、出生日期或国籍需要证明变更的身份证件；该服务只能更新账户资料，不能更改签证或入籍申请等移民信息。",
+      "supports": [
+        {
+          "sourceKey": "evisa-update",
+          "locator": "Update your details: identity document; only account details",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "update-other",
+      "statement": "替他人管理账户的，在对方能自己管理或年满 18 岁时，应把邮箱和电话改为对方的。",
+      "supports": [
+        {
+          "sourceKey": "evisa-update",
+          "locator": "Update details for someone else",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "share-code",
+      "statement": "share code 有效 90 天，到期前可多次使用，也可随时生成新的；对方还需要出生日期，不需要看 eVisa。",
+      "supports": [
+        {
+          "sourceKey": "evisa-view",
+          "locator": "View your eVisa and get a share code",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "rtw",
+      "statement": "非英国或爱尔兰公民可用 share code 或符合条件的移民证件证明工作权利，雇主不能因为提供证件而不是 share code 而拒绝。",
+      "supports": [
+        {
+          "sourceKey": "rtw",
+          "locator": "Overview: If you're not a British or Irish citizen; Get a share code online",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "ecs",
+      "statement": "员工拿 share code 有技术问题或雇主无法使用网上核查时，雇主可以用 Employer Checking Service 请 Home Office 核查。",
+      "supports": [
+        {
+          "sourceKey": "ecs",
+          "locator": "Use the Employer Checking Service",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "rtr",
+      "statement": "英格兰租房须证明租房权利，可以用 share code 或原始移民证件；证明不了时房东可以请 Home Office 核查；威尔士、苏格兰和北爱尔兰不需要。",
+      "supports": [
+        {
+          "sourceKey": "rtr",
+          "locator": "Overview: England only; If you cannot prove your right to rent",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "travel-check",
+      "statement": "出行前须确认 UKVI 账户资料和现用护照、eVisa 身份正确，并与给承运人的乘客信息完全一致；须持已加入账户的有效护照出行；资料错误可能被拒登机或在边境延误。",
+      "supports": [
+        {
+          "sourceKey": "evisa-travel",
+          "locator": "You must make sure that; When you travel",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "carrier",
+      "statement": "承运人无法核实身份时，可以生成 share code 或出示有效实体移民证件，连同有效护照一起出示；登录或更新资料有问题应联系 UKVI。",
+      "supports": [
+        {
+          "sourceKey": "carrier",
+          "locator": "If you have a UKVI account and access to your eVisa; If you have problems using your UKVI account",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        },
+        {
+          "sourceKey": "evisa-travel",
+          "locator": "If you're asked to show additional proof of your immigration status",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "travel-abroad",
+      "statement": "在海外时，持生物识别护照可以自己更新护照资料、姓名、国籍，其他资料须请 UKVI 更新；无生物识别护照只能更新护照号码和有效期。",
+      "supports": [
+        {
+          "sourceKey": "evisa-travel",
+          "locator": "If your passport or personal details change when you're outside the UK",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    },
+    {
+      "key": "help",
+      "statement": "UKVI 账户问题可以用网上聊天或拨打 +44 (0)300 790 6268 选 3，周一至周五 8am–8pm、周末 9:30am–4:30pm；可以帮他人设立账户，代表孩子等情况下可替其管理账户。",
+      "supports": [
+        {
+          "sourceKey": "contact",
+          "locator": "Outcome: Help with updating your UK Visas and Immigration account or signing in: Contact UKVI for help",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        },
+        {
+          "sourceKey": "evisa-setup",
+          "locator": "Get help; Help someone else",
+          "excerpt": null,
+          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+        }
+      ]
+    }
+  ]
+}

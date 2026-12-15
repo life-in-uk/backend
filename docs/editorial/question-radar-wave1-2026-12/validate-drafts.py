@@ -34,6 +34,13 @@ DRAFTS = {
                        "zh-CN": "没有经过雇佣法律师或专业顾问审核"},
         "patterns": (r"\b(?:Acas|P45|PAYE|HMRC|IAA)\b", r"\b(?:5\.6|52|12|28|10)\b(?! 月)", r"\b20(?:24|26|27)\b", r"\d+%"),
     },
+    "settlement-evisa-ukvi-account-problems": {
+        "category": "settlement",
+        "live": {"settlement/settlement-after-ilr", "renting/renting-referencing-checks"},
+        "disclaimer": {"en": "has not been reviewed by an immigration adviser registered with the IAA",
+                       "zh-CN": "没有经过在 IAA 注册的移民顾问审核"},
+        "patterns": (r"\b(?:UKVI|GWF|UAN|ETA|EUSS|IAA|ILR)\b", r"(?<!section )(?<!## )\b(?:24|90|5|15|18)\b(?! 月)", r"\+44 \(0\)\d{3} \d{3} \d{4}"),
+    },
 }
 HOSTS = {"www.gov.uk", "www.legislation.gov.uk", "www.acas.org.uk"}
 UPDATED = {"en": "Last updated: ", "zh-CN": "最后更新："}

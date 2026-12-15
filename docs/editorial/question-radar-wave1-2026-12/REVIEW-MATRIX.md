@@ -144,3 +144,59 @@ Worked examples checked by the validator:
 - changes to the FWA remit;
 - umbrella regulation (the HMRC page of Sep 2025 says umbrella companies are to be brought into the employment-business definition; not stated in the Guide);
 - minimum-wage rates each April.
+
+## W1-C `settlement-evisa-ukvi-account-problems` (Settlement)
+
+Section: **Settlement** (owner decision, 15 Dec 2026). Jurisdiction: UK-wide, except that the right to rent applies only in England.
+
+**Publication gate (required, not obtained):** factual review by an **IAA-regulated immigration adviser**. The draft must not be published, and no page may say it was reviewed, until that review has actually happened.
+
+**QR-068 boundary:** the draft contains no statement about biometric residence permits (BRPs), expired or otherwise. It also leaves out BRP numbers as sign-in or reporting references. QR-068 stays on hold until the end-of-December decision.
+
+Sources read verbatim on 15 December 2026:
+- The GOV.UK eVisa guide, all seven parts. Its page metadata says 15 Jul 2025, but the content is current.
+- The carrier guidance (first published 23 Jul 2026).
+- Contact UKVI, read through its smart-answer outcome nodes: "Help with your online immigration status (eVisa)" and "Help with updating your UKVI account or signing in".
+- Prove your right to work; Prove your right to rent in England; the Employer Checking Service page.
+- The account-recovery service page (update-your-details.homeoffice.gov.uk) returns only a JavaScript shell. It is **not cited for its content**; the Guide only points to it, as GOV.UK does.
+
+| # | Claim (section) | Evidence key → source and locator | Confidence | Specialist question |
+|---|---|---|---|---|
+| C1 | eVisa = digital record of identity, status and conditions; replaced physical documents (§1) | what → eVisa "What an eVisa is" | Official guidance | — |
+| C2 | UKVI account needed; free (§1) | free-account → eVisa | Official guidance | — |
+| C3 | Getting an eVisa does not change immigration status (§1) | no-status-change → eVisa "settlement" part | Official guidance (said in the no-time-limit context) | **Q1.** The sentence appears in the no-time-limit part. Is it safe to state generally? The Guide uses it to reassure readers that an eVisa fault is not a loss of status, and §8 adds "get advice if your status itself is in doubt". |
+| C4 | eVisa ≠ ETA (§1) | not-eta → eVisa travel | Official guidance | — |
+| C5 | British or Irish dual nationals do not need an eVisa (§1) | dual-british → eVisa travel | Official guidance | — |
+| C6 | No permission → no eVisa (§2) | no-permission → Contact UKVI outcome (eVisa) | Official guidance | **Q2.** Is the triage wording ("not a technical problem; get advice") neutral enough? It does not address 3C leave or pending applications, by design. |
+| C7 | Who already has an account; do not create a second one (§3) | existing-account → eVisa set-up | Official guidance | — |
+| C8 | Requirements to create an account; identity confirmation and linking; alternatives without a passport or app (§3) | create → eVisa set-up | Official guidance | — |
+| C9 | Up to 24 hours to see the eVisa (§3) | wait-24h → eVisa set-up; report-error | Official guidance | — |
+| C10 | Account recovery for sign-in problems (§3) | recover → eVisa view; Contact UKVI outcome | Official guidance (pointer only) | — |
+| C11 | When to report an error (§4) | error-when → report-error | Official guidance | — |
+| C12 | What a report needs; who can report for you (§4) | error-how → report-error | Official guidance | — |
+| C13 | Not for detail updates or account recovery (§4) | error-not → report-error | Official guidance | — |
+| C14 | 5 working days, up to 15 (§4) | error-time → report-error | Official guidance | — |
+| C15 | What to update yourself (§5) | update-what → update-ukvi-account | Official guidance | — |
+| C16 | No name or passport change while waiting for a visa decision (§5) | update-pending → update-ukvi-account | Official guidance | — |
+| C17 | Identity document needed; immigration details cannot be changed (§5) | update-id → update-ukvi-account | Official guidance | — |
+| C18 | Hand over a managed account at 18 or when able (§5) | update-other → update-ukvi-account | Official guidance | — |
+| C19 | Share code lasts 90 days, reusable; date of birth needed (§6) | share-code → eVisa view | Official guidance | — |
+| C20 | Right to work: share code or eligible documents; employer cannot reject documents (§6) | rtw → Prove your right to work | Official guidance | — |
+| C21 | Employer Checking Service for share-code technical issues (§6) | ecs → ECS page | Official guidance | — |
+| C22 | Right to rent in England only; landlord Home Office check (§6) | rtr → Prove your right to rent | Official guidance | — |
+| C23 | Pre-travel checks; carrier may refuse; border delays (§7) | travel-check → eVisa travel | Official guidance | — |
+| C24 | Carrier cannot verify: share code or valid physical document, shown with the passport; contact UKVI (§7) | carrier → carrier guidance; eVisa travel | Official guidance | — |
+| C25 | Updating details while abroad, with and without a biometric passport (§7) | travel-abroad → eVisa travel | Official guidance | — |
+| C26 | Webchat; phone +44 (0)300 790 6268 option 3, alternative number, opening hours; helping or managing for someone else (§8) | help → Contact UKVI outcome; eVisa set-up | Official guidance | Phone details were verified on 15 Dec 2026; call charges are deliberately not stated. These need a monthly check. |
+
+**Scope exclusions (deliberate):**
+- QR-068 and expired BRPs;
+- applying for, extending or switching permission;
+- no-time-limit applications, beyond the "no status change" point;
+- EUSS-specific problems (including proving pre-settled status when the eVisa shows another status);
+- digital certificates of entitlement;
+- Channel Islands, Isle of Man and Gibraltar.
+
+**Maintenance:**
+- a monthly link and contact check while eVisa services change;
+- triggers: eVisa guide changes, carrier guidance, UKVI contact routes, and the QR-068 decision of 31 Dec 2026, which must be handled in its own batch.
