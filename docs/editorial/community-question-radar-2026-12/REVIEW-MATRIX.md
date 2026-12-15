@@ -216,3 +216,16 @@ Drafting agent (Claude), 15 December 2026, against primary sources. The rows abo
 | P20 | CONFIRMED: Great Britain scope; Appeals Charter; £20 reduced charge | **CONFIRMED** on the issued text: scope is relevant land in England, Wales and Scotland; clause 19 covers no-issue exemptions, cancellation on appeal with reliable evidence, and a reduction to £20 for 14 days. Not Northern Ireland | Wording aligned with clause 19; no longer described as a draft |
 
 **Needs the reviewer's delta check:** the 5 rewritten paragraphs and evidence statements in DELTA-3.md. On the actual publication day, recheck again: the transition-period details published at commencement, how they treat charges issued before 21 December, and E10, E13 and E14. The specialist-review and hold conditions above are unchanged: court and parking still need the owner's decision on qualified legal review, and goods stays linked to the court Guide.
+
+## Delta review of DELTA-3: P20 corrections (15 December 2026)
+
+Astra/Codex reviewed `6198417` on 15 December 2026. Verdict: **NO-GO on P20 in the two Chinese bodies.** P19, the geographic scope, and the C6, G18 and H7 checks passed.
+
+Claude (the drafting agent) made the corrections below at Astra's request. Astra's delta review is needed.
+
+| ID | Astra finding | Correction |
+|---|---|---|
+| P20-a | zh-CN and zh-TW said the £20 reduction must be made *within* 14 days (应在 14 天内减为 £20 / 應在 14 天內減為 £20). Clause 19 says "reduced to £20 for a period of 14 days". | zh-CN now reads 收费应减为 £20 并保持 14 天 and zh-TW 收費應減為 £20 並維持 14 天 (both: "reduced to £20, which stays in place for 14 days"). en, ur and hi already conveyed the duration and are unchanged. |
+| P20-b | The shared `code-2` locator, "issue and commencement on 21 December 2026", could be read as an issue date of 21 December. | All five locales now read "Details: laid 20 October 2026, then issued; commencement on 21 December 2026", matching the GOV.UK status notice. |
+
+Nothing else changed. See DELTA-4.md. Every hold condition above still applies.
