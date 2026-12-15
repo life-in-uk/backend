@@ -205,3 +205,14 @@ Reviewed on 2 December 2026 at `be32100bc5bbb363cfa8f84d2ea660a838202bcd`. The 1
 | H8 | **RESOLVED**. Illustration conditional on the date notice was given. |
 
 **Factual review closed with 14 of 14 findings resolved. PR #98 remains draft.** Before any publication, recheck P19, P20, E10, E13 and E14. H12 remains limited to the notice instructions or tax advice. Court and parking still need the owner's decision on qualified legal review, and goods remains linked to the court Guide. Independent professional review and full fluent human-language review remain open.
+
+## Publication-day recheck of P19 and P20 (15 December 2026)
+
+Drafting agent (Claude), 15 December 2026, against primary sources. The rows above are unchanged and describe the earlier heads.
+
+| ID | Earlier result | Status on 15 December 2026 | Action |
+|---|---|---|---|
+| P19 | CONFIRMED: laid 20 October; in force 21 days after issue; not in force on 1 December | **CHANGED**. GOV.UK (updated 2 December) says the code was issued and comes into force on relevant land in England, Scotland and Wales on **21 December 2026**, consistent with Act section 2(5). Some new standards have an enforcement transition period, with details due when it comes into force | Parking Guide section rewritten in five locales. [DELTA-3.md](DELTA-3.md) |
+| P20 | CONFIRMED: Great Britain scope; Appeals Charter; £20 reduced charge | **CONFIRMED** on the issued text: scope is relevant land in England, Wales and Scotland; clause 19 covers no-issue exemptions, cancellation on appeal with reliable evidence, and a reduction to £20 for 14 days. Not Northern Ireland | Wording aligned with clause 19; no longer described as a draft |
+
+**Needs the reviewer's delta check:** the 5 rewritten paragraphs and evidence statements in DELTA-3.md. On the actual publication day, recheck again: the transition-period details published at commencement, how they treat charges issued before 21 December, and E10, E13 and E14. The specialist-review and hold conditions above are unchanged: court and parking still need the owner's decision on qualified legal review, and goods stays linked to the court Guide.
