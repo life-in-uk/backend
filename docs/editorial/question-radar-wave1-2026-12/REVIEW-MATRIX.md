@@ -17,6 +17,7 @@ Sources read verbatim on 15 December 2026:
 - Home Office fees table of 8 October 2026, section 10.
 - GOV.UK pages: born-in-the-UK citizenship and the under-18 fee waiver.
 - The MN1 form page (priority-service change of 21 Jul 2026).
+- Immigration Act 1971 s3C (revised; up to date to 13 December 2026) and Form AN guidance (updated 14 December 2026), added for A27 on owner instruction of 15 December 2026. Also checked: 3C and 3D leave caseworker guidance v12.0, which does not mention nationality applications.
 
 | # | Claim (section) | Evidence key → source and locator | Confidence | Specialist question |
 |---|---|---|---|---|
@@ -46,7 +47,7 @@ Sources read verbatim on 15 December 2026:
 | A24 | Biometrics: under-5 photo only; under-16 accompanied (§6) | biometrics → MN1 | Guidance | — |
 | A25 | Loss of current nationality under other countries' laws (§6) | other-nationality → MN1 | Guidance | — |
 | A26 | 6 months; priority service in the UK, usually 30 working days (§7) | timing → MN1; MN1 form page | Guidance | — |
-| A27 | **Keep the child's current permission valid while waiting** (§7) | none: editorial advice, unsourced | **Not found in official guidance** | **Q7 (required).** No official statement was found on a child's immigration status while a registration application is pending. Please confirm or correct the wording. |
+| A27 | **A registration application does not extend the child's current visa.** It is a nationality application, not an application to vary leave. s3C continues leave only where an application to vary leave was made before expiry. The Home Office says a nationality application provides no immigration status while pending. Readers are told to keep the child's permission valid and extend it under its own route if needed (§7) | pending-status → Immigration Act 1971 s3C(1)–(2); Form AN guidance (updated 14 Dec 2026) "1.1 Before applying" | Statute + Home Office statement made for **adult** naturalisation (form AN). **No MN1-specific statement found** | **Q7 (required, still open).** The legal distinction is sourced: s3C applies only to applications to vary leave. The Home Office statement is general ("a nationality application") but sits in the adult form AN guidance; MN1 guidance, the children caseworker guidance v19.0 and the 3C/3D caseworker guidance v12.0 say nothing on registration applications. Please confirm (a) an MN1 application is not an application for variation of leave within s3C(1)(a), (b) the AN statement applies equally to children, and (c) no other provision or concession protects a child whose leave expires while MN1 is pending. |
 | A28 | Report changes to UKVI (§7) | changes → MN1 | Guidance | — |
 | A29 | British on the day of approval if under 18; ceremony only if 18+ at decision (§8) | when-british → MN1; children-cw "Oath and pledge" | Guidance | — |
 | A30 | No digital evidence of citizenship; cannot enter with eVisa or certificate; passport or certificate of entitlement; child's passport under 16 (§8) | travel → MN1; GOV.UK born-uk | Guidance | — |
