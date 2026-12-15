@@ -161,13 +161,13 @@
           "sourceKey": "bna-s50",
           "locator": "s50(2)",
           "excerpt": null,
-          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+          "note": "此处说明定居标准。持预定居身份时还须按出生国籍指引核对永久居留权。"
         },
         {
           "sourceKey": "autoacq",
           "locator": "Persons who are not regarded as settled; free from immigration time restrictions",
           "excerpt": null,
-          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+          "note": "此处说明定居标准。持预定居身份时还须按出生国籍指引核对永久居留权。"
         },
         {
           "sourceKey": "birth-check",
@@ -449,13 +449,13 @@
           "sourceKey": "mn1-guide",
           "locator": "Who is included in this guide and who is not included",
           "excerpt": null,
-          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+          "note": "此处核对登记途径。生物信息预约另见费用减免指引。"
         },
         {
           "sourceKey": "born-uk",
           "locator": "If you're under 18: How to apply",
           "excerpt": null,
-          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+          "note": "此处核对登记途径。生物信息预约另见费用减免指引。"
         },
         {
           "sourceKey": "waiver-policy",
@@ -581,7 +581,7 @@
           "sourceKey": "an-guide",
           "locator": "1.1 Before applying, adult guidance only",
           "excerpt": null,
-          "note": "请结合本条所引依据及本文适用范围阅读。"
+          "note": "仅为成人指引。涉及孩子及入籍仪式的情况须由国籍专业人士判断。"
         },
         {
           "sourceKey": "ia-s3c",
