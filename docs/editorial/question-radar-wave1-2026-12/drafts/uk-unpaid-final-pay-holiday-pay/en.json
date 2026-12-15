@@ -296,7 +296,7 @@
           "sourceKey": "deductions",
           "locator": "If you leave your job",
           "excerpt": null,
-          "note": "Checked on 15 December 2026: the provision or passage at the locator matches this statement."
+          "note": "For the calculation-error exception see section 13(4)."
         },
         {
           "sourceKey": "era-s13",
@@ -326,13 +326,13 @@
           "sourceKey": "hol-leaving",
           "locator": "Getting paid instead of taking holidays",
           "excerpt": null,
-          "note": "Checked on 15 December 2026: the provision or passage at the locator matches this statement."
+          "note": "General rule on leaving. Check regulation 15E(5) before counting leave already paid."
         },
         {
           "sourceKey": "acas-final-hol",
           "locator": "Holidays and final pay",
           "excerpt": null,
-          "note": "Checked on 15 December 2026: the provision or passage at the locator matches this statement."
+          "note": "General rule on leaving. Check regulation 15E(5) before counting leave already paid."
         },
         {
           "sourceKey": "wtr-r14",
@@ -416,7 +416,7 @@
           "sourceKey": "hol-pay",
           "locator": "Rolled-up holiday pay",
           "excerpt": null,
-          "note": "Checked on 15 December 2026: the provision or passage at the locator matches this statement."
+          "note": "Use the statutory definitions. A worker with fixed hours can qualify through part-year work."
         },
         {
           "sourceKey": "wtr-r16a",
@@ -512,7 +512,7 @@
           "sourceKey": "agency-rights",
           "locator": "Rights after 12 weeks; How to count your 12 week period; Start from zero for a new job or role",
           "excerpt": null,
-          "note": "Checked on 15 December 2026: the provision or passage at the locator matches this statement."
+          "note": "For a change of site, role or a protected break use regulation 7 to decide continuity."
         },
         {
           "sourceKey": "awr-r7",
@@ -554,7 +554,7 @@
           "sourceKey": "umbrella",
           "locator": "Holiday entitlement",
           "excerpt": null,
-          "note": "Checked on 15 December 2026: the provision or passage at the locator matches this statement."
+          "note": "This describes payment methods. Eligibility for rolled-up pay depends on the Working Time Regulations."
         },
         {
           "sourceKey": "wtr-r16a",
@@ -650,7 +650,7 @@
           "sourceKey": "acas-limits",
           "locator": "If your problem happened before / on or after 1 October 2026; When your time limit starts",
           "excerpt": null,
-          "note": "Checked on 15 December 2026: the provision or passage at the locator matches this statement."
+          "note": "General calculation guidance. SI 2026/954 specifies the event for each claim."
         },
         {
           "sourceKey": "era-s23",
