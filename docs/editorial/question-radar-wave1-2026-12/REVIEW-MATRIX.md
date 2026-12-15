@@ -73,3 +73,74 @@ Worked example (§2): child born 2019, mother's ILR 2025. The child is a minor a
 - BNA commencement orders;
 - Illegal Migration Act regulations;
 - changes to the MN1 or form T online service.
+
+## W1-B `uk-unpaid-final-pay-holiday-pay` (Money)
+
+Section: **Money** (owner decision, 15 Dec 2026; not Work Visa and no new Employment category). Jurisdiction: England, Wales and Scotland. Northern Ireland is excluded.
+
+**Publication gates (required, not obtained):**
+- factual review by an **employment-law specialist**;
+- an **IAA-regulated immigration adviser** for the §9 work-visa pointer.
+
+The draft must not be published, and no page may say it was reviewed, until those reviews have actually happened.
+
+Sources read verbatim on 15 December 2026:
+- Employment Rights Act 1996 ss13 and 23 (s23 up to date to 13 Dec 2026). s23(2) and (4) now say **six** months; s23(4A) is the 2-year backstop.
+- Working Time Regulations 1998 regs 14 and 30. Reg 30(2) now says **six** months; extent E+W+S.
+- Employment Tribunals Act 1996 s18A.
+- Acas: tribunal time limits (16 Nov 2026), early conciliation (1 Oct 2026), and four final-pay pages (19 May 2026).
+- GOV.UK pages: worker and employee status, holiday entitlement (holiday pay; leaving a job), deductions from pay, two agency-worker pages.
+- HMRC: working through an umbrella company (17 Sep 2025) and PAYE rules for umbrella supply chains from 6 April 2026 (19 Jun 2026).
+- Complain about pay and work rights (7 Apr 2026).
+
+| # | Claim (section) | Evidence key → source and locator | Confidence | Specialist question |
+|---|---|---|---|---|
+| B1 | Worker definition and rights: minimum wage, no unlawful deductions, statutory holiday (§1) | status-worker → GOV.UK worker | Official guidance | — |
+| B2 | Employees have extra rights (§1) | status-employee → GOV.UK employee | Official guidance | — |
+| B3 | Agency workers have worker rights from day one (§1) | status-agency → GOV.UK agency rights | Official guidance | — |
+| B4 | Umbrella company is the employer; same rights as other employees (§1) | status-umbrella → HMRC umbrella | Official guidance | **Q1.** "Same rights as other employees" is HMRC's wording. Is it safe without qualification (for example, qualifying periods)? |
+| B5 | Entitled to everything earned to the last day; a shortfall is a deduction (§2) | final-earned → GOV.UK deductions "If you leave your job"; ERA s13(3) | Statute + guidance | — |
+| B6 | Final pay on the normal payday; payslip; P45 (§2) | final-when → Acas final pay | Acas | — |
+| B7 | Payment in lieu only on leaving; payable even after gross misconduct (§3) | hol-in-lieu → GOV.UK; Acas; WTR reg 14(1)–(3) | Statute + guidance | — |
+| B8 | 5.6 weeks; contractual extra follows the contract (§3) | hol-contract → GOV.UK; Acas | Official guidance | — |
+| B9 | Recovery of excess leave only if agreed in writing beforehand (§3) | hol-excess → GOV.UK; Acas | Official guidance | **Q2.** WTR reg 14(4) speaks of a "relevant agreement" and ERA s13 requires prior written notification or consent. Is the GOV.UK/Acas phrasing accurate enough? |
+| B10 | Formula (A × B) − C absent a relevant agreement; example 28 × 0.5 − 10 = 4 (§3) | hol-formula → WTR reg 14(3)(b) | Statute | **Q3.** The example uses days. A = leave under regs 13 and 13A (max 28 days). Confirm the example is not misleading for part-time and irregular-hours workers. |
+| B11 | A week's pay; 52-week average; 4 weeks at the normal rate for regular hours (§3) | hol-week → GOV.UK holiday pay | Official guidance | — |
+| B12 | Rolled-up holiday pay rules and the 31 March 2024 cut-off (§3) | hol-rolled → GOV.UK holiday pay | Official guidance | The 12.07% figure is deliberately omitted (readiness: not verified). |
+| B13 | Holiday records kept 6 years from 6 April 2026 (§3) | hol-records → GOV.UK holiday pay | Official guidance | — |
+| B14 | Lawful deduction grounds (§4) | deduct-grounds → GOV.UK deductions; ERA s13(1)–(2) | Statute + guidance | Only the listed grounds are given. Exceptions under ERA s14 are not generalised. |
+| B15 | Minimum-wage floor and exceptions; retail 10% cap; balance from final pay (§4) | deduct-nmw → GOV.UK deductions | Official guidance | **Q4.** The retail cap is stated as GOV.UK words it (ERA ss17–22). Confirm "the rest can be taken from final pay". |
+| B16 | Training-cost deductions (§4) | deduct-training → Acas training | Acas | — |
+| B17 | Agency: minimum wage for all hours; reasonable delay only; cannot refuse because the hirer is unhappy (§5) | agency-pay → GOV.UK agency pay | Official guidance | — |
+| B18 | 12-week equal treatment; pause and reset rules (§5) | agency-12 → GOV.UK agency rights | Official guidance | Who pays holiday pay in agency chains is not stated (readiness: omit). |
+| B19 | Umbrella gross-pay derivation from the assignment rate (§6) | umb-gross → HMRC umbrella | Official guidance (Sep 2025) | — |
+| B20 | Payslip deductions; NI and pension from gross must be employee contributions (§6) | umb-payslip → HMRC umbrella | Official guidance | — |
+| B21 | Umbrella holiday pay: rolled-up or 52-week (§6) | umb-holiday → HMRC umbrella | Official guidance | — |
+| B22 | Tax-avoidance warning signs; worker remains responsible for tax (§6) | umb-avoid → HMRC umbrella | Official guidance | This touches tax. It is kept to HMRC's own warning, with no tax-dispute advice, to stay inside the Money restrictions. |
+| B23 | From 6 April 2026 the agency (or end client) is responsible for ensuring PAYE; HMRC recovers from it; umbrella remains employer (§6) | umb-paye → HMRC PAYE rules (19 Jun 2026) | Official guidance | — |
+| B24 | Raise informally, then a formal grievance (§7) | step-informal → Acas | Acas | — |
+| B25 | Must notify Acas before a claim; early conciliation is voluntary; Acas gives no legal advice (§7) | step-acas → ETA s18A(1); Acas EC | Statute + Acas | — |
+| B26 | Time limits: 6 months minus 1 day for problems on or after 1 Oct 2026, 3 months minus 1 day before; pay claims run from the date not paid correctly; "not reasonably practicable" extension (§7) | time-limit → Acas time limits; ERA s23(2), (3A), (4); WTR reg 30(1)(b), (2) | Statute + Acas | **Q5.** The commencement and transitional rule (by date of the problem) comes from Acas; the commencement regulations were not read. The Acas deductions page (1 Oct 2026) still says "3 months minus 1 day", which conflicts with the time-limits page and the statute. It is not cited. |
+| B27 | Grievance does not pause the limit; notifying Acas pauses it (§7) | time-pause → Acas time limits | Acas | — |
+| B28 | Series runs from the last deduction; 2-year backstop with statutory exceptions (§7) | time-series → ERA s23(3), (4A) | Statute | The "less than 3 months between deductions" test (case law) is deliberately not stated. |
+| B29 | Pay-and-work-rights complaint form; HMRC enforces the minimum wage for the FWA; no complaint after starting a minimum-wage tribunal claim; Acas helpline translation (§8) | fwa → GOV.UK form page (7 Apr 2026) | Official page | Whether the FWA enforces holiday pay is not stated (readiness: omit). |
+| B30 | Work-visa pointer only (§9) | link to `work-visa/skilled-worker-job-loss-sponsorship-ends` | — | **Q6 (immigration adviser).** Is the pointer sufficient and neutral? The Guide makes no claim about how unpaid-pay disputes interact with immigration status. |
+
+Worked examples checked by the validator:
+- Holiday: 28 × 0.5 − 10 = 4 days.
+- Time limit: final pay due 27 Nov 2026 → 26 May 2027 at 23:59, using Acas's add-6-months-minus-1-day method.
+
+**Scope exclusions (deliberate):**
+- Northern Ireland;
+- self-employed people and personal service companies (IR35);
+- discrimination, unfair or constructive dismissal and redundancy (QR-015/QR-017);
+- notice pay;
+- tax disputes;
+- tribunal procedure beyond the first steps.
+
+**Maintenance triggers:**
+- Employment Rights Act 2025 commencement steps;
+- Acas time-limit pages;
+- changes to the FWA remit;
+- umbrella regulation (the HMRC page of Sep 2025 says umbrella companies are to be brought into the employment-business definition; not stated in the Guide);
+- minimum-wage rates each April.

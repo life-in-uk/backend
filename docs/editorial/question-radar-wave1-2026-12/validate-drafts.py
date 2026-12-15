@@ -16,14 +16,27 @@ import manifest as publishing
 from promote import canonical_form
 
 LOCALES = ("zh-CN", "en")
-DRAFTS = {"settlement-registering-child-british-citizen": "settlement"}
-# Live Guides the drafts link to (production catalogue, 15 December 2026).
-LIVE = {"settlement/settlement-children-dependants", "settlement/settlement-after-ilr", "settlement/settlement-british-citizenship",
-        "work-visa/skilled-worker-dependants", "family-visa/partner-visa-dependent-children"}
-HOSTS = {"www.gov.uk", "www.legislation.gov.uk"}
+DRAFTS = {
+    "settlement-registering-child-british-citizen": {
+        "category": "settlement",
+        # Live Guides linked (production catalogue, 15 December 2026).
+        "live": {"settlement/settlement-children-dependants", "settlement/settlement-after-ilr", "settlement/settlement-british-citizenship",
+                 "work-visa/skilled-worker-dependants", "family-visa/partner-visa-dependent-children"},
+        "disclaimer": {"en": "has not been reviewed by a lawyer or by an adviser registered with the IAA",
+                       "zh-CN": "没有经过律师或在 IAA 注册的顾问审核"},
+        "patterns": (r"(?<![\d(])[1-4]\([1-7]A?\)", r"\b(?:MN1|UKVCAS|UAN|ILR|EUSS|IAA)\b", r"\b(?:90|180|270|990)\b", r"\b20(?:06|19|21|25|26)\b"),
+    },
+    "uk-unpaid-final-pay-holiday-pay": {
+        "category": "money",
+        "live": {"money/uk-paye-tax-codes-national-insurance", "money/national-insurance-number-newcomers",
+                 "work-visa/skilled-worker-job-loss-sponsorship-ends"},
+        "disclaimer": {"en": "has not been reviewed by an employment lawyer or adviser",
+                       "zh-CN": "没有经过雇佣法律师或专业顾问审核"},
+        "patterns": (r"\b(?:Acas|P45|PAYE|HMRC|IAA)\b", r"\b(?:5\.6|52|12|28|10)\b(?! 月)", r"\b20(?:24|26|27)\b", r"\d+%"),
+    },
+}
+HOSTS = {"www.gov.uk", "www.legislation.gov.uk", "www.acas.org.uk"}
 UPDATED = {"en": "Last updated: ", "zh-CN": "最后更新："}
-DISCLAIMER = {"en": "has not been reviewed by a lawyer or by an adviser registered with the IAA",
-              "zh-CN": "没有经过律师或在 IAA 注册的顾问审核"}
 
 
 def draft(slug, locale):
@@ -43,7 +56,8 @@ class DraftTest(unittest.TestCase):
 
     def test_manifests_hashes_and_identity(self):
         self.assertEqual({p.name for p in (ROOT / "drafts").iterdir()}, set(DRAFTS))
-        for slug, category in DRAFTS.items():
+        for slug, cfg in DRAFTS.items():
+            category = cfg["category"]
             group = ROOT / "drafts" / slug
             self.assertEqual({p.name for p in group.iterdir()}, {publishing.MANIFEST} | {l + ".json" for l in LOCALES})
             data = publishing.read_json((group / publishing.MANIFEST).read_bytes())
@@ -81,21 +95,21 @@ class DraftTest(unittest.TestCase):
             for link in links:
                 head, rest = link[1:].split("/", 1)
                 self.assertEqual(head, locale)
-                self.assertIn(rest, LIVE)
-            self.assertEqual(sorted(l.split("/", 2)[2] for l in links), sorted(LIVE))
+            self.assertEqual({l.split("/", 2)[2] for l in links}, DRAFTS[slug]["live"])
+            self.assertEqual(Counter(l.split("/", 2)[2] for l in links),
+                             Counter(l.split("/", 2)[2] for l in re.findall(r"\]\((/[^)]+)\)", draft(slug, "en")["content"])))
 
     def test_numbers_sections_and_forms_match_across_locales(self):
         for slug, locale, guide in self.each():
             en = draft(slug, "en")
-            for pattern in (r"£[\d,]*\d", r"(?<![\d(])[1-4]\([1-7]A?\)", r"\b(?:MN1|UKVCAS|UAN|ILR|EUSS|IAA)\b",
-                            r"\b(?:90|180|270|990)\b", r"\b20(?:06|19|21|25|26)\b"):
-                self.assertEqual(Counter(re.findall(pattern, prose(guide))), Counter(re.findall(pattern, prose(en))), (locale, pattern))
+            for pattern in (r"£[\d,]*\d",) + DRAFTS[slug]["patterns"]:
+                self.assertEqual(Counter(re.findall(pattern, prose(guide))), Counter(re.findall(pattern, prose(en))), (slug, locale, pattern))
 
     def test_review_boundaries(self):
         for slug, locale, guide in self.each():
-            self.assertIn(DISCLAIMER[locale], guide["content"])
+            self.assertIn(DRAFTS[slug]["disclaimer"][locale], guide["content"])
             # No claim that a specialist, lawyer or native speaker has reviewed the draft.
-            self.assertNotRegex(guide["content"], r"(?i)\breviewed by (?!a lawyer or by an adviser)|经过.{0,6}审核(?!。)|已审核|已经审核")
+            self.assertNotRegex(guide["content"], r"(?i)\b(?<!not been )reviewed by |经过.{0,6}审核(?!。)|已审核|已经审核")
             self.assertIn("IAA", guide["content"])
 
     def test_language_and_presentation(self):
@@ -114,13 +128,19 @@ class DraftTest(unittest.TestCase):
                 self.assertNotRegex(text, r"[裡務標準備們購買單據錶質廠繳稅額麼國將證書簽續處親屬護]")
 
     def test_worked_examples(self):
-        # Born 2019, mother ILR 2025: still a minor when the parent settles; must apply before the 18th birthday in 2037.
+        from datetime import date
+        # W1-A: born 2019, mother ILR 2025: still a minor at the grant; must apply before the 18th birthday in 2037.
         self.assertLess(2025, 2019 + 18)
         self.assertEqual(2019 + 18, 2037)
-        # Section 1(7) normal waiver ceiling: 180 days in a year, 990 in total (= 11 x 90).
-        self.assertEqual(11 * 90, 990)
-        # Section 3(5): the family must return by 15 to complete 3 years before 18.
-        self.assertEqual(18 - 3, 15)
+        self.assertEqual(11 * 90, 990)  # s1(7) normal waiver ceiling
+        self.assertEqual(18 - 3, 15)  # s3(5): return by 15 to complete 3 years before 18
+        # W1-B: 28 days x half the leave year - 10 taken = 4 days owed (WTR reg 14(3)(b)).
+        self.assertEqual(28 * 0.5 - 10, 4)
+        # W1-B: final pay due 27 Nov 2026; 6 months minus 1 day ends 26 May 2027 (Acas method, cf. 1 Oct 2026 -> 31 Mar 2027).
+        self.assertEqual(date(2027, 5, 27).toordinal() - 1, date(2027, 5, 26).toordinal())
+        self.assertEqual((date(2026, 11, 27).month + 6 - 1) % 12 + 1, 5)
+        # W1-B: retail cap 10% of £250 = £25 (GOV.UK example basis; not quoted in the Guide).
+        self.assertEqual(250 * 10 // 100, 25)
 
 
 if __name__ == "__main__":
