@@ -1,0 +1,41 @@
+{
+  "slug": "uk-pet-insurance-vet-fees",
+  "category": "household-services",
+  "status": "DRAFT",
+  "sourceLocale": "zh-CN",
+  "sourcesVerifiedOn": "2026-11-20",
+  "editorialStatus": "DRAFT · Owner ACCEPTED zh-CN source 238463ce… and worksheet f54d8818… (15 Dec 2026). zh-TW, en, ur, hi translated by Claude (AI) from the accepted source; unchanged sections reuse the published translations. Independent translation review pending. No fluent-human or professional review; 0 human reader tests. No Production approval.",
+  "canonicalization": "guide-content-v1",
+  "variants": [
+    {
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "326703ed02cffaf089640bdf8a580a8e1cd830835cded429686d61d68eebce8b",
+      "contentSha256": "5ec3e4c2a8c803a80ab1ffbff2876c5b59e42527167625f3f54a12185d739521"
+    },
+    {
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "aa8ad8fcd318dfb82169be5af614fcb705ef434e81db5488be49042196800312",
+      "contentSha256": "a45190ba329f634a477e68b2ea0bf3050453c34b84bac5bb0992ae94ffadd35f"
+    },
+    {
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "183b76b205813074b7dc059fbecc4d2635fe8dbc937687301250229edab75007",
+      "contentSha256": "a7c6067a918e6fd26a88afa0fe046e86277cb6341c50838ff13ccf5ff6a618b1"
+    },
+    {
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "e5043eadd588a37e150a62185e81f0b41a30bf26533809fe0ad7aa6a59632667",
+      "contentSha256": "d5620ce551dfbf9a6faad85f09315f0f6080f2f8a688200c6d2860fd4f98019d"
+    },
+    {
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "217665761e4b543e9a75fa43e8cca0aa3b6bade2befcd425c38e6c1bac48c5ea",
+      "contentSha256": "9fb74463ecd0610416b621421955a33c250eb41214781a4e0a4aa47e8c9db6dd"
+    }
+  ]
+}
