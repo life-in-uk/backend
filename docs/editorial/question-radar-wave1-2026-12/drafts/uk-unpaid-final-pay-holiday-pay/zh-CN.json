@@ -296,7 +296,7 @@
           "sourceKey": "deductions",
           "locator": "If you leave your job",
           "excerpt": null,
-          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+          "note": "计算错误的例外见第 13(4) 条。"
         },
         {
           "sourceKey": "era-s13",
@@ -326,13 +326,13 @@
           "sourceKey": "hol-leaving",
           "locator": "Getting paid instead of taking holidays",
           "excerpt": null,
-          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+          "note": "离职一般规则。计算已经支付过的假期前请核对第 15E(5) 条。"
         },
         {
           "sourceKey": "acas-final-hol",
           "locator": "Holidays and final pay",
           "excerpt": null,
-          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+          "note": "离职一般规则。计算已经支付过的假期前请核对第 15E(5) 条。"
         },
         {
           "sourceKey": "wtr-r14",
@@ -416,7 +416,7 @@
           "sourceKey": "hol-pay",
           "locator": "Rolled-up holiday pay",
           "excerpt": null,
-          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+          "note": "按法定定义判断。工时固定但每年只工作部分时间也可能符合条件。"
         },
         {
           "sourceKey": "wtr-r16a",
@@ -512,7 +512,7 @@
           "sourceKey": "agency-rights",
           "locator": "Rights after 12 weeks; How to count your 12 week period; Start from zero for a new job or role",
           "excerpt": null,
-          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+          "note": "工作地点或岗位变化、受保护的中断如何影响连续性，以第 7 条为准。"
         },
         {
           "sourceKey": "awr-r7",
@@ -554,7 +554,7 @@
           "sourceKey": "umbrella",
           "locator": "Holiday entitlement",
           "excerpt": null,
-          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+          "note": "此处说明支付方式。能否随工资另领假期工资须按工作时间法规判断。"
         },
         {
           "sourceKey": "wtr-r16a",
@@ -650,7 +650,7 @@
           "sourceKey": "acas-limits",
           "locator": "If your problem happened before / on or after 1 October 2026; When your time limit starts",
           "excerpt": null,
-          "note": "2026 年 12 月 15 日核对：所注位置的规定或说明与本条陈述一致。"
+          "note": "此处说明一般算法。各类申诉的起算事件见 SI 2026/954。"
         },
         {
           "sourceKey": "era-s23",
