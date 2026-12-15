@@ -1,0 +1,23 @@
+{
+  "slug": "settlement-evisa-ukvi-account-problems",
+  "category": "settlement",
+  "status": "DRAFT",
+  "sourceLocale": "zh-CN",
+  "sourcesVerifiedOn": "2026-12-15",
+  "editorialStatus": "DRAFT · AI-assisted. Factual review by an IAA-regulated immigration adviser required before publication; not obtained. zh-TW, ur and hi held until factual review. QR-068 (expired BRP) content deliberately excluded. No Production approval.",
+  "canonicalization": "guide-content-v1",
+  "variants": [
+    {
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "a306ec9d6b25e793923f723fa7ca33bbd2c971b95b3175788f2ef85c28490937",
+      "contentSha256": "3f72ae44885b34cc3098bab8c1d5368b01d445e965fcd7f1e06ab3b405e822b3"
+    },
+    {
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "5aa94c2e92c6352e8463afe1ed61b480c060ad00eac9668c499bcc89635a7338",
+      "contentSha256": "ee9017e20c876a0a260453e27c8f6dc62e9f0181acf7dd37442972707089a87e"
+    }
+  ]
+}

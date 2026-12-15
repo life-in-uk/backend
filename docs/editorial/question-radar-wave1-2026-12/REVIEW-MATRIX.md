@@ -150,3 +150,61 @@ Worked examples checked by the validator:
 - changes to the FWA remit;
 - umbrella regulation (the HMRC page of Sep 2025 says umbrella companies are to be brought into the employment-business definition; not stated in the Guide);
 - minimum-wage rates each April.
+
+## W1-C `settlement-evisa-ukvi-account-problems` (Settlement)
+
+**Round 1 · 15 December 2026.** CORRECTED rows await separate delta review against `2ea4a436b3c6a640141c36c5fe4d0333b01b1bbe`. Source keys resolve to URLs and passage locators in each draft. The remaining assessments carry forward. All specialist questions remain open.
+
+Section: **Settlement** (owner decision, 15 Dec 2026). Jurisdiction: UK-wide, except that the right to rent applies only in England.
+
+**Publication gate (required, not obtained):** factual review by an **IAA-regulated immigration adviser**. The draft must not be published, and no page may say it was reviewed, until that review has actually happened.
+
+**QR-068 boundary:** the draft contains no statement about biometric residence permits (BRPs), expired or otherwise. It also leaves out BRP numbers as sign-in or reporting references. QR-068 stays on hold until the end-of-December decision.
+
+Sources read verbatim on 15 December 2026:
+- The GOV.UK eVisa guide, all seven parts. Its page metadata says 15 Jul 2025, but the content is current.
+- The carrier guidance (first published 23 Jul 2026).
+- Contact UKVI, read through its smart-answer outcome nodes: "Help with your online immigration status (eVisa)" and "Help with updating your UKVI account or signing in".
+- Prove your right to work; Prove your right to rent in England; the Employer Checking Service page.
+- The account-recovery service page (update-your-details.homeoffice.gov.uk) returns only a JavaScript shell. It is **not cited for its content**; the Guide only points to it, as GOV.UK does.
+
+| # | Claim (section) | Evidence key → source and locator | Confidence | Specialist question |
+|---|---|---|---|---|
+| C1 | eVisa = digital record of identity, status and conditions; replaced physical documents (§1) | what → eVisa "What an eVisa is" | Official guidance | — |
+| C2 | UKVI account needed; free (§1) | free-account → eVisa | Official guidance | — |
+| C3 | The assurance about status concerns switching proof of settlement. An access fault alone cannot determine status. | no-status-change → evisa-ntl, evisa-what | CORRECTED | **Q1.** Check the distinction between settlement evidence and access failures. |
+| C4 | eVisa ≠ ETA (§1) | not-eta → eVisa travel | Official guidance | — |
+| C5 | British or Irish dual nationals do not need an eVisa (§1) | dual-british → eVisa travel | Official guidance | — |
+| C6 | The no-permission route applies only to confirmed lack of permission. Uncertainty requires advice. | no-permission → contact | CORRECTED | **Q2.** Check neutral referral without deciding permission or pending cases. |
+| C7 | Who already has an account; do not create a second one (§3) | existing-account → eVisa set-up | Official guidance | — |
+| C8 | Requirements to create an account; identity confirmation and linking; alternatives without a passport or app (§3) | create → eVisa set-up | Official guidance | — |
+| C9 | Up to 24 hours to see the eVisa (§3) | wait-24h → eVisa set-up; report-error | Official guidance | — |
+| C10 | Recover lost access. Use error reporting for technical errors or never-accessed Home Office-created accounts. | recover → evisa-view, contact, evisa-error | CORRECTED | — |
+| C11 | Report wrong eVisa data, failed share-code generation, technical errors or never-accessed Home Office-created accounts. The 24-hour wait concerns viewing after linking. | error-when → evisa-error, evisa-setup | CORRECTED | — |
+| C12 | What a report needs; who can report for you (§4) | error-how → report-error | Official guidance | — |
+| C13 | Report errors in the eVisa record separately from account updates or recovery. | error-not → evisa-error, evisa-update | CORRECTED | — |
+| C14 | UKVI aims for 5 working days for most issues. Complex cases can take 15 working days or longer, with email for delay or further details. | error-time → evisa-error | CORRECTED | — |
+| C15 | Update changed details, including travel documents, subject to the pending-decision restriction. | update-what → evisa-update | CORRECTED | — |
+| C16 | Pending a visa decision, name, passport and travel document changes are blocked. | update-pending → evisa-update | CORRECTED | — |
+| C17 | Identity document needed; immigration details cannot be changed (§5) | update-id → update-ukvi-account | Official guidance | — |
+| C18 | A manager should switch to the holder’s contact details when capable or at 18, whichever comes first. Helping with setup is distinct. | update-other → evisa-update, evisa-setup | CORRECTED | — |
+| C19 | Share codes are reusable for the selected purpose for 90 days with date of birth. Work W and rent R are distinct. A screenshot cannot replace the check. | share-code → evisa-view, employer-guide, landlord-guide | CORRECTED | **C-N1.** Visually confirmed on 15 December 2026 in the [Home Office employer’s guide, 1 October 2026, p. 24](https://assets.publishing.service.gov.uk/media/6ad9dfe29ea4857e15ab3294/Employer_s_guide_to_right_to_work_checks.pdf#page=24). Under “How does an individual generate a share code?” the first paragraph shows **W** in bold as the initial letter of the nine-character work code. The next paragraph excludes R and S for employers. |
+| C20 | Employers check eVisas online. Alternative evidence must independently satisfy a permitted method. | rtw → rtw, employer-guide | CORRECTED | — |
+| C21 | Employer Checking Service for share-code technical issues (§6) | ecs → ECS page | Official guidance | — |
+| C22 | England only. For eVisa-only proof check online. Other evidence must qualify independently. The landlord can request Home Office verification in eligible cases. | rtr → rtr, landlord-guide | CORRECTED | — |
+| C23 | Check status, matching passenger information and the linked valid passport or travel document to reduce boarding and border problems. | travel-check → evisa-travel | CORRECTED | — |
+| C24 | Carrier fallback where applicable is a share code or valid physical evidence alongside a valid passport. Boarding is not guaranteed. | carrier → carrier, evisa-travel | CORRECTED | — |
+| C25 | Subject to pending restrictions, abroad update passport number and expiry, plus name and nationality with a biometric passport. Other changes require UKVI and possibly biometrics. | travel-abroad → evisa-travel, evisa-update | CORRECTED | — |
+| C26 | UKVI account help offers webchat and phone +44 (0)300 790 6268 option 3 or +44 (0)203 875 4669 if 0300 is unavailable. UK hours are 08:00–20:00 weekdays and 09:30–16:30 weekends, closed bank holidays. Helping to set up an account and ongoing management are distinct. | help → contact, evisa-setup | CORRECTED | Phone details were verified on 15 Dec 2026; call charges are deliberately not stated. These need a monthly check. |
+
+**Scope exclusions (deliberate):**
+- QR-068 and expired BRPs;
+- applying for, extending or switching permission;
+- no-time-limit applications, beyond the "no status change" point;
+- EUSS-specific problems (including proving pre-settled status when the eVisa shows another status);
+- digital certificates of entitlement;
+- Channel Islands, Isle of Man and Gibraltar.
+
+**Maintenance:**
+- a monthly link and contact check while eVisa services change;
+- triggers: eVisa guide changes, carrier guidance, UKVI contact routes, and the QR-068 decision of 31 Dec 2026, which must be handled in its own batch.
