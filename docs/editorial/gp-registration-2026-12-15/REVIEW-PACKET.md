@@ -2,7 +2,7 @@
 
 **OWNER ACCEPTED — SOURCE LOCKED** on 15 December 2026. Simplified Chinese Markdown SHA-256 `94608e447fb048d4bd0300d1dffe1d0bf472b6e4605f2cc9ca401d5177f8d3ad`. GP-R2-01 to 03, child safeguards and NHS Number remain closed. Charging decision preserved. Review only the four translations and affected dependencies. No release approval.
 
-Codex (the thread previously called Astra) wrote the original prototype, suggested corrections and prepared these four translations from the accepted text and live predecessors. Claude implemented the Chinese corrections. A separate reviewer who did not write the translations must assess this delta. The author cannot supply that sign-off. AI checks provide no professional, clinical, legal or fluent-human approval.
+Codex (the thread previously called Astra) wrote the original prototype, suggested corrections and prepared these four translations from the accepted text and live predecessors. Claude implemented the Chinese corrections. A separate AI reviewer assigned the Astra role returned GO for all four translations at `1148414dc2ec034a360dd945cde78b8555e10cd8`. One nonblocking Urdu punctuation observation led to a focused change. Please recheck only the four LTR isolate pairs (U+2066 and U+2069) outside the unmodified English quotations on Urdu lines 45–48 and their derived hashes. The author cannot supply that sign-off. AI checks provide no professional, clinical, legal or fluent-human approval.
 
 ## Compare the translations
 
@@ -13,10 +13,10 @@ The following files use matching article line numbers in their decoded content. 
 | zh-CN | [zh-CN.json](registering-with-a-gp-england/zh-CN.json) | `94608e447fb048d4bd0300d1dffe1d0bf472b6e4605f2cc9ca401d5177f8d3ad` | 47 |
 | zh-TW | [zh-TW.json](registering-with-a-gp-england/zh-TW.json) | `1e922b7fae2b43cf71924e8fff8565bb8791004f1c19727593963431a2931b25` | 47 |
 | en | [en.json](registering-with-a-gp-england/en.json) | `7de71601bb4e950570e20a7085418290b21debc6caf4d8aa659e5292be100b10` | 46 |
-| ur | [ur.json](registering-with-a-gp-england/ur.json) | `f46efd854187fb978325ee2f957cc51c3a91326e843317cd43aa2cff802a273e` | 46 |
+| ur | [ur.json](registering-with-a-gp-england/ur.json) | `53f15ea13f9ab7d6ed31e6b989255975ba0151f972965f119839aab508e0c4f3` | 46 |
 | hi | [hi.json](registering-with-a-gp-england/hi.json) | `3ec0e388a6dc23aa91d3a2641b5fb4b461fbc513ea622539b16a443ed1e125fd` | 46 |
 
-For each translation return GO or NO-GO with exact line, original, proposed correction and reason for any finding.
+Original review scope follows for reference. Preserve the four decisions for unchanged bytes.
 
 - Lines 5–21 replace the introductory material and checklist with England-only steps. Check the NHS finder, local ICB, missing proof safeguards, 999, 111 by telephone for under-fives, online assessment from five, separate child forms, optional red book and conditional document requests.
 - Lines 41–48 include the Chinese NHS information link with an explicit language label in all variants. All four English reception scripts, including the Mandarin request, must match exactly. English needs no duplicate gloss. Check the three translated gloss sets including Urdu directionality.
@@ -32,8 +32,8 @@ The candidate keeps the displayed date 2026-11-27. Apply the established publica
 [Editorial manifest](registering-with-a-gp-england/EDITORIAL-MANIFEST.json) · [Replacement spec](../releases/gp-registration-replacement.json)
 
 - Predecessor revision `218ba819-f626-40eb-a372-7134e552af4d`. Check all five pinned hashes again against live immediately before dispatch. Stop on drift.
-- Release spec SHA-256 `dada045ff1061ca3b16fbda94f76b356549a3cb880cb58f96e4dd803bcc91031`
-- Unified manifest SHA-256 `6291c7bd888c2bce1512b9bcb023115d1e20abebed88a5488096ce5b67a8d887`
-- ZIP SHA-256 `92531a577847866ec6af05e3be39c9bc23eadf36e4bd618e13009bbfc6cb3e6e`
+- Release spec SHA-256 `694d6b904767c484ae785173671abe32ccae72514c4213d0339a5d0342240a0f`
+- Unified manifest SHA-256 `cb2c7e13f00bd320b97d21f77d783537cb151ba70a8f6a27e5c2e8f67c064b00`
+- ZIP SHA-256 `d0f6165a683908bd2d34ccaee5cd995c0bfe52e2585ca54cab66ba513f521ef4`
 
 After review and owner acceptance of the release, use the existing protected **Publish reviewed guides** workflow on green main with mode `publish` and release_spec `docs/editorial/releases/gp-registration-replacement.json`. Verify the receipt, five public payloads, evidence and unchanged inventory. No dispatch from this PR.
