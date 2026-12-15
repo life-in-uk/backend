@@ -1,0 +1,23 @@
+{
+  "slug": "settlement-registering-child-british-citizen",
+  "category": "settlement",
+  "status": "DRAFT",
+  "sourceLocale": "zh-CN",
+  "sourcesVerifiedOn": "2026-12-15",
+  "editorialStatus": "DRAFT · AI-assisted. Factual review by a nationality specialist (IAA-regulated adviser or solicitor) required before publication; not obtained. zh-TW, ur and hi held until factual review. No Production approval.",
+  "canonicalization": "guide-content-v1",
+  "variants": [
+    {
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "e387833e6b39de1a8801d6fa7f1bef86041c709e6ae92271c9f0e878abff0083",
+      "contentSha256": "0f3d35a92fd8c087fa2af76c2ef927186ea29a0788dc8c02348bbe3542a78b31"
+    },
+    {
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "5aae3018684ce0729f033134d10c73b21ad2794eb2b2752a6d2e6c7c5fa953f1",
+      "contentSha256": "7e64f56b17b21aa89d66d456819c492fba1735525fe8ff7e541b54c24f64d8b7"
+    }
+  ]
+}
