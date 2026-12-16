@@ -1,0 +1,40 @@
+{
+  "slug": "registering-with-a-gp-england",
+  "category": "health-nhs",
+  "status": "DRAFT",
+  "sourceLocale": "zh-CN",
+  "editorialStatus": "Owner accepted the locked zh-CN source. Four AI translations pending separate review. No clinical, legal, professional or fluent-human approval. No production approval.",
+  "canonicalization": "guide-content-v1",
+  "variants": [
+    {
+      "locale": "zh-CN",
+      "path": "zh-CN.json",
+      "sha256": "3881aefdbb0d6fbb872cd4b66302fe3062ee4fd320e50873ec2001e89d3d6f66",
+      "contentSha256": "3a49a2454425e3c99629c159f7054849a0a15f3aea69daa3a24b250060d21316"
+    },
+    {
+      "locale": "zh-TW",
+      "path": "zh-TW.json",
+      "sha256": "0ab9924d24c2348e0c40a319d703bb8133718b5809b937b105b40e2d9ce0911b",
+      "contentSha256": "2d51a2f6a51c55dd504f96c459b04e0adcfdeefd3a80bb51fd56cb389c6a8492"
+    },
+    {
+      "locale": "en",
+      "path": "en.json",
+      "sha256": "e24e08ddff9a6411436da0b4fd890aeab7ec85401c24ef4b44ebcd08af5007a7",
+      "contentSha256": "815213aaa54b8fb15fc22e67c375a0db374188522655eb80543a7a1e0ba0cde3"
+    },
+    {
+      "locale": "ur",
+      "path": "ur.json",
+      "sha256": "24a68d110398587394e48c8b0843cb22cf3838379da03d951d6b66e66ac51984",
+      "contentSha256": "f8e1542fedaec9c9ef60b47af92d8938e3e19f087d176abeb3452d1262af533c"
+    },
+    {
+      "locale": "hi",
+      "path": "hi.json",
+      "sha256": "176c3524efc62247a9bebe362b89ff7f6b3f06d21dc745fe094987aa3ff53a05",
+      "contentSha256": "00fc01184c4458d244bb4e3da7c9ea6d3991c2192c7d47d40d7a53eb3fa958a3"
+    }
+  ]
+}
